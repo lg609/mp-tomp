@@ -1,0 +1,591 @@
+{
+  "id": "L14",
+  "checked_at": "2026-12-06",
+  "source_title": "Minimum Time Learning Model Predictive Control",
+  "source_url": "https://doi.org/10.1002/rnc.5284",
+  "endpoint": "https://api.crossref.org/works/10.1002%2Frnc.5284",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          6
+        ]
+      ],
+      "date-time": "2026-09-06T20:44:32Z",
+      "timestamp": 1788727472555,
+      "version": "build-2803163510"
+    },
+    "reference-count": 51,
+    "publisher": "Wiley",
+    "issue": "18",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2021,
+              10,
+              22
+            ]
+          ],
+          "date-time": "2021-10-22T00:00:00Z",
+          "timestamp": 1634860800000
+        },
+        "content-version": "am",
+        "delay-in-days": 365,
+        "URL": "http://onlinelibrary.wiley.com/termsAndConditions#am"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2020,
+              10,
+              22
+            ]
+          ],
+          "date-time": "2020-10-22T00:00:00Z",
+          "timestamp": 1603324800000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/100007297",
+        "name": "Office of Naval Research Global",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "N00014‐18‐1‐2833"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "N00014‐18‐1‐2833"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/100007297",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "onlinelibrary.wiley.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Intl J Robust &amp; Nonlinear"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2021,
+          12
+        ]
+      ]
+    },
+    "abstract": "<jats:title>Summary</jats:title><jats:p>In this paper we present a Learning Model Predictive Control (LMPC) strategy for linear and nonlinear time optimal control problems. Our work builds on existing LMPC methodologies and it guarantees finite time convergence properties for the closed‐loop system. We show how to construct a time varying safe set and terminal cost function using closed‐loop data. The resulting LMPC policy is time varying and it guarantees recursive constraint satisfaction and non‐decreasing performance. Computational efficiency is obtained by convexifing the time‐varying safe set and time‐varying terminal cost function. We demonstrate that, for a class of nonlinear system and convex constraints, the convex LMPC formulation guarantees recursive constraint satisfaction and nondecreasing performance. Finally, we illustrate the effectiveness of the proposed strategies on minimum time obstacle avoidance and racing examples.</jats:p>",
+    "DOI": "10.1002/rnc.5284",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2020,
+          10,
+          23
+        ]
+      ],
+      "date-time": "2020-10-23T03:23:12Z",
+      "timestamp": 1603423392000
+    },
+    "page": "8830-8854",
+    "update-policy": "https://doi.org/10.1002/crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 11,
+    "title": [
+      "Minimum time learning model predictive control"
+    ],
+    "prefix": "10.1002",
+    "volume": "31",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-1682-0551",
+        "authenticated-orcid": false,
+        "given": "Ugo",
+        "family": "Rosolia",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Mechanical and Civil Engineering California Institute of Technology Pasadena California USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Francesco",
+        "family": "Borrelli",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Mechanical Engineering University of California Berkeley Berkeley California USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "311",
+    "published-online": {
+      "date-parts": [
+        [
+          2020,
+          10,
+          22
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "issue": "3",
+        "key": "e_1_2_11_2_1",
+        "first-page": "118",
+        "article-title": "An investigation of the switching criteria for higher order contactor servomechanisms",
+        "volume": "73",
+        "author": "Bogner I",
+        "year": "1954",
+        "journal-title": "Trans Am Inst Electr Eng Part II Appl Ind"
+      },
+      {
+        "key": "e_1_2_11_3_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1090/qam/78516"
+      },
+      {
+        "key": "e_1_2_11_4_1",
+        "volume-title": "On the Theory of Optimal Processes in Linear Systems",
+        "author": "Gamkrelidze R V'y",
+        "year": "1961"
+      },
+      {
+        "key": "e_1_2_11_5_1",
+        "first-page": "1",
+        "article-title": "The time optimal control problem",
+        "volume": "5",
+        "author": "LaSalle JP",
+        "year": "1959",
+        "journal-title": "Contribut Theory Nonlinear Oscillat"
+      },
+      {
+        "key": "e_1_2_11_6_1",
+        "volume-title": "Theory of Optimal Processes",
+        "author": "Boltyanskiy VG",
+        "year": "1961"
+      },
+      {
+        "key": "e_1_2_11_7_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2307/j.ctvcm4g0s"
+      },
+      {
+        "key": "e_1_2_11_8_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1177/027836498500400301"
+      },
+      {
+        "key": "e_1_2_11_9_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1115/1.4033311"
+      },
+      {
+        "key": "e_1_2_11_10_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1115/1.2896505"
+      },
+      {
+        "key": "e_1_2_11_11_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TRO.2019.2920090"
+      },
+      {
+        "key": "e_1_2_11_12_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "RajanV. Minimum time trajectory planning. Paper presented at: Proceedings of the 1985 IEEE International Conference on Robotics and Automation St. Louis MO;1985:759‐764.",
+        "DOI": "10.1109/ROBOT.1985.1087280"
+      },
+      {
+        "key": "e_1_2_11_13_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TAC.2009.2028959"
+      },
+      {
+        "key": "e_1_2_11_14_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2514/3.25412"
+      },
+      {
+        "key": "e_1_2_11_15_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TAES.2018.2811158"
+      },
+      {
+        "key": "e_1_2_11_16_1",
+        "unstructured": "ScottWL LeonardNE. Time‐optimal trajectories for steered agent with constraints on speed and turning rate. Paper presented at: Proceedings of the ASME 2016 Dynamic Systems and Control Conference American Society of Mechanical Engineers Digital Collection Minneapolis MN;2017."
+      },
+      {
+        "key": "e_1_2_11_17_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2514/1.A33187"
+      },
+      {
+        "key": "e_1_2_11_18_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/56.811"
+      },
+      {
+        "key": "e_1_2_11_19_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "VerschuerenR ZanonM QuirynenR DiehlM. Time‐optimal race car driving using an online exact hessian based nonlinear MPC algorithm. Paper presented at: Proceedings of the 2016 European Control Conference (ECC) Aalborg Denmark;2016:141‐147.",
+        "DOI": "10.1109/ECC.2016.7810277"
+      },
+      {
+        "key": "e_1_2_11_20_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Al HomsiS SherikovA DimitrovD WieberPB. A hierarchical approach to minimum‐time control of industrial robots. Paper presented at: Proceedings of the 2016 IEEE International Conference on Robotics and Automation (ICRA) Stockholm Sweden;2016:2368‐2374; IEEE.",
+        "DOI": "10.1109/ICRA.2016.7487386"
+      },
+      {
+        "key": "e_1_2_11_21_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/aic.690451016"
+      },
+      {
+        "key": "e_1_2_11_22_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TAC.2000.881002"
+      },
+      {
+        "key": "e_1_2_11_23_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0005-1098(99)00194-6"
+      },
+      {
+        "key": "e_1_2_11_24_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.conengprac.2007.11.003"
+      },
+      {
+        "key": "e_1_2_11_25_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jprocont.2013.06.004"
+      },
+      {
+        "key": "e_1_2_11_26_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "TamarA ThomasG ZhangT LevineS AbbeelP. Learning from the hindsight plan–episodic mpc improvement. Paper presented at: Proceedings of the 2017 IEEE International Conference on Robotics and Automation (ICRA) Singapore;2017:336‐343; IEEE.",
+        "DOI": "10.1109/ICRA.2017.7989043"
+      },
+      {
+        "key": "e_1_2_11_27_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TAC.2017.2753460"
+      },
+      {
+        "key": "e_1_2_11_28_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.automatica.2013.02.003"
+      },
+      {
+        "key": "e_1_2_11_29_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "BerkenkampF SchoelligAP KrauseA. Safe controller optimization for quadrotors with Gaussian processes. Paper presented at: Proceedings of the 2016 IEEE International Conference on Robotics and Automation (ICRA);2016:491‐496.",
+        "DOI": "10.1109/ICRA.2016.7487170"
+      },
+      {
+        "key": "e_1_2_11_30_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "KollerT BerkenkampF TurchettaM KrauseA. Learning‐based model predictive control for safe exploration. Paper presented at: Proceedings of the 2018 IEEE Conference on Decision and Control (CDC) Miami Beach FL;2018:6059‐6066; IEEE.",
+        "DOI": "10.1109/CDC.2018.8619572"
+      },
+      {
+        "key": "e_1_2_11_31_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "HewingL LinigerA ZeilingerMN. Cautious NMPC with gaussian process dynamics for autonomous miniature race cars. Paper presented at: Proceedings of the 2018 European Control Conference (ECC) Limassol Cyprus;2018:1341‐1348; IEEE.",
+        "DOI": "10.23919/ECC.2018.8550162"
+      },
+      {
+        "key": "e_1_2_11_32_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "KocijanJ Murray‐SmithR RasmussenCE GirardA. Gaussian process model based predictive control. Paper presented at: Proceedings of the 2004 American Control Conference Boston MA;2004:2214‐2219; IEEE.",
+        "DOI": "10.23919/ACC.2004.1383790"
+      },
+      {
+        "key": "e_1_2_11_33_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TCST.2019.2948135"
+      },
+      {
+        "key": "e_1_2_11_34_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "TerziE FagianoL FarinaM ScattoliniR. Learning multi‐step prediction models for receding horizon control. Paper presented at: Proceedings of the 2018 European Control Conference (ECC) Limassol Cyprus;2018:1335‐1340; IEEE.",
+        "DOI": "10.23919/ECC.2018.8550494"
+      },
+      {
+        "key": "e_1_2_11_35_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1146/annurev-control-090419-075625"
+      },
+      {
+        "key": "e_1_2_11_36_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "OstafewCJ SchoelligAP BarfootTD.Learning‐based nonlinear model predictive control to improve vision‐based mobile robot path‐tracking in challenging outdoor environments. Paper presented at: Proceedings of the 2014 IEEE International Conference on Robotics and Automation (ICRA) Hong Kong China;2014:4029‐4036; IEEE.",
+        "DOI": "10.1109/ICRA.2014.6907444"
+      },
+      {
+        "key": "e_1_2_11_37_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "BerkenkampF SchoelligAP.Safe and robust learning control with Gaussian processes. Paper presented at: Proceedings of the 2015 European Control Conference (ECC) IEEE Linz Austria;2015:2496‐2501.",
+        "DOI": "10.1109/ECC.2015.7330913"
+      },
+      {
+        "key": "e_1_2_11_38_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "RosoliaU BorrelliF. Sample‐based learning model predictive control for linear uncertain systems;2019; arXiv preprint arXiv:1904.06432.",
+        "DOI": "10.1109/CDC40024.2019.9030270"
+      },
+      {
+        "key": "e_1_2_11_39_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.ifacol.2017.08.324"
+      },
+      {
+        "key": "e_1_2_11_40_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "BrunnerM RosoliaU GonzalesJ BorrelliF. Repetitive learning model predictive control: An autonomous racing example. Paper presented at: Proceedings of the 2017 IEEE 56th Annual Conference on Decision and Control (CDC) Melbourne VIC Australia;2017:2545‐2550.",
+        "DOI": "10.1109/CDC.2017.8264027"
+      },
+      {
+        "key": "e_1_2_11_41_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1017/9781139061759"
+      },
+      {
+        "key": "e_1_2_11_42_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0005-1098(99)00214-9"
+      },
+      {
+        "key": "e_1_2_11_43_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "SinghS MajumdarA SlotineJJ PavoneM. Robust online motion planning via contraction theory and convex optimization. Paper presented at: Proceedings of the 2017 IEEE International Conference on Robotics and Automation (ICRA) Singapore;2017:5883‐5890.",
+        "DOI": "10.1109/ICRA.2017.7989693"
+      },
+      {
+        "key": "e_1_2_11_44_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "SinghS ChenM HerbertSL TomlinCJ PavoneM. Robust tracking with model mismatch for fast and safe planning: an SOS optimization approach;2018. arXiv preprint arXiv:1808.00649.",
+        "DOI": "10.29007/43w8"
+      },
+      {
+        "key": "e_1_2_11_45_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "YinH BujarbaruahM ArcakM PackardA. Optimization based planner tracker design for safety guarantees;2019. arXiv preprint arXiv:1910.00782.",
+        "DOI": "10.23919/ACC45564.2020.9148013"
+      },
+      {
+        "key": "e_1_2_11_46_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.sysconle.2012.11.004"
+      },
+      {
+        "key": "e_1_2_11_47_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "HerbertSL ChenM HanSJ BansalS FisacJF TomlinCJ. FaSTrack: a modular framework for fast and guaranteed safe motion planning. Paper presented at: Proceedings of the 2017 IEEE 56th Annual Conference on Decision and Control (CDC) Melbourne VIC Australia;2017:1517‐1522.",
+        "DOI": "10.1109/CDC.2017.8263867"
+      },
+      {
+        "key": "e_1_2_11_48_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0005-1098(01)00051-6"
+      },
+      {
+        "key": "e_1_2_11_49_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s12532-018-0139-4"
+      },
+      {
+        "key": "e_1_2_11_50_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s10107-004-0559-y"
+      },
+      {
+        "key": "e_1_2_11_51_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "ZhangX BujarbaruahM BorrelliF. Safe and near‐optimal policy learning for model predictive control using primal‐dual neural networks. Paper presented at: Proceedings of the 2019 American Control Conference (ACC) Philadelphia PA;2019:354‐359.",
+        "DOI": "10.23919/ACC.2019.8814335"
+      },
+      {
+        "key": "e_1_2_11_52_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "TempoR BaiEW DabbeneF. Probabilistic robustness analysis: explicit bounds for the minimum number of samples. Paper presented at: Proceedings of the 35th IEEE Conference on Decision and Control Kobe Japan Japan;1996:3424‐3428; IEEE.",
+        "DOI": "10.1109/CDC.1996.573690"
+      }
+    ],
+    "container-title": [
+      "International Journal of Robust and Nonlinear Control"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/rnc.5284",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://onlinelibrary.wiley.com/doi/full-xml/10.1002/rnc.5284",
+        "content-type": "application/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://onlinelibrary.wiley.com/doi/am-pdf/10.1002/rnc.5284",
+        "content-type": "application/pdf",
+        "content-version": "am",
+        "intended-application": "syndication"
+      },
+      {
+        "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/rnc.5284",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2024,
+          8,
+          16
+        ]
+      ],
+      "date-time": "2024-08-16T09:04:49Z",
+      "timestamp": 1723799089000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://onlinelibrary.wiley.com/doi/10.1002/rnc.5284"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          10,
+          22
+        ]
+      ]
+    },
+    "references-count": 51,
+    "journal-issue": {
+      "issue": "18",
+      "published-print": {
+        "date-parts": [
+          [
+            2021,
+            12
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "10.1002/rnc.5284"
+    ],
+    "URL": "https://doi.org/10.1002/rnc.5284",
+    "archive": [
+      "Portico"
+    ],
+    "relation": {},
+    "ISSN": [
+      "1049-8923",
+      "1099-1239"
+    ],
+    "issn-type": [
+      {
+        "value": "1049-8923",
+        "type": "print"
+      },
+      {
+        "value": "1099-1239",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          10,
+          22
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "2019-10-16",
+        "order": 0,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2020-09-30",
+        "order": 1,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2020-10-22",
+        "order": 2,
+        "name": "published",
+        "label": "Published",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      }
+    ]
+  },
+  "accepted": true
+}

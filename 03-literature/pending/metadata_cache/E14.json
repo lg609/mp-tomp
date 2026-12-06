@@ -1,0 +1,181 @@
+{
+  "id": "E14",
+  "checked_at": "2026-12-06",
+  "source_title": "DC microgrid stability control with constant power load: a review",
+  "source_url": "https://www.sciopen.com/article/10.62756/jmsi.1674-8042.2024053",
+  "endpoint": "https://api.crossref.org/works/10.62756%2Fjmsi.1674-8042.2024053",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          20
+        ]
+      ],
+      "date-time": "2025-10-20T03:41:51Z",
+      "timestamp": 1760931711643,
+      "version": "build-2065373602"
+    },
+    "reference-count": 0,
+    "publisher": "North University of China",
+    "issue": "4",
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [],
+    "published-print": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "DOI": "10.62756/jmsi.1674-8042.2024053",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2024,
+          12,
+          25
+        ]
+      ],
+      "date-time": "2024-12-25T11:20:46Z",
+      "timestamp": 1735125646000
+    },
+    "page": "532-546",
+    "source": "Crossref",
+    "is-referenced-by-count": 1,
+    "title": [
+      "DC microgrid stability control with constant power load: a review"
+    ],
+    "prefix": "10.62756",
+    "volume": "15",
+    "author": [
+      {
+        "given": "LI",
+        "family": "Xin",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "name": "兰州交通大学 新能源与动力工程学院, 甘肃兰州730070 School of New Energy and Power Engineering, Lanzhou Jiaotong University, Lanzhou730070, China",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "ZOU",
+        "family": "Junnan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "LIU",
+        "family": "Jinhui",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "name": "兰州交通大学 自动化与电气工程学院, 甘肃兰州730070 School of Automation and Electrical Engineering, Lanzhou Jiaotong University, Lanzhou730070, China",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "member": "49422",
+    "container-title": [
+      "Journal of Measurement Science and Instrumentation"
+    ],
+    "original-title": [],
+    "language": "en",
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          20
+        ]
+      ],
+      "date-time": "2025-10-20T03:01:33Z",
+      "timestamp": 1760929293000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "http://jmsi.publish.founderss.cn/thesisDetails#10.62756/jmsi.1674-8042.2024053"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "references-count": 0,
+    "journal-issue": {
+      "issue": "4",
+      "published-print": {
+        "date-parts": [
+          [
+            2024
+          ]
+        ]
+      }
+    },
+    "URL": "https://doi.org/10.62756/jmsi.1674-8042.2024053",
+    "relation": {},
+    "ISSN": [
+      "1674-8042"
+    ],
+    "issn-type": [
+      {
+        "type": "print",
+        "value": "1674-8042"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    }
+  },
+  "accepted": true
+}

@@ -1,0 +1,242 @@
+{
+  "id": "E02",
+  "checked_at": "2026-12-06",
+  "source_title": "Time-optimal robot path tracking with power and friction constraints（题名待核）",
+  "source_url": "https://doi.org/10.1002/pamm.201110013",
+  "endpoint": "https://api.crossref.org/works/10.1002%2Fpamm.201110013",
+  "score": 0.5925925925925926,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          4,
+          13
+        ]
+      ],
+      "date-time": "2026-04-13T12:15:41Z",
+      "timestamp": 1776082541847,
+      "version": "3.50.1"
+    },
+    "reference-count": 3,
+    "publisher": "Wiley",
+    "issue": "1",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2011,
+              12,
+              9
+            ]
+          ],
+          "date-time": "2011-12-09T00:00:00Z",
+          "timestamp": 1323388800000
+        },
+        "content-version": "vor",
+        "delay-in-days": 8,
+        "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Proc Appl Math and Mech"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2011,
+          12
+        ]
+      ]
+    },
+    "abstract": "<jats:title>Abstract</jats:title><jats:p>Time‐optimal motion planning along specified paths is a well‐understood problem in robotics for which well‐established methods exist for some standard effects, such as actuator force limits, maximal path velocity, or sliding friction. This paper describes an extension of the classical method that allows for considering, on the one hand side, additional non linear constraints such as sticking friction, acceleration limits at the end‐effector, as well power limits for the overall system, and on the other, general paths featuring smooth interpolation of angular acceleration as well as arbitrary multibody systems comprising multiple loops. The methods are illustrated with two applications from robotics and the mining industry. (© 2011 Wiley‐VCH Verlag GmbH &amp; Co. KGaA, Weinheim)</jats:p>",
+    "DOI": "10.1002/pamm.201110013",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2011,
+          12,
+          9
+        ]
+      ],
+      "date-time": "2011-12-09T19:30:44Z",
+      "timestamp": 1323459044000
+    },
+    "page": "43-44",
+    "source": "Crossref",
+    "is-referenced-by-count": 2,
+    "title": [
+      "Time‐optimal motion planning along prescribed paths with friction and power constraints"
+    ],
+    "prefix": "10.1002",
+    "volume": "11",
+    "author": [
+      {
+        "given": "Francisco",
+        "family": "Geu Flores",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Andrés",
+        "family": "Kecskeméthy",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Alois",
+        "family": "Pöttker",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "member": "311",
+    "published-online": {
+      "date-parts": [
+        [
+          2011,
+          12,
+          9
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "e_1_2_1_2_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "J. E.Bobrow S.Dubowsky andJ. S.Gibson \"Time‐Optimal Control of Robotic Manipulators Along Specified Paths \" The International Journal of Robotics Research vol. 4 no. 3 1985.",
+        "DOI": "10.1177/027836498500400301"
+      },
+      {
+        "key": "e_1_2_1_3_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "K. G.ShinandN. D.McKay \"Minimum‐Time Control of Robotic Manipulators with Geometric Path Constraints \" IEEE Transactions on Automatic Control vol. 30 no. 6 pp. 531–541 1985.",
+        "DOI": "10.1109/TAC.1985.1104009"
+      },
+      {
+        "key": "e_1_2_1_4_2",
+        "unstructured": "M.Tändl A.Kecskeméthy andM.Schneider \"A design environment for industrial roller coasters \" in CD Proceedings of the ECCOMAS Thematic Conference on Advances in Computational Multibody Dynamics (Milano Italy) June 25–28 2007."
+      }
+    ],
+    "container-title": [
+      "PAMM"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1002%2Fpamm.201110013",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1002%2Fpamm.201110013",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/pamm.201110013",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2023,
+          9,
+          11
+        ]
+      ],
+      "date-time": "2023-09-11T16:11:30Z",
+      "timestamp": 1694448690000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://onlinelibrary.wiley.com/doi/10.1002/pamm.201110013"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2011,
+          12
+        ]
+      ]
+    },
+    "references-count": 3,
+    "journal-issue": {
+      "issue": "1",
+      "published-print": {
+        "date-parts": [
+          [
+            2011,
+            12
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "10.1002/pamm.201110013"
+    ],
+    "URL": "https://doi.org/10.1002/pamm.201110013",
+    "archive": [
+      "Portico"
+    ],
+    "relation": {},
+    "ISSN": [
+      "1617-7061",
+      "1617-7061"
+    ],
+    "issn-type": [
+      {
+        "value": "1617-7061",
+        "type": "print"
+      },
+      {
+        "value": "1617-7061",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2011,
+          12
+        ]
+      ]
+    }
+  },
+  "accepted": false
+}

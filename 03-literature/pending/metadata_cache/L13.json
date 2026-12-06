@@ -1,0 +1,381 @@
+{
+  "id": "L13",
+  "checked_at": "2026-12-06",
+  "source_title": "Learning Model Predictive Control for Iterative Tasks: A Data-Driven Control Framework",
+  "source_url": "https://arxiv.org/abs/1609.01387",
+  "endpoint": "https://api.crossref.org/works?query.title=Learning+Model+Predictive+Control+for+Iterative+Tasks%3A+A+Data-Driven+Control+Framework&rows=3",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          3
+        ]
+      ],
+      "date-time": "2026-12-03T16:41:26Z",
+      "timestamp": 1796316086506,
+      "version": "4.11.3"
+    },
+    "reference-count": 38,
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "issue": "7",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2018,
+              7,
+              1
+            ]
+          ],
+          "date-time": "2018-07-01T00:00:00Z",
+          "timestamp": 1530403200000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "IEEE Trans. Automat. Contr."
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2018,
+          7
+        ]
+      ]
+    },
+    "DOI": "10.1109/tac.2017.2753460",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2017,
+          9,
+          29
+        ]
+      ],
+      "date-time": "2017-09-29T16:42:39Z",
+      "timestamp": 1506703359000
+    },
+    "page": "1883-1896",
+    "source": "Crossref",
+    "is-referenced-by-count": 315,
+    "title": [
+      "Learning Model Predictive Control for Iterative Tasks. A Data-Driven Control Framework"
+    ],
+    "prefix": "10.1109",
+    "volume": "63",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-1682-0551",
+        "authenticated-orcid": false,
+        "given": "Ugo",
+        "family": "Rosolia",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8919-6430",
+        "authenticated-orcid": false,
+        "given": "Francesco",
+        "family": "Borrelli",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "263",
+    "reference": [
+      {
+        "key": "ref38",
+        "author": "kouvaritakis",
+        "year": "2015",
+        "journal-title": "Model Predictive Control Classical Robust and Stochastic"
+      },
+      {
+        "key": "ref33",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.23919/ACC.2017.7963748"
+      },
+      {
+        "key": "ref32",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.ifacol.2017.08.324"
+      },
+      {
+        "key": "ref31",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/0005-1098(86)90081-6"
+      },
+      {
+        "key": "ref30",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.automatica.2008.11.008"
+      },
+      {
+        "key": "ref37",
+        "first-page": "2636",
+        "article-title": "Linear programming with probability constraints&#x2014;Part 1",
+        "author": "calafiore",
+        "year": "2007",
+        "journal-title": "Proc Amer Control Conf"
+      },
+      {
+        "key": "ref36",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/9.863592"
+      },
+      {
+        "key": "ref35",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/0005-1098(89)90002-2"
+      },
+      {
+        "key": "ref34",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/9.467664"
+      },
+      {
+        "key": "ref10",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.conengprac.2007.11.003"
+      },
+      {
+        "key": "ref11",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jprocont.2013.06.004"
+      },
+      {
+        "key": "ref12",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/00423114.2011.586707"
+      },
+      {
+        "key": "ref13",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TCST.2014.2377777"
+      },
+      {
+        "key": "ref14",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/FSKD.2015.7382330"
+      },
+      {
+        "key": "ref15",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICRA.2014.6907230"
+      },
+      {
+        "key": "ref16",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/0005-1098(89)90002-2"
+      },
+      {
+        "key": "ref17",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0005-1098(99)00214-9"
+      },
+      {
+        "key": "ref18",
+        "volume": "290",
+        "author": "borrelli",
+        "year": "2003",
+        "journal-title": "Constrained Optimal Control of Linear and Hybrid Systems"
+      },
+      {
+        "key": "ref19",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/9.83532"
+      },
+      {
+        "key": "ref28",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1515/9781400842643",
+        "author": "liberzon",
+        "year": "2012",
+        "journal-title": "Calculus of Variations and Optimal Control Theory A Concise Introduction"
+      },
+      {
+        "key": "ref4",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jprocont.2009.09.006"
+      },
+      {
+        "key": "ref27",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.15607/RSS.2010.VI.034"
+      },
+      {
+        "key": "ref3",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.conengprac.2006.11.013"
+      },
+      {
+        "key": "ref6",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ACC.2015.7171162"
+      },
+      {
+        "key": "ref29",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s12532-012-0043-2"
+      },
+      {
+        "key": "ref5",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/CDC.2015.7403175"
+      },
+      {
+        "key": "ref8",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TAC.2000.881002"
+      },
+      {
+        "key": "ref7",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/aic.690451016"
+      },
+      {
+        "key": "ref2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0098-1354(97)87612-0"
+      },
+      {
+        "key": "ref9",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0005-1098(99)00194-6"
+      },
+      {
+        "key": "ref1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/MCS.2006.1636313"
+      },
+      {
+        "key": "ref20",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/CACSD.2004.1393890"
+      },
+      {
+        "key": "ref22",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2307/2372560"
+      },
+      {
+        "key": "ref21",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.disopt.2006.10.011"
+      },
+      {
+        "key": "ref24",
+        "author": "rajamani",
+        "year": "2011",
+        "journal-title": "Vehicle Dynamics and Control"
+      },
+      {
+        "key": "ref23",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1115/DSCC2010-4263"
+      },
+      {
+        "key": "ref26",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/IROS.2008.4651075"
+      },
+      {
+        "key": "ref25",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/JPROC.2011.2158181"
+      }
+    ],
+    "container-title": [
+      "IEEE Transactions on Automatic Control"
+    ],
+    "link": [
+      {
+        "URL": "http://xplorestaging.ieee.org/ielx7/9/8395242/08039204.pdf?arnumber=8039204",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2022,
+          1,
+          12
+        ]
+      ],
+      "date-time": "2022-01-12T11:22:52Z",
+      "timestamp": 1641986572000
+    },
+    "score": 56.90697,
+    "resource": {
+      "primary": {
+        "URL": "https://ieeexplore.ieee.org/document/8039204/"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          7
+        ]
+      ]
+    },
+    "references-count": 38,
+    "journal-issue": {
+      "issue": "7"
+    },
+    "URL": "https://doi.org/10.1109/tac.2017.2753460",
+    "ISSN": [
+      "0018-9286",
+      "1558-2523",
+      "2334-3303"
+    ],
+    "issn-type": [
+      {
+        "value": "0018-9286",
+        "type": "print"
+      },
+      {
+        "value": "1558-2523",
+        "type": "electronic"
+      },
+      {
+        "value": "2334-3303",
+        "type": "electronic"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2018,
+          7
+        ]
+      ]
+    }
+  },
+  "accepted": true
+}

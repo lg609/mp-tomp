@@ -1,0 +1,1770 @@
+{
+  "id": "L22",
+  "checked_at": "2026-12-06",
+  "source_title": "Conformal Prediction: A Data Perspective",
+  "source_url": "https://doi.org/10.1145/3736575",
+  "endpoint": "https://api.crossref.org/works/10.1145%2F3736575",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "date-time": "2026-12-05T07:28:04Z",
+      "timestamp": 1796455684306,
+      "version": "4.11.3"
+    },
+    "reference-count": 212,
+    "publisher": "Association for Computing Machinery (ACM)",
+    "issue": "2",
+    "funder": [
+      {
+        "name": "National Science Foundation",
+        "award": [
+          "#2312862"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "#2312862"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "NSF-Simons SkAI Institute, National Institutes of Health",
+        "award": [
+          "#R01AG091762"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "#R01AG091762"
+            ]
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "dl.acm.org"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "ACM Comput. Surv."
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          31
+        ]
+      ]
+    },
+    "abstract": "<jats:p>Conformal prediction (CP), a distribution-free uncertainty quantification (UQ) framework, reliably provides valid predictive inference for black-box models. CP constructs prediction sets or intervals that contain the true output with a specified probability. However, modern data science’s diverse modalities, along with increasing data and model complexity, challenge traditional CP methods. These developments have spurred novel approaches to address evolving scenarios. This survey reviews the foundational concepts of CP and recent advancements from a data-centric perspective, including applications to structured, unstructured, and dynamic data. We also discuss the challenges and opportunities CP faces in large-scale data and models.</jats:p>",
+    "DOI": "10.1145/3736575",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2025,
+          5,
+          21
+        ]
+      ],
+      "date-time": "2025-05-21T06:57:23Z",
+      "timestamp": 1747810643000
+    },
+    "page": "1-37",
+    "update-policy": "https://doi.org/10.1145/crossmark-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 56,
+    "title": [
+      "Conformal Prediction: A Data Perspective"
+    ],
+    "prefix": "10.1145",
+    "volume": "58",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0007-4160-4715",
+        "authenticated-orcid": false,
+        "given": "Xiaofan",
+        "family": "Zhou",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "computer science, University of Illinois Chicago",
+            "place": [
+              "Chicago, United States"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0000-7944-1455",
+        "authenticated-orcid": false,
+        "given": "Baiting",
+        "family": "Chen",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of California Los Angeles",
+            "place": [
+              "Los Angeles, United States"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5060-2427",
+        "authenticated-orcid": false,
+        "given": "Yu",
+        "family": "Gui",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "The University of Chicago",
+            "place": [
+              "Chicago, United States"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-2503-2522",
+        "authenticated-orcid": false,
+        "given": "Lu",
+        "family": "Cheng",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Computer Science, University of Illinois Chicago",
+            "place": [
+              "Chicago, United States"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "320",
+    "published-online": {
+      "date-parts": [
+        [
+          2025,
+          9,
+          9
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "e_1_3_3_2_2",
+        "unstructured": "Jiahao Ai and Zhimei Ren. 2024. Not all distributional shifts are equal: Fine-grained robust conformal inference. In Proceedings of the 41st ICML (Proceedings of Machine Learning Research Vol. 235) Ruslan Salakhutdinov Zico Kolter Katherine Heller Adrian Weller Nuria Oliver Jonathan Scarlett and Felix Berkenkamp (Eds.). PMLR 641–665."
+      },
+      {
+        "key": "e_1_3_3_3_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.csda.2023.107821"
+      },
+      {
+        "key": "e_1_3_3_4_2",
+        "unstructured": "Ahmed M. Alaa Zaid Ahmad and Mark van der Laan. 2023. Conformal meta-learners for predictive inference of individual treatment effects. In Proceedings of the 37th International Conference on NIPS (New Orleans LA USA) (NIPS’23). Curran Associates Inc. Red Hook NY USA Article 2065 22 pages."
+      },
+      {
+        "key": "e_1_3_3_5_2",
+        "volume-title": "Proceedings of the AISTATS",
+        "author": "Alaa Ahmed M.",
+        "year": "2023",
+        "unstructured": "Ahmed M. Alaa, Zeshan Hussain, and David Sontag. 2023. Conformalized unconditional quantile regression. In Proceedings of the AISTATS. PMLR, 10690–10702."
+      },
+      {
+        "key": "e_1_3_3_6_2",
+        "unstructured": "Anastasios Nikolas Angelopoulos Stephen Bates Michael Jordan and Jitendra Malik. 2021. Uncertainty sets for image classifiers using conformal prediction. In The ninth ICLR. https://openreview.net/forum?id=eNdiU_DbM9"
+      },
+      {
+        "key": "e_1_3_3_7_2",
+        "unstructured": "Anastasios Angelopoulos Emmanuel Candes and Ryan J. Tibshirani. 2023. Conformal pid control for time series prediction. Proceedings of the 37th International Conference on NIPS 36 (2023) 23047–23074."
+      },
+      {
+        "key": "e_1_3_3_8_2",
+        "article-title": "Online conformal prediction with decaying step sizes",
+        "author": "Angelopoulos Anastasios N.",
+        "year": "2024",
+        "unstructured": "Anastasios N. Angelopoulos, Rina Foygel Barber, and Stephen Bates. 2024. Online conformal prediction with decaying step sizes. In Proceedings of theICML (2024).",
+        "journal-title": "ICML"
+      },
+      {
+        "key": "e_1_3_3_9_2",
+        "unstructured": "Anastasios N. Angelopoulos Rina Foygel Barber and Stephen Bates. 2024. Theoretical foundations of conformal prediction. arXiv preprint arXiv:2411.11824 (2024)."
+      },
+      {
+        "key": "e_1_3_3_10_2",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Anastasios N. Angelopoulos and Stephen Bates. 2023. Conformal prediction: A gentle introduction. Found. Trends Mach. Learn. 16 4 (March 2023) 494–591. DOI:10.1561/2200000101",
+        "DOI": "10.1561/2200000101"
+      },
+      {
+        "key": "e_1_3_3_11_2",
+        "article-title": "Conformal risk control",
+        "author": "Angelopoulos Anastasios Nikolas",
+        "year": "2024",
+        "unstructured": "Anastasios Nikolas Angelopoulos, Stephen Bates, Adam Fisch, Lihua Lei, and Tal Schuster. 2024. Conformal risk control. In Proceedings of the ICLR.",
+        "journal-title": "In Proceedings of the ICLR"
+      },
+      {
+        "key": "e_1_3_3_12_2",
+        "first-page": "717",
+        "volume-title": "Proceedings of the ICML",
+        "author": "Angelopoulos Anastasios N.",
+        "year": "2022",
+        "unstructured": "Anastasios N. Angelopoulos, Amit Pal Kohli, Stephen Bates, Michael Jordan, Jitendra Malik, Thayer Alshaabi, Srigokul Upadhyayula, and Yaniv Romano. 2022. Image-to-image regression with distribution-free uncertainty quantification and applications in imaging. In Proceedings of the ICML. PMLR, 717–730."
+      },
+      {
+        "key": "e_1_3_3_13_2",
+        "first-page": "175",
+        "volume-title": "Proceedings of the Conformal and Probabilistic Prediction with Applications",
+        "author": "Angelopoulos Anastasios N.",
+        "year": "2023",
+        "unstructured": "Anastasios N. Angelopoulos, Karl Krauth, Stephen Bates, Yixin Wang, and Michael I. Jordan. 2023. Recommendation systems with distribution-free reliability guarantees. In Proceedings of the Conformal and Probabilistic Prediction with Applications. PMLR, 175–193."
+      },
+      {
+        "key": "e_1_3_3_14_2",
+        "article-title": "Conformal triage for medical imaging AI deployment",
+        "author": "Angelopoulos Anastasios Nikolas",
+        "year": "2024",
+        "unstructured": "Anastasios Nikolas Angelopoulos, Stuart R. Pomerantz, Synho Do, Stephen Bates, Christopher P. Bridge, Daniel C. Elton, Michael H. Lev, R. Gilberto Gonzalez, Michael I. Jordan, and Jitendra Malik. 2024. Conformal triage for medical imaging AI deployment. medRxiv (2024), 2024–02.",
+        "journal-title": "medRxiv"
+      },
+      {
+        "key": "e_1_3_3_15_2",
+        "unstructured": "Andreas Auer Martin Gauch Daniel Klotz and Sepp Hochreiter. 2023. Conformal prediction for time series with modern hopfield networks. Proceedings of the 37th International Conference on NIPS 36 (2023) 56027–56074."
+      },
+      {
+        "key": "e_1_3_3_16_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1214/20-AOS1965"
+      },
+      {
+        "key": "e_1_3_3_17_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1214/23-AOS2276"
+      },
+      {
+        "key": "e_1_3_3_18_2",
+        "first-page": "29362",
+        "article-title": "Practical adversarial multivalid conformal prediction",
+        "volume": "35",
+        "author": "Bastani Osbert",
+        "year": "2022",
+        "unstructured": "Osbert Bastani, Varun Gupta, Christopher Jung, Georgy Noarov, Ramya Ramalingam, and Aaron Roth. 2022. Practical adversarial multivalid conformal prediction. NeurIPS 35 (2022), 29362–29373.",
+        "journal-title": "NeurIPS"
+      },
+      {
+        "key": "e_1_3_3_19_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3478535"
+      },
+      {
+        "key": "e_1_3_3_20_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/01621459.2023.2197686"
+      },
+      {
+        "key": "e_1_3_3_21_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Omer Belhasin Yaniv Romano Daniel Freedman Ehud Rivlin and Michael Elad. 2023. Principal uncertainty quantification with spatial correlation for image restoration problems. T-PAMI 46 5 (2023) 3321–3333.",
+        "DOI": "10.1109/TPAMI.2023.3343031"
+      },
+      {
+        "key": "e_1_3_3_22_2",
+        "first-page": "2337",
+        "volume-title": "Proceedings of the ICML",
+        "author": "Bhatnagar Aadyot",
+        "year": "2023",
+        "unstructured": "Aadyot Bhatnagar, Huan Wang, Caiming Xiong, and Yu Bai. 2023. Improved online conformal prediction via strongly adaptive online learning. In Proceedings of the ICML. PMLR, 2337–2363."
+      },
+      {
+        "key": "e_1_3_3_23_2",
+        "unstructured": "Aabesh Bhattacharyya and Rina Foygel Barber. 2024. Group-weighted conformal prediction. arXiv preprint arXiv:2401.17452 (2024)."
+      },
+      {
+        "key": "e_1_3_3_24_2",
+        "unstructured": "Gilles Blanchard Guillermo Durand Ariane Marandon-Carlhian and Romain Périer. 2024. FDR control and FDP bounds for conformal link prediction. arXiv preprint arXiv:2404.02542 (2024)."
+      },
+      {
+        "key": "e_1_3_3_25_2",
+        "first-page": "4135",
+        "volume-title": "Proceedings of the CVPR",
+        "author": "Brunekreef Joren",
+        "year": "2024",
+        "unstructured": "Joren Brunekreef, Eric Marcus, Ray Sheombarsing, Jan-Jakob Sonke, and Jonas Teuwen. 2024. Kandinsky conformal prediction: Efficient calibration of image segmentation algorithms. In Proceedings of the CVPR. 4135–4143."
+      },
+      {
+        "key": "e_1_3_3_26_2",
+        "unstructured": "Anna Calissano Matteo Fontana Gianluca Zeni and Simone Vantini. 2024. Conformal prediction sets for populations of graphs. arXiv preprint arXiv:2404.18862 (2024)."
+      },
+      {
+        "key": "e_1_3_3_27_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Margarida M. Campos António Farinhas Chrysoula Zerva Mário A. T. Figueiredo and André F. T. Martins. 2024. Conformal prediction for natural language processing: A survey. TACL 12 (2024) 1497–1516.",
+        "DOI": "10.1162/tacl_a_00715"
+      },
+      {
+        "issue": "1",
+        "key": "e_1_3_3_28_2",
+        "doi-asserted-by": "crossref",
+        "first-page": "24",
+        "DOI": "10.1093/jrsssb/qkac004",
+        "article-title": "Conformalized survival analysis",
+        "volume": "85",
+        "author": "Candès Emmanuel",
+        "year": "2023",
+        "unstructured": "Emmanuel Candès, Lihua Lei, and Zhimei Ren. 2023. Conformalized survival analysis. JRSSB 85, 1 (2023), 24–45.",
+        "journal-title": "JRSSB"
+      },
+      {
+        "key": "e_1_3_3_29_2",
+        "first-page": "1",
+        "article-title": "Robust validation: Confident predictions even when distributions shift",
+        "author": "Cauchois Maxime",
+        "year": "2024",
+        "unstructured": "Maxime Cauchois, Suyash Gupta, Alnur Ali, and John C. Duchi. 2024. Robust validation: Confident predictions even when distributions shift. J. Amer. Statist. Assoc. (2024), 1–66.",
+        "journal-title": "J. Amer. Statist. Assoc."
+      },
+      {
+        "issue": "1",
+        "key": "e_1_3_3_30_2",
+        "first-page": "3681",
+        "article-title": "Knowing what you know: Valid and validated confidence sets in multiclass and multilabel prediction",
+        "volume": "22",
+        "author": "Cauchois Maxime",
+        "year": "2021",
+        "unstructured": "Maxime Cauchois, Suyash Gupta, and John C. Duchi. 2021. Knowing what you know: Valid and validated confidence sets in multiclass and multilabel prediction. JMLR 22, 1 (2021), 3681–3722.",
+        "journal-title": "JMLR"
+      },
+      {
+        "key": "e_1_3_3_31_2",
+        "unstructured": "Subhrasish Chakraborty Chhavi Tyagi Haiyan Qiao and Wenge Guo. 2024. Conformalized ordinal classification with marginal and conditional coverage. arXiv e-prints (2024) arXiv–2404."
+      },
+      {
+        "key": "e_1_3_3_32_2",
+        "volume-title": "Proceedings of the The 38th Annual Conference on Neural Information Processing Systems",
+        "author": "Chen Baiting",
+        "year": "2024",
+        "unstructured": "Baiting Chen, Zhimei Ren, and Lu Cheng. 2024. Conformalized time series with semantic features. In Proceedings of the The 38th Annual Conference on Neural Information Processing Systems."
+      },
+      {
+        "key": "e_1_3_3_33_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Yuchen Chen and Jing Lei. 2024. De-biased two-sample U-Statistics with application to conditional distribution testing. Machine Learning 114 2 (2025) 33.",
+        "DOI": "10.1007/s10994-024-06719-4"
+      },
+      {
+        "key": "e_1_3_3_34_2",
+        "first-page": "397",
+        "volume-title": "Proceedings of the KDD",
+        "author": "Chen Zonghao",
+        "year": "2024",
+        "unstructured": "Zonghao Chen, Ruocheng Guo, Jean-François Ton, and Yang Liu. 2024. Conformal counterfactual inference under hidden confounding. In Proceedings of the KDD. 397–408."
+      },
+      {
+        "key": "e_1_3_3_35_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1920/wp.cem.2018.1618"
+      },
+      {
+        "issue": "48",
+        "key": "e_1_3_3_36_2",
+        "doi-asserted-by": "crossref",
+        "first-page": "e2107794118",
+        "DOI": "10.1073/pnas.2107794118",
+        "article-title": "Distributional conformal prediction",
+        "volume": "118",
+        "author": "Chernozhukov Victor",
+        "year": "2021",
+        "unstructured": "Victor Chernozhukov, Kaspar Wüthrich, and Yinchu Zhu. 2021. Distributional conformal prediction. PNAS 118, 48 (2021), e2107794118.",
+        "journal-title": "PNAS"
+      },
+      {
+        "key": "e_1_3_3_37_2",
+        "first-page": "6268",
+        "volume-title": "Proceedings of the ICML",
+        "author": "Clarkson Jase",
+        "year": "2023",
+        "unstructured": "Jase Clarkson. 2023. Distribution free prediction sets for node classification. In Proceedings of the ICML. PMLR, 6268–6278."
+      },
+      {
+        "key": "e_1_3_3_38_2",
+        "first-page": "20984",
+        "volume-title": "Proceedings of the AAAI",
+        "volume": "38",
+        "author": "Cleaveland Matthew",
+        "year": "2024",
+        "unstructured": "Matthew Cleaveland, Insup Lee, George J. Pappas, and Lars Lindemann. 2024. Conformal prediction regions for time series using linear complementarity programming. In Proceedings of the AAAI, Vol. 38. 20984–20992."
+      },
+      {
+        "key": "e_1_3_3_39_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2307/1267450"
+      },
+      {
+        "issue": "3",
+        "key": "e_1_3_3_40_2",
+        "first-page": "1269",
+        "article-title": "Deep confidence: A computationally efficient framework for calculating reliable prediction errors for deep neural networks",
+        "volume": "59",
+        "author": "Cortés-Ciriano Isidro",
+        "year": "2018",
+        "unstructured": "Isidro Cortés-Ciriano and Andreas Bender. 2018. Deep confidence: A computationally efficient framework for calculating reliable prediction errors for deep neural networks. JCIM 59, 3 (2018), 1269–1281.",
+        "journal-title": "JCIM"
+      },
+      {
+        "key": "e_1_3_3_41_2",
+        "unstructured": "Jesse C. Cresswell Yi Sui Bhargava Kumar and Noël Vouitsis. 2024. Conformal prediction sets improve human decision making. In Proceedings of the 41st ICML (Vienna Austria) (ICML’24). JMLR.org Article 375 19 pages."
+      },
+      {
+        "issue": "238",
+        "key": "e_1_3_3_42_2",
+        "first-page": "1",
+        "article-title": "Fortuna: A library for uncertainty quantification in deep learning",
+        "volume": "25",
+        "author": "Detommaso Gianluca",
+        "year": "2024",
+        "unstructured": "Gianluca Detommaso, Alberto Gasparin, Michele Donini, Matthias Seeger, Andrew Gordon Wilson, and Cedric Archambeau. 2024. Fortuna: A library for uncertainty quantification in deep learning. Journal of Machine Learning Research 25, 238 (2024), 1–7.",
+        "journal-title": "Journal of Machine Learning Research"
+      },
+      {
+        "key": "e_1_3_3_43_2",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Neil Dey Jing Ding Jack Ferrell Carolina Kapper Maxwell Lovig Emiliano Planchon and Jonathan P. Williams. 2023. Conformal Prediction for text infilling and part-of-speech prediction. NEJSDS 1 1 (2023) 69–83. DOI:10.51387/22-NEJSDS8",
+        "DOI": "10.51387/22-NEJSDS8"
+      },
+      {
+        "key": "e_1_3_3_44_2",
+        "unstructured": "Prasenjit Dey Srujana Merugu and Sivaramakrishnan R Kaveri. 2023. Conformal prediction sets for ordinal classification. Proceedings of the 37th International Conference on NIPS 36 (2023) 879–899."
+      },
+      {
+        "issue": "9",
+        "key": "e_1_3_3_45_2",
+        "doi-asserted-by": "crossref",
+        "first-page": "7055",
+        "DOI": "10.1007/s10994-024-06594-z",
+        "article-title": "Distribution-free conformal joint prediction regions for neural marked temporal point processes",
+        "volume": "113",
+        "author": "Dheur Victor",
+        "year": "2024",
+        "unstructured": "Victor Dheur, Tanguy Bosser, Rafael Izbicki, and Souhaib Ben Taieb. 2024. Distribution-free conformal joint prediction regions for neural marked temporal point processes. Machine Learning 113, 9 (2024), 7055–7102.",
+        "journal-title": "Machine Learning"
+      },
+      {
+        "key": "e_1_3_3_46_2",
+        "unstructured": "Tiffany Ding Anastasios Angelopoulos Stephen Bates Michael Jordan and Ryan J. Tibshirani. 2023. Class-conditional conformal prediction with many classes. Proceedings of the 37th International Conference on NIPS 36 (2023) 64555–64576."
+      },
+      {
+        "key": "e_1_3_3_47_2",
+        "unstructured": "Jacopo Diquigiovanni Matteo Fontana and Simone Vantini. 2021. The importance of being a band: Finite-sample exact distribution-free prediction sets for functional data. arXiv:2102.06746. Retrieved from https://arxiv.org/abs/2102.06746 (2021)."
+      },
+      {
+        "key": "e_1_3_3_48_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jmva.2021.104879"
+      },
+      {
+        "key": "e_1_3_3_49_2",
+        "first-page": "300",
+        "volume-title": "Proceedings of the Learning for Dynamics and Control Conference",
+        "author": "Dixit Anushri",
+        "year": "2023",
+        "unstructured": "Anushri Dixit, Lars Lindemann, Skylar X. Wei, Matthew Cleaveland, George J. Pappas, and Joel W. Burdick. 2023. Adaptive conformal prediction for motion planning among dynamic agents. In Proceedings of the Learning for Dynamics and Control Conference. PMLR, 300–314."
+      },
+      {
+        "issue": "544",
+        "key": "e_1_3_3_50_2",
+        "doi-asserted-by": "crossref",
+        "first-page": "2491",
+        "DOI": "10.1080/01621459.2022.2060112",
+        "article-title": "Distribution-free prediction sets for two-layer hierarchical models",
+        "volume": "118",
+        "author": "Dunn Robin",
+        "year": "2023",
+        "unstructured": "Robin Dunn, Larry Wasserman, and Aaditya Ramdas. 2023. Distribution-free prediction sets for two-layer hierarchical models. JASA 118, 544 (2023), 2491–2502.",
+        "journal-title": "JASA"
+      },
+      {
+        "key": "e_1_3_3_51_2",
+        "volume-title": "Proceedings of the R0-FoMo",
+        "author": "Dutta Shiladitya",
+        "year": "2023",
+        "unstructured": "Shiladitya Dutta, Hongbo Wei, Lars van der Laan, and Ahmed Alaa. 2023. Estimating uncertainty in multimodal foundation models using public internet data. In Proceedings of the R0-FoMo."
+      },
+      {
+        "key": "e_1_3_3_52_2",
+        "doi-asserted-by": "crossref",
+        "first-page": "265",
+        "DOI": "10.1007/11681878_14",
+        "volume-title": "Proceedings of the Theory of Cryptography: 3rd Theory of Cryptography Conference, TCC 2006, New York, NY, USA, March 4–7, 2006. Proceedings 3",
+        "author": "Dwork Cynthia",
+        "year": "2006",
+        "unstructured": "Cynthia Dwork, Frank McSherry, Kobbi Nissim, and Adam Smith. 2006. Calibrating noise to sensitivity in private data analysis. In Proceedings of the Theory of Cryptography: 3rd Theory of Cryptography Conference, TCC 2006, New York, NY, USA, March 4–7, 2006. Proceedings 3. Springer, 265–284."
+      },
+      {
+        "key": "e_1_3_3_53_2",
+        "first-page": "22380",
+        "article-title": "Training uncertainty-aware classifiers with conformalized deep learning",
+        "volume": "35",
+        "author": "Einbinder Bat-Sheva",
+        "year": "2022",
+        "unstructured": "Bat-Sheva Einbinder, Yaniv Romano, Matteo Sesia, and Yanfei Zhou. 2022. Training uncertainty-aware classifiers with conformalized deep learning. NeurIPS 35 (2022), 22380–22395.",
+        "journal-title": "NeurIPS"
+      },
+      {
+        "key": "e_1_3_3_54_2",
+        "first-page": "171",
+        "volume-title": "Proceedings of the Conformal and Probabilistic Prediction and Applications",
+        "author": "Eliades Charalambos",
+        "year": "2021",
+        "unstructured": "Charalambos Eliades and Harris Papadopoulos. 2021. Using inductive conformal martingales for addressing concept drift in data stream classification. In Proceedings of the Conformal and Probabilistic Prediction and Applications. PMLR, 171–190."
+      },
+      {
+        "issue": "43",
+        "key": "e_1_3_3_55_2",
+        "doi-asserted-by": "crossref",
+        "first-page": "e2204569119",
+        "DOI": "10.1073/pnas.2204569119",
+        "article-title": "Conformal prediction under feedback covariate shift for biomolecular design",
+        "volume": "119",
+        "author": "Fannjiang Clara",
+        "year": "2022",
+        "unstructured": "Clara Fannjiang, Stephen Bates, Anastasios N. Angelopoulos, Jennifer Listgarten, and Michael I. Jordan. 2022. Conformal prediction under feedback covariate shift for biomolecular design. PNAS 119, 43 (2022), e2204569119.",
+        "journal-title": "PNAS"
+      },
+      {
+        "key": "e_1_3_3_56_2",
+        "article-title": "Non-exchangeable conformal risk control",
+        "author": "Farinhas António",
+        "year": "2023",
+        "unstructured": "António Farinhas, Chrysoula Zerva, Dennis Ulmer, and André F. T. Martins. 2023. Non-exchangeable conformal risk control. In Proceedings of the ICLR (2023).",
+        "journal-title": "Proceedings of the ICLR"
+      },
+      {
+        "issue": "24",
+        "key": "e_1_3_3_57_2",
+        "first-page": "1",
+        "article-title": "Calibrated multiple-output quantile regression with representation learning",
+        "volume": "24",
+        "author": "Feldman Shai",
+        "year": "2023",
+        "unstructured": "Shai Feldman, Stephen Bates, and Yaniv Romano. 2023. Calibrated multiple-output quantile regression with representation learning. Journal of Machine Learning Research 24, 24 (2023), 1–48.",
+        "journal-title": "Journal of Machine Learning Research"
+      },
+      {
+        "key": "e_1_3_3_58_2",
+        "first-page": "624",
+        "volume-title": "Proceedings of the Conformal and Probabilistic Prediction with Applications",
+        "author": "Feldman Shai",
+        "year": "2023",
+        "unstructured": "Shai Feldman, Bat-Sheva Einbinder, Stephen Bates, Anastasios N. Angelopoulos, Asaf Gendler, and Yaniv Romano. 2023. Conformal prediction is robust to dispersive label noise. In Proceedings of the Conformal and Probabilistic Prediction with Applications. PMLR, 624–626."
+      },
+      {
+        "key": "e_1_3_3_59_2",
+        "first-page": "3329",
+        "volume-title": "Proceedings of the ICML",
+        "author": "Fisch Adam",
+        "year": "2021",
+        "unstructured": "Adam Fisch, Tal Schuster, Tommi Jaakkola, and Regina Barzilay. 2021. Few-shot conformal prediction with auxiliary tasks. In Proceedings of the ICML. PMLR, 3329–3339."
+      },
+      {
+        "key": "e_1_3_3_60_2",
+        "first-page": "6514",
+        "volume-title": "Proceedings of the International Conference on Machine Learning",
+        "author": "Fisch Adam",
+        "year": "2022",
+        "unstructured": "Adam Fisch, Tal Schuster, Tommi Jaakkola, and Regina Barzilay. 2022. Conformal prediction sets with limited false positives. In Proceedings of the International Conference on Machine Learning. PMLR, 6514–6532."
+      },
+      {
+        "key": "e_1_3_3_61_2",
+        "volume-title": "Proceedings of the ICLR",
+        "author": "Fisch Adam",
+        "year": "2021",
+        "unstructured": "Adam Fisch, Tal Schuster, Tommi S. Jaakkola, and Regina Barzilay. 2021. Efficient conformal prediction via cascaded inference with expanded admission. In Proceedings of the ICLR."
+      },
+      {
+        "key": "e_1_3_3_62_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3150/21-BEJ1447"
+      },
+      {
+        "key": "e_1_3_3_63_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1093/imaiai/iaaa017"
+      },
+      {
+        "key": "e_1_3_3_64_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1093/bib/bbab159"
+      },
+      {
+        "key": "e_1_3_3_65_2",
+        "unstructured": "Haosen Ge Hamsa Bastani and Osbert Bastani. 2024. Stochastic online conformal prediction with semi-bandit feedback. arXiv preprint arXiv:2405.13268 (2024)."
+      },
+      {
+        "key": "e_1_3_3_66_2",
+        "volume-title": "Proceedings of the ICLR",
+        "author": "Gendler Asaf",
+        "year": "2021",
+        "unstructured": "Asaf Gendler, Tsui-Wei Weng, Luca Daniel, and Yaniv Romano. 2021. Adversarially robust conformal prediction. In Proceedings of the ICLR."
+      },
+      {
+        "key": "e_1_3_3_67_2",
+        "first-page": "7722",
+        "volume-title": "Proceedings of the AAAI",
+        "volume": "37",
+        "author": "Ghosh Subhankar",
+        "year": "2023",
+        "unstructured": "Subhankar Ghosh, Taha Belkhouja, Yan Yan, and Janardhan Rao Doppa. 2023. Improving uncertainty quantification of deep classifiers via neighborhood conformal prediction: Novel algorithm and theoretical analysis. In Proceedings of the AAAI, Vol. 37. 7722–7730."
+      },
+      {
+        "key": "e_1_3_3_68_2",
+        "first-page": "681",
+        "volume-title": "Proceedings of the UAI",
+        "author": "Ghosh Subhankar",
+        "year": "2023",
+        "unstructured": "Subhankar Ghosh, Yuanjie Shi, Taha Belkhouja, Yan Yan, Jana Doppa, and Brian Jones. 2023. Probabilistically robust conformal prediction. In Proceedings of the UAI. PMLR, 681–690."
+      },
+      {
+        "key": "e_1_3_3_69_2",
+        "unstructured": "Isaac Gibbs and Emmanuel Candes. 2021. Adaptive conformal inference under distribution shift. Proceedings of the 35th International Conference on NIPS 34 (2021) 1660–1672."
+      },
+      {
+        "issue": "162",
+        "key": "e_1_3_3_70_2",
+        "first-page": "1",
+        "article-title": "Conformal inference for online prediction with arbitrary distribution shifts",
+        "volume": "25",
+        "author": "Gibbs Isaac",
+        "year": "2024",
+        "unstructured": "Isaac Gibbs and Emmanuel J. Candès. 2024. Conformal inference for online prediction with arbitrary distribution shifts. JMLR 25, 162 (2024), 1–36.",
+        "journal-title": "JMLR"
+      },
+      {
+        "key": "e_1_3_3_71_2",
+        "first-page": "55",
+        "volume-title": "Proceedings of the Conformal and Probabilistic Prediction with Applications",
+        "author": "Giovannotti Patrizio",
+        "year": "2022",
+        "unstructured": "Patrizio Giovannotti. 2022. Calibration of natural language understanding models with Venn–ABERS predictors. In Proceedings of the Conformal and Probabilistic Prediction with Applications. PMLR, 55–71."
+      },
+      {
+        "key": "e_1_3_3_72_2",
+        "first-page": "413",
+        "volume-title": "Proceedings of the Conformal and Probabilistic Prediction with Applications",
+        "author": "Giovannotti Patrizio",
+        "year": "2023",
+        "unstructured": "Patrizio Giovannotti. 2023. Evaluating machine translation quality with conformal predictive distributions. In Proceedings of the Conformal and Probabilistic Prediction with Applications. PMLR, 413–429."
+      },
+      {
+        "key": "e_1_3_3_73_2",
+        "first-page": "243",
+        "volume-title": "Proceedings of the Conformal and Probabilistic Prediction and Applications",
+        "author": "Giovannotti Patrizio",
+        "year": "2021",
+        "unstructured": "Patrizio Giovannotti and Alex Gammerman. 2021. Transformer-based conformal predictors for paraphrase detection. In Proceedings of the Conformal and Probabilistic Prediction and Applications. PMLR, 243–265."
+      },
+      {
+        "key": "e_1_3_3_74_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1093/biomet/asac040"
+      },
+      {
+        "issue": "2",
+        "key": "e_1_3_3_75_2",
+        "doi-asserted-by": "crossref",
+        "first-page": "524",
+        "DOI": "10.1111/rssb.12443",
+        "article-title": "Prediction and outlier detection in classification problems",
+        "volume": "84",
+        "author": "Guan Leying",
+        "year": "2022",
+        "unstructured": "Leying Guan and Robert Tibshirani. 2022. Prediction and outlier detection in classification problems. JRSSB 84, 2 (2022), 524–546.",
+        "journal-title": "JRSSB"
+      },
+      {
+        "key": "e_1_3_3_76_2",
+        "first-page": "4820",
+        "article-title": "Conformalized matrix completion",
+        "volume": "36",
+        "author": "Gui Yu",
+        "year": "2023",
+        "unstructured": "Yu Gui, Rina Barber, and Cong Ma. 2023. Conformalized matrix completion. NeurIPS 36 (2023), 4820–4844.",
+        "journal-title": "NeurIPS"
+      },
+      {
+        "key": "e_1_3_3_77_2",
+        "unstructured": "Yu Gui Rina Foygel Barber and Cong Ma. 2024. Distributionally robust risk evaluation with an isotonic constraint. arXiv preprint arXiv:2407.06867 (2024)."
+      },
+      {
+        "key": "e_1_3_3_78_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1093/biomet/asad076"
+      },
+      {
+        "key": "e_1_3_3_79_2",
+        "volume-title": "Proceedings of the NeurIPS",
+        "author": "Gui Yu",
+        "year": "2024",
+        "unstructured": "Yu Gui, Ying Jin, and Zhimei Ren. 2024. Conformal alignment: Knowing when to trust foundation models with guarantees. In Proceedings of the NeurIPS."
+      },
+      {
+        "key": "e_1_3_3_80_2",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1109/ACCESS.2024.3387858",
+        "article-title": "Adaptive conformal prediction intervals using data-dependent weights with application to seismic response prediction",
+        "author": "Hajibabaee Parisa",
+        "year": "2024",
+        "unstructured": "Parisa Hajibabaee, Farhad Pourkamali-Anaraki, and MohammadAmin Hariri-Ardebili. 2024. Adaptive conformal prediction intervals using data-dependent weights with application to seismic response prediction. IEEE Access 12 (2024), 53579–53597.",
+        "journal-title": "IEEE Access"
+      },
+      {
+        "key": "e_1_3_3_81_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Jiale Han and Xiaowu Dai. 2024. Conformal online auction design. arXiv:2405.07038 [cs.GT]. https://arxiv.org/abs/2405.07038",
+        "DOI": "10.2139/ssrn.4823113"
+      },
+      {
+        "key": "e_1_3_3_82_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3397271.3401063"
+      },
+      {
+        "key": "e_1_3_3_83_2",
+        "unstructured": "Yotam Hechtlinger Barnabás Póczos and Larry Wasserman. 2018. Cautious deep learning. ArXiv abs/1805.09460 (2018). https://api.semanticscholar.org/CorpusID:43940146"
+      },
+      {
+        "key": "e_1_3_3_84_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TPAMI.2010.48"
+      },
+      {
+        "key": "e_1_3_3_85_2",
+        "unstructured": "Rohan Hore and Rina Foygel Barber. 2023. Conformal prediction with local weights: Randomization enables local guarantees. arXiv preprint arXiv:2310.07850 (2023)."
+      },
+      {
+        "key": "e_1_3_3_86_2",
+        "volume-title": "Proceedings of the ICLR",
+        "author": "Huang Jianguo",
+        "year": "2023",
+        "unstructured": "Jianguo Huang, Huajun Xi, Linjun Zhang, Huaxiu Yao, Yue Qiu, and Hongxin Wei. 2023. Conformal prediction for deep classifier via label ranking. In Proceedings of the ICLR."
+      },
+      {
+        "key": "e_1_3_3_87_2",
+        "unstructured": "Kexin Huang Ying Jin Emmanuel Candes and Jure Leskovec. 2023. Uncertainty quantification over graph with conformalized graph neural networks. Proceedings of the 37th International Conference on NIPS 36 (2023) 26699–26721."
+      },
+      {
+        "key": "e_1_3_3_88_2",
+        "unstructured": "Linhui Huang Sayeri Lala and Niraj K. Jha. 2024. CONFINE: Conformal prediction for interpretable neural networks. arXiv preprint arXiv:2406.00539 (2024)."
+      },
+      {
+        "key": "e_1_3_3_89_2",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Vilde Jensen Filippo Maria Bianchi and Stian Normann Anfinsen. 2024. IEEE TNNLS. IEEE Transactions on Neural Networks and Learning Systems 35 7 (2024) 9014–9025. DOI:10.1109/TNNLS.2022.3217694",
+        "DOI": "10.1109/TNNLS.2022.3217694"
+      },
+      {
+        "issue": "6",
+        "key": "e_1_3_3_90_2",
+        "doi-asserted-by": "crossref",
+        "first-page": "e2214889120",
+        "DOI": "10.1073/pnas.2214889120",
+        "article-title": "Sensitivity analysis of individual treatment effects: A robust conformal inference approach",
+        "volume": "120",
+        "author": "Jin Ying",
+        "year": "2023",
+        "unstructured": "Ying Jin, Zhimei Ren, and Emmanuel J Candès. 2023. Sensitivity analysis of individual treatment effects: A robust conformal inference approach. PNAS 120, 6 (2023), e2214889120.",
+        "journal-title": "PNAS"
+      },
+      {
+        "key": "e_1_3_3_91_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.eswa.2017.12.041"
+      },
+      {
+        "key": "e_1_3_3_92_2",
+        "first-page": "3",
+        "volume-title": "Proceedings of the Conformal and Probabilistic Prediction and Applications",
+        "author": "Johansson Ulf",
+        "year": "2019",
+        "unstructured": "Ulf Johansson, Tuwe Löfström, Henrik Boström, and Cecilia Sönströd. 2019. Interpretable and specialized conformal predictors. In Proceedings of the Conformal and Probabilistic Prediction and Applications. PMLR, 3–22."
+      },
+      {
+        "key": "e_1_3_3_93_2",
+        "first-page": "461",
+        "volume-title": "Proceedings of the Big Data",
+        "author": "Johansson Ulf",
+        "year": "2014",
+        "unstructured": "Ulf Johansson, Cecilia Sönströd, Henrik Linusson, and Henrik Boström. 2014. Regression trees for streaming data with local performance guarantees. In Proceedings of the Big Data. IEEE, 461–470."
+      },
+      {
+        "key": "e_1_3_3_94_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TBDATA.2019.2921572"
+      },
+      {
+        "key": "e_1_3_3_95_2",
+        "first-page": "72",
+        "volume-title": "Proceedings of the Conformal and Probabilistic Prediction and Applications",
+        "author": "Johnstone Chancellor",
+        "year": "2021",
+        "unstructured": "Chancellor Johnstone and Bruce Cox. 2021. Conformal uncertainty sets for robust optimization. In Proceedings of the Conformal and Probabilistic Prediction and Applications. PMLR, 72–90."
+      },
+      {
+        "key": "e_1_3_3_96_2",
+        "unstructured": "Chancellor Johnstone and Eugene Ndiaye. 2024. Exact and Approximate Conformal Inference for Multi-Output Regression. arXiv:2210.17405 [stat.ML]."
+      },
+      {
+        "key": "e_1_3_3_97_2",
+        "volume-title": "Proceedings of the ICML",
+        "author": "Kang Mintong",
+        "year": "2024",
+        "unstructured": "Mintong Kang, Nezihe Merve Gürel, Ning Yu, Dawn Song, and Bo Li. 2024. C-RAG: Certified generation risks for retrieval-augmented language models. In Proceedings of the ICML."
+      },
+      {
+        "key": "e_1_3_3_98_2",
+        "first-page": "16237",
+        "volume-title": "Proceedings of the ICML",
+        "author": "Khakhar Adam",
+        "year": "2023",
+        "unstructured": "Adam Khakhar, Stephen Mell, and Osbert Bastani. 2023. PAC prediction sets for large language models of code. In Proceedings of the ICML. PMLR, 16237–16249."
+      },
+      {
+        "key": "e_1_3_3_99_2",
+        "unstructured": "Danijel Kivaranovic Robin Ristl Martin Posch and Hannes Leeb. 2020. Conformal prediction intervals for the individual treatment effect. arXiv:2006.01474. Retrieved from https://arxiv.org/abs/2006.01474 (2020)."
+      },
+      {
+        "key": "e_1_3_3_100_2",
+        "unstructured": "Bhawesh Kumar Charlie Lu Gauri Gupta Anil Palepu David Bellamy Ramesh Raskar and Andrew Beam. 2023. Conformal prediction with large language models for multi-choice question answering. arXiv:2305.18404. Retrieved from https://arxiv.org/abs/2305.18404 (2023)."
+      },
+      {
+        "issue": "10",
+        "key": "e_1_3_3_101_2",
+        "doi-asserted-by": "crossref",
+        "first-page": "4156",
+        "DOI": "10.1073/pnas.1804597116",
+        "article-title": "Metalearners for estimating heterogeneous treatment effects using machine learning",
+        "volume": "116",
+        "author": "Künzel Sören R.",
+        "year": "2019",
+        "unstructured": "Sören R. Künzel, Jasjeet S. Sekhon, Peter J. Bickel, and Bin Yu. 2019. Metalearners for estimating heterogeneous treatment effects using machine learning. PNAS 116, 10 (2019), 4156–4165.",
+        "journal-title": "PNAS"
+      },
+      {
+        "key": "e_1_3_3_102_2",
+        "unstructured": "Gilad Kutiel Regev Cohen Michael Elad and Daniel Freedman. 2022. What’s behind the mask: Estimating uncertainty in image-to-image problems. arXiv preprint arXiv:2211.15211 (2022)."
+      },
+      {
+        "key": "e_1_3_3_103_2",
+        "volume-title": "Proceedings of the ICLR",
+        "author": "Laufer-Goldshtein Bracha",
+        "year": "2023",
+        "unstructured": "Bracha Laufer-Goldshtein, Adam Fisch, Regina Barzilay, and Tommi S. Jaakkola. 2023. Efficiently controlling multiple risks with pareto testing. In Proceedings of the ICLR."
+      },
+      {
+        "key": "e_1_3_3_104_2",
+        "unstructured": "Jonghyeok Lee Chen Xu and Yao Xie. 2025. Kernel-based optimally weighted conformal time-series prediction. In ICLR."
+      },
+      {
+        "key": "e_1_3_3_105_2",
+        "unstructured": "Junghwan Lee Chen Xu and Yao Xie. 2024. Transformer conformal prediction for time series. arXiv e-prints (2024) arXiv–2406."
+      },
+      {
+        "issue": "523",
+        "key": "e_1_3_3_106_2",
+        "doi-asserted-by": "crossref",
+        "first-page": "1094",
+        "DOI": "10.1080/01621459.2017.1307116",
+        "article-title": "Distribution-free predictive inference for regression",
+        "volume": "113",
+        "author": "Lei Jing",
+        "year": "2018",
+        "unstructured": "Jing Lei, Max G’Sell, Alessandro Rinaldo, Ryan J. Tibshirani, and Larry Wasserman. 2018. Distribution-free predictive inference for regression. JASA 113, 523 (2018), 1094–1111.",
+        "journal-title": "JASA"
+      },
+      {
+        "key": "e_1_3_3_107_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s10472-013-9366-6"
+      },
+      {
+        "issue": "1",
+        "key": "e_1_3_3_108_2",
+        "doi-asserted-by": "crossref",
+        "first-page": "71",
+        "DOI": "10.1111/rssb.12021",
+        "article-title": "Distribution-free prediction bands for non-parametric regression",
+        "volume": "76",
+        "author": "Lei Jing",
+        "year": "2014",
+        "unstructured": "Jing Lei and Larry Wasserman. 2014. Distribution-free prediction bands for non-parametric regression. JRSSB 76, 1 (2014), 71–96.",
+        "journal-title": "JRSSB"
+      },
+      {
+        "issue": "5",
+        "key": "e_1_3_3_109_2",
+        "doi-asserted-by": "crossref",
+        "first-page": "911",
+        "DOI": "10.1111/rssb.12445",
+        "article-title": "Conformal inference of counterfactuals and individual treatment effects",
+        "volume": "83",
+        "author": "Lei Lihua",
+        "year": "2021",
+        "unstructured": "Lihua Lei and Emmanuel J. Candès. 2021. Conformal inference of counterfactuals and individual treatment effects. JRSSB 83, 5 (2021), 911–938.",
+        "journal-title": "JRSSB"
+      },
+      {
+        "key": "e_1_3_3_110_2",
+        "first-page": "3799",
+        "volume-title": "Proceedings of the NAACL",
+        "author": "Li Shuo",
+        "year": "2024",
+        "unstructured": "Shuo Li, Sangdon Park, Insup Lee, and Osbert Bastani. 2024. TRAQ: Trustworthy retrieval augmented question answering via conformal prediction. In Proceedings of the NAACL. 3799–3821."
+      },
+      {
+        "key": "e_1_3_3_111_2",
+        "unstructured": "Ziyi Liang Tianmin Xie Xin Tong and Matteo Sesia. 2024. Structured conformal inference for matrix completion with applications to group recommender systems. arXiv preprint arXiv:2404.17561 (2024)."
+      },
+      {
+        "key": "e_1_3_3_112_2",
+        "first-page": "20810",
+        "volume-title": "Proceedings of the ICML",
+        "author": "Liang Ziyi",
+        "year": "2023",
+        "unstructured": "Ziyi Liang, Yanfei Zhou, and Matteo Sesia. 2023. Conformal inference is (almost) free for neural networks trained with early stopping. In Proceedings of the ICML. PMLR, 20810–20851."
+      },
+      {
+        "key": "e_1_3_3_113_2",
+        "article-title": "Conformal prediction intervals with temporal dependence",
+        "author": "Lin Zhen",
+        "year": "2022",
+        "unstructured": "Zhen Lin, Shubhendu Trivedi, and Jimeng Sun. 2022. Conformal prediction intervals with temporal dependence. In Proceedings of the TMLR (2022).",
+        "journal-title": "In Proceedings of the TMLR"
+      },
+      {
+        "key": "e_1_3_3_114_2",
+        "unstructured": "Zhen Lin Shubhendu Trivedi and Jimeng Sun. 2022. Conformai prediction with temporal quantile adjustments. In Proceedings of the 36th International Conference on NIPS (New Orleans LA USA) (NIPS’22). Curran Associates Inc. Red Hook NY USA Article 2249 14 pages."
+      },
+      {
+        "key": "e_1_3_3_115_2",
+        "article-title": "Safe planning in dynamic environments using conformal prediction",
+        "author": "Lindemann Lars",
+        "year": "2023",
+        "unstructured": "Lars Lindemann, Matthew Cleaveland, Gihyun Shim, and George J. Pappas. 2023. Safe planning in dynamic environments using conformal prediction. In Proceedings of the IEEE RA-L (2023).",
+        "journal-title": "In Proceedings of the IEEE RA-L"
+      },
+      {
+        "key": "e_1_3_3_116_2",
+        "unstructured": "Lars Lindemann Yiqi Zhao Xinyi Yu George J. Pappas and Jyotirmoy V. Deshmukh. 2024. Formal verification and control with conformal prediction. arXiv preprint arXiv:2409.00536 (2024)."
+      },
+      {
+        "key": "e_1_3_3_117_2",
+        "unstructured": "Yi Liu Alexander W. Levis Sharon-Lise Normand and Larry Han. 2024. Multi-source conformal inference under distribution shift. In Proceedings of the 41st ICML (Vienna Austria) (ICML’24). JMLR.org Article 1266 39 pages."
+      },
+      {
+        "key": "e_1_3_3_118_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3233/IDA-150786"
+      },
+      {
+        "key": "e_1_3_3_119_2",
+        "first-page": "545",
+        "volume-title": "Proccedings of the MICCAI",
+        "author": "Lu Charles",
+        "year": "2022",
+        "unstructured": "Charles Lu, Anastasios N. Angelopoulos, and Stuart Pomerantz. 2022. Improving trustworthiness of AI disease severity rating in medical imaging with ordinal conformal prediction sets. In Proccedings of the MICCAI. Springer, 545–554."
+      },
+      {
+        "key": "e_1_3_3_120_2",
+        "unstructured": "Charles Lu and Jayasheree Kalpathy-Cramer. 2021. Distribution-free federated learning with conformal predictions. arXiv preprint arXiv:2110.07661 (2021)."
+      },
+      {
+        "key": "e_1_3_3_121_2",
+        "first-page": "12008",
+        "volume-title": "Proceedings of the AAAI",
+        "volume": "36",
+        "author": "Lu Charles",
+        "year": "2022",
+        "unstructured": "Charles Lu, Andréanne Lemay, Ken Chang, Katharina Höbel, and Jayashree Kalpathy-Cramer. 2022. Fair conformal predictors for applications in medical imaging. In Proceedings of the AAAI, Vol. 36. 12008–12016."
+      },
+      {
+        "key": "e_1_3_3_122_2",
+        "first-page": "22942",
+        "volume-title": "Proceedings of the ICML",
+        "author": "Lu Charles",
+        "year": "2023",
+        "unstructured": "Charles Lu, Yaodong Yu, Sai Praneeth Karimireddy, Michael Jordan, and Ramesh Raskar. 2023. Federated conformal predictors for distributed uncertainty quantification. In Proceedings of the ICML. PMLR, 22942–22964."
+      },
+      {
+        "key": "e_1_3_3_123_2",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Hui Ma and Kai Yang. 2023. MetaSTNet: Multimodal meta-learning for cellular traffic conformal prediction. IEEE Transactions on Network Science and Engineering 11 2 (2024) 1999–2011. DOI:10.1109/TNSE.2023.3335626",
+        "DOI": "10.1109/TNSE.2023.3335626"
+      },
+      {
+        "key": "e_1_3_3_124_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.patcog.2021.108271"
+      },
+      {
+        "key": "e_1_3_3_125_2",
+        "first-page": "269",
+        "volume-title": "Proceedings of the Conformal and Probabilistic Prediction and Applications",
+        "author": "Maltoudoglou Lysimachos",
+        "year": "2020",
+        "unstructured": "Lysimachos Maltoudoglou, Andreas Paisios, and Harris Papadopoulos. 2020. BERT-based conformal predictor for sentiment analysis. In Proceedings of the Conformal and Probabilistic Prediction and Applications. PMLR, 269–284."
+      },
+      {
+        "issue": "546",
+        "key": "e_1_3_3_126_2",
+        "doi-asserted-by": "crossref",
+        "first-page": "904",
+        "DOI": "10.1080/01621459.2022.2147531",
+        "article-title": "Valid model-free spatial prediction",
+        "volume": "119",
+        "author": "Mao Huiying",
+        "year": "2024",
+        "unstructured": "Huiying Mao, Ryan Martin, and Brian J. Reich. 2024. Valid model-free spatial prediction. J. Amer. Statist. Assoc. 119, 546 (2024), 904–914.",
+        "journal-title": "J. Amer. Statist. Assoc."
+      },
+      {
+        "key": "e_1_3_3_127_2",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Ariane Marandon. 2024. Conformal link prediction for false discovery rate control. TEST 33 4 (2024) 1062–1083. DOI:10.1007/s11749-024-00934-w",
+        "DOI": "10.1007/s11749-024-00934-w"
+      },
+      {
+        "key": "e_1_3_3_128_2",
+        "first-page": "6631",
+        "volume-title": "Proceedings of the AAAI",
+        "volume": "37",
+        "author": "Martinez Javier Abad",
+        "year": "2023",
+        "unstructured": "Javier Abad Martinez, Umang Bhatt, Adrian Weller, and Giovanni Cherubin. 2023. Approximating full conformal prediction at scale via influence functions. In Proceedings of the AAAI, Vol. 37. 6631–6639."
+      },
+      {
+        "key": "e_1_3_3_129_2",
+        "first-page": "582",
+        "volume-title": "Proceedings of the Conformal and Probabilistic Prediction with Applications",
+        "author": "Mendil Mouhcine",
+        "year": "2023",
+        "unstructured": "Mouhcine Mendil, Luca Mossina, and David Vigouroux. 2023. PUNCC: A Python library for predictive uncertainty calibration and conformalization. In Proceedings of the Conformal and Probabilistic Prediction with Applications. PMLR, 582–601."
+      },
+      {
+        "key": "e_1_3_3_130_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.patcog.2021.108101"
+      },
+      {
+        "key": "e_1_3_3_131_2",
+        "first-page": "294",
+        "volume-title": "Proceedings of the Conformal and Probabilistic Prediction with Applications",
+        "author": "Messoudi Soundouss",
+        "year": "2022",
+        "unstructured": "Soundouss Messoudi, Sébastien Destercke, and Sylvain Rousseau. 2022. Ellipsoidal conformal inference for multi-target regression. In Proceedings of the Conformal and Probabilistic Prediction with Applications. PMLR, 294–306."
+      },
+      {
+        "key": "e_1_3_3_132_2",
+        "volume-title": "Proceedings of the ICML",
+        "author": "Mohri Christopher",
+        "year": "2024",
+        "unstructured": "Christopher Mohri and Tatsunori Hashimoto. 2024. Language models with conformal factuality guarantees. In Proceedings of the ICML."
+      },
+      {
+        "key": "e_1_3_3_133_2",
+        "first-page": "3574",
+        "volume-title": "Proceedings of the CVPR",
+        "author": "Mossina Luca",
+        "year": "2024",
+        "unstructured": "Luca Mossina, Joseba Dalmau, and Léo Andéol. 2024. Conformal semantic image segmentation: Post-hoc quantification of predictive uncertainty. In Proceedings of the CVPR. 3574–3584."
+      },
+      {
+        "key": "e_1_3_3_134_2",
+        "first-page": "25890",
+        "volume-title": "Proceedings of the ICML",
+        "author": "Nettasinghe Buddhika",
+        "year": "2023",
+        "unstructured": "Buddhika Nettasinghe, Samrat Chatterjee, Ramakrishna Tipireddy, and Mahantesh M. Halappanavar. 2023. Extending conformal prediction to hidden markov models with exact validity via de finetti’s theorem for markov chains. In Proceedings of the ICML. PMLR, 25890–25903."
+      },
+      {
+        "key": "e_1_3_3_135_2",
+        "unstructured": "Roberto I. Oliveira Paulo Orenstein Thiago Ramos and João Vitor Romano. 2022. Split conformal prediction for dependent data. arXiv preprint arXiv:2203.15885 (2022)."
+      },
+      {
+        "issue": "225",
+        "key": "e_1_3_3_136_2",
+        "first-page": "1",
+        "article-title": "Split conformal prediction and non-exchangeable data",
+        "volume": "25",
+        "author": "Oliveira Roberto I.",
+        "year": "2024",
+        "unstructured": "Roberto I. Oliveira, Paulo Orenstein, Thiago Ramos, and Joao Vitor Romano. 2024. Split conformal prediction and non-exchangeable data. Journal of Machine Learning Research 25, 225 (2024), 1–38.",
+        "journal-title": "Journal of Machine Learning Research"
+      },
+      {
+        "key": "e_1_3_3_137_2",
+        "first-page": "228",
+        "volume-title": "Proceedings of the Conformal and Probabilistic Prediction and Applications",
+        "author": "Paisios Andreas",
+        "year": "2019",
+        "unstructured": "Andreas Paisios, Ladislav Lenc, Jiří Martínek, Pavel Král, and Harris Papadopoulos. 2019. A deep neural network conformal predictor for multi-label text classification. In Proceedings of the Conformal and Probabilistic Prediction and Applications. PMLR, 228–245."
+      },
+      {
+        "key": "e_1_3_3_138_2",
+        "volume-title": "Proceedings of the AIAI Workshops",
+        "author": "Papadopoulos Harris",
+        "year": "2014",
+        "unstructured": "Harris Papadopoulos. 2014. A cross-conformal predictor for multi-label classification. In Proceedings of the AIAI Workshops. Springer."
+      },
+      {
+        "key": "e_1_3_3_139_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.neunet.2011.05.008"
+      },
+      {
+        "key": "e_1_3_3_140_2",
+        "first-page": "345",
+        "volume-title": "Proceedings of the ECML",
+        "author": "Papadopoulos Harris",
+        "year": "2002",
+        "unstructured": "Harris Papadopoulos, Kostas Proedrou, Volodya Vovk, and Alex Gammerman. 2002. Inductive confidence machines for regression. In Proceedings of the ECML. Springer, 345–356."
+      },
+      {
+        "key": "e_1_3_3_141_2",
+        "first-page": "159",
+        "volume-title": "Proceedings of the ICMLA",
+        "author": "Papadopoulos Harris",
+        "year": "2002",
+        "unstructured": "Harris Papadopoulos, Vladimir Vovk, and Alex Gammerman. 2002. Qualified prediction for large data sets in the case of pattern recognition.. In Proceedings of the ICMLA. 159–163."
+      },
+      {
+        "key": "e_1_3_3_142_2",
+        "volume-title": "Proceedings of the ICLR",
+        "author": "Park Sangdon",
+        "year": "2019",
+        "unstructured": "Sangdon Park, Osbert Bastani, Nikolai Matni, and Insup Lee. 2019. PAC confidence sets for deep neural networks via calibrated prediction. In Proceedings of the ICLR."
+      },
+      {
+        "key": "e_1_3_3_143_2",
+        "volume-title": "Proceedings of the ICLR",
+        "author": "Park Sangdon",
+        "year": "2022",
+        "unstructured": "Sangdon Park, Edgar Dobriban, Insup Lee, and Osbert Bastani. 2022. PAC prediction sets under covariate shift. In Proceedings of the ICLR."
+      },
+      {
+        "key": "e_1_3_3_144_2",
+        "volume-title": "Proceedings of the ICLR",
+        "author": "Park Sangdon",
+        "year": "2020",
+        "unstructured": "Sangdon Park, Shuo Li, Insup Lee, and Osbert Bastani. 2020. PAC confidence predictions for deep neural network classifiers. In Proceedings of the ICLR."
+      },
+      {
+        "key": "e_1_3_3_145_2",
+        "unstructured": "Coby Penso and Jacob Goldberger. 2024. A conformal prediction score that is robust to label noise. arXiv preprint arXiv:2405.02648 (2024)."
+      },
+      {
+        "key": "e_1_3_3_146_2",
+        "unstructured": "Derck W. E. Prinzhorn Thijmen Nijdam Putri A. van der Linden and Alexander Timans. 2024. Conformal time series decomposition with component-wise exchangeability. arXiv preprint arXiv:2406.16766 (2024)."
+      },
+      {
+        "key": "e_1_3_3_147_2",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Hongxiang Qiu Edgar Dobriban and Eric Tchetgen Tchetgen. 2023. Prediction sets adaptive to unknown covariate shift. JRSSB 85 5 (2023) 1680–1703. DOI:10.1111/rssb.12500",
+        "DOI": "10.1111/rssb.12500"
+      },
+      {
+        "key": "e_1_3_3_148_2",
+        "volume-title": "Proceedings of the ICLR",
+        "author": "Quach Victor",
+        "year": "2024",
+        "unstructured": "Victor Quach, Adam Fisch, Tal Schuster, Adam Yala, Jae Ho Sohn, Tommi S. Jaakkola, and Regina Barzilay. 2024. Conformal language modeling. In Proceedings of the ICLR."
+      },
+      {
+        "key": "e_1_3_3_149_2",
+        "first-page": "8748",
+        "volume-title": "Proceedings of the ICML",
+        "author": "Radford Alec",
+        "year": "2021",
+        "unstructured": "Alec Radford, Jong Wook Kim, Chris Hallacy, Aditya Ramesh, Gabriel Goh, Sandhini Agarwal, Girish Sastry, Amanda Askell, Pamela Mishkin, Jack Clark, et al. 2021. Learning transferable visual models from natural language supervision. In Proceedings of the ICML. PMLR, 8748–8763."
+      },
+      {
+        "key": "e_1_3_3_150_2",
+        "unstructured": "Hubert Ramsauer Bernhard Schäfl Johannes Lehner Philipp Seidl Michael Widrich Lukas Gruber Markus Holzleitner Thomas Adler David Kreil Michael K. Kopp Günter Klambauer Johannes Brandstetter and Sepp Hochreiter. 2021. Hopfield Networks is All You Need. In ICLR. https://openreview.net/forum?id=tL89RnzIiCd"
+      },
+      {
+        "key": "e_1_3_3_151_2",
+        "first-page": "27",
+        "volume-title": "Proceedings of the ACL",
+        "author": "Ravfogel Shauli",
+        "year": "2023",
+        "unstructured": "Shauli Ravfogel, Yoav Goldberg, and Jacob Goldberger. 2023. Conformal nucleus sampling. In Proceedings of the ACL. 27–34."
+      },
+      {
+        "key": "e_1_3_3_152_2",
+        "unstructured": "Eduardo Ochoa Rivera Yash Patel and Ambuj Tewari. 2024. Conformalized late fusion multi-view learning. arXiv preprint arXiv:2405.16246 (2024)."
+      },
+      {
+        "key": "e_1_3_3_153_2",
+        "unstructured": "Yaniv Romano Evan Patterson and Emmanuel J. Candès. 2019. Conformalized quantile regression. In Proceedings of the 33rd International Conference on NIPS. Curran Associates Inc. Red Hook NY USA Article 318 11 pages."
+      },
+      {
+        "key": "e_1_3_3_154_2",
+        "first-page": "3581",
+        "article-title": "Classification with valid and adaptive coverage",
+        "volume": "33",
+        "author": "Romano Yaniv",
+        "year": "2020",
+        "unstructured": "Yaniv Romano, Matteo Sesia, and Emmanuel Candes. 2020. Classification with valid and adaptive coverage. NeurIPS 33 (2020), 3581–3591.",
+        "journal-title": "NeurIPS"
+      },
+      {
+        "key": "e_1_3_3_155_2",
+        "first-page": "1540",
+        "volume-title": "Proceedings of the AISTATS",
+        "author": "Rossellini Raphael",
+        "year": "2024",
+        "unstructured": "Raphael Rossellini, Rina Foygel Barber, and Rebecca Willett. 2024. Integrating uncertainty awareness into conformalized quantile regression. In Proceedings of the AISTATS. PMLR, 1540–1548."
+      },
+      {
+        "key": "e_1_3_3_156_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1037/h0037350"
+      },
+      {
+        "issue": "525",
+        "key": "e_1_3_3_157_2",
+        "doi-asserted-by": "crossref",
+        "first-page": "223",
+        "DOI": "10.1080/01621459.2017.1395341",
+        "article-title": "Least ambiguous set-valued classifiers with bounded error levels",
+        "volume": "114",
+        "author": "Sadinle Mauricio",
+        "year": "2019",
+        "unstructured": "Mauricio Sadinle, Jing Lei, and Larry Wasserman. 2019. Least ambiguous set-valued classifiers with bounded error levels. JASA 114, 525 (2019), 223–234.",
+        "journal-title": "JASA"
+      },
+      {
+        "key": "e_1_3_3_158_2",
+        "volume-title": "Proceedings of the NeurIPS",
+        "author": "Sankaranarayanan Swami",
+        "year": "2022",
+        "unstructured": "Swami Sankaranarayanan, Anastasios Angelopoulos, Stephen Bates, Yaniv Romano, and Phillip Isola. 2022. Semantic uncertainty intervals for disentangled latent spaces.. In Proceedings of the NeurIPS."
+      },
+      {
+        "key": "e_1_3_3_159_2",
+        "first-page": "316",
+        "volume-title": "Proceedings of the Conformal and Probabilistic Prediction with Applications",
+        "author": "Schlembach Filip",
+        "year": "2022",
+        "unstructured": "Filip Schlembach, Evgueni Smirnov, and Irena Koprinska. 2022. Conformal multistep-ahead multivariate time-series forecasting. In Proceedings of the Conformal and Probabilistic Prediction with Applications. PMLR, 316–318."
+      },
+      {
+        "key": "e_1_3_3_160_2",
+        "first-page": "17456",
+        "article-title": "Confident adaptive language modeling",
+        "volume": "35",
+        "author": "Schuster Tal",
+        "year": "2022",
+        "unstructured": "Tal Schuster, Adam Fisch, Jai Gupta, Mostafa Dehghani, Dara Bahri, Vinh Tran, Yi Tay, and Donald Metzler. 2022. Confident adaptive language modeling. NeurIPS 35 (2022), 17456–17472.",
+        "journal-title": "NeurIPS"
+      },
+      {
+        "key": "e_1_3_3_161_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/sta4.261"
+      },
+      {
+        "key": "e_1_3_3_162_2",
+        "volume-title": "Proceedings of the ICSDS",
+        "author": "Sesia Matteo",
+        "year": "2023",
+        "unstructured": "Matteo Sesia, Y. X. Rachel Wang, and Xin Tong. 2023. Adaptive conformal classification with noisy labels. In Proceedings of the ICSDS."
+      },
+      {
+        "key": "e_1_3_3_163_2",
+        "unstructured": "Glenn Shafer and Vladimir Vovk. 2008. A tutorial on conformal prediction.J. Mach. Learn. Res. 9 (June 2008) 371–421."
+      },
+      {
+        "key": "e_1_3_3_164_2",
+        "unstructured": "Meijia Shao and Yuan Zhang. 2023. Distribution-free matrix prediction under arbitrary missing pattern. arXiv preprint arXiv:2305.11640 (2023)."
+      },
+      {
+        "key": "e_1_3_3_165_2",
+        "first-page": "235",
+        "volume-title": "Proceedings of the ICML",
+        "volume": "1",
+        "author": "Shi Fan",
+        "year": "2013",
+        "unstructured": "Fan Shi, Cheng Soon Ong, and Christopher Leckie. 2013. Applications of class-conditional conformal predictor in multi-class classification. In Proceedings of the ICML, Vol. 1. IEEE, 235–239."
+      },
+      {
+        "key": "e_1_3_3_166_2",
+        "volume-title": "Program Synthesis by Sketching",
+        "author": "Solar-Lezama Armando",
+        "year": "2008",
+        "unstructured": "Armando Solar-Lezama. 2008. Program Synthesis by Sketching. University of California, Berkeley."
+      },
+      {
+        "key": "e_1_3_3_167_2",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Martim Gouveia Sousa Ana Maria Tomé and José Marcio Moreira. 2024. A general framework for multi-step ahead adaptive conformal heteroscedastic time series forecasting. Neurocomputing 639 (2024) 128434. DOI:10.1016/j.neucom.2024.128434",
+        "DOI": "10.1016/j.neucom.2024.128434"
+      },
+      {
+        "key": "e_1_3_3_168_2",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Martim Gouveia Sousa Ana Maria Tomé and José Marcio Moreira. 2024. Improving conformalized quantile regression through cluster-based feature relevance. Expert Systems with Applications 238 (2024) 122322. DOI:10.1016/j.eswa.2023.122322",
+        "DOI": "10.1016/j.eswa.2023.122322"
+      },
+      {
+        "key": "e_1_3_3_169_2",
+        "first-page": "154",
+        "volume-title": "Proceedings of the MiCCAI",
+        "author": "Sridhar Niranjan",
+        "year": "2023",
+        "unstructured": "Niranjan Sridhar, Michael Elad, Carson McNeil, Ehud Rivlin, and Daniel Freedman. 2023. Diffusion models for generative histopathology. In Proceedings of the MiCCAI. Springer, 154–163."
+      },
+      {
+        "key": "e_1_3_3_170_2",
+        "unstructured": "Kamile Stankeviciute Ahmed M. Alaa and Mihaela van der Schaar. 2021. Conformal time-series forecasting. Proceedings of the 35th International Conference on NIPS 34 (2021) 6216–6228."
+      },
+      {
+        "key": "e_1_3_3_171_2",
+        "volume-title": "Proceedings of the EMNLP",
+        "author": "Su Jiayuan",
+        "year": "2024",
+        "unstructured": "Jiayuan Su, Jing Luo, Hongwei Wang, and Lu Cheng. 2024. API is enough: Conformal prediction for large language models without logit-access. In Proceedings of the EMNLP."
+      },
+      {
+        "key": "e_1_3_3_172_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Hu Sun and Yang Chen. 2024. Conformalized tensor completion with riemannian optimization. arXiv preprint arXiv:2405.00581 (2024).",
+        "DOI": "10.1080/10618600.2025.2554671"
+      },
+      {
+        "issue": "7",
+        "key": "e_1_3_3_173_2",
+        "doi-asserted-by": "crossref",
+        "first-page": "1591",
+        "DOI": "10.1021/acs.jcim.7b00159",
+        "article-title": "Applying mondrian cross-conformal prediction to estimate prediction confidence on large imbalanced bioactivity data sets",
+        "volume": "57",
+        "author": "Sun Jiangming",
+        "year": "2017",
+        "unstructured": "Jiangming Sun, Lars Carlsson, Ernst Ahlberg, Ulf Norinder, Ola Engkvist, and Hongming Chen. 2017. Applying mondrian cross-conformal prediction to estimate prediction confidence on large imbalanced bioactivity data sets. J Chem Inf Model 57, 7 (2017), 1591–1598.",
+        "journal-title": "J Chem Inf Model"
+      },
+      {
+        "key": "e_1_3_3_174_2",
+        "unstructured": "Sophia Sun. 2022. Conformal methods for quantifying uncertainty in spatiotemporal data: A survey. arXiv preprint arXiv:2209.03580 (2022)."
+      },
+      {
+        "key": "e_1_3_3_175_2",
+        "volume-title": "Proceedings of the ICLR",
+        "author": "Sun Sophia Huiwen",
+        "year": "2023",
+        "unstructured": "Sophia Huiwen Sun and Rose Yu. 2023. Copula Conformal prediction for multi-step time series prediction. In Proceedings of the ICLR."
+      },
+      {
+        "key": "e_1_3_3_176_2",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Herbert Susmann Antoine Chambaz and Julie Josse. 2024. AdaptiveConformal: An R package for adaptive conformal inference. Computo (July 2024). DOI:10.57750/edan-5f53",
+        "DOI": "10.57750/edan-5f53"
+      },
+      {
+        "key": "e_1_3_3_177_2",
+        "first-page": "37",
+        "article-title": "Feature selection for classification: A review",
+        "author": "Tang Jiliang",
+        "year": "2014",
+        "unstructured": "Jiliang Tang, Salem Alelyani, and Huan Liu. 2014. Feature selection for classification: A review. Data Classification: Algorithms and Applications (2014), 37.",
+        "journal-title": "Data Classification: Algorithms and Applications"
+      },
+      {
+        "key": "e_1_3_3_178_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.ins.2021.10.068"
+      },
+      {
+        "key": "e_1_3_3_179_2",
+        "first-page": "33940",
+        "volume-title": "Proceedings of the ICML",
+        "author": "Teneggi Jacopo",
+        "year": "2023",
+        "unstructured": "Jacopo Teneggi, Matthew Tivnan, Web Stayman, and Jeremias Sulam. 2023. How to trust your diffusion model: A convex optimization approach to conformal risk control. In Proceedings of the ICML. PMLR, 33940–33960."
+      },
+      {
+        "key": "e_1_3_3_180_2",
+        "volume-title": "Proceedings of the ICLR",
+        "author": "Teng Jiaye",
+        "year": "2023",
+        "unstructured": "Jiaye Teng, Chuan Wen, Dinghuai Zhang, Yoshua Bengio, Yang Gao, and Yang Yuan. 2023. Predictive inference with feature conformal prediction. In Proceedings of the ICLR."
+      },
+      {
+        "key": "e_1_3_3_181_2",
+        "unstructured": "Ryan J. Tibshirani Rina Foygel Barber Emmanuel J. Candès and Aaditya Ramdas. 2019. Conformal prediction under covariate shift. In Proceedings of the 33th International Conference on NIPS Vol. 32. Vancouver Canada 2530–2540. Also available as arXiv:1904.06019"
+      },
+      {
+        "key": "e_1_3_3_182_2",
+        "first-page": "1343",
+        "volume-title": "Proceedings of the L4DC 2024",
+        "author": "Tumu Renukanandan",
+        "year": "2024",
+        "unstructured": "Renukanandan Tumu, Matthew Cleaveland, Rahul Mangharam, George Pappas, and Lars Lindemann. 2024. Multi-modal conformal prediction regions by optimizing convex shape templates. In Proceedings of the L4DC 2024. PMLR, 1343–1356."
+      },
+      {
+        "key": "e_1_3_3_183_2",
+        "first-page": "1909",
+        "volume-title": "Proceedings of the EACL",
+        "author": "Ulmer Dennis",
+        "year": "2024",
+        "unstructured": "Dennis Ulmer, Chrysoula Zerva, and André FT Martins. 2024. Non-exchangeable conformal language generation with nearest neighbors. In Proceedings of the EACL. 1909–1929."
+      },
+      {
+        "key": "e_1_3_3_184_2",
+        "article-title": "Attention is all you need",
+        "author": "Vaswani A.",
+        "year": "2017",
+        "unstructured": "A. Vaswani. 2017. Attention is all you need. In Proceedings of the NeurIPS (2017).",
+        "journal-title": "In Proceedings of the NeurIPS"
+      },
+      {
+        "key": "e_1_3_3_185_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s10472-013-9368-4"
+      },
+      {
+        "key": "e_1_3_3_186_2",
+        "doi-asserted-by": "crossref",
+        "first-page": "23",
+        "DOI": "10.1007/978-3-319-33395-3_2",
+        "volume-title": "Proceedings of the Conformal and Probabilistic Prediction with Applications: 5th International Symposium, COPA 2016, Madrid, Spain, April 20–22, 2016, Proceedings 5",
+        "author": "Vovk Vladimir",
+        "year": "2016",
+        "unstructured": "Vladimir Vovk, Valentina Fedorova, Ilia Nouretdinov, and Alexander Gammerman. 2016. Criteria of efficiency for conformal prediction. In Proceedings of the Conformal and Probabilistic Prediction with Applications: 5th International Symposium, COPA 2016, Madrid, Spain, April 20–22, 2016, Proceedings 5. Springer, 23–39."
+      },
+      {
+        "key": "e_1_3_3_187_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.5555/1062391"
+      },
+      {
+        "key": "e_1_3_3_188_2",
+        "first-page": "37",
+        "volume-title": "Proceedings of the conformal and Probabilistic Prediction and Applications",
+        "author": "Vovk Vladimir",
+        "year": "2018",
+        "unstructured": "Vladimir Vovk, Ilia Nouretdinov, Valery Manokhin, and Alexander Gammerman. 2018. Cross-conformal predictive distributions. In Proceedings of the conformal and Probabilistic Prediction and Applications. PMLR, 37–51."
+      },
+      {
+        "key": "e_1_3_3_189_2",
+        "unstructured": "Chen Wang Fangxin Wang Ruocheng Guo Yueqing Liang Kay Liu and Philip S. Yu. 2024. Confidence-aware Fine-tuning of Sequential Recommendation Systems via Conformal Prediction. arXiv preprint arXiv:2402.08976 (2024)."
+      },
+      {
+        "key": "e_1_3_3_190_2",
+        "unstructured": "Fangxin Wang Lu Cheng Ruocheng Guo Kay Liu and Philip S. Yu. 2023. Equal opportunity of coverage in fair regression. Proceedings of the 37th International Conference on NIPS 36 (2023) 7743–7755."
+      },
+      {
+        "key": "e_1_3_3_191_2",
+        "unstructured": "Jianguo Huang Jianqing Song Xuanning Zhou Bingyi Jing and Hongxin Wei. 2024. TorchCP: A python library for conformal prediction. arXiv:2402.12683 [cs.LG]. https://arxiv.org/abs/2402.12683"
+      },
+      {
+        "issue": "2",
+        "key": "e_1_3_3_192_2",
+        "first-page": "371",
+        "article-title": "Deep learning with conformal prediction for hierarchical analysis of large-scale whole-slide tissue images",
+        "volume": "25",
+        "author": "Wieslander Håkan",
+        "year": "2020",
+        "unstructured": "Håkan Wieslander, Philip J. Harrison, Gabriel Skogberg, Sonya Jackson, Markus Fridén, Johan Karlsson, Ola Spjuth, and Carolina Wählby. 2020. Deep learning with conformal prediction for hierarchical analysis of large-scale whole-slide tissue images. IEEE J-BHI 25, 2 (2020), 371–380.",
+        "journal-title": "IEEE J-BHI"
+      },
+      {
+        "key": "e_1_3_3_193_2",
+        "article-title": "Conformal prediction for multi-dimensional time series by ellipsoidal sets",
+        "author": "Xu Chen",
+        "year": "2024",
+        "unstructured": "Chen Xu, Hanyang Jiang, and Yao Xie. 2024. Conformal prediction for multi-dimensional time series by ellipsoidal sets. In Proceedings of the ICML (2024).",
+        "journal-title": "In Proceedings of the ICML"
+      },
+      {
+        "key": "e_1_3_3_194_2",
+        "unstructured": "Chen Xu and Yao Xie. 2021. Conformal anomaly detection on spatio-temporal observations with missing data. In ICML 2021 Workshop on Distribution-Free Uncertainty Quantification. Presented at DFUQ Workshop arXiv:2105.11886."
+      },
+      {
+        "key": "e_1_3_3_195_2",
+        "unstructured": "Chen Xu and Yao Xie. 2021b. Conformal prediction interval for dynamic time-series. In Proceedings of the 38th ICML Marina Meila and Tong Zhang (Eds.). Vol. 139. Proceedings of Machine Learning Research. PMLR 11559–1569. https://proceedings.mlr.press/v139/xu21h.html"
+      },
+      {
+        "key": "e_1_3_3_196_2",
+        "unstructured": "Chen Xu and Yao Xie. 2022. Conformal prediction set for time-series. arXiv:2206.07851. Retrieved from https://arxiv.org/abs/2206.07851 (2022)."
+      },
+      {
+        "key": "e_1_3_3_197_2",
+        "volume-title": "Proceedings of the ICML",
+        "author": "Xu Chen",
+        "year": "2023",
+        "unstructured": "Chen Xu and Yao Xie. 2023. Sequential predictive conformal inference for time series. In Proceedings of the ICML. PMLR."
+      },
+      {
+        "key": "e_1_3_3_198_2",
+        "article-title": "Automatic perturbation analysis for scalable certified robustness and beyond",
+        "author": "Xu Kaidi",
+        "year": "2020",
+        "unstructured": "Kaidi Xu, Zhouxing Shi, Huan Zhang, Yihan Wang, Kai-Wei Chang, Minlie Huang, Bhavya Kailkhura, Xue Lin, and Cho-Jui Hsieh. 2020. Automatic perturbation analysis for scalable certified robustness and beyond. In Proceedings of the NeurIPS (2020). 13.",
+        "journal-title": "In Proceedings of the NeurIPS"
+      },
+      {
+        "key": "e_1_3_3_199_2",
+        "volume-title": "Proceedings of the UAI",
+        "author": "Xu Yunpeng",
+        "year": "2023",
+        "unstructured": "Yunpeng Xu, Wenge Guo, and Zhi Wei. 2023. Conformal risk control for ordinal classification. In Proceedings of the UAI."
+      },
+      {
+        "key": "e_1_3_3_200_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Yachong Yang Arun Kumar Kuchibhotla and Eric Tchetgen Tchetgen. 2024. Doubly robust calibration of prediction sets under covariate shift. JRSSB 86 4 (2024) 943–965.",
+        "DOI": "10.1093/jrsssb/qkae009"
+      },
+      {
+        "key": "e_1_3_3_201_2",
+        "unstructured": "Zitong Yang Emmanuel Candès and Lihua Lei. 2024. Bellman conformal inference: Calibrating prediction intervals for time series. arXiv:2402.05203 [cs.LG]."
+      },
+      {
+        "key": "e_1_3_3_202_2",
+        "unstructured": "Fanghua Ye Mingming Yang Jianhui Pang Longyue Wang Derek F. Wong Emine Yilmaz Shuming Shi and Zhaopeng Tu. 2024. Benchmarking llms via uncertainty quantification. In The Thirty-eight Conference on NIPS Datasets and Benchmarks Track. https://openreview.net/forum?id=L0oSfTroNE"
+      },
+      {
+        "key": "e_1_3_3_203_2",
+        "unstructured": "Mufang Ying Wenge Guo Koulik Khamaru and Ying Hung. 2024. Informativeness of weighted conformal prediction. arXiv:2405.06479 [stat.ME]. https://arxiv.org/abs/2405.06479"
+      },
+      {
+        "key": "e_1_3_3_204_2",
+        "first-page": "40578",
+        "volume-title": "Proceedings of the ICML",
+        "author": "Zaffran Margaux",
+        "year": "2023",
+        "unstructured": "Margaux Zaffran, Aymeric Dieuleveut, Julie Josse, and Yaniv Romano. 2023. Conformal prediction with missing values. In Proceedings of the ICML. PMLR, 40578–40604."
+      },
+      {
+        "key": "e_1_3_3_205_2",
+        "first-page": "25834",
+        "volume-title": "Proceedings of the ICML",
+        "author": "Zaffran Margaux",
+        "year": "2022",
+        "unstructured": "Margaux Zaffran, Olivier Féron, Yannig Goude, Julie Josse, and Aymeric Dieuleveut. 2022. Adaptive conformal predictions for time series. In Proceedings of the ICML. PMLR, 25834–25866."
+      },
+      {
+        "key": "e_1_3_3_206_2",
+        "volume-title": "Proceedings of the ICML",
+        "author": "Zargarbashi Soroush H.",
+        "year": "2024",
+        "unstructured": "Soroush H. Zargarbashi, Mohammad Sadegh Akhondzadeh, and Aleksandar Bojchevski. 2024. Robust yet efficient conformal prediction sets. In Proceedings of the ICML."
+      },
+      {
+        "key": "e_1_3_3_207_2",
+        "first-page": "12292",
+        "volume-title": "Proceedings of the ICML",
+        "author": "Zargarbashi Soroush H.",
+        "year": "2023",
+        "unstructured": "Soroush H. Zargarbashi, Simone Antonelli, and Aleksandar Bojchevski. 2023. Conformal prediction sets for graph neural networks. In Proceedings of the ICML. PMLR, 12292–12318."
+      },
+      {
+        "key": "e_1_3_3_208_2",
+        "volume-title": "Proceedings of the ICLR",
+        "author": "Zargarbashi Soroush H.",
+        "year": "2024",
+        "unstructured": "Soroush H. Zargarbashi and Aleksandar Bojchevski. 2024. Conformal inductive graph neural networks. In Proceedings of the ICLR."
+      },
+      {
+        "key": "e_1_3_3_209_2",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Chrysoula Zerva and André F. T. Martins. 2024. Conformalizing machine translation evaluation. TACL 12 (2024) 1460–1478. DOI:10.1162/tacl_a_00711",
+        "DOI": "10.1162/tacl_a_00711"
+      },
+      {
+        "key": "e_1_3_3_210_2",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Xianghao Zhan Qinmei Xu Yuanning Zheng Guangming Lu and Olivier Gevaert. 2025. Reliability-enhanced data cleaning in biomedical machine learning using inductive conformal prediction. PLOS Computational Biology 21 2 (02 2025) 1–27. DOI:10.1371/journal.pcbi.1012803",
+        "DOI": "10.1371/journal.pcbi.1012803"
+      },
+      {
+        "key": "e_1_3_3_211_2",
+        "first-page": "1",
+        "article-title": "Combining structured and unstructured data for predictive models: A deep learning approach",
+        "volume": "20",
+        "author": "Zhang Dongdong",
+        "year": "2020",
+        "unstructured": "Dongdong Zhang, Changchang Yin, Jucheng Zeng, Xiaohui Yuan, and Ping Zhang. 2020. Combining structured and unstructured data for predictive models: A deep learning approach. BMCMIDM 20 (2020), 1–11.",
+        "journal-title": "BMCMIDM"
+      },
+      {
+        "key": "e_1_3_3_212_2",
+        "volume-title": "Proceedings of the KDD",
+        "author": "Zhao Tianyi",
+        "year": "2024",
+        "unstructured": "Tianyi Zhao, Jian Kang, and Lu Cheng. 2024. Conformalized link prediction on graph neural networks. In Proceedings of the KDD."
+      },
+      {
+        "key": "e_1_3_3_213_2",
+        "volume-title": "Proceedings of the ICML",
+        "author": "Zhou Yanfei",
+        "year": "2024",
+        "unstructured": "Yanfei Zhou, Lars Lindemann, and Matteo Sesia. 2024. Conformalized adaptive forecasting of heterogeneous trajectories. In Proceedings of the ICML."
+      }
+    ],
+    "container-title": [
+      "ACM Computing Surveys"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://dl.acm.org/doi/pdf/10.1145/3736575",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          9,
+          9
+        ]
+      ],
+      "date-time": "2025-09-09T14:35:07Z",
+      "timestamp": 1757428507000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://dl.acm.org/doi/10.1145/3736575"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          9,
+          9
+        ]
+      ]
+    },
+    "references-count": 212,
+    "journal-issue": {
+      "issue": "2",
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            31
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "10.1145/3736575"
+    ],
+    "URL": "https://doi.org/10.1145/3736575",
+    "relation": {},
+    "ISSN": [
+      "0360-0300",
+      "1557-7341"
+    ],
+    "issn-type": [
+      {
+        "value": "0360-0300",
+        "type": "print"
+      },
+      {
+        "value": "1557-7341",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          9,
+          9
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "2024-09-28",
+        "order": 0,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2025-04-01",
+        "order": 2,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2025-09-09",
+        "order": 3,
+        "name": "published",
+        "label": "Published",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      }
+    ]
+  },
+  "accepted": true
+}

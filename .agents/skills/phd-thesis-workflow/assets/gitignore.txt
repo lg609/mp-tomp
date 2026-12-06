@@ -1,0 +1,15 @@
+.thesis-venv/
+.workflow-tests/
+.mpl-cache/
+__pycache__/
+*.py[cod]
+~$*
+*.tmp
+05-experiments/raw_data/
+05-experiments/processed_data/
+figures/previews/
+figures/logs/
+figures/png_*/
+figures/pdf/
+figures/svg/
+figures/tiff/

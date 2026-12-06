@@ -1,0 +1,298 @@
+{
+  "id": "D10",
+  "checked_at": "2026-12-06",
+  "source_title": "Path-Accurate Online Trajectory Generation for Jerk-Limited Industrial Robots",
+  "source_url": "https://elib.dlr.de/101288/",
+  "endpoint": "https://api.crossref.org/works?query.title=Path-Accurate+Online+Trajectory+Generation+for+Jerk-Limited+Industrial+Robots&rows=3",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          18
+        ]
+      ],
+      "date-time": "2026-08-18T00:21:46Z",
+      "timestamp": 1787012506669,
+      "version": "build-2736575974"
+    },
+    "reference-count": 24,
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "issue": "1",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2016,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2016-01-01T00:00:00Z",
+          "timestamp": 1451606400000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "IEEE Robot. Autom. Lett."
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2016,
+          1
+        ]
+      ]
+    },
+    "DOI": "10.1109/lra.2015.2506899",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2015,
+          12,
+          9
+        ]
+      ],
+      "date-time": "2015-12-09T20:26:41Z",
+      "timestamp": 1449692801000
+    },
+    "page": "82-89",
+    "source": "Crossref",
+    "is-referenced-by-count": 30,
+    "title": [
+      "Path-Accurate Online Trajectory Generation for Jerk-Limited Industrial Robots"
+    ],
+    "prefix": "10.1109",
+    "volume": "1",
+    "author": [
+      {
+        "given": "Friedrich",
+        "family": "Lange",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Alin",
+        "family": "Albu-Schaffer",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "263",
+    "reference": [
+      {
+        "key": "ref10",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/IROS.2008.4650608"
+      },
+      {
+        "key": "ref11",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s00170-009-2032-9"
+      },
+      {
+        "key": "ref12",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TRO.2009.2035744"
+      },
+      {
+        "key": "ref13",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1163/016918611X603846"
+      },
+      {
+        "key": "ref14",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TRO.2014.2351113"
+      },
+      {
+        "key": "ref15",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TIE.2013.2284135"
+      },
+      {
+        "key": "ref16",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TRO.2011.2162268"
+      },
+      {
+        "key": "ref17",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/IROS.2013.6696711"
+      },
+      {
+        "key": "ref18",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/IROS.2013.6696842"
+      },
+      {
+        "key": "ref19",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICRA.2014.6906939"
+      },
+      {
+        "key": "ref4",
+        "first-page": "3713",
+        "article-title": "Probalistically complete kinodynamic planning for robot manipulators with acceleration limits",
+        "author": "kunz",
+        "year": "0",
+        "journal-title": "Proc IEEE/RSJ Int Conf Intell Robots Syst (IROS)"
+      },
+      {
+        "key": "ref3",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICRA.2013.6631183"
+      },
+      {
+        "key": "ref6",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/0921-8890(89)90052-3"
+      },
+      {
+        "key": "ref5",
+        "article-title": "Real-time trajectory generation for a planar crane using discrete mechanics",
+        "author": "schultz",
+        "year": "0",
+        "journal-title": "IEEE/RSJ Int Conf Intell Robots Syst (IROS)/Workshop Real-Time Motion Gener Control Constraint Robot Program"
+      },
+      {
+        "key": "ref8",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1115/1.2896505"
+      },
+      {
+        "key": "ref7",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/70.62044"
+      },
+      {
+        "key": "ref2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICRA.2013.6630831"
+      },
+      {
+        "key": "ref1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0890-6955(01)00002-5"
+      },
+      {
+        "key": "ref9",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/IROS.2008.4650924"
+      },
+      {
+        "key": "ref20",
+        "article-title": "Method and device for real-time-capable forth-order path planning for generating continuous target trajectories free of jerk jumps",
+        "author": "amthor",
+        "year": "2010"
+      },
+      {
+        "key": "ref22",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICRA.2015.7139463"
+      },
+      {
+        "key": "ref21",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TASE.2014.2310813"
+      },
+      {
+        "key": "ref24",
+        "year": "2015",
+        "journal-title": "Reflexxes GmbH"
+      },
+      {
+        "key": "ref23",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICRA.2013.6630983"
+      }
+    ],
+    "container-title": [
+      "IEEE Robotics and Automation Letters"
+    ],
+    "link": [
+      {
+        "URL": "http://xplorestaging.ieee.org/ielx7/7083369/7163696/07350121.pdf?arnumber=7350121",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2022,
+          1,
+          12
+        ]
+      ],
+      "date-time": "2022-01-12T10:57:49Z",
+      "timestamp": 1641985069000
+    },
+    "score": 68.49351,
+    "resource": {
+      "primary": {
+        "URL": "https://ieeexplore.ieee.org/document/7350121/"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2016,
+          1
+        ]
+      ]
+    },
+    "references-count": 24,
+    "journal-issue": {
+      "issue": "1"
+    },
+    "URL": "https://doi.org/10.1109/lra.2015.2506899",
+    "ISSN": [
+      "2377-3766",
+      "2377-3774"
+    ],
+    "issn-type": [
+      {
+        "value": "2377-3766",
+        "type": "electronic"
+      },
+      {
+        "value": "2377-3774",
+        "type": "electronic"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2016,
+          1
+        ]
+      ]
+    }
+  },
+  "accepted": true
+}

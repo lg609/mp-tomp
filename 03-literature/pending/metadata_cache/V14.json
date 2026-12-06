@@ -1,0 +1,583 @@
+{
+  "id": "V14",
+  "checked_at": "2026-12-06",
+  "source_title": "Near Time-Optimal Trajectory Generation for Flexible Systems Utilizing Time-Optimal Motion Primitives",
+  "source_url": "https://doi.org/10.1049/cth2.70141",
+  "endpoint": "https://api.crossref.org/works/10.1049%2Fcth2.70141",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          6,
+          26
+        ]
+      ],
+      "date-time": "2026-06-26T10:48:40Z",
+      "timestamp": 1782470920444,
+      "version": "3.54.5"
+    },
+    "reference-count": 57,
+    "publisher": "Institution of Engineering and Technology (IET)",
+    "issue": "1",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              6,
+              26
+            ]
+          ],
+          "date-time": "2026-06-26T00:00:00Z",
+          "timestamp": 1782432000000
+        },
+        "content-version": "vor",
+        "delay-in-days": 176,
+        "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2026-01-01T00:00:00Z",
+          "timestamp": 1767225600000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "ietresearch.onlinelibrary.wiley.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "IET Control Theory &amp;amp; Appl"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          1
+        ]
+      ]
+    },
+    "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>This paper presents a trajectory generation method that unifies and effectively links key ideas from input shaping and optimal control for vibration‐sensitive motion systems. The method constructs trajectories directly from time‐optimal motion primitives, enabling fast transition times while maintaining insensitivity to parameter uncertainty. By explicitly incorporating system damping and stiffness into the motion‐primitive design, the resulting trajectories account for oscillatory dynamics, thereby reducing residual vibrations compared to approaches that neglect these effects. The approach avoids non‐linear optimization and instead relies on efficiently computed motion primitives, allowing real‐time execution on industrial hardware (PLC). An extensive measurement study on a laboratory system, together with comparisons to established and recently proposed methods, demonstrates the advantages of the approach in terms of transition time, residual oscillations, and parameter sensitivity. The results highlight the practical relevance of combining dynamic awareness, structural simplicity, and computational efficiency within a unified trajectory planning scheme.</jats:p>",
+    "DOI": "10.1049/cth2.70141",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          6,
+          26
+        ]
+      ],
+      "date-time": "2026-06-26T10:00:43Z",
+      "timestamp": 1782468043000
+    },
+    "update-policy": "https://doi.org/10.1002/crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+      "Near Time‐Optimal Trajectory Generation for Flexible Systems Utilizing Time‐Optimal Motion Primitives"
+    ],
+    "prefix": "10.1049",
+    "volume": "20",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0009-8097-1969",
+        "authenticated-orcid": false,
+        "given": "Thomas",
+        "family": "Auer",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Institute of Automation and Control Engineering (IACE) UMIT TIROL Hall in Tirol Austria"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Frank",
+        "family": "Woittennek",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Institute of Automation and Control Engineering (IACE) UMIT TIROL Hall in Tirol Austria"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "265",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          6,
+          26
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "e_1_2_15_2_1",
+        "unstructured": "S. W.Linda B.Francis S.Enrico et al. “International Roadmap for Devices and Systems (IRDS) ” Tech. Rep. (IEEE 2023)."
+      },
+      {
+        "key": "e_1_2_15_3_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/tcpmt.2025.3533926"
+      },
+      {
+        "key": "e_1_2_15_4_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Y.Ikegami T.Onodera M.Chiyozono et al. “Study of Ultra‐Fine 0.4μm$\\mu{\\rm m}$Pitch Wafer‐to‐Wafer Hybrid Bonding and Impact of Bonding Misalignment ” in2024 IEEE 74th Electronic Components and Technology Conference (ECTC)(IEEE 2024) 299–304.",
+        "DOI": "10.1109/ECTC51529.2024.00056"
+      },
+      {
+        "key": "e_1_2_15_5_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "M.Haneda Y.Ikegami K.Kotoo K.Shimizu Y.Kagawa andH.Iwamoto “Wafer‐on‐Wafer‐on‐Wafer (wowow) Integration Having Large‐Scale High Reliability Fine 1μm$\\mu{\\rm m}$Pitch Face‐to‐Back (f2b) Cu‐Cu Connections and Fine 6μm$\\mu{\\rm m}$Pitch TSVs ” in2024 IEEE 74th Electronic Components and Technology Conference (ECTC)(IEEE 2024) 1342–1346.",
+        "DOI": "10.1109/ECTC51529.2024.00218"
+      },
+      {
+        "key": "e_1_2_15_6_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/access.2022.3222406"
+      },
+      {
+        "key": "e_1_2_15_7_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s00500‐023‐07923‐5"
+      },
+      {
+        "key": "e_1_2_15_8_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.ifacol.2023.10.1468"
+      },
+      {
+        "key": "e_1_2_15_9_1",
+        "unstructured": "T.AuerandF.Woittennek “Calculation of Time‐Optimal Motion Primitives for Systems Exhibiting Oscillatory Internal Dynamics ”arXiv:2411.19148(2025)."
+      },
+      {
+        "issue": "9",
+        "key": "e_1_2_15_10_1",
+        "doi-asserted-by": "crossref",
+        "first-page": "9550",
+        "DOI": "10.1109/LRA.2025.3595073",
+        "article-title": "From movement primitives to distance fields to dynamical systems",
+        "volume": "10",
+        "author": "Li Y.",
+        "year": "2025",
+        "journal-title": "IEEE Robotics and Automation Letters"
+      },
+      {
+        "key": "e_1_2_15_11_1",
+        "doi-asserted-by": "crossref",
+        "first-page": "153",
+        "DOI": "10.1007/s12541-009-0084-2",
+        "article-title": "Command Shaping for Flexible Systems: A Review of the First 50 Years",
+        "volume": "10",
+        "author": "Singhose W.",
+        "year": "2009",
+        "journal-title": "International Journal of Precision Engineering and Manufacturing"
+      },
+      {
+        "key": "e_1_2_15_12_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/mcs.2019.2913610"
+      },
+      {
+        "key": "e_1_2_15_13_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/s22062186"
+      },
+      {
+        "key": "e_1_2_15_14_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/tcst.2015.2460693"
+      },
+      {
+        "key": "e_1_2_15_15_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.conengprac.2019.03.017"
+      },
+      {
+        "key": "e_1_2_15_16_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/electronics12051135"
+      },
+      {
+        "key": "e_1_2_15_17_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/robotics11040073"
+      },
+      {
+        "key": "e_1_2_15_18_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "R.Yalamanchili S.Schlee M.Märkl andF. A.King “Enhanced Time‐Optimal Filter‐Based Point‐to‐Point Trajectory Generation With Vibration Suppression ” in2024 10th International Conference on Mechatronics and Robotics Engineering (ICMRE)(IEEE 2024) 10–17.",
+        "DOI": "10.1109/ICMRE60776.2024.10532159"
+      },
+      {
+        "key": "e_1_2_15_19_1",
+        "volume-title": "Trajectory Planning for Automatic Machines and Robots",
+        "author": "Claudio Melchiorri L. B.",
+        "year": "2008"
+      },
+      {
+        "key": "e_1_2_15_20_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/access.2026.3654013"
+      },
+      {
+        "key": "e_1_2_15_21_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/app132413320"
+      },
+      {
+        "key": "e_1_2_15_22_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/robotics12030064"
+      },
+      {
+        "key": "e_1_2_15_23_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/app132011479"
+      },
+      {
+        "key": "e_1_2_15_24_1",
+        "unstructured": "T.Auer P.Kronthaler andF.Woittennek “Optimalsteuerungsentwurf für ein elastisch gekoppeltes Flächenportal mit Vergleich zu Standardverfahren ” in7. IFToMM D‐A‐CH Konferenz(DuEPublico 2021) https://doi.org/10.17185/DUEPUBLICO/74048."
+      },
+      {
+        "key": "e_1_2_15_25_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.ins.2025.122890"
+      },
+      {
+        "key": "e_1_2_15_26_1",
+        "unstructured": "B.Dijkstra N.Rambaratsingh C.Scherer O.Bosgra M.Steinbuch andS.Kerssemakers “Input Design for Optimal Discrete Time Point‐to‐Point Motion of an Industrial XY‐Positioning Table ” inProceedings of the 39th IEEE Conference on Decision and Control (Cat. No.00CH37187)(IEEE 2007)."
+      },
+      {
+        "key": "e_1_2_15_27_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/app15041791"
+      },
+      {
+        "key": "e_1_2_15_28_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "K.KyriakopoulosandG.Saridis “Minimum Jerk Path Generation ” inProceedings of 1988 IEEE International Conference on Robotics and Automation(IEEE Computer Society Press 1988) 364–369.",
+        "DOI": "10.1109/ROBOT.1988.12075"
+      },
+      {
+        "key": "e_1_2_15_29_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/41.824136"
+      },
+      {
+        "key": "e_1_2_15_30_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/tra.2002.807548"
+      },
+      {
+        "key": "e_1_2_15_31_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "C. D.PorawagamaandS. R.Munasinghe “Reduced Jerk Joint Space Trajectory Planning Method Using 5‐3‐5 Spline for Robot Manipulators ” in7th International Conference on Information and Automation for Sustainability(IEEE 2014) 1–6.",
+        "DOI": "10.1109/ICIAFS.2014.7069580"
+      },
+      {
+        "key": "e_1_2_15_32_1",
+        "volume-title": "Optimal Control ‐ An Introduction to the Theory and Its Applications",
+        "author": "Athans M.",
+        "year": "2007"
+      },
+      {
+        "key": "e_1_2_15_33_1",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1093/oso/9780198596752.001.0001",
+        "volume-title": "Optimal Control ‐ An Introduction to the Theory with Applications",
+        "author": "Hocking L. M.",
+        "year": "1991"
+      },
+      {
+        "key": "e_1_2_15_34_1",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1007/978-3-662-46936-1",
+        "volume-title": "Optimierung ‐ Statische, Dynamische, Stochastische Verfahren für die Anwendung",
+        "author": "Papageorgiou M.",
+        "year": "2015"
+      },
+      {
+        "key": "e_1_2_15_35_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2514/3.20223"
+      },
+      {
+        "key": "e_1_2_15_36_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2514/2.4231"
+      },
+      {
+        "key": "e_1_2_15_37_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/00207177508922030"
+      },
+      {
+        "key": "e_1_2_15_38_1",
+        "unstructured": "W.Singhose W.Seering andN.Singer “Shaping Inputs to Reduce Vibration: A Vector Diagram Approach ” inProceedings of IEEE International Conference on Robotics and Automation(IEEE Computer Society Press 1990)."
+      },
+      {
+        "key": "e_1_2_15_39_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1115/1.2919428"
+      },
+      {
+        "key": "e_1_2_15_40_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "R.van derKruk A. J.vanNoorden T.Oomen R.van deMolengraft andH.Bruyninckx “Robotic Control for Vibration Reduction of Swinging Products ” in2023 IEEE International Conference on Mechatronics (ICM)(IEEE 2023).",
+        "DOI": "10.1109/ICM54990.2023.10101973"
+      },
+      {
+        "key": "e_1_2_15_41_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/s0005‐1098(97)00178‐7"
+      },
+      {
+        "key": "e_1_2_15_42_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1115/1.2801257"
+      },
+      {
+        "key": "e_1_2_15_43_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jsv.2008.02.032"
+      },
+      {
+        "key": "e_1_2_15_44_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/s0947‐3580(99)70155‐x"
+      },
+      {
+        "key": "e_1_2_15_45_1",
+        "unstructured": "W.Singhose N.Singer C.Inc andW.Seering “Design and implementation of time‐optimal negative input shapers ” inInternational Mechanical Engineering Congress and Exposition(ASME 1996)."
+      },
+      {
+        "key": "e_1_2_15_46_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1115/1.2957646"
+      },
+      {
+        "key": "e_1_2_15_47_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/tmech.2020.3045504"
+      },
+      {
+        "key": "e_1_2_15_48_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/tcst.2018.2882340"
+      },
+      {
+        "key": "e_1_2_15_49_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.conengprac.2017.06.015"
+      },
+      {
+        "key": "e_1_2_15_50_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "P.MecklandP.Arestides “Optimized S‐Curve Motion Profiles for Minimum Residual Vibration ” inProceedings of the 1998 American Control Conference (IEEE Cat. No.98CH36207)(IEEE 1998).",
+        "DOI": "10.1109/ACC.1998.688324"
+      },
+      {
+        "key": "e_1_2_15_51_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.conengprac.2014.03.010"
+      },
+      {
+        "key": "e_1_2_15_52_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.rcim.2018.05.009"
+      },
+      {
+        "key": "e_1_2_15_53_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/tcst.2020.2998094"
+      },
+      {
+        "key": "e_1_2_15_54_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s40430‐024‐04752‐x"
+      },
+      {
+        "key": "e_1_2_15_55_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1017/s0263574724000031"
+      },
+      {
+        "key": "e_1_2_15_56_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "T.AuerandF.Woittennek “On Improving the Settling Time for Highly‐Accurate Pick‐and‐Place Processes With Experimental Validation ” in2024 IEEE 20th International Conference on Automation Science and Engineering (CASE)(IEEE 2024) 3683–3690.",
+        "DOI": "10.1109/CASE59546.2024.10711293"
+      },
+      {
+        "key": "e_1_2_15_57_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/vibration3040025"
+      },
+      {
+        "key": "e_1_2_15_58_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/tase.2020.2974771"
+      }
+    ],
+    "container-title": [
+      "IET Control Theory &amp; Applications"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://ietresearch.onlinelibrary.wiley.com/doi/pdf/10.1049/cth2.70141",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://ietresearch.onlinelibrary.wiley.com/doi/full-xml/10.1049/cth2.70141",
+        "content-type": "application/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://ietresearch.onlinelibrary.wiley.com/doi/pdf/10.1049/cth2.70141",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          6,
+          26
+        ]
+      ],
+      "date-time": "2026-06-26T10:01:07Z",
+      "timestamp": 1782468067000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://ietresearch.onlinelibrary.wiley.com/doi/10.1049/cth2.70141"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1
+        ]
+      ]
+    },
+    "references-count": 57,
+    "journal-issue": {
+      "issue": "1",
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            1
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "10.1049/cth2.70141"
+    ],
+    "URL": "https://doi.org/10.1049/cth2.70141",
+    "archive": [
+      "Portico"
+    ],
+    "relation": {},
+    "ISSN": [
+      "1751-8644",
+      "1751-8652"
+    ],
+    "issn-type": [
+      {
+        "value": "1751-8644",
+        "type": "print"
+      },
+      {
+        "value": "1751-8652",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          1
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "2025-12-15",
+        "order": 0,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2026-05-27",
+        "order": 2,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2026-06-26",
+        "order": 3,
+        "name": "published",
+        "label": "Published",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      }
+    ],
+    "article-number": "e70141"
+  },
+  "accepted": true
+}

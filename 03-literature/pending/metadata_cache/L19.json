@@ -1,0 +1,236 @@
+{
+  "id": "L19",
+  "checked_at": "2026-12-06",
+  "source_title": "Adaptive Conformal Inference Under Distribution Shift",
+  "source_url": "https://papers.neurips.cc/paper/2021/hash/0d441de75945e5acbc865406fc9a2559-Abstract.html",
+  "endpoint": "https://api.crossref.org/works?query.title=Adaptive+Conformal+Inference+Under+Distribution+Shift&rows=3",
+  "score": 0.7666666666666667,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          4
+        ]
+      ],
+      "date-time": "2026-09-04T06:12:01Z",
+      "timestamp": 1788502321662,
+      "version": "build-2803163510"
+    },
+    "publisher-location": "New York, NY, USA",
+    "reference-count": 12,
+    "publisher": "ACM",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              13
+            ]
+          ],
+          "date-time": "2026-03-13T00:00:00Z",
+          "timestamp": 1773360000000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0/legalcode"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "dl.acm.org"
+      ],
+      "crossmark-restriction": true
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          13
+        ]
+      ]
+    },
+    "DOI": "10.1145/3819836.3819892",
+    "type": "proceedings-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          4
+        ]
+      ],
+      "date-time": "2026-09-04T04:26:26Z",
+      "timestamp": 1788495986000
+    },
+    "page": "362-368",
+    "update-policy": "https://doi.org/10.1145/crossmark-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+      "Adaptive Quantization Strategies for Robust ML Inference Under Distribution Shift"
+    ],
+    "prefix": "10.1145",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0005-0759-6075",
+        "authenticated-orcid": false,
+        "given": "Yinghao",
+        "family": "Sang",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "University of Pennsylvania, Philadelphia, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "320",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          3
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "e_1_3_3_1_2_2",
+        "unstructured": "Ron Banner Yury Nahshan Elad Hoffer and Daniel Soudry. 2019. Post-training 4-bit quantization of convolution networks for rapid-deployment. arxiv:https://arXiv.org/abs/1810.05723 [cs.CV] https://arxiv.org/abs/1810.05723"
+      },
+      {
+        "key": "e_1_3_3_1_3_2",
+        "unstructured": "Changqing Dong. 2025. Dynamic Kernel Selection for Real-Time ML Inference. (2025)."
+      },
+      {
+        "key": "e_1_3_3_1_4_2",
+        "unstructured": "Dan Hendrycks and Thomas Dietterich. 2019. Benchmarking Neural Network Robustness to Common Corruptions and Perturbations. arxiv:https://arXiv.org/abs/1903.12261 [cs.LG] https://arxiv.org/abs/1903.12261"
+      },
+      {
+        "key": "e_1_3_3_1_5_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Yinghao Sang. 2025. AutoCrit: A Meta-Reasoning Framework for Self-Critique and Iterative Error Correction in LLMChains-of-Thought. (2025).",
+        "DOI": "10.20944/preprints202510.0587.v1"
+      },
+      {
+        "key": "e_1_3_3_1_6_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/AIEA66061.2025.11160531"
+      },
+      {
+        "key": "e_1_3_3_1_7_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/RAIIC65850.2025.11170170"
+      },
+      {
+        "key": "e_1_3_3_1_8_2",
+        "unstructured": "Wei Tao Bin Zhang Xiaoyang Qu Jiguang Wan and Jianzong Wang. 2025. Cocktail: Chunk-Adaptive Mixed-Precision Quantization for Long-Context LLM Inference. arxiv:https://arXiv.org/abs/2503.23294 [cs.CL] https://arxiv.org/abs/2503.23294"
+      },
+      {
+        "key": "e_1_3_3_1_9_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3677779.3677804"
+      },
+      {
+        "key": "e_1_3_3_1_10_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3677779.3677794"
+      },
+      {
+        "key": "e_1_3_3_1_11_2",
+        "unstructured": "Kuan Wang Zhijian Liu Yujun Lin Ji Lin and Song Han. 2019. HAQ: Hardware-Aware Automated Quantization with Mixed Precision. arxiv:https://arXiv.org/abs/1811.08886 [cs.CV] https://arxiv.org/abs/1811.08886"
+      },
+      {
+        "key": "e_1_3_3_1_12_2",
+        "unstructured": "Caiwei Wu. 2025. Learning-Based Root Cause Prediction from Multi-Modal Error Logs in AR/VR and Wearable Computing Systems. (2025)."
+      },
+      {
+        "key": "e_1_3_3_1_13_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICBASE66587.2025.11181270"
+      }
+    ],
+    "event": {
+      "name": "CSAIDE 2026: 2026 5th International Conference on Cyber Security, Artificial Intelligence and Digital Economy",
+      "location": "Salamanca Spain",
+      "acronym": "CSAIDE 2026"
+    },
+    "container-title": [
+      "Proceedings of the 2026 5th International Conference on Cyber Security, Artificial Intelligence and Digital Economy"
+    ],
+    "link": [
+      {
+        "URL": "https://dl.acm.org/doi/pdf/10.1145/3819836.3819892",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          4
+        ]
+      ],
+      "date-time": "2026-09-04T05:16:06Z",
+      "timestamp": 1788498966000
+    },
+    "score": 32.09796,
+    "resource": {
+      "primary": {
+        "URL": "https://dl.acm.org/doi/10.1145/3819836.3819892"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          13
+        ]
+      ]
+    },
+    "references-count": 12,
+    "alternative-id": [
+      "10.1145/3819836.3819892",
+      "10.1145/3819836"
+    ],
+    "URL": "https://doi.org/10.1145/3819836.3819892",
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          13
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "2026-09-03",
+        "order": 3,
+        "name": "published",
+        "label": "Published",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      }
+    ]
+  },
+  "accepted": false
+}

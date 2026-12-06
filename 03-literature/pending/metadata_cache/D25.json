@@ -1,0 +1,804 @@
+{
+  "id": "D25",
+  "checked_at": "2026-12-06",
+  "source_title": "Design of jerk model and optimal time trajectory planning method based on smooth continuous oscillatory type curves",
+  "source_url": "https://doi.org/10.1016/j.mechmachtheory.2025.106342",
+  "endpoint": "https://api.crossref.org/works/10.1016%2Fj.mechmachtheory.2025.106342",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          24
+        ]
+      ],
+      "date-time": "2026-09-24T16:02:46Z",
+      "timestamp": 1790265766842,
+      "version": "4.1.0"
+    },
+    "reference-count": 42,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              1
+            ]
+          ],
+          "date-time": "2026-03-01T00:00:00Z",
+          "timestamp": 1772323200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              1
+            ]
+          ],
+          "date-time": "2026-03-01T00:00:00Z",
+          "timestamp": 1772323200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              1
+            ]
+          ],
+          "date-time": "2026-03-01T00:00:00Z",
+          "timestamp": 1772323200000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-017"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              1
+            ]
+          ],
+          "date-time": "2026-03-01T00:00:00Z",
+          "timestamp": 1772323200000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-037"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              1
+            ]
+          ],
+          "date-time": "2026-03-01T00:00:00Z",
+          "timestamp": 1772323200000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-012"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              1
+            ]
+          ],
+          "date-time": "2026-03-01T00:00:00Z",
+          "timestamp": 1772323200000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-029"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              1
+            ]
+          ],
+          "date-time": "2026-03-01T00:00:00Z",
+          "timestamp": 1772323200000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-004"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100001809",
+        "name": "National Natural Science Foundation of China",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "52471318"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "52471318"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100001809",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Mechanism and Machine Theory"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          3
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.mechmachtheory.2025.106342",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2025,
+          12,
+          31
+        ]
+      ],
+      "date-time": "2025-12-31T11:42:23Z",
+      "timestamp": 1767181343000
+    },
+    "page": "106342",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 3,
+    "special_numbering": "C",
+    "title": [
+      "Design of jerk model and optimal time trajectory planning method based on smooth continuous oscillatory type curves"
+    ],
+    "prefix": "10.1016",
+    "volume": "219",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0006-0313-1868",
+        "authenticated-orcid": false,
+        "given": "Zhaojin",
+        "family": "Liu",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jiawei",
+        "family": "Li",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yuxiao",
+        "family": "Li",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0002-1663-2304",
+        "authenticated-orcid": false,
+        "given": "Shaoming",
+        "family": "Yao",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0741-9838",
+        "authenticated-orcid": false,
+        "given": "Gang",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0001",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.engappai.2023.106099",
+        "article-title": "Trajectory planning for a 6-axis robotic arm with particle swarm optimization algorithm",
+        "volume": "122",
+        "author": "Ekrem",
+        "year": "2023",
+        "journal-title": "Eng. Appl. Artif. Intel."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0002",
+        "doi-asserted-by": "crossref",
+        "first-page": "530",
+        "DOI": "10.1016/j.mechmachtheory.2017.11.006",
+        "article-title": "Optimal time-jerk trajectory planning for industrial robots",
+        "volume": "121",
+        "author": "Huang",
+        "year": "2018",
+        "journal-title": "Mech. Mach. Theory."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0003",
+        "doi-asserted-by": "crossref",
+        "first-page": "765",
+        "DOI": "10.1002/rob.21577",
+        "article-title": "Robot teams for intervention in confined and structured environments",
+        "volume": "33",
+        "author": "Tardioli",
+        "year": "2016",
+        "journal-title": "J. Field. Robot."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0004",
+        "doi-asserted-by": "crossref",
+        "first-page": "1080",
+        "DOI": "10.1002/rob.22436",
+        "article-title": "The SG-climbot: an adaptable, efficient, inspection and repair robot for steam generator heat transfer tube sheet",
+        "volume": "42",
+        "author": "Liu",
+        "year": "2025",
+        "journal-title": "J. Field. Robot."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0005",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1145/3564696",
+        "article-title": "Multiple mobile robot task and motion planning: a survey",
+        "volume": "55",
+        "author": "Antonyshyn",
+        "year": "2023",
+        "journal-title": "ACM. Comput. Surv."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0006",
+        "doi-asserted-by": "crossref",
+        "first-page": "779",
+        "DOI": "10.1109/LRA.2023.3336109",
+        "article-title": "ASC: adaptive Skill Coordination for Robotic mobile Manipulation",
+        "volume": "9",
+        "author": "Yokoyama",
+        "year": "2024",
+        "journal-title": "Ieee Robot. Autom. Let."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0007",
+        "first-page": "527",
+        "article-title": "Nonprehensile manipulation:a trajectory-planning perspective",
+        "volume": "26",
+        "author": "Acharya",
+        "year": "2021",
+        "journal-title": "Ieee-Asme. T Mech."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0008",
+        "doi-asserted-by": "crossref",
+        "first-page": "8491",
+        "DOI": "10.1007/s11071-024-10510-4",
+        "article-title": "Energy-efficient trajectory planning for a class of industrial robots using parallel deep reinforcement learning",
+        "volume": "113",
+        "author": "Wang",
+        "year": "2025",
+        "journal-title": "Nonlinear Dynam."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0009",
+        "first-page": "229",
+        "article-title": "Multi-objective optimal trajectory planning method for robot manipulator with real-time parameters monitoring",
+        "author": "Zhu",
+        "year": "2025",
+        "journal-title": "Mech. Syst. Signal. Pr."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0010",
+        "first-page": "192",
+        "article-title": "Planning optimal minimum-jerk trajectories for redundant robots",
+        "author": "Lozer",
+        "year": "2025",
+        "journal-title": "Robot. Auton. Syst."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0011",
+        "doi-asserted-by": "crossref",
+        "first-page": "2742",
+        "DOI": "10.1109/LRA.2024.3359547",
+        "article-title": "An efficient linear programming-based time-optimal feedrate planning considering kinematic and dynamics constraints of robots",
+        "volume": "9",
+        "author": "Liu",
+        "year": "2024",
+        "journal-title": "Ieee Robot. Autom. Lett."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0012",
+        "doi-asserted-by": "crossref",
+        "first-page": "21511",
+        "DOI": "10.1007/s11071-025-11248-3",
+        "article-title": "An approach based on multiquadric radial basis functions for smooth trajectory planning of robotic manipulators with kinematic constraints",
+        "volume": "113",
+        "author": "Bendali",
+        "year": "2025",
+        "journal-title": "Nonlinear Dynam."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0013",
+        "first-page": "98",
+        "article-title": "Development of a DDP-based trajectory generation method considering the manipulability measure for 6-DOF collaborative robots",
+        "volume": "12",
+        "author": "Lee",
+        "year": "2025",
+        "journal-title": "J. Comput. Des. Eng."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0014",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.ymssp.2022.109769",
+        "article-title": "A suppress-excite approach for online trajectory generation of uncertain motion systems",
+        "volume": "186",
+        "author": "Al-Rawashdeh",
+        "year": "2023",
+        "journal-title": "Mech. Syst. Signal. Pr."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0015",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.mechmachtheory.2020.104004",
+        "article-title": "Vibration reduction of delta robot based on trajectory planning",
+        "volume": "153",
+        "author": "Wu",
+        "year": "2020",
+        "journal-title": "Mech. Mach. Theory."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0016",
+        "doi-asserted-by": "crossref",
+        "first-page": "158",
+        "DOI": "10.1016/j.rcim.2019.02.009",
+        "article-title": "Online near time-optimal trajectory planning for industrial robots",
+        "volume": "58",
+        "author": "Kim",
+        "year": "2019",
+        "journal-title": "Robot. Cim.-Int. Manuf."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0017",
+        "doi-asserted-by": "crossref",
+        "first-page": "284",
+        "DOI": "10.1016/j.mechmachtheory.2019.05.002",
+        "article-title": "Smooth point-to-point trajectory planning for industrial robots with kinematical constraints based on high-order polynomial curve",
+        "volume": "139",
+        "author": "Wang",
+        "year": "2019",
+        "journal-title": "Mech. Mach. Theory."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0018",
+        "doi-asserted-by": "crossref",
+        "first-page": "623",
+        "DOI": "10.1177/01423312241254871",
+        "article-title": "Point-to-point virtual model control of a flexible joint robotic manipulator using trajectories of motion",
+        "volume": "47",
+        "author": "Kizir",
+        "year": "2025",
+        "journal-title": "T I. Meas. Control"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0019",
+        "doi-asserted-by": "crossref",
+        "first-page": "1385",
+        "DOI": "10.1016/j.conengprac.2012.08.005",
+        "article-title": "FIR filters for online trajectory planning with time- and frequency-domain specifications",
+        "volume": "20",
+        "author": "Biagiotti",
+        "year": "2012",
+        "journal-title": "Control Eng. Pract."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0020",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.mechmachtheory.2024.105747",
+        "article-title": "Smooth trajectory generation for industrial machines and robots based on high-order S-curve profiles",
+        "volume": "201",
+        "author": "Fang",
+        "year": "2024",
+        "journal-title": "Mech. Mach. Theory."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0021",
+        "doi-asserted-by": "crossref",
+        "first-page": "469",
+        "DOI": "10.1109/TRO.2010.2047820",
+        "article-title": "Motion planning with dynamics by a synergistic combination of layers of planning",
+        "volume": "26",
+        "author": "Plaku",
+        "year": "2010",
+        "journal-title": "Ieee T Robot."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0022",
+        "doi-asserted-by": "crossref",
+        "first-page": "97",
+        "DOI": "10.1016/j.rcim.2017.11.007",
+        "article-title": "Enhancing trajectory tracking accuracy for industrial robot with robust adaptive control",
+        "volume": "51",
+        "author": "Yin",
+        "year": "2018",
+        "journal-title": "Robot. Cim.-Int. Manuf."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0023",
+        "doi-asserted-by": "crossref",
+        "first-page": "7629",
+        "DOI": "10.1109/TASE.2023.3346693",
+        "article-title": "A convex optimization method to time-optimal trajectory planning with jerk constraint for industrial robotic manipulators",
+        "volume": "21",
+        "author": "Ji",
+        "year": "2024",
+        "journal-title": "Ieee T Autom. Sci. Eng."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0024",
+        "first-page": "2938",
+        "article-title": "Robust trajectory generation for Multiaxis vibration avoidance",
+        "volume": "25",
+        "author": "Dumanli",
+        "year": "2020",
+        "journal-title": "Ieee-Asme. T Mech."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0025",
+        "article-title": "Development of smooth, asynchronous optimal trajectories for robotic manipulators performing assembly tasks",
+        "author": "Vardhineni",
+        "year": "2025",
+        "journal-title": "Ind. Robot."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0026",
+        "first-page": "205",
+        "article-title": "Real-time position path smoothing for robotic manipulators by constructing Composite Trajectory Spline",
+        "author": "Yu",
+        "year": "2025",
+        "journal-title": "Mech. Mach. Theory."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0027",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.rcim.2021.102282",
+        "article-title": "Residual vibration suppression in uncertain systems: a robust structural modification approach to trajectory planning",
+        "volume": "74",
+        "author": "Boscariol",
+        "year": "2022",
+        "journal-title": "Robot. Cim.-Int. Manuf."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0028",
+        "doi-asserted-by": "crossref",
+        "first-page": "2724",
+        "DOI": "10.1109/TMECH.2020.3045504",
+        "article-title": "Optimization of generalized S-curve trajectories for residual vibration suppression and compliance with kinematic bounds",
+        "volume": "26",
+        "author": "Biagiotti",
+        "year": "2021",
+        "journal-title": "Ieee-Asme. T Mech."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0029",
+        "doi-asserted-by": "crossref",
+        "first-page": "35",
+        "DOI": "10.1016/j.rcim.2018.05.009",
+        "article-title": "Preshaping input trajectories of industrial robots for vibration suppression",
+        "volume": "54",
+        "author": "Kim",
+        "year": "2018",
+        "journal-title": "Robot. Cim.-Int. Manuf."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0030",
+        "doi-asserted-by": "crossref",
+        "first-page": "1993",
+        "DOI": "10.1109/TMECH.2018.2835830",
+        "article-title": "Time-optimal freeform S-curve profile under positioning error and robustness constraints",
+        "volume": "23",
+        "author": "Bai",
+        "year": "2018",
+        "journal-title": "Ieee-Asme. T Mech."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0031",
+        "article-title": "Design procedure for motion profiles with sinusoidal jerk for vibration reduction",
+        "volume": "13",
+        "author": "Fang",
+        "year": "2023",
+        "journal-title": "Appl. Sci.-Basel"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0032",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.mechmachtheory.2020.103957",
+        "article-title": "An approach for jerk-continuous trajectory generation of robotic manipulators with kinematical constraints",
+        "volume": "153",
+        "author": "Fang",
+        "year": "2020",
+        "journal-title": "Mech. Mach. Theory."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0033",
+        "doi-asserted-by": "crossref",
+        "first-page": "127",
+        "DOI": "10.1016/j.mechmachtheory.2019.03.019",
+        "article-title": "Smooth and time-optimal S-curve trajectory planning for automated robots and machines",
+        "volume": "137",
+        "author": "Fang",
+        "year": "2019",
+        "journal-title": "Mech. Mach. Theory."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0034",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.mechmachtheory.2022.105201",
+        "article-title": "A novel multi-point trajectory generator for robotic manipulators based on piecewise motion profile and series-parallel analytical strategy",
+        "volume": "181",
+        "author": "Wu",
+        "year": "2023",
+        "journal-title": "Mech. Mach. Theory."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0035",
+        "doi-asserted-by": "crossref",
+        "first-page": "723",
+        "DOI": "10.1007/s00170-010-2650-2",
+        "article-title": "Design methodology for fully dynamic-controlled polynomial profiles and reduced tracking error in CNC machines",
+        "volume": "51",
+        "author": "Rivera-Guillen",
+        "year": "2010",
+        "journal-title": "Int. J. Adv. Manuf. Tech."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0036",
+        "doi-asserted-by": "crossref",
+        "first-page": "703",
+        "DOI": "10.1016/j.euromechsol.2004.02.006",
+        "article-title": "Minimum cost trajectory planning for industrial robots",
+        "volume": "23",
+        "author": "Chettibi",
+        "year": "2004",
+        "journal-title": "Eur. J. Mech. A-Solid"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0037",
+        "doi-asserted-by": "crossref",
+        "first-page": "83",
+        "DOI": "10.1007/s11460-009-0017-y",
+        "article-title": "Third-order trajectory planning for high accuracy point-to-point motion",
+        "volume": "4",
+        "author": "Mu",
+        "year": "2009",
+        "journal-title": "Front. Electr. Electron. Eng. China"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0038",
+        "first-page": "2228",
+        "article-title": "Seventh-degree polynomial-based single lane change trajectory planning and four-wheel steering model predictive tracking control for intelligent vehicles",
+        "volume": "6",
+        "author": "Lai",
+        "year": "2024",
+        "journal-title": "Veh.-Basel"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0039",
+        "first-page": "385",
+        "article-title": "Synchronized trigonometric S-curve trajectory for jerk-bounded time-optimal pick and place operation",
+        "volume": "27",
+        "author": "Perumaal",
+        "year": "2012",
+        "journal-title": "Int. J. Robot. Autom."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0040",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1177/10775463251328135",
+        "article-title": "Low residual vibration method at the end of picking arm based on fifth-order motion curve planning",
+        "author": "Hu",
+        "year": "2025",
+        "journal-title": "J. Vib. Control"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0041",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.autcon.2024.105753",
+        "article-title": "Motion planning for a quadruped robot in heat transfer tube inspection",
+        "volume": "168",
+        "author": "Li",
+        "year": "2024",
+        "journal-title": "Autom. Constr."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2025.106342_bib0042",
+        "doi-asserted-by": "crossref",
+        "first-page": "3916",
+        "DOI": "10.1109/LRA.2025.3547675",
+        "article-title": "Localized coverage planning for a heat transfer tube inspection robot",
+        "volume": "10",
+        "author": "Li",
+        "year": "2025",
+        "journal-title": "Ieee Robot. Autom. Lett."
+      }
+    ],
+    "container-title": [
+      "Mechanism and Machine Theory"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0094114X25004318?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0094114X25004318?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          20
+        ]
+      ],
+      "date-time": "2026-03-20T01:39:19Z",
+      "timestamp": 1773970759000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0094114X25004318"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          3
+        ]
+      ]
+    },
+    "references-count": 42,
+    "alternative-id": [
+      "S0094114X25004318"
+    ],
+    "URL": "https://doi.org/10.1016/j.mechmachtheory.2025.106342",
+    "relation": {},
+    "ISSN": [
+      "0094-114X"
+    ],
+    "issn-type": [
+      {
+        "value": "0094-114X",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          3
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "Design of jerk model and optimal time trajectory planning method based on smooth continuous oscillatory type curves",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Mechanism and Machine Theory",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.mechmachtheory.2025.106342",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "© 2025 Elsevier Ltd. All rights are reserved, including those for text and data mining, AI training, and similar technologies.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ],
+    "article-number": "106342"
+  },
+  "accepted": true
+}

@@ -1,0 +1,592 @@
+{
+  "id": "V04",
+  "checked_at": "2026-12-06",
+  "source_title": "Preshaping input trajectories of industrial robots for vibration suppression",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S0736584518300693",
+  "endpoint": "https://api.crossref.org/works?query.title=Preshaping+input+trajectories+of+industrial+robots+for+vibration+suppression&rows=3",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          20
+        ]
+      ],
+      "date-time": "2026-11-20T18:39:16Z",
+      "timestamp": 1795199956927,
+      "version": "4.10.3"
+    },
+    "reference-count": 36,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2018,
+              12,
+              1
+            ]
+          ],
+          "date-time": "2018-12-01T00:00:00Z",
+          "timestamp": 1543622400000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Robotics and Computer-Integrated Manufacturing"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2018,
+          12
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.rcim.2018.05.009",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2018,
+          6,
+          6
+        ]
+      ],
+      "date-time": "2018-06-06T22:37:13Z",
+      "timestamp": 1528324633000
+    },
+    "page": "35-44",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 60,
+    "special_numbering": "C",
+    "title": [
+      "Preshaping input trajectories of industrial robots for vibration suppression"
+    ],
+    "prefix": "10.1016",
+    "volume": "54",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-0203-383X",
+        "authenticated-orcid": false,
+        "given": "Joonyoung",
+        "family": "Kim",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-9639-5291",
+        "authenticated-orcid": false,
+        "given": "Elizabeth A.",
+        "family": "Croft",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "issue": "3",
+        "key": "10.1016/j.rcim.2018.05.009_bib0001",
+        "doi-asserted-by": "crossref",
+        "first-page": "217",
+        "DOI": "10.1108/01439910710738854",
+        "article-title": "SmartMove4: an industrial implementation of trajectory planning for robots",
+        "volume": "34",
+        "author": "Antonelli",
+        "year": "2007",
+        "journal-title": "Ind. Rob. Int. J."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.rcim.2018.05.009_bib0002",
+        "doi-asserted-by": "crossref",
+        "first-page": "51",
+        "DOI": "10.1108/01439911011009957",
+        "article-title": "A practical approach for minimum-time trajectory planning for industrial robots",
+        "volume": "37",
+        "author": "Kim",
+        "year": "2010",
+        "journal-title": "Ind. Rob. Int. J."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.rcim.2018.05.009_bib0003",
+        "doi-asserted-by": "crossref",
+        "first-page": "53",
+        "DOI": "10.1115/1.3140707",
+        "article-title": "Dynamic models for control system design of integrated robot and drive systems",
+        "volume": "107",
+        "author": "Good",
+        "year": "1985",
+        "journal-title": "J. Dyn. Syst. Meas. Control"
+      },
+      {
+        "key": "10.1016/j.rcim.2018.05.009_bib0004",
+        "series-title": "Robot Modeling and Control",
+        "author": "Spong",
+        "year": "2006"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.rcim.2018.05.009_bib0005",
+        "doi-asserted-by": "crossref",
+        "first-page": "233",
+        "DOI": "10.1002/(SICI)1097-4563(200005)17:5<233::AID-ROB1>3.0.CO;2-Y",
+        "article-title": "Smooth and time-optimal trajectory planning for industrial manipulators along specified paths",
+        "volume": "17",
+        "author": "Constantinescu",
+        "year": "2000",
+        "journal-title": "J. Rob. Syst."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.rcim.2018.05.009_bib0006",
+        "doi-asserted-by": "crossref",
+        "first-page": "42",
+        "DOI": "10.1109/TRA.2002.807548",
+        "article-title": "Jerk-bounded manipulator trajectory planning: design for real-time applications",
+        "volume": "19",
+        "author": "Macfarlane",
+        "year": "2003",
+        "journal-title": "IEEE Trans. Rob. Auto."
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.rcim.2018.05.009_bib0007",
+        "doi-asserted-by": "crossref",
+        "first-page": "531",
+        "DOI": "10.1109/TAC.1985.1104009",
+        "article-title": "Minimum-time control of robotic manipulators with geometric path constraints",
+        "volume": "AC-30",
+        "author": "Shin",
+        "year": "1985",
+        "journal-title": "IEEE Trans. Rob. Auto."
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.rcim.2018.05.009_bib0008",
+        "doi-asserted-by": "crossref",
+        "first-page": "167",
+        "DOI": "10.4173/mic.2009.3.7",
+        "article-title": "Robot control overview: an industrial perspective",
+        "volume": "30",
+        "author": "Brogårdh",
+        "year": "2009",
+        "journal-title": "Model. Ident. Control"
+      },
+      {
+        "key": "10.1016/j.rcim.2018.05.009_bib0009",
+        "series-title": "Proc. The American Control Conference",
+        "first-page": "2627",
+        "article-title": "Optimized S-curve motion profiles for minimum residual vibration",
+        "author": "Meckl",
+        "year": "1998"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.rcim.2018.05.009_bib0010",
+        "doi-asserted-by": "crossref",
+        "first-page": "94",
+        "DOI": "10.1109/TRO.2009.2035744",
+        "article-title": "Online trajectory generation: basic concepts for instantaneous reactions to unforeseen events",
+        "volume": "26",
+        "author": "Kroger",
+        "year": "2010",
+        "journal-title": "IEEE Trans. Rob."
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.rcim.2018.05.009_bib0011",
+        "doi-asserted-by": "crossref",
+        "first-page": "898",
+        "DOI": "10.1177/0278364913517148",
+        "article-title": "Planning high order trajectories with general initial and final conditions and asymmetric bounds",
+        "volume": "33",
+        "author": "Ezair",
+        "year": "2014",
+        "journal-title": "Int. J. Rob. Res."
+      },
+      {
+        "key": "10.1016/j.rcim.2018.05.009_bib0012",
+        "doi-asserted-by": "crossref",
+        "first-page": "309",
+        "DOI": "10.1016/j.rcim.2012.08.002",
+        "article-title": "Time-optimal and jerk-continuous trajectory planning for robot manipulators with kinematic constraints",
+        "volume": "29",
+        "author": "Liu",
+        "year": "2013",
+        "journal-title": "Rob. Comput.-Integr. Manuf."
+      },
+      {
+        "key": "10.1016/j.rcim.2018.05.009_bib0013",
+        "doi-asserted-by": "crossref",
+        "first-page": "164",
+        "DOI": "10.1016/j.rcim.2011.08.003",
+        "article-title": "Experimental validation and comparative analysis of optimal time-jerk algorithms for trajectory planning",
+        "volume": "28",
+        "author": "Gasparetto",
+        "year": "2012",
+        "journal-title": "Rob. Comput.-Integr. Manuf."
+      },
+      {
+        "key": "10.1016/j.rcim.2018.05.009_bib0014",
+        "doi-asserted-by": "crossref",
+        "first-page": "444",
+        "DOI": "10.1016/j.rcim.2012.09.014",
+        "article-title": "Dissociated jerk-limited trajectory applied to time-varying vibration reduction",
+        "volume": "29",
+        "author": "Béarée",
+        "year": "2013",
+        "journal-title": "Rob. Comput.-Integr. Manuf."
+      },
+      {
+        "key": "10.1016/j.rcim.2018.05.009_bib0015",
+        "doi-asserted-by": "crossref",
+        "first-page": "121",
+        "DOI": "10.1016/j.conengprac.2004.02.009",
+        "article-title": "Time-varying input shaping technique applied to vibration reduction of an industrial robot",
+        "volume": "13",
+        "author": "Chang",
+        "year": "2005",
+        "journal-title": "Control Eng. Pract."
+      },
+      {
+        "key": "10.1016/j.rcim.2018.05.009_bib0016",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.rcim.2017.11.001",
+        "article-title": "An ARX-based method for the vibration control of flexible beams manipulated by industrial robots",
+        "volume": "52",
+        "author": "Kapsalas",
+        "year": "2018",
+        "journal-title": "Rob. Comput.-Integr. Manuf."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.rcim.2018.05.009_bib0017",
+        "doi-asserted-by": "crossref",
+        "first-page": "76",
+        "DOI": "10.1115/1.2894142",
+        "article-title": "RPreshaping command inputs to reduce system vibration",
+        "volume": "112",
+        "author": "Singer",
+        "year": "1990",
+        "journal-title": "J. Dyn. Syst. Meas. Control"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.rcim.2018.05.009_bib0018",
+        "doi-asserted-by": "crossref",
+        "first-page": "153",
+        "DOI": "10.1007/s12541-009-0084-2",
+        "article-title": "Command shaping for flexible systems: A review of the first 50 years",
+        "volume": "10",
+        "author": "Singhose",
+        "year": "2009",
+        "journal-title": "Int. J. Precis. Eng. Manuf."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.rcim.2018.05.009_bib0019",
+        "doi-asserted-by": "crossref",
+        "first-page": "55",
+        "DOI": "10.1109/TMECH.2005.863365",
+        "article-title": "Design of learning input shaping technique for residual vibration suppression in an industrial robot",
+        "volume": "11",
+        "author": "Park",
+        "year": "2006",
+        "journal-title": "IEEE/ASME Trans. Mechatron."
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.rcim.2018.05.009_bib0020",
+        "doi-asserted-by": "crossref",
+        "first-page": "1697",
+        "DOI": "10.2514/1.50270",
+        "article-title": "Command generation for flexible systems by input shaping and command smoothing",
+        "volume": "33",
+        "author": "Singhose",
+        "year": "2010",
+        "journal-title": "J. Guid. Control Dyn."
+      },
+      {
+        "key": "10.1016/j.rcim.2018.05.009_bib0021",
+        "series-title": "Proc. IEEE International Conference on Robotics and Automation",
+        "first-page": "233",
+        "article-title": "Feedforward/feedback laws for the control of flexible robots",
+        "author": "De Luca",
+        "year": "2000"
+      },
+      {
+        "key": "10.1016/j.rcim.2018.05.009_bib0022",
+        "first-page": "310",
+        "article-title": "Modeling and control of elastic joint robots",
+        "volume": "109",
+        "author": "Spong",
+        "year": "1987",
+        "journal-title": "Trans. ASME"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.rcim.2018.05.009_bib0023",
+        "doi-asserted-by": "crossref",
+        "first-page": "291",
+        "DOI": "10.1109/JRA.1987.1087102",
+        "article-title": "An integral manifold approach to the feedback control of flexible joint robots",
+        "volume": "3",
+        "author": "Spong",
+        "year": "1987",
+        "journal-title": "IEEE J. Rob. Auto."
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.rcim.2018.05.009_bib0024",
+        "doi-asserted-by": "crossref",
+        "first-page": "941",
+        "DOI": "10.1016/0005-1098(94)00172-F",
+        "article-title": "Global tracking controllers for flexible-joint manipulators: a comparative study",
+        "volume": "31",
+        "author": "Brogliato",
+        "year": "1995",
+        "journal-title": "Automatica"
+      },
+      {
+        "key": "10.1016/j.rcim.2018.05.009_bib0025",
+        "series-title": "Proc. IEEE/RSJ International Conference on Intelligent Robots and Systems",
+        "first-page": "1083",
+        "article-title": "State feedback controller for flexible joint robots: A globally stable approach implemented on DLR's light-weight robots",
+        "author": "Albu-Schäffer",
+        "year": "2000"
+      },
+      {
+        "key": "10.1016/j.rcim.2018.05.009_bib0026",
+        "series-title": "Modeling and control of flexible manipulators",
+        "author": "Moberg",
+        "year": "2010"
+      },
+      {
+        "key": "10.1016/j.rcim.2018.05.009_bib0027",
+        "series-title": "Introduction to Robotics: Mechanics and Control",
+        "author": "Craig",
+        "year": "2005"
+      },
+      {
+        "key": "10.1016/j.rcim.2018.05.009_bib0028",
+        "series-title": "Process Control: Designing Processes and Control Systems for Dynamic Performance",
+        "author": "Marlin",
+        "year": "2000"
+      },
+      {
+        "issue": "10",
+        "key": "10.1016/j.rcim.2018.05.009_bib0029",
+        "doi-asserted-by": "crossref",
+        "first-page": "1208",
+        "DOI": "10.1109/9.90238",
+        "article-title": "A simple PD controller for robots with elastic joints",
+        "volume": "36",
+        "author": "Tomei",
+        "year": "1991",
+        "journal-title": "IEEE Trans. Auto. Control"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.rcim.2018.05.009_bib0030",
+        "doi-asserted-by": "crossref",
+        "first-page": "525",
+        "DOI": "10.1541/ieejias.123.525",
+        "article-title": "High speed motion control method of industrial robot based on dynamic torque compensation and two-degrees-of-freedom control system",
+        "volume": "123",
+        "author": "Miyazaki",
+        "year": "2004",
+        "journal-title": "IEEJ Trans. Ind. Appl."
+      },
+      {
+        "key": "10.1016/j.rcim.2018.05.009_bib0031",
+        "doi-asserted-by": "crossref",
+        "first-page": "281",
+        "DOI": "10.1115/1.2754304",
+        "article-title": "Efficient simulation of a dynamic system with LuGre friction",
+        "volume": "2",
+        "author": "Do",
+        "year": "2007",
+        "journal-title": "J. Comput. Nonlin. Dyn."
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.rcim.2018.05.009_bib0032",
+        "doi-asserted-by": "crossref",
+        "first-page": "3317",
+        "DOI": "10.1109/TIE.2017.2748040",
+        "article-title": "Two-time scale control of flexible joint robots with an improved slow model",
+        "volume": "65",
+        "author": "Kim",
+        "year": "2018",
+        "journal-title": "IEEE Trans. Ind. Electron."
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.rcim.2018.05.009_bib0033",
+        "doi-asserted-by": "crossref",
+        "first-page": "1859",
+        "DOI": "10.1109/TMECH.2014.2307473",
+        "article-title": "Integrated five-axis trajectory shaping and contour error compensation for high-speed CNC machine tools",
+        "volume": "19",
+        "author": "Khoshdarregi",
+        "year": "2014",
+        "journal-title": "IEEE/ASME Trans. Mechatron."
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.rcim.2018.05.009_bib0034",
+        "doi-asserted-by": "crossref",
+        "first-page": "618",
+        "DOI": "10.1109/70.406947",
+        "article-title": "Observer based control for elastic joint robots",
+        "volume": "11",
+        "author": "Jankovic",
+        "year": "1995",
+        "journal-title": "IEEE Trans. Rob. Auto."
+      },
+      {
+        "key": "10.1016/j.rcim.2018.05.009_bib0035",
+        "series-title": "Proc. IEEE International Conference on Robotics and Automation",
+        "first-page": "3817",
+        "article-title": "An acceleration-based state observer for robot manipulators with elastic joints",
+        "author": "De Luca",
+        "year": "2007"
+      },
+      {
+        "key": "10.1016/j.rcim.2018.05.009_bib0036",
+        "series-title": "Proc. IEEE International Conference on Robotics and Automation",
+        "first-page": "69",
+        "article-title": "Choosing sampling rates for robot control",
+        "author": "Khosla",
+        "year": "1987"
+      }
+    ],
+    "container-title": [
+      "Robotics and Computer-Integrated Manufacturing"
+    ],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0736584518300693?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0736584518300693?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2018,
+          7,
+          14
+        ]
+      ],
+      "date-time": "2018-07-14T18:10:09Z",
+      "timestamp": 1531591809000
+    },
+    "score": 61.519634,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0736584518300693"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          12
+        ]
+      ]
+    },
+    "references-count": 36,
+    "alternative-id": [
+      "S0736584518300693"
+    ],
+    "URL": "https://doi.org/10.1016/j.rcim.2018.05.009",
+    "ISSN": [
+      "0736-5845"
+    ],
+    "issn-type": [
+      {
+        "value": "0736-5845",
+        "type": "print"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2018,
+          12
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "Preshaping input trajectories of industrial robots for vibration suppression",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Robotics and Computer-Integrated Manufacturing",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.rcim.2018.05.009",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "© 2018 Elsevier Ltd. All rights reserved.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ]
+  },
+  "accepted": true
+}

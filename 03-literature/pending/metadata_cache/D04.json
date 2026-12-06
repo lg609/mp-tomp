@@ -1,0 +1,452 @@
+{
+  "id": "D04",
+  "checked_at": "2026-12-06",
+  "source_title": "Minimum-time speed optimisation over a fixed path",
+  "source_url": "https://stanford.edu/~boyd/papers/speed_opt.html",
+  "endpoint": "https://api.crossref.org/works?query.title=Minimum-time+speed+optimisation+over+a+fixed+path&rows=3",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          6
+        ]
+      ],
+      "date-time": "2026-11-06T20:45:04Z",
+      "timestamp": 1793997904804,
+      "version": "4.8.0"
+    },
+    "reference-count": 46,
+    "publisher": "Informa UK Limited",
+    "issue": "6",
+    "content-domain": {
+      "domain": [
+        "www.tandfonline.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "International Journal of Control"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2014,
+          6,
+          3
+        ]
+      ]
+    },
+    "DOI": "10.1080/00207179.2013.875224",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2013,
+          12,
+          17
+        ]
+      ],
+      "date-time": "2013-12-17T17:51:53Z",
+      "timestamp": 1387302713000
+    },
+    "page": "1297-1311",
+    "update-policy": "https://doi.org/10.1080/tandf_crossmark_01",
+    "source": "Crossref",
+    "is-referenced-by-count": 126,
+    "title": [
+      "Minimum-time speed optimisation over a fixed path"
+    ],
+    "prefix": "10.1080",
+    "volume": "87",
+    "author": [
+      {
+        "given": "Thomas",
+        "family": "Lipp",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Mechanical Engineering, Stanford University, Stanford, CA, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Stephen",
+        "family": "Boyd",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Electrical Engineering, Stanford University, Stanford, CA, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "301",
+    "published-online": {
+      "date-parts": [
+        [
+          2014,
+          2,
+          5
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "cit0002",
+        "volume-title": "Robot analysis and control",
+        "author": "Asada H.",
+        "year": "1986"
+      },
+      {
+        "key": "cit0003",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/21.148426"
+      },
+      {
+        "key": "cit0005",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s11044-005-3987-4"
+      },
+      {
+        "key": "cit0006",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s11044-007-9037-7"
+      },
+      {
+        "key": "cit0007",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2514/2.4231"
+      },
+      {
+        "key": "cit0008",
+        "volume-title": "Practical methods for optimal control using nonlinear programming",
+        "author": "Betts J.T",
+        "year": "2001"
+      },
+      {
+        "key": "cit0009",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.automatica.2010.10.037"
+      },
+      {
+        "key": "cit0010",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1177/027836498500400301"
+      },
+      {
+        "key": "cit0011",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1017/CBO9780511804441"
+      },
+      {
+        "key": "cit0012",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1115/1.3640537"
+      },
+      {
+        "key": "cit0014",
+        "volume-title": "On minimum time vehicle maneuvering: The theoretical optimal lap",
+        "author": "Casanova D.",
+        "year": "2000"
+      },
+      {
+        "key": "cit0016",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/(SICI)1097-4563(200005)17:5<233::AID-ROB1>3.0.CO;2-Y"
+      },
+      {
+        "key": "cit0017",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2514/1.52136"
+      },
+      {
+        "key": "cit0018",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1137/1.9780898718881"
+      },
+      {
+        "key": "cit0021",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/174147.174150"
+      },
+      {
+        "key": "cit0023",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/9.467672"
+      },
+      {
+        "key": "cit0024",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2514/2.4732"
+      },
+      {
+        "key": "cit0026",
+        "volume-title": "Classical fifth-, sixth-, seventh-, and eighth-order Runge-Kutta formulas with stepsize control (Technical report)",
+        "author": "Fehlberg E.",
+        "year": "1968"
+      },
+      {
+        "key": "cit0027",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s10589-009-9291-0"
+      },
+      {
+        "key": "cit0028",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/9.880615"
+      },
+      {
+        "key": "cit0030",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/MCS.2006.1700047"
+      },
+      {
+        "key": "cit0032",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2514/3.58943"
+      },
+      {
+        "key": "cit0034",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/00423119608969319"
+      },
+      {
+        "key": "cit0035",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/oca.939"
+      },
+      {
+        "key": "cit0036",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.robot.2003.10.003"
+      },
+      {
+        "key": "cit0037",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1177/0278364911406761"
+      },
+      {
+        "key": "cit0039",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1177/02783640122067453"
+      },
+      {
+        "key": "cit0040",
+        "volume-title": "Robot manipulator control theory and practice",
+        "author": "Lewis F.L.",
+        "year": "2004"
+      },
+      {
+        "key": "cit0041",
+        "volume-title": "Race car vehicle dynamics",
+        "author": "Milliken W.F.",
+        "year": "1995"
+      },
+      {
+        "key": "cit0042",
+        "doi-asserted-by": "crossref",
+        "unstructured": "O’Donoghue, B., Stathopoulos, G. & Boyd, S. (2013). A splitting method for optimal control. IEEE Transactions on Control Systems Technology, 21(6), 2432–2442.",
+        "DOI": "10.1109/TCST.2012.2231960"
+      },
+      {
+        "key": "cit0043",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/JRA.1987.1087090"
+      },
+      {
+        "key": "cit0044",
+        "unstructured": "Pham, Q.C. (2013). Characterizing and addressing dynamic singularities in the time-optimal path parameterization algorithm. Retrieved from http://www.normalesup.org/ pham/docs/robust.pdf"
+      },
+      {
+        "key": "cit0047",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0377-0427(00)00433-7"
+      },
+      {
+        "key": "cit0048",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/1731022.1731032"
+      },
+      {
+        "key": "cit0049",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1023/A:1021711402723"
+      },
+      {
+        "key": "cit0050",
+        "volume-title": "A driver characterizing function – The g–g diagram (Technical report VJ-2882-K)",
+        "author": "Rice R.S.",
+        "year": "1970"
+      },
+      {
+        "key": "cit0053",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1177/027836498900800601"
+      },
+      {
+        "key": "cit0054",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TAC.1985.1104009"
+      },
+      {
+        "key": "cit0055",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/10556789908805766"
+      },
+      {
+        "key": "cit0056",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/10556789908805762"
+      },
+      {
+        "key": "cit0057",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s10107-002-0347-5"
+      },
+      {
+        "key": "cit0059",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TAC.2009.2028959"
+      },
+      {
+        "key": "cit0061",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/BF02071065"
+      },
+      {
+        "key": "cit0062",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TCST.2009.2017934"
+      },
+      {
+        "key": "cit0063",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/BF00940784"
+      },
+      {
+        "key": "cit0065",
+        "volume-title": "Numerical optimization",
+        "author": "Wright S.J.",
+        "year": "2006"
+      }
+    ],
+    "container-title": [
+      "International Journal of Control"
+    ],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://www.tandfonline.com/doi/pdf/10.1080/00207179.2013.875224",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2018,
+          8,
+          31
+        ]
+      ],
+      "date-time": "2018-08-31T22:12:06Z",
+      "timestamp": 1535753526000
+    },
+    "score": 52.214527,
+    "resource": {
+      "primary": {
+        "URL": "https://www.tandfonline.com/doi/full/10.1080/00207179.2013.875224"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2014,
+          2,
+          5
+        ]
+      ]
+    },
+    "references-count": 46,
+    "journal-issue": {
+      "issue": "6",
+      "published-online": {
+        "date-parts": [
+          [
+            2014,
+            2,
+            5
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2014,
+            6,
+            3
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "10.1080/00207179.2013.875224"
+    ],
+    "URL": "https://doi.org/10.1080/00207179.2013.875224",
+    "ISSN": [
+      "0020-7179",
+      "1366-5820"
+    ],
+    "issn-type": [
+      {
+        "value": "0020-7179",
+        "type": "print"
+      },
+      {
+        "value": "1366-5820",
+        "type": "electronic"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2014,
+          2,
+          5
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "The publishing and review policy for this title is described in its Aims & Scope.",
+        "order": 1,
+        "name": "peerreview_statement",
+        "label": "Peer Review Statement"
+      },
+      {
+        "value": "http://www.tandfonline.com/action/journalInformation?show=aimsScope&journalCode=tcon20",
+        "URL": "http://www.tandfonline.com/action/journalInformation?show=aimsScope&journalCode=tcon20",
+        "order": 2,
+        "name": "aims_and_scope_url",
+        "label": "Aim & Scope"
+      }
+    ]
+  },
+  "accepted": true
+}

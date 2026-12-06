@@ -1,0 +1,4 @@
+interface:
+  display_name: "博士论文科研工作流"
+  short_description: "维护北航协作机器人博士论文、实验数据、科研绘图与可复现导出"
+  default_prompt: "使用 $phd-thesis-workflow 处理当前博士论文任务并报告验证结果。"

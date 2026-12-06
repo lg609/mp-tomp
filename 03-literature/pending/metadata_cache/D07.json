@@ -1,0 +1,275 @@
+{
+  "id": "D07",
+  "checked_at": "2026-12-06",
+  "source_title": "On the Structure of the Time-Optimal Path Parameterization Problem with Third-Order Constraints",
+  "source_url": "https://arxiv.org/abs/1609.05307",
+  "endpoint": "https://api.crossref.org/works?query.title=On+the+Structure+of+the+Time-Optimal+Path+Parameterization+Problem+with+Third-Order+Constraints&rows=3",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          13
+        ]
+      ],
+      "date-time": "2026-11-13T03:10:43Z",
+      "timestamp": 1794539443724,
+      "version": "4.9.1"
+    },
+    "reference-count": 23,
+    "publisher": "IEEE",
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2017,
+          5
+        ]
+      ]
+    },
+    "DOI": "10.1109/icra.2017.7989084",
+    "type": "proceedings-article",
+    "created": {
+      "date-parts": [
+        [
+          2017,
+          7,
+          25
+        ]
+      ],
+      "date-time": "2017-07-25T17:44:28Z",
+      "timestamp": 1501004668000
+    },
+    "page": "679-686",
+    "source": "Crossref",
+    "is-referenced-by-count": 33,
+    "title": [
+      "On the structure of the time-optimal path parameterization problem with third-order constraints"
+    ],
+    "prefix": "10.1109",
+    "author": [
+      {
+        "given": "Hung",
+        "family": "Pham",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Quang-Cuong",
+        "family": "Pham",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "263",
+    "reference": [
+      {
+        "key": "ref10",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ROBOT.1993.291873"
+      },
+      {
+        "key": "ref11",
+        "volume": "12",
+        "author": "stoer",
+        "year": "2013",
+        "journal-title": "Introduction to Numerical Analysis"
+      },
+      {
+        "key": "ref12",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s00170-009-2032-9"
+      },
+      {
+        "key": "ref13",
+        "article-title": "Practical time-optimal trajectory planning for robots: a convex optimization approach",
+        "author": "verscheure",
+        "year": "2008",
+        "journal-title": "IEEE Transactions on Automatic Control"
+      },
+      {
+        "key": "ref14",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1177/0278364914527855"
+      },
+      {
+        "key": "ref15",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ACC.2013.6580255"
+      },
+      {
+        "key": "ref16",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.rcim.2007.04.001"
+      },
+      {
+        "key": "ref17",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/IROS.2015.7354202"
+      },
+      {
+        "key": "ref18",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/(SICI)1097-4563(200005)17:5<233::AID-ROB1>3.0.CO;2-Y"
+      },
+      {
+        "key": "ref19",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.promfg.2015.09.006"
+      },
+      {
+        "key": "ref4",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1115/1.2896505"
+      },
+      {
+        "key": "ref3",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TRO.2014.2351113"
+      },
+      {
+        "key": "ref6",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/HUMANOIDS.2012.6651515"
+      },
+      {
+        "key": "ref5",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/70.75906"
+      },
+      {
+        "key": "ref8",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.15607/RSS.2015.XI.028"
+      },
+      {
+        "key": "ref7",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TMECH.2015.2409479"
+      },
+      {
+        "key": "ref2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TAC.1986.1104316"
+      },
+      {
+        "key": "ref1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1177/027836498500400301"
+      },
+      {
+        "key": "ref9",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1177/0278364916675419"
+      },
+      {
+        "key": "ref20",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s12555-014-0495-4"
+      },
+      {
+        "key": "ref22",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1115/1.2896505"
+      },
+      {
+        "key": "ref21",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/JRA.1987.1087090"
+      },
+      {
+        "key": "ref23",
+        "volume": "3",
+        "author": "rudin",
+        "year": "1964",
+        "journal-title": "Principles of Mathematical Analysis"
+      }
+    ],
+    "event": {
+      "name": "2017 IEEE International Conference on Robotics and Automation (ICRA)",
+      "location": "Singapore, Singapore",
+      "start": {
+        "date-parts": [
+          [
+            2017,
+            5,
+            29
+          ]
+        ]
+      },
+      "end": {
+        "date-parts": [
+          [
+            2017,
+            6,
+            3
+          ]
+        ]
+      }
+    },
+    "container-title": [
+      "2017 IEEE International Conference on Robotics and Automation (ICRA)"
+    ],
+    "link": [
+      {
+        "URL": "http://xplorestaging.ieee.org/ielx7/7960754/7988677/07989084.pdf?arnumber=7989084",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2017,
+          8,
+          16
+        ]
+      ],
+      "date-time": "2017-08-16T11:53:35Z",
+      "timestamp": 1502884415000
+    },
+    "score": 51.632698,
+    "resource": {
+      "primary": {
+        "URL": "http://ieeexplore.ieee.org/document/7989084/"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          5
+        ]
+      ]
+    },
+    "references-count": 23,
+    "URL": "https://doi.org/10.1109/icra.2017.7989084",
+    "published": {
+      "date-parts": [
+        [
+          2017,
+          5
+        ]
+      ]
+    }
+  },
+  "accepted": true
+}

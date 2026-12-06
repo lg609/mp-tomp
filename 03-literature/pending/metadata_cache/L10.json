@@ -1,0 +1,617 @@
+{
+  "id": "L10",
+  "checked_at": "2026-12-06",
+  "source_title": "A robust adaptive model predictive control framework for nonlinear uncertain systems",
+  "source_url": "https://doi.org/10.1002/rnc.5147",
+  "endpoint": "https://api.crossref.org/works/10.1002%2Frnc.5147",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          24
+        ]
+      ],
+      "date-time": "2026-11-24T03:57:22Z",
+      "timestamp": 1795492642241,
+      "version": "4.11.0"
+    },
+    "reference-count": 45,
+    "publisher": "Wiley",
+    "issue": "18",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2020,
+              8,
+              24
+            ]
+          ],
+          "date-time": "2020-08-24T00:00:00Z",
+          "timestamp": 1598227200000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100001659",
+        "name": "Deutsche Forschungsgemeinschaft",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "AL 316/12‐2"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "AL 316/12‐2"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100001659",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100001659",
+        "name": "Deutsche Forschungsgemeinschaft",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "GRK 2198/1"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "GRK 2198/1"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100001659",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100001659",
+        "name": "Deutsche Forschungsgemeinschaft",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "MU 3929/1‐2"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "MU 3929/1‐2"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100001659",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "onlinelibrary.wiley.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Intl J Robust &amp; Nonlinear"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2021,
+          12
+        ]
+      ]
+    },
+    "abstract": "<jats:title>Summary</jats:title><jats:p>In this article, we present a tube‐based framework for robust adaptive model predictive control (RAMPC) for nonlinear systems subject to parametric uncertainty and additive disturbances. Set‐membership estimation is used to provide accurate bounds on the parametric uncertainty, which are employed for the construction of the tube in a robust MPC scheme. The resulting RAMPC framework ensures robust recursive feasibility and robust constraint satisfaction, while allowing for less conservative operation compared with robust MPC schemes without model/parameter adaptation. Furthermore, by using an additional mean‐squared point estimate in the objective function the framework ensures finite‐gain <jats:inline-graphic xmlns:xlink=\"http://www.w3.org/1999/xlink\" xlink:href=\"graphic/rnc5147-math-0001.png\" xlink:title=\"urn:x-wiley:rnc:media:rnc5147:rnc5147-math-0001\"/> stability w.r.t. additive disturbances. As a first contribution we derive suitable monotonicity and nonincreasing properties on general parameter estimation algorithms and tube/set‐based RAMPC schemes that ensure robust recursive feasibility and robust constraint satisfaction under recursive model updates. Then, as the main contribution of this article, we provide similar conditions for a tube‐based formulation that is parametrized using an incremental Lyapunov function, a scalar contraction rate and a function bounding the uncertainty. With this result, we can provide simple constructive designs for different RAMPC schemes with varying computational complexity and conservatism. As a corollary, we can demonstrate that state of the art formulations for nonlinear RAMPC are a special case of the proposed framework. We provide a numerical example that demonstrates the flexibility of the proposed framework and showcase improvements compared with state of the art approaches.</jats:p>",
+    "DOI": "10.1002/rnc.5147",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2020,
+          8,
+          24
+        ]
+      ],
+      "date-time": "2020-08-24T15:44:06Z",
+      "timestamp": 1598283846000
+    },
+    "page": "8725-8749",
+    "update-policy": "https://doi.org/10.1002/crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 78,
+    "title": [
+      "A robust adaptive model predictive control framework for nonlinear uncertain systems"
+    ],
+    "prefix": "10.1002",
+    "volume": "31",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-5556-604X",
+        "authenticated-orcid": false,
+        "given": "Johannes",
+        "family": "Köhler",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Institute for Systems Theory and Automatic Control University of Stuttgart  Stuttgart Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Peter",
+        "family": "Kötting",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Institute of Automatic Control Leibniz University Hannover  Hannover Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-3768-5552",
+        "authenticated-orcid": false,
+        "given": "Raffaele",
+        "family": "Soloperto",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Institute for Systems Theory and Automatic Control University of Stuttgart  Stuttgart Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-3702-3658",
+        "authenticated-orcid": false,
+        "given": "Frank",
+        "family": "Allgöwer",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Institute for Systems Theory and Automatic Control University of Stuttgart  Stuttgart Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-4911-9526",
+        "authenticated-orcid": false,
+        "given": "Matthias A.",
+        "family": "Müller",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Institute of Automatic Control Leibniz University Hannover  Hannover Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "311",
+    "published-online": {
+      "date-parts": [
+        [
+          2020,
+          8,
+          24
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "e_1_2_7_2_1",
+        "volume-title": "Model Predictive Control: Theory and Design",
+        "author": "Rawlings JB",
+        "year": "2009"
+      },
+      {
+        "key": "e_1_2_7_3_1",
+        "unstructured": "MayneDQ MichalskaH. Adaptive receding horizon control for constrained nonlinear systems. Paper presented at: Proceedings of the 32nd IEEE Conference Decision and Control (CDC) San Antonio TX USA: IEEE;1993:1286‐1291."
+      },
+      {
+        "key": "e_1_2_7_4_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0005-1098(98)80005-8"
+      },
+      {
+        "key": "e_1_2_7_5_1",
+        "unstructured": "KimTH FukushimaH SugieT. Robust adaptive model predictive control based on comparison model. Paper presented at: Proceedings of the 43rd IEEE Conference Decision and Control (CDC) Nassau;2004:2041‐2046."
+      },
+      {
+        "key": "e_1_2_7_6_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.automatica.2014.10.036"
+      },
+      {
+        "key": "e_1_2_7_7_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.automatica.2019.02.023"
+      },
+      {
+        "key": "e_1_2_7_8_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "LuX CannonM. Robust adaptive tube model predictive control. Paper presented at: Proceedings of the American Control Conference (ACC) Philadelphia PA USA;2019:3695‐3701.",
+        "DOI": "10.23919/ACC.2019.8814456"
+      },
+      {
+        "key": "e_1_2_7_9_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "KöhlerJ AndinaE SolopertoR MüllerMA AllgöwerF. Linear robust adaptive model predictive control: Computational complexity and conservatism. Paper presented at: Proceedings of the 58th IEEE Conference Decision and Control (CDC) Nice France;2019:1383‐1388. arXiv:1909.01813.",
+        "DOI": "10.1109/CDC40024.2019.9028970"
+      },
+      {
+        "key": "e_1_2_7_10_1",
+        "unstructured": "LopezBT. Adaptive robust model predictive control for nonlinear systems (PhD thesis). Massachusetts Institute of Technology;2018."
+      },
+      {
+        "key": "e_1_2_7_11_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/acs.1193"
+      },
+      {
+        "key": "e_1_2_7_12_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1049/PBCE083E"
+      },
+      {
+        "key": "e_1_2_7_13_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jprocont.2015.12.006"
+      },
+      {
+        "key": "e_1_2_7_14_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.arcontrol.2017.11.001"
+      },
+      {
+        "key": "e_1_2_7_15_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jprocont.2018.10.003"
+      },
+      {
+        "key": "e_1_2_7_16_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TCST.2019.2949757"
+      },
+      {
+        "key": "e_1_2_7_17_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.compchemeng.2020.106844"
+      },
+      {
+        "key": "e_1_2_7_18_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "ManzanoJM LimonD PeñaD Muñz CalliessJ. Robust data‐based model predictive control for nonlinear constrained systems. Paper presented at: Proceedings of the IFAC Conf Nonlinear Model Predictive Control Madison Wisconsin USA;2018:505‐510.",
+        "DOI": "10.1016/j.ifacol.2018.11.039"
+      },
+      {
+        "key": "e_1_2_7_19_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/LRA.2019.2901638"
+      },
+      {
+        "key": "e_1_2_7_20_1",
+        "unstructured": "BujarbaruahMonimoy ZhangXiaojing TanaskovicMarko BorrelliFrancesco. Adaptive MPC under time varying uncertainty: robust and stochastic;2019. arXiv preprint arXiv:1909.13473."
+      },
+      {
+        "key": "e_1_2_7_21_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "LopezBrett T SlotineJean‐Jacques E HowJonathan P. Dynamic tube MPC for nonlinear systems. Proceedings of the American Control Conference (ACC);2019: 1655‐1662.",
+        "DOI": "10.23919/ACC.2019.8814758"
+      },
+      {
+        "key": "e_1_2_7_22_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.automatica.2016.11.022"
+      },
+      {
+        "key": "e_1_2_7_23_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "SinghS MajumdarA SlotineJJ PavoneM. Robust online motion planning via contraction theory and convex optimization. Paper presented at: Proceedings of the International Conference on Robotics and Automation (ICRA) Singapore;2017.",
+        "DOI": "10.1109/ICRA.2017.7989693"
+      },
+      {
+        "key": "e_1_2_7_24_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TAC.2020.2982585"
+      },
+      {
+        "key": "e_1_2_7_25_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "WangX SunY DengK. Adaptive model predictive control of uncertain constrained systems. Paper presented at: Proceedings of the American Control Conference (ACC) Portland OR: IEEE;2014:2857‐2862.",
+        "DOI": "10.1109/ACC.2014.6859317"
+      },
+      {
+        "key": "e_1_2_7_26_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jprocont.2013.11.015"
+      },
+      {
+        "key": "e_1_2_7_27_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TAC.2014.2318080"
+      },
+      {
+        "key": "e_1_2_7_28_1",
+        "unstructured": "LimonD AlamoT CamachoEF. Input‐to‐state stable MPC for constrained discrete‐time nonlinear systems with bounded additive uncertainties. Paper presented at: Proceedings of the 41st IEEE Conference Decision and Control (CDC) Las Vegas NV USA;2002:4619‐4624."
+      },
+      {
+        "key": "e_1_2_7_29_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TAC.2009.2020641"
+      },
+      {
+        "key": "e_1_2_7_30_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "KöhlerJ MüllerMA AllgöwerF. A novel constraint tightening approach for nonlinear robust model predictive control. Paper presented at: Proceedings of the American Control Conference (ACC) Milwaukee WI;2018:728‐734.",
+        "DOI": "10.23919/ACC.2018.8431892"
+      },
+      {
+        "key": "e_1_2_7_31_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "BonzaniniAD SantosTLM MesbahA. Tube‐based stochastic nonlinear model predictive control: a comparative study on constraint tightening. Paper presented at: Proceedings of the 12th IFAC Symposium on Dynamics and Control of Process Systems Florianópolis Brazil;2019:598‐603.",
+        "DOI": "10.1016/j.ifacol.2019.06.128"
+      },
+      {
+        "key": "e_1_2_7_32_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1049/ip-cta:20040480"
+      },
+      {
+        "key": "e_1_2_7_33_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "BayerF BürgerM AllgöwerF. Discrete‐time incremental ISS: a framework for robust NMPC. Paper presented at: Proceedings of the European Control Conference (ECC) Zurich;2013:2068‐2073.",
+        "DOI": "10.23919/ECC.2013.6669322"
+      },
+      {
+        "key": "e_1_2_7_34_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/acs.2862"
+      },
+      {
+        "key": "e_1_2_7_35_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "SolopertoR KöhlerJ MüllerMA AllgöwerF. Collision avoidance for uncertain nonlinear systems with moving obstacles using robust model predictive control. Paper presented at: Proceedings of the European Control Conference (ECC) Naples Italy;2019:811‐817.",
+        "DOI": "10.23919/ECC.2019.8796049"
+      },
+      {
+        "key": "e_1_2_7_36_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-3-319-24853-0"
+      },
+      {
+        "key": "e_1_2_7_37_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.automatica.2020.109030"
+      },
+      {
+        "key": "e_1_2_7_38_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TAC.2018.2800789"
+      },
+      {
+        "key": "e_1_2_7_39_1",
+        "volume-title": "Postface to Model Predictive Control: Theory and Design",
+        "author": "Rawlings JB",
+        "year": "2012"
+      },
+      {
+        "key": "e_1_2_7_40_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0005-1098(98)00073-9"
+      },
+      {
+        "key": "e_1_2_7_41_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0005-1098(97)00160-X"
+      },
+      {
+        "key": "e_1_2_7_42_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "AlessandrettiAndrea AguiarA Pedro JonesColin N. On the design of discrete‐time economic model predictive controllers. Paper presented at: Proceedings of the 55th IEEE Conference Decision and Control (CDC) Las Vegas NV;2016:3196‐3201; IEEE.",
+        "DOI": "10.1109/CDC.2016.7798749"
+      },
+      {
+        "key": "e_1_2_7_43_1",
+        "volume-title": "A Robust Adaptive Model Predictive Control Framework for Nonlinear Uncertain Systems",
+        "author": "Köhler Johannes",
+        "year": "2019"
+      },
+      {
+        "key": "e_1_2_7_44_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.automatica.2019.03.030"
+      },
+      {
+        "key": "e_1_2_7_45_1",
+        "unstructured": "AndinaElisa. Complexity and conservatism in linear robust adaptive model predictive control [Master's thesis]. University of Stuttgart;2019."
+      },
+      {
+        "key": "e_1_2_7_46_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "BujarbaruahM NairSH BorrelliF. A semi‐definite programming approach to robust adaptive MPC under state dependent uncertainty. Paper presented at: Proceedings of the European Control Conference (ECC) Saint Petersburg Russia;2020:960‐965.",
+        "DOI": "10.23919/ECC51009.2020.9143777"
+      }
+    ],
+    "container-title": [
+      "International Journal of Robust and Nonlinear Control"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/rnc.5147",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://onlinelibrary.wiley.com/doi/full-xml/10.1002/rnc.5147",
+        "content-type": "application/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/rnc.5147",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2023,
+          8,
+          23
+        ]
+      ],
+      "date-time": "2023-08-23T20:29:26Z",
+      "timestamp": 1692822566000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://onlinelibrary.wiley.com/doi/10.1002/rnc.5147"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          8,
+          24
+        ]
+      ]
+    },
+    "references-count": 45,
+    "journal-issue": {
+      "issue": "18",
+      "published-print": {
+        "date-parts": [
+          [
+            2021,
+            12
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "10.1002/rnc.5147"
+    ],
+    "URL": "https://doi.org/10.1002/rnc.5147",
+    "archive": [
+      "Portico"
+    ],
+    "relation": {},
+    "ISSN": [
+      "1049-8923",
+      "1099-1239"
+    ],
+    "issn-type": [
+      {
+        "value": "1049-8923",
+        "type": "print"
+      },
+      {
+        "value": "1099-1239",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          8,
+          24
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "2019-10-30",
+        "order": 0,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2020-06-26",
+        "order": 1,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2020-08-24",
+        "order": 2,
+        "name": "published",
+        "label": "Published",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      }
+    ]
+  },
+  "accepted": true
+}

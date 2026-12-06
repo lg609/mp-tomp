@@ -1,0 +1,585 @@
+{
+  "id": "D15",
+  "checked_at": "2026-12-06",
+  "source_title": "A real-time trajectory planning method for enhanced path-tracking performance of serial manipulators",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S0094114X20303694",
+  "endpoint": "https://api.crossref.org/works?query.title=A+real-time+trajectory+planning+method+for+enhanced+path-tracking+performance+of+serial+manipulators&rows=3",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          23
+        ]
+      ],
+      "date-time": "2026-10-23T21:11:09Z",
+      "timestamp": 1792789869785,
+      "version": "4.5.0"
+    },
+    "reference-count": 31,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2021,
+              2,
+              1
+            ]
+          ],
+          "date-time": "2021-02-01T00:00:00Z",
+          "timestamp": 1612137600000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2021,
+              2,
+              1
+            ]
+          ],
+          "date-time": "2021-02-01T00:00:00Z",
+          "timestamp": 1612137600000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100000780",
+        "name": "European Commission",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/501100000780",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Mechanism and Machine Theory"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2021,
+          2
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.mechmachtheory.2020.104152",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2020,
+          10,
+          28
+        ]
+      ],
+      "date-time": "2020-10-28T23:45:50Z",
+      "timestamp": 1603928750000
+    },
+    "page": "104152",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 23,
+    "special_numbering": "C",
+    "title": [
+      "A real-time trajectory planning method for enhanced path-tracking performance of serial manipulators"
+    ],
+    "prefix": "10.1016",
+    "volume": "156",
+    "author": [
+      {
+        "given": "Marco",
+        "family": "Faroni",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Manuel",
+        "family": "Beschi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Antonio",
+        "family": "Visioli",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Nicola",
+        "family": "Pedrocchi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104152_bib0001",
+        "doi-asserted-by": "crossref",
+        "first-page": "56",
+        "DOI": "10.1109/ACCESS.2014.2302442",
+        "article-title": "Sampling-based robot motion planning: a review",
+        "volume": "2",
+        "author": "Elbanhawi",
+        "year": "2014",
+        "journal-title": "IEEE Access"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104152_bib0002",
+        "series-title": "2014 IEEE/RSJ International Conference on Intelligent Robots and Systems",
+        "first-page": "2997",
+        "article-title": "Informed RRT*: optimal sampling-based path planning focused via direct sampling of an admissible ellipsoidal heuristic",
+        "author": "Gammell",
+        "year": "2014"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104152_bib0003",
+        "doi-asserted-by": "crossref",
+        "first-page": "103664",
+        "DOI": "10.1016/j.mechmachtheory.2019.103664",
+        "article-title": "Real-time trajectory planning based on joint-decoupled optimization in human-robot interaction",
+        "volume": "144",
+        "author": "Zhang",
+        "year": "2020",
+        "journal-title": "Mech. Mach. Theory"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104152_bib0004",
+        "doi-asserted-by": "crossref",
+        "first-page": "21",
+        "DOI": "10.1016/j.mechmachtheory.2015.11.007",
+        "article-title": "Dynamic trajectory planning of a 3-DOFunder-constrained cable-driven parallel robot",
+        "volume": "98",
+        "author": "Zhang",
+        "year": "2016",
+        "journal-title": "Mech. Mach. Theory"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104152_bib0005",
+        "doi-asserted-by": "crossref",
+        "first-page": "239",
+        "DOI": "10.1016/j.rcim.2018.11.002",
+        "article-title": "Dynamic speed and separation monitoring for collaborative robot applications–concepts and performance",
+        "volume": "58",
+        "author": "Byner",
+        "year": "2019",
+        "journal-title": "Robot. Comput. Integr. Manuf."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104152_bib0006",
+        "doi-asserted-by": "crossref",
+        "first-page": "144",
+        "DOI": "10.1016/j.rcim.2016.08.001",
+        "article-title": "Implementing speed and separation monitoring in collaborative robot workcells",
+        "volume": "44",
+        "author": "Marvel",
+        "year": "2017",
+        "journal-title": "Robot. Comput. Integr. Manuf."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104152_bib0007",
+        "doi-asserted-by": "crossref",
+        "first-page": "2318",
+        "DOI": "10.1109/TAC.2009.2028959",
+        "article-title": "Time-optimal path tracking for robots: a convex optimization approach",
+        "volume": "54",
+        "author": "Verscheure",
+        "year": "2009",
+        "journal-title": "IEEE Trans. Autom. Control"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.mechmachtheory.2020.104152_bib0008",
+        "doi-asserted-by": "crossref",
+        "first-page": "1533",
+        "DOI": "10.1109/TRO.2014.2351113",
+        "article-title": "A general, fast, and robust implementation of the time-optimal path parameterization algorithm",
+        "volume": "30",
+        "author": "Pham",
+        "year": "2014",
+        "journal-title": "IEEE Trans. Robot."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104152_bib0009",
+        "doi-asserted-by": "crossref",
+        "first-page": "502",
+        "DOI": "10.1016/j.mechmachtheory.2017.09.016",
+        "article-title": "Extending the capabilities of robotic manipulators using trajectory optimization",
+        "volume": "121",
+        "author": "Gallant",
+        "year": "2018",
+        "journal-title": "Mech. Mach. Theory"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104152_bib0010",
+        "doi-asserted-by": "crossref",
+        "first-page": "530",
+        "DOI": "10.1016/j.mechmachtheory.2017.11.006",
+        "article-title": "Optimal time-jerk trajectory planning for industrial robots",
+        "volume": "121",
+        "author": "Huang",
+        "year": "2018",
+        "journal-title": "Mech. Mach. Theory"
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.mechmachtheory.2020.104152_bib0011",
+        "doi-asserted-by": "crossref",
+        "first-page": "1400",
+        "DOI": "10.1016/j.mechmachtheory.2008.11.003",
+        "article-title": "Planning of manipulator motion trajectory with higher-degree polynomials use",
+        "volume": "44",
+        "author": "Boryga",
+        "year": "2009",
+        "journal-title": "Mech. Mach. Theory"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104152_bib0012",
+        "doi-asserted-by": "crossref",
+        "first-page": "248",
+        "DOI": "10.1016/j.mechmachtheory.2018.11.009",
+        "article-title": "Improved trajectory planning of an industrial parallel mechanism by a composite polynomial consisting of Bézier curves and cubic polynomials",
+        "volume": "132",
+        "author": "Dinşer",
+        "year": "2019",
+        "journal-title": "Mech. Mach. Theory"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104152_bib0013",
+        "series-title": "2010 IEEE/RSJ International Conference on Intelligent Robots and Systems",
+        "first-page": "127",
+        "article-title": "Extending rapidly-exploring random trees for asymptotically optimal anytime motion planning",
+        "author": "Abbasi-Yadkori",
+        "year": "2010"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104152_bib0014",
+        "series-title": "Standard",
+        "article-title": "ISO/TS 15066:2016 Robots and Robotic Devices–Collaborative Robots",
+        "year": "2016"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104152_bib0015",
+        "series-title": "Proceedings of ISR 2016: 47st International Symposium on Robotics",
+        "first-page": "1",
+        "article-title": "Example application of ISO/TS 15066 to a collaborative assembly scenario",
+        "author": "Matthias",
+        "year": "2016"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104152_bib0016",
+        "doi-asserted-by": "crossref",
+        "first-page": "162",
+        "DOI": "10.1109/TRA.2002.807543",
+        "article-title": "A new on-line algorithm for inverse kinematics of robot manipulators ensuring path tracking capability under joint limits",
+        "volume": "19",
+        "author": "Antonelli",
+        "year": "2003",
+        "journal-title": "IEEE Trans. Robot. Autom."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104152_bib0017",
+        "doi-asserted-by": "crossref",
+        "first-page": "637",
+        "DOI": "10.1109/TRO.2015.2418582",
+        "article-title": "Control of redundant robots under hard joint constraints: saturation in the null space",
+        "volume": "31",
+        "author": "Flacco",
+        "year": "2015",
+        "journal-title": "IEEE Trans. Robot."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104152_bib0018",
+        "doi-asserted-by": "crossref",
+        "first-page": "1144",
+        "DOI": "10.1109/TRO.2011.2162268",
+        "article-title": "Online trajectory scaling for manipulators subject to high-order kinematic and dynamic constraints",
+        "volume": "27",
+        "author": "Guarino Lo Bianco",
+        "year": "2011",
+        "journal-title": "IEEE Trans. Robot."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104152_bib0019",
+        "doi-asserted-by": "crossref",
+        "first-page": "4115",
+        "DOI": "10.1109/TIE.2013.2284135",
+        "article-title": "A discrete-time filter for the generation of signals with asymmetric and variable bounds on velocity, acceleration, and jerk",
+        "volume": "61",
+        "author": "Guarino Lo Bianco",
+        "year": "2014",
+        "journal-title": "IEEE Trans. Ind. Electron."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104152_bib0020",
+        "doi-asserted-by": "crossref",
+        "first-page": "284",
+        "DOI": "10.1016/j.rcim.2016.10.005",
+        "article-title": "A scaling algorithm for the generation of jerk-limited trajectories in the operational space",
+        "volume": "44",
+        "author": "Guarino Lo Bianco",
+        "year": "2017",
+        "journal-title": "Robot. Comput. Integr. Manuf."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104152_sbref0021",
+        "series-title": "Proceedings of the IEEE International Conference on Robotics and Automation",
+        "first-page": "870",
+        "article-title": "Techniques to preserve the stability of a trajectory scaling algorithm",
+        "author": "Guarino Lo Bianco",
+        "year": "2013"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104152_bib0022",
+        "doi-asserted-by": "crossref",
+        "first-page": "1505",
+        "DOI": "10.1109/TCST.2016.2601624",
+        "article-title": "Implementation of nonlinear model predictive path-following control for an industrial robot",
+        "volume": "25",
+        "author": "Faulwasser",
+        "year": "2017",
+        "journal-title": "IEEE Trans. Control Syst. Technol."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.mechmachtheory.2020.104152_bib0023",
+        "doi-asserted-by": "crossref",
+        "first-page": "278",
+        "DOI": "10.1109/TRO.2018.2871439",
+        "article-title": "Predictive inverse kinematics for redundant manipulators with task scaling and kinematic constraints",
+        "volume": "35",
+        "author": "Faroni",
+        "year": "2019",
+        "journal-title": "IEEE Trans. Robot."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104152_bib0024",
+        "doi-asserted-by": "crossref",
+        "first-page": "104264",
+        "DOI": "10.1016/j.conengprac.2019.104264",
+        "article-title": "Predictive joint trajectory scaling for manipulators with kinodynamic constraints",
+        "volume": "95",
+        "author": "Faroni",
+        "year": "2020",
+        "journal-title": "Control Eng. Pract."
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.mechmachtheory.2020.104152_bib0025",
+        "doi-asserted-by": "crossref",
+        "first-page": "882",
+        "DOI": "10.1109/TASE.2015.2412256",
+        "article-title": "Safety in human-robot collaborative manufacturing environments: metrics and control",
+        "volume": "13",
+        "author": "Zanchettin",
+        "year": "2016",
+        "journal-title": "IEEE Trans. Autom. Sci. Eng."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104152_sbref0026",
+        "series-title": "Proc. IFAC SYROCO",
+        "article-title": "Safety in human-multi robot collaborative scenarios: a trajectory scaling approach",
+        "author": "Lippi",
+        "year": "2018"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104152_sbref0027",
+        "series-title": "Proceedings of the IEEE International Conference on Emerging Technologies and Factory Automation",
+        "article-title": "An MPC framework for online motion planning in human-robot collaborative tasks",
+        "author": "Faroni",
+        "year": "2019"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104152_bib0028",
+        "doi-asserted-by": "crossref",
+        "first-page": "234",
+        "DOI": "10.1016/j.mechatronics.2018.02.014",
+        "article-title": "A model-based residual approach for human-robot collaboration during manual polishing operations",
+        "volume": "55",
+        "author": "Gaz",
+        "year": "2018",
+        "journal-title": "Mechatronics"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104152_bib0029",
+        "doi-asserted-by": "crossref",
+        "first-page": "65",
+        "DOI": "10.1109/70.285587",
+        "article-title": "Resolving manipulator redundancy under inequality constraints",
+        "volume": "10",
+        "author": "Cheng",
+        "year": "1994",
+        "journal-title": "IEEE Trans. Robot. Autom."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104152_bib0030",
+        "doi-asserted-by": "crossref",
+        "first-page": "25",
+        "DOI": "10.1111/j.1934-6093.1999.tb00003.x",
+        "article-title": "The role of Euler parameters in robot control",
+        "volume": "1",
+        "author": "Caccavale",
+        "year": "1999",
+        "journal-title": "Asian J. Control"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104152_bib0031",
+        "doi-asserted-by": "crossref",
+        "first-page": "327",
+        "DOI": "10.1007/s12532-014-0071-1",
+        "article-title": "qpOASES: a parametric active-set algorithm for quadratic programming",
+        "volume": "6",
+        "author": "Ferreau",
+        "year": "2014",
+        "journal-title": "Math. Program. Comput."
+      }
+    ],
+    "container-title": [
+      "Mechanism and Machine Theory"
+    ],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0094114X20303694?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0094114X20303694?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          9,
+          25
+        ]
+      ],
+      "date-time": "2025-09-25T14:06:43Z",
+      "timestamp": 1758809203000
+    },
+    "score": 62.291748,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0094114X20303694"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          2
+        ]
+      ]
+    },
+    "references-count": 31,
+    "alternative-id": [
+      "S0094114X20303694"
+    ],
+    "URL": "https://doi.org/10.1016/j.mechmachtheory.2020.104152",
+    "ISSN": [
+      "0094-114X"
+    ],
+    "issn-type": [
+      {
+        "value": "0094-114X",
+        "type": "print"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2021,
+          2
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "A real-time trajectory planning method for enhanced path-tracking performance of serial manipulators",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Mechanism and Machine Theory",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.mechmachtheory.2020.104152",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "© 2020 Elsevier Ltd. All rights reserved.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ],
+    "article-number": "104152"
+  },
+  "accepted": true
+}

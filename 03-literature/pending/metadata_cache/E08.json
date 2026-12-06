@@ -1,0 +1,1613 @@
+{
+  "id": "E08",
+  "checked_at": "2026-12-06",
+  "source_title": "Optimization of energy consumption in industrial robots, a review",
+  "source_url": "https://doi.org/10.1016/j.cogr.2023.05.003",
+  "endpoint": "https://api.crossref.org/works/10.1016%2Fj.cogr.2023.05.003",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          3
+        ]
+      ],
+      "date-time": "2026-12-03T04:52:45Z",
+      "timestamp": 1796273565436,
+      "version": "4.11.3"
+    },
+    "reference-count": 136,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2023-01-01T00:00:00Z",
+          "timestamp": 1672531200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2023-01-01T00:00:00Z",
+          "timestamp": 1672531200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              5,
+              24
+            ]
+          ],
+          "date-time": "2023-05-24T00:00:00Z",
+          "timestamp": 1684886400000
+        },
+        "content-version": "vor",
+        "delay-in-days": 143,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Cognitive Robotics"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.cogr.2023.05.003",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2023,
+          5,
+          24
+        ]
+      ],
+      "date-time": "2023-05-24T12:31:01Z",
+      "timestamp": 1684931461000
+    },
+    "page": "142-157",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 179,
+    "special_numbering": "C",
+    "title": [
+      "Optimization of energy consumption in industrial robots, a review"
+    ],
+    "prefix": "10.1016",
+    "volume": "3",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-4358-7513",
+        "authenticated-orcid": false,
+        "given": "Mohsen",
+        "family": "Soori",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Behrooz",
+        "family": "Arezoo",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Roza",
+        "family": "Dastres",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0001",
+        "doi-asserted-by": "crossref",
+        "first-page": "326",
+        "DOI": "10.1016/j.mechatronics.2013.01.013",
+        "article-title": "A method for reducing the energy consumption of pick-and-place industrial robots",
+        "volume": "23",
+        "author": "Pellicciari",
+        "year": "2013",
+        "journal-title": "Mechatronics"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0002",
+        "doi-asserted-by": "crossref",
+        "first-page": "92",
+        "DOI": "10.1109/TII.2016.2626472",
+        "article-title": "Energy optimization of robotic cells",
+        "volume": "13",
+        "author": "Bukata",
+        "year": "2016",
+        "journal-title": "IEEE Trans. Ind. Inf."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0003",
+        "doi-asserted-by": "crossref",
+        "first-page": "798",
+        "DOI": "10.1109/TASE.2013.2285813",
+        "article-title": "Energy efficient use of multirobot production lines in the automotive industry: detailed system modeling and optimization",
+        "volume": "11",
+        "author": "Meike",
+        "year": "2013",
+        "journal-title": "IEEE Trans. Autom. Sci. Eng."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0004",
+        "doi-asserted-by": "crossref",
+        "first-page": "30",
+        "DOI": "10.1016/j.jmsy.2020.02.005",
+        "article-title": "Decomposition-based bi-objective optimization for sustainable robotic assembly line balancing problems",
+        "volume": "55",
+        "author": "Zhou",
+        "year": "2020",
+        "journal-title": "J. Manuf. Syst."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0005",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1007/s40430-018-1376-1",
+        "article-title": "Relevant factors for the energy consumption of industrial robots",
+        "volume": "40",
+        "author": "Garcia",
+        "year": "2018",
+        "journal-title": "J. Braz. Soc. Mech. Sci. Eng."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0006",
+        "doi-asserted-by": "crossref",
+        "first-page": "392",
+        "DOI": "10.1016/j.jmsy.2022.04.007",
+        "article-title": "Evaluating quality in human-robot interaction: a systematic search and classification of performance and human-centered factors, measures and metrics towards an industry 5.0",
+        "volume": "63",
+        "author": "Coronado",
+        "year": "2022",
+        "journal-title": "J. Manuf. Syst."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0007",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.rcim.2020.102046",
+        "article-title": "Extensive experimental investigation for the optimization of the energy consumption of a high payload industrial robot with open research dataset",
+        "volume": "68",
+        "author": "Gadaleta",
+        "year": "2021",
+        "journal-title": "Robot. Comput. Integr. Manuf."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0008",
+        "doi-asserted-by": "crossref",
+        "first-page": "1315",
+        "DOI": "10.1007/s00170-014-6737-z",
+        "article-title": "Reducing the energy consumption of industrial robots in manufacturing systems",
+        "volume": "78",
+        "author": "Brossog",
+        "year": "2015",
+        "journal-title": "Int. J. Adv. Manuf. Technol."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0009",
+        "doi-asserted-by": "crossref",
+        "first-page": "3620",
+        "DOI": "10.3390/en14123620",
+        "article-title": "Event-Driven Interoperable Manufacturing Ecosystem for Energy Consumption Monitoring",
+        "volume": "14",
+        "author": "Rocha",
+        "year": "2021",
+        "journal-title": "Energies"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0010",
+        "first-page": "58",
+        "article-title": "Substantial capabilities of robotics in enhancing industry 4.0 implementation",
+        "volume": "1",
+        "author": "Javaid",
+        "year": "2021",
+        "journal-title": "Cogn. Rob."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0011",
+        "series-title": "International Manufacturing Science and Engineering Conference",
+        "article-title": "Industrial cloud robotics towards sustainable manufacturing",
+        "author": "Liu",
+        "year": "2016"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0012",
+        "series-title": "2015 6th International Conference on Intelligent Systems, Modelling and Simulation",
+        "first-page": "141",
+        "article-title": "Revolutionizing farming using swarm robotics",
+        "author": "Anil",
+        "year": "2015"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0013",
+        "doi-asserted-by": "crossref",
+        "first-page": "39",
+        "DOI": "10.3390/robotics6040039",
+        "article-title": "A review on energy-saving optimization methods for robotic and automatic systems",
+        "volume": "6",
+        "author": "Carabin",
+        "year": "2017",
+        "journal-title": "Robotics"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0014",
+        "doi-asserted-by": "crossref",
+        "first-page": "311",
+        "DOI": "10.1016/j.jclepro.2014.11.041",
+        "article-title": "An investigation on minimizing cycle time and total energy consumption in robotic assembly line systems",
+        "volume": "90",
+        "author": "Nilakantan",
+        "year": "2015",
+        "journal-title": "J. Clean. Prod."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0015",
+        "doi-asserted-by": "crossref",
+        "first-page": "8241",
+        "DOI": "10.3390/app10228241",
+        "article-title": "Reduction in robotic arm energy consumption by particle swarm optimization",
+        "volume": "10",
+        "author": "Vysocký",
+        "year": "2020",
+        "journal-title": "Appl. Sci."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0016",
+        "doi-asserted-by": "crossref",
+        "first-page": "423",
+        "DOI": "10.1109/TASE.2011.2182509",
+        "article-title": "Modeling and optimization of energy consumption in cooperative multi-robot systems",
+        "volume": "9",
+        "author": "Vergnano",
+        "year": "2012",
+        "journal-title": "IEEE Trans. Autom. Sci. Eng."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0017",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.jclepro.2020.124862",
+        "article-title": "A data-driven method for optimizing the energy consumption of industrial robots",
+        "volume": "285",
+        "author": "Zhang",
+        "year": "2021",
+        "journal-title": "J. Clean. Prod."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0018",
+        "doi-asserted-by": "crossref",
+        "first-page": "5520",
+        "DOI": "10.1080/00207543.2018.1530479",
+        "article-title": "Modelling and optimisation of energy-efficient U-shaped robotic assembly line balancing problems",
+        "volume": "57",
+        "author": "Zhang",
+        "year": "2019",
+        "journal-title": "Int. J. Prod. Res."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0019",
+        "doi-asserted-by": "crossref",
+        "first-page": "14",
+        "DOI": "10.1016/j.jmapro.2020.04.085",
+        "article-title": "A survey of welding robot intelligent path optimization",
+        "volume": "63",
+        "author": "Wang",
+        "year": "2021",
+        "journal-title": "J. Manuf. Process."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0020",
+        "doi-asserted-by": "crossref",
+        "first-page": "744",
+        "DOI": "10.1016/j.jclepro.2019.01.030",
+        "article-title": "Mathematical model and grey wolf optimization for low-carbon and low-noise U-shaped robotic assembly line balancing problem",
+        "volume": "215",
+        "author": "Zhang",
+        "year": "2019",
+        "journal-title": "J. Clean. Prod."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0021",
+        "doi-asserted-by": "crossref",
+        "first-page": "7929",
+        "DOI": "10.1109/TIE.2019.2931511",
+        "article-title": "Fault detection and diagnosis of industrial robot based on power consumption modeling",
+        "volume": "67",
+        "author": "Sabry",
+        "year": "2019",
+        "journal-title": "IEEE Trans. Ind. Electron."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0022",
+        "first-page": "346",
+        "article-title": "Design optimization of industrial robot arm to minimize redundant weight, Engineering Science and Technology",
+        "volume": "22",
+        "author": "Bugday",
+        "year": "2019",
+        "journal-title": "Int. J."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0023",
+        "doi-asserted-by": "crossref",
+        "first-page": "97",
+        "DOI": "10.1016/j.rcim.2019.02.002",
+        "article-title": "Energy conscious scheduling of a material handling robot in a manufacturing cell",
+        "volume": "58",
+        "author": "Gürel",
+        "year": "2019",
+        "journal-title": "Robot. Comput. Integr. Manuf."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0024",
+        "doi-asserted-by": "crossref",
+        "first-page": "452",
+        "DOI": "10.1016/j.rcim.2018.12.020",
+        "article-title": "Optimization of the energy consumption of industrial robots for automatic code generation",
+        "volume": "57",
+        "author": "Gadaleta",
+        "year": "2019",
+        "journal-title": "Robot. Comput. Integr. Manuf."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0025",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.rcim.2020.101973",
+        "article-title": "An integrated processing energy modeling and optimization of automated robotic polishing system",
+        "volume": "65",
+        "author": "Cao",
+        "year": "2020",
+        "journal-title": "Robot. Comput. Integr. Manuf."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0026",
+        "doi-asserted-by": "crossref",
+        "first-page": "2770",
+        "DOI": "10.3390/app9132770",
+        "article-title": "Trajectory planning and optimization for a Par4 parallel robot based on energy consumption",
+        "volume": "9",
+        "author": "Zhang",
+        "year": "2019",
+        "journal-title": "Appl. Sci."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0027",
+        "doi-asserted-by": "crossref",
+        "first-page": "143",
+        "DOI": "10.1016/j.rcim.2019.04.006",
+        "article-title": "Multi-objective optimization for energy-efficient flexible job shop scheduling problem with transportation constraints",
+        "volume": "59",
+        "author": "Dai",
+        "year": "2019",
+        "journal-title": "Robot. Comput. Integr. Manuf."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0028",
+        "doi-asserted-by": "crossref",
+        "first-page": "308",
+        "DOI": "10.1504/IJCAT.2017.086015",
+        "article-title": "Accuracy analysis of tool deflection error modelling in prediction of milled surfaces by a virtual machining system",
+        "volume": "55",
+        "author": "Soori",
+        "year": "2017",
+        "journal-title": "Int. J. Comput. Appl. Technol."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0029",
+        "doi-asserted-by": "crossref",
+        "first-page": "498",
+        "DOI": "10.1016/j.jmsy.2014.04.007",
+        "article-title": "Virtual machining considering dimensional, geometrical and tool deflection errors in three-axis CNC milling machines",
+        "volume": "33",
+        "author": "Soori",
+        "year": "2014",
+        "journal-title": "J. Manuf. Syst."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0030",
+        "doi-asserted-by": "crossref",
+        "first-page": "1306",
+        "DOI": "10.1016/j.cad.2013.06.002",
+        "article-title": "Dimensional and geometrical errors of three-axis CNC milling machines in a virtual machining system",
+        "volume": "45",
+        "author": "Soori",
+        "year": "2013",
+        "journal-title": "Comput.-Aided Des."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0031",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1115/1.4032393",
+        "article-title": "Tool deflection error of three-axis computer numerical control milling machines, monitoring and minimizing by a virtual machining system",
+        "volume": "138",
+        "author": "Soori",
+        "year": "2016",
+        "journal-title": "J. Manuf. Sci. Eng."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0032",
+        "first-page": "18",
+        "article-title": "Recent development in friction stir welding process: a review",
+        "author": "Soori",
+        "year": "2020",
+        "journal-title": "SAE Int. J. Mater. Manuf."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0033",
+        "doi-asserted-by": "crossref",
+        "first-page": "235",
+        "DOI": "10.5545/sv-jme.2021.7113",
+        "article-title": "Virtual minimization of residual stress and deflection error in five-axis milling of turbine blades",
+        "volume": "67",
+        "author": "Soori",
+        "year": "2021",
+        "journal-title": "Strojniski Vestnik/J. Mech. Eng."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0034",
+        "first-page": "47",
+        "article-title": "Cutting temperatures in milling operations of difficult-to-cut materials",
+        "volume": "11",
+        "author": "Soori",
+        "year": "2021",
+        "journal-title": "J. New Technol. Mater."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0035",
+        "first-page": "1",
+        "article-title": "Minimization of surface roughness in 5-axis milling of turbine blades",
+        "author": "Soori",
+        "year": "2021",
+        "journal-title": "Mech. Based Des. Struct. Mach."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0036",
+        "article-title": "Minimization of deflection error in five axis milling of impeller blades",
+        "author": "Soori",
+        "year": "2021",
+        "journal-title": "Facta Universitatis, Ser."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0037",
+        "series-title": "Virtual Product Development",
+        "author": "Soori",
+        "year": "2019"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0038",
+        "first-page": "205",
+        "article-title": "A review of the recent development in machining parameter optimization",
+        "volume": "16",
+        "author": "Soori",
+        "year": "2022",
+        "journal-title": "Jordan J. Mech. Ind. Eng."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0039",
+        "doi-asserted-by": "crossref",
+        "first-page": "258",
+        "DOI": "10.14807/ijmp.v13i1.1497",
+        "article-title": "Radio frequency identification (RFID) based wireless manufacturing systems, a review",
+        "volume": "13",
+        "author": "Dastres",
+        "year": "2022",
+        "journal-title": "Independent J. Manag. Prod."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0040",
+        "article-title": "Machine learning and artificial intelligence in CNC machine tools, a review",
+        "author": "Soori",
+        "year": "2023",
+        "journal-title": "Sustain. Manuf. Serv. Econ."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0041",
+        "first-page": "64",
+        "article-title": "A review in machining-induced residual stress",
+        "volume": "12",
+        "author": "Soori",
+        "year": "2022",
+        "journal-title": "J. New Technol. Mater."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0042",
+        "first-page": "1",
+        "article-title": "Minimization of surface roughness and residual stress in grinding operations of inconel 718",
+        "author": "Soori",
+        "year": "2022",
+        "journal-title": "J. Mater. Eng. Perform."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0043",
+        "first-page": "15",
+        "article-title": "Cutting tool wear prediction in machining operations, a review",
+        "volume": "12",
+        "author": "Soori",
+        "year": "2022",
+        "journal-title": "J. New Technol. Mater."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0044",
+        "doi-asserted-by": "crossref",
+        "first-page": "1250",
+        "DOI": "10.14807/ijmp.v12i5.1397",
+        "article-title": "Classification of research and applications of the computer aided process planning in manufacturing systems",
+        "volume": "12",
+        "author": "Soori",
+        "year": "2021",
+        "journal-title": "Independent J. Manag. Prod."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0045",
+        "first-page": "1",
+        "article-title": "Advances in web-based decision support systems",
+        "volume": "19",
+        "author": "Dastres",
+        "year": "2021",
+        "journal-title": "Int. J. Eng. Fut. Technol."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0046",
+        "first-page": "13",
+        "article-title": "Artificial neural network systems",
+        "volume": "21",
+        "author": "Dastres",
+        "year": "2021",
+        "journal-title": "Int. J. Imaging Rob. (IJIR)"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0047",
+        "first-page": "24",
+        "article-title": "The role of information and communication technology (ICT) in environmental protection",
+        "volume": "35",
+        "author": "Dastres",
+        "year": "2021",
+        "journal-title": "Int. J. Tomogr. Simul."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0048",
+        "first-page": "330",
+        "article-title": "Secure socket layer in the network and web security",
+        "volume": "14",
+        "author": "Dastres",
+        "year": "2020",
+        "journal-title": "Int. J. Comput. Inf. Eng."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0049",
+        "article-title": "Advances in web-based decision support systems",
+        "author": "Dastres",
+        "year": "2021",
+        "journal-title": "Int. J. Eng. Fut. Technol."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0050",
+        "article-title": "A review in recent development of network threats and security measures",
+        "author": "Dastres",
+        "year": "2021",
+        "journal-title": "Int. J. Inf. Sci. Comput. Eng."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0051",
+        "first-page": "27",
+        "article-title": "Advanced image processing systems",
+        "volume": "21",
+        "author": "Dastres",
+        "year": "2021",
+        "journal-title": "Int. J. Imagining Rob."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0052",
+        "first-page": "1",
+        "article-title": "Dimensional, geometrical, thermal and tool deflection errors compensation in 5-Axis CNC milling operations",
+        "author": "Soori",
+        "year": "2023",
+        "journal-title": "Aust. J. Mech. Eng."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0053",
+        "first-page": "54",
+        "article-title": "Artificial intelligence, machine learning and deep learning in advanced robotics, a review",
+        "volume": "3",
+        "author": "Soori",
+        "year": "2023",
+        "journal-title": "Cogn. Rob."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0054",
+        "article-title": "Effect of cutting parameters on tool life and cutting temperature in milling of AISI 1038 carbon steel",
+        "author": "Soori",
+        "year": "2023",
+        "journal-title": "J. New Technol. Mater."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0055",
+        "first-page": "1",
+        "article-title": "The effects of coolant on the cutting temperature, surface roughness and tool wear in turning operations of Ti6Al4V alloy",
+        "author": "Soori",
+        "year": "2023",
+        "journal-title": "Mech. Based Des. Struct. Mach."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0056",
+        "article-title": "Advanced composite materials and structures",
+        "author": "Soori",
+        "year": "2023",
+        "journal-title": "J. Mater. Eng. Struct."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0057",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.iotcps.2023.04.006",
+        "article-title": "Internet of things for smart factories in industry 4.0, a review",
+        "author": "Soori",
+        "year": "2023",
+        "journal-title": "InternetThings Cyber-Phys. Syst."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0058",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1177/13506501231158259",
+        "article-title": "Cutting tool wear minimization in drilling operations of titanium alloy Ti-6Al-4V",
+        "author": "Soori",
+        "year": "2023",
+        "journal-title": "Proc. Inst. Mech. Eng., Part J"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0059",
+        "article-title": "Minimization of surface roughness and residual stress in abrasive water jet cutting of titanium alloy Ti6Al4V",
+        "author": "Soori",
+        "year": "2023",
+        "journal-title": "Proc. Inst. Mech. Eng., Part E"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0060",
+        "doi-asserted-by": "crossref",
+        "first-page": "289",
+        "DOI": "10.1007/s40430-023-04230-w",
+        "article-title": "Deformation error compensation in 5-Axis milling operations of turbine blades",
+        "volume": "45",
+        "author": "Soori",
+        "year": "2023",
+        "journal-title": "J. Braz. Soc. Mech. Sci. Eng."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0061",
+        "article-title": "Modification of CNC machine tool operations and structures using finite element methods, a review",
+        "author": "Soori",
+        "year": "2023",
+        "journal-title": "Jordan J. Mech. Ind. Eng."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0062",
+        "series-title": "2015 IEEE International Conference on Automation Science and Engineering (CASE)",
+        "first-page": "1325",
+        "article-title": "AREUS—Innovative hardware and software for sustainable industrial robotics",
+        "author": "Pellicciari",
+        "year": "2015"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0063",
+        "doi-asserted-by": "crossref",
+        "first-page": "561",
+        "DOI": "10.1016/j.jbusres.2019.10.050",
+        "article-title": "Sustainability and optimization in the automotive sector for adaptation to government vehicle pollutant emission regulations",
+        "volume": "112",
+        "author": "Rubio",
+        "year": "2020",
+        "journal-title": "J. Bus. Res."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0064",
+        "doi-asserted-by": "crossref",
+        "first-page": "692",
+        "DOI": "10.1080/0951192X.2017.1379099",
+        "article-title": "Energy-efficient robot applications towards sustainable manufacturing",
+        "volume": "31",
+        "author": "Wang",
+        "year": "2018",
+        "journal-title": "Int. J. Comput. Integr. Manuf."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0065",
+        "doi-asserted-by": "crossref",
+        "first-page": "996",
+        "DOI": "10.1080/19397038.2020.1805040",
+        "article-title": "Energy consumption parameter analysis of industrial robots using design of experiment methodology",
+        "volume": "14",
+        "author": "Guerra-Zubiaga",
+        "year": "2021",
+        "journal-title": "Int. J. Sustain. Eng."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0066",
+        "doi-asserted-by": "crossref",
+        "first-page": "3022",
+        "DOI": "10.3390/app10093022",
+        "article-title": "Energy optimization of functionally redundant robots through motion design",
+        "volume": "10",
+        "author": "Boscariol",
+        "year": "2020",
+        "journal-title": "Appl. Sci."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0067",
+        "article-title": "Energy consumption modeling of industrial robot based on simulated power data and parameter identification",
+        "volume": "10",
+        "author": "Liu",
+        "year": "2018",
+        "journal-title": "Adv. Mech. Eng."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0068",
+        "doi-asserted-by": "crossref",
+        "first-page": "1117",
+        "DOI": "10.1109/TMECH.2014.2339013",
+        "article-title": "Design principles for energy-efficient legged locomotion and implementation on the MIT cheetah robot",
+        "volume": "20",
+        "author": "Seok",
+        "year": "2014",
+        "journal-title": "Ieee/asme Trans. Mechatron."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0069",
+        "doi-asserted-by": "crossref",
+        "first-page": "27923",
+        "DOI": "10.1109/ACCESS.2018.2840537",
+        "article-title": "Concurrent optimization for selection and control of AC servomotors on the powertrain of industrial robots",
+        "volume": "6",
+        "author": "Padilla-Garcia",
+        "year": "2018",
+        "journal-title": "IEEE Access"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0070",
+        "doi-asserted-by": "crossref",
+        "first-page": "8",
+        "DOI": "10.1016/j.procir.2018.09.043",
+        "article-title": "An analysis of the effect of gravitational load on the energy consumption of industrial robots",
+        "volume": "78",
+        "author": "Sinaga",
+        "year": "2018",
+        "journal-title": "Procedia CIRP"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0071",
+        "doi-asserted-by": "crossref",
+        "first-page": "400",
+        "DOI": "10.1016/j.procir.2014.10.055",
+        "article-title": "Minimizing energy consumption for robot arm movement",
+        "volume": "25",
+        "author": "Mohammed",
+        "year": "2014",
+        "journal-title": "Procedia Cirp"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0072",
+        "doi-asserted-by": "crossref",
+        "first-page": "30",
+        "DOI": "10.1016/j.mechmachtheory.2017.09.011",
+        "article-title": "Topology optimization of industrial robots: application to a five-bar mechanism",
+        "volume": "120",
+        "author": "Briot",
+        "year": "2018",
+        "journal-title": "Mech. Mach. Theory"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0073",
+        "doi-asserted-by": "crossref",
+        "first-page": "12847",
+        "DOI": "10.1016/j.aej.2022.06.052",
+        "article-title": "A multi-objective optimization design of industrial robot arms",
+        "volume": "61",
+        "author": "Kouritem",
+        "year": "2022",
+        "journal-title": "Alex. Eng. J."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0074",
+        "first-page": "499",
+        "article-title": "Remote sensing to minimize energy consumption of six-axis robot arm using particle swarm optimization and artificial neural network to control changes in real time",
+        "volume": "32",
+        "author": "Kaitwanidvilai",
+        "year": "2020",
+        "journal-title": "Sens. Mater."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0075",
+        "first-page": "56",
+        "article-title": "A multi-objective optimization of a robotic arm for service tasks",
+        "author": "Castejón",
+        "year": "2010",
+        "journal-title": "Strojniski Vestnik/J. Mech. Eng."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0076",
+        "series-title": "Symposium on Advanced Space Technologies in Robotics and Automation",
+        "article-title": "An experience-based interface for abstracting the motion control of kinematically complex robots",
+        "author": "Dettmann",
+        "year": "2015"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0077",
+        "doi-asserted-by": "crossref",
+        "first-page": "201",
+        "DOI": "10.1109/TIE.2003.821895",
+        "article-title": "Intelligent optimal control of single-link flexible robot arm",
+        "volume": "51",
+        "author": "Wai",
+        "year": "2004",
+        "journal-title": "IEEE Trans. Ind. Electron."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0078",
+        "doi-asserted-by": "crossref",
+        "first-page": "2074",
+        "DOI": "10.3390/en15062074",
+        "article-title": "Energy-efficient robot configuration and motion planning using genetic algorithm and particle swarm optimization",
+        "volume": "15",
+        "author": "Nonoyama",
+        "year": "2022",
+        "journal-title": "Energies"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0079",
+        "doi-asserted-by": "crossref",
+        "first-page": "877",
+        "DOI": "10.1016/j.rser.2009.10.018",
+        "article-title": "A review on electrical motors energy use and energy savings",
+        "volume": "14",
+        "author": "Saidur",
+        "year": "2010",
+        "journal-title": "Renew. Sustain. Energy Rev."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0080",
+        "series-title": "2015 IEEE international conference on automation science and engineering (case)",
+        "first-page": "1345",
+        "article-title": "Energy optimization of multi-robot systems",
+        "author": "Riazi",
+        "year": "2015"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0081",
+        "doi-asserted-by": "crossref",
+        "first-page": "55",
+        "DOI": "10.1016/j.rcim.2019.02.001",
+        "article-title": "A theoretical investigation on the potential energy savings by optimization of the robotic motion profiles",
+        "volume": "58",
+        "author": "Pastras",
+        "year": "2019",
+        "journal-title": "Robot. Comput. Integr. Manuf."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0082",
+        "series-title": "Optimizing PTP Motions of Industrial Robots Through Addition of Via-points",
+        "first-page": "527",
+        "author": "Ziaukas",
+        "year": "2017"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0083",
+        "doi-asserted-by": "crossref",
+        "first-page": "33",
+        "DOI": "10.3390/robotics10010033",
+        "article-title": "Impact of cycle time and payload of an industrial robot on resource efficiency",
+        "volume": "10",
+        "author": "Stuhlenmiller",
+        "year": "2021",
+        "journal-title": "Robotics"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0084",
+        "doi-asserted-by": "crossref",
+        "first-page": "316",
+        "DOI": "10.1016/j.procir.2018.03.230",
+        "article-title": "Energy-efficient multi-level collaborative optimization for robotic manufacturing systems",
+        "volume": "72",
+        "author": "Xu",
+        "year": "2018",
+        "journal-title": "Procedia CIRP"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0085",
+        "doi-asserted-by": "crossref",
+        "first-page": "429",
+        "DOI": "10.1016/j.procir.2019.03.074",
+        "article-title": "A machine learning based energy efficient trajectory planning approach for industrial robots",
+        "volume": "81",
+        "author": "Yin",
+        "year": "2019",
+        "journal-title": "Procedia CIRP"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0086",
+        "doi-asserted-by": "crossref",
+        "first-page": "11223",
+        "DOI": "10.1109/TIE.2020.3038060",
+        "article-title": "Research on a novel transverse flux permanent magnet motor with hybrid stator core and disk-type rotor for industrial robot applications",
+        "volume": "68",
+        "author": "Zhang",
+        "year": "2020",
+        "journal-title": "IEEE Trans. Ind. Electron."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0087",
+        "doi-asserted-by": "crossref",
+        "first-page": "646",
+        "DOI": "10.1109/TASE.2016.2641743",
+        "article-title": "Energy and peak power optimization of time-bounded robot trajectories",
+        "volume": "14",
+        "author": "Riazi",
+        "year": "2017",
+        "journal-title": "IEEE Trans. Autom. Sci. Eng."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0088",
+        "doi-asserted-by": "crossref",
+        "first-page": "195",
+        "DOI": "10.1007/s10846-012-9771-9",
+        "article-title": "Power consumption optimization for a hexapod walking robot",
+        "volume": "71",
+        "author": "Jin",
+        "year": "2013",
+        "journal-title": "J. Intell. Rob. Syst."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0089",
+        "doi-asserted-by": "crossref",
+        "first-page": "1853",
+        "DOI": "10.1007/s00170-018-03234-4",
+        "article-title": "Energy-efficient design of multipoint trajectories for Cartesian robots",
+        "volume": "102",
+        "author": "Boscariol",
+        "year": "2019",
+        "journal-title": "Int. J. Adv. Manuf. Technol."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0090",
+        "doi-asserted-by": "crossref",
+        "first-page": "422",
+        "DOI": "10.1016/j.cirpj.2021.07.012",
+        "article-title": "Applied energy optimization of multi-robot systems through motion parameter tuning",
+        "volume": "35",
+        "author": "Hovgard",
+        "year": "2021",
+        "journal-title": "CIRP J. Manuf. Sci. Technol."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0091",
+        "series-title": "2019 7th International Conference on Robot Intelligence Technology and Applications (RiTA)",
+        "first-page": "231",
+        "article-title": "Optimal path planning of automated guided vehicle using dijkstra algorithm under dynamic conditions",
+        "author": "Kim",
+        "year": "2019"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0092",
+        "series-title": "19th International Workshop on Robotics in Alpe-Adria-Danube Region (RAAD 2010)",
+        "first-page": "333",
+        "article-title": "Experimental implementation of energy optimization by robot movement",
+        "author": "Kolíbal",
+        "year": "2010"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0093",
+        "doi-asserted-by": "crossref",
+        "first-page": "401",
+        "DOI": "10.1109/TMECH.2013.2241777",
+        "article-title": "Minimizing energy consumption of wheeled mobile robots via optimal motion planning",
+        "volume": "19",
+        "author": "Liu",
+        "year": "2013",
+        "journal-title": "IEEE/ASME Trans. Mechatron."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0094",
+        "doi-asserted-by": "crossref",
+        "first-page": "607",
+        "DOI": "10.1108/IR-03-2020-0063",
+        "article-title": "A survey of energy-efficient motion planning for wheeled mobile robots",
+        "volume": "47",
+        "author": "Zhang",
+        "year": "2020",
+        "journal-title": "Ind. Rob."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0095",
+        "doi-asserted-by": "crossref",
+        "first-page": "197",
+        "DOI": "10.1007/s10846-010-9533-5",
+        "article-title": "Experimental validation of minimum time-jerk algorithms for industrial robots",
+        "volume": "64",
+        "author": "Zanotto",
+        "year": "2011",
+        "journal-title": "J. Intell. Rob. Syst."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0096",
+        "doi-asserted-by": "crossref",
+        "first-page": "448",
+        "DOI": "10.3390/vehicles3030027",
+        "article-title": "A survey of path planning algorithms for mobile robots",
+        "volume": "3",
+        "author": "Karur",
+        "year": "2021",
+        "journal-title": "Vehicles"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0097",
+        "doi-asserted-by": "crossref",
+        "first-page": "105",
+        "DOI": "10.1016/j.procir.2014.06.043",
+        "article-title": "Energy efficient trajectories for an industrial ABB robot",
+        "volume": "15",
+        "author": "Paes",
+        "year": "2014",
+        "journal-title": "Procedia Cirp"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0098",
+        "doi-asserted-by": "crossref",
+        "first-page": "445",
+        "DOI": "10.3390/s20020445",
+        "article-title": "Evolutionary algorithm-based complete coverage path planning for tetriamond tiling robots",
+        "volume": "20",
+        "author": "Le",
+        "year": "2020",
+        "journal-title": "Sensors"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0099",
+        "doi-asserted-by": "crossref",
+        "first-page": "530",
+        "DOI": "10.1016/j.mechmachtheory.2017.11.006",
+        "article-title": "Optimal time-jerk trajectory planning for industrial robots",
+        "volume": "121",
+        "author": "Huang",
+        "year": "2018",
+        "journal-title": "Mech. Mach. Theory"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0100",
+        "doi-asserted-by": "crossref",
+        "first-page": "7538",
+        "DOI": "10.3390/s22197538",
+        "article-title": "Trajectory optimization in terms of energy and performance of an industrial robot in the manufacturing industry",
+        "volume": "22",
+        "author": "Garriz",
+        "year": "2022",
+        "journal-title": "Sensors"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0101",
+        "doi-asserted-by": "crossref",
+        "first-page": "3499",
+        "DOI": "10.3390/en16083499",
+        "article-title": "Optimization of energy consumption of industrial robots using classical PID and MPC controllers",
+        "volume": "16",
+        "author": "Benotsmane",
+        "year": "2023",
+        "journal-title": "Energies"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0102",
+        "doi-asserted-by": "crossref",
+        "first-page": "508",
+        "DOI": "10.1016/j.jclepro.2016.06.131",
+        "article-title": "Minimizing energy consumption and cycle time in two-sided robotic assembly line systems using restarted simulated annealing algorithm",
+        "volume": "135",
+        "author": "Li",
+        "year": "2016",
+        "journal-title": "J. Clean. Prod."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0103",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1002/adem.201700016",
+        "article-title": "Soft robotics: review of fluid-driven intrinsically soft devices; manufacturing, sensing, control, and applications in human-robot interaction",
+        "volume": "19",
+        "author": "Polygerinos",
+        "year": "2017",
+        "journal-title": "Adv. Eng. Mater."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0104",
+        "doi-asserted-by": "crossref",
+        "first-page": "585",
+        "DOI": "10.1007/s10846-016-0352-1",
+        "article-title": "Energy consumption optimization for mobile robots motion using predictive control",
+        "volume": "83",
+        "author": "Yacoub",
+        "year": "2016",
+        "journal-title": "J. Intell. Rob. Syst."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0105",
+        "first-page": "1085",
+        "article-title": "Energy management techniques in mobile robots",
+        "volume": "11",
+        "author": "Gurguze",
+        "year": "2018",
+        "journal-title": "Int. J. Energy Power Eng."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0106",
+        "doi-asserted-by": "crossref",
+        "first-page": "27",
+        "DOI": "10.3390/en12010027",
+        "article-title": "Energy modeling and power measurement for mobile robots",
+        "volume": "12",
+        "author": "Hou",
+        "year": "2018",
+        "journal-title": "Energies"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0107",
+        "doi-asserted-by": "crossref",
+        "first-page": "313",
+        "DOI": "10.3390/machines9120313",
+        "article-title": "Design of an embedded energy management system for Li–Po batteries based on a DCC-EKF approach for use in mobile robots",
+        "volume": "9",
+        "author": "Chellal",
+        "year": "2021",
+        "journal-title": "Machines"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0108",
+        "doi-asserted-by": "crossref",
+        "first-page": "2163",
+        "DOI": "10.1016/j.egyr.2022.01.133",
+        "article-title": "Kinematic analysis and energy saving optimization design of parallel lifting mechanism for stereoscopic parking robot",
+        "volume": "8",
+        "author": "Jiang",
+        "year": "2022",
+        "journal-title": "Energy Rep."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0109",
+        "doi-asserted-by": "crossref",
+        "first-page": "2342",
+        "DOI": "10.3390/en13092342",
+        "article-title": "Automatic energy-saving operations system using robotic process automation",
+        "volume": "13",
+        "author": "Yamamoto",
+        "year": "2020",
+        "journal-title": "Energies"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0110",
+        "series-title": "2020 IEEE International Conference on Robotics and Automation (ICRA)",
+        "first-page": "3559",
+        "article-title": "Optimal control of an energy-recycling actuator for mobile robotics applications",
+        "author": "Krimsky",
+        "year": "2020"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0111",
+        "doi-asserted-by": "crossref",
+        "first-page": "3516",
+        "DOI": "10.3390/app9173516",
+        "article-title": "Natural motion for energy saving in robotic and mechatronic systems",
+        "volume": "9",
+        "author": "Scalera",
+        "year": "2019",
+        "journal-title": "Appl. Sci."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0112",
+        "series-title": "2008 International Conference on Electrical Machines and Systems",
+        "first-page": "2130",
+        "article-title": "An efficient power management system for biped robot",
+        "author": "Xie",
+        "year": "2008"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0113",
+        "doi-asserted-by": "crossref",
+        "first-page": "1777",
+        "DOI": "10.1109/TPEL.2013.2268943",
+        "article-title": "Photovoltaic burp charge system on energy-saving configuration by smart charge management",
+        "volume": "29",
+        "author": "Hsieh",
+        "year": "2013",
+        "journal-title": "IEEE Trans. Power Electron."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0114",
+        "series-title": "2015 10th International Symposium on Mechatronics and its Applications (ISMA)",
+        "first-page": "1",
+        "article-title": "A health and usage monitoring system for ros-based service robots",
+        "author": "Pinto",
+        "year": "2015"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0115",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.measurement.2020.107708",
+        "article-title": "Energy-efficient sensing in robotic networks",
+        "volume": "158",
+        "author": "Nguyen",
+        "year": "2020",
+        "journal-title": "Measurement"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0116",
+        "doi-asserted-by": "crossref",
+        "first-page": "419",
+        "DOI": "10.1007/s10514-008-9088-5",
+        "article-title": "Development of a compliance controller to reduce energy consumption for bipedal robots",
+        "volume": "24",
+        "author": "Vanderborght",
+        "year": "2008",
+        "journal-title": "Auton. Rob."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0117",
+        "doi-asserted-by": "crossref",
+        "first-page": "440",
+        "DOI": "10.1016/j.promfg.2017.02.056",
+        "article-title": "Achieving sustainability in manufacturing using robotic methodologies",
+        "volume": "8",
+        "author": "Ogbemhe",
+        "year": "2017",
+        "journal-title": "Procedia Manuf."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0118",
+        "doi-asserted-by": "crossref",
+        "first-page": "7475",
+        "DOI": "10.3390/app10217475",
+        "article-title": "Minimization of the energy consumption in industrial robots through regenerative drives and optimally designed compliant elements",
+        "volume": "10",
+        "author": "Palomba",
+        "year": "2020",
+        "journal-title": "Appl. Sci."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0119",
+        "doi-asserted-by": "crossref",
+        "first-page": "3939",
+        "DOI": "10.3390/s22103939",
+        "article-title": "Nonlinear predictive motion control for autonomous mobile robots considering active fault-tolerant control and regenerative braking",
+        "volume": "22",
+        "author": "Hang",
+        "year": "2022",
+        "journal-title": "Sensors"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0120",
+        "doi-asserted-by": "crossref",
+        "first-page": "299",
+        "DOI": "10.1016/j.autcon.2018.02.005",
+        "article-title": "Robotic application of foam concrete onto bare wall elements-Analysis, concept and robotic experiments",
+        "volume": "89",
+        "author": "Lublasser",
+        "year": "2018",
+        "journal-title": "Autom. Construct."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0121",
+        "doi-asserted-by": "crossref",
+        "first-page": "946",
+        "DOI": "10.3390/app13020946",
+        "article-title": "Regenerative braking control strategy based on AI algorithm to improve driving comfort of autonomous vehicles",
+        "volume": "13",
+        "author": "Hwang",
+        "year": "2023",
+        "journal-title": "Appl. Sci."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0122",
+        "doi-asserted-by": "crossref",
+        "first-page": "5089",
+        "DOI": "10.3390/app13085089",
+        "article-title": "Longitudinal control strategy for connected electric vehicle with regenerative braking in eco-approach and departure",
+        "volume": "13",
+        "author": "Bautista-Montesano",
+        "year": "2023",
+        "journal-title": "Appl. Sci."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0123",
+        "series-title": "Proceedings of I4SDG Workshop 2021: IFToMM for Sustainable Development Goals 1",
+        "first-page": "616",
+        "article-title": "Implementation of a didactic regenerative braking system",
+        "author": "Nehme",
+        "year": "2022"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0124",
+        "doi-asserted-by": "crossref",
+        "first-page": "1778",
+        "DOI": "10.1109/TRO.2020.2998641",
+        "article-title": "Energy regenerative damping in variable impedance actuators for long-term robotic deployment",
+        "volume": "36",
+        "author": "Wu",
+        "year": "2020",
+        "journal-title": "IEEE Trans. Rob."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0125",
+        "doi-asserted-by": "crossref",
+        "first-page": "41",
+        "DOI": "10.1016/j.rcim.2018.07.006",
+        "article-title": "The effectiveness of virtual environments in developing collaborative strategies between industrial robots and humans",
+        "volume": "55",
+        "author": "Oyekan",
+        "year": "2019",
+        "journal-title": "Robot. Comput. Integr. Manuf."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0126",
+        "first-page": "1",
+        "article-title": "Intelligent manufacturing management system based on data mining in artificial intelligence energy-saving resources",
+        "author": "Guo",
+        "year": "2022",
+        "journal-title": "Soft Comput."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0127",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1016/j.cirp.2019.04.006",
+        "article-title": "Designing assembly lines with humans and collaborative robots: a genetic approach",
+        "volume": "68",
+        "author": "Dalle Mura",
+        "year": "2019",
+        "journal-title": "CIRP Ann."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0128",
+        "doi-asserted-by": "crossref",
+        "first-page": "477",
+        "DOI": "10.1016/j.procir.2012.07.082",
+        "article-title": "An empirical study of the energy consumption in automotive assembly",
+        "volume": "3",
+        "author": "Fysikopoulos",
+        "year": "2012",
+        "journal-title": "Procedia Cirp"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0129",
+        "doi-asserted-by": "crossref",
+        "first-page": "421",
+        "DOI": "10.1016/j.procir.2013.06.127",
+        "article-title": "Monitoring and control of manufacturing processes: a review",
+        "volume": "8",
+        "author": "Stavropoulos",
+        "year": "2013",
+        "journal-title": "Procedia CIRP"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0130",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.jclepro.2021.129299",
+        "article-title": "A transfer-learning based energy consumption modeling method for industrial robots",
+        "volume": "325",
+        "author": "Yan",
+        "year": "2021",
+        "journal-title": "J. Clean. Prod."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0131",
+        "doi-asserted-by": "crossref",
+        "first-page": "643",
+        "DOI": "10.1016/S0007-8506(07)60033-X",
+        "article-title": "Maintenance: changing role in life cycle management",
+        "volume": "53",
+        "author": "Takata",
+        "year": "2004",
+        "journal-title": "CIRP Ann."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0132",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.rcim.2021.102287",
+        "article-title": "A practical and synchronized data acquisition network architecture for industrial robot predictive maintenance in manufacturing assembly lines",
+        "volume": "74",
+        "author": "Izagirre",
+        "year": "2022",
+        "journal-title": "Robot. Comput. Integr. Manuf."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0133",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.rcim.2021.102177",
+        "article-title": "Degradation curves integration in physics-based models: towards the predictive maintenance of industrial robots",
+        "volume": "71",
+        "author": "Aivaliotis",
+        "year": "2021",
+        "journal-title": "Robot. Comput. Integr. Manuf."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0134",
+        "doi-asserted-by": "crossref",
+        "first-page": "62",
+        "DOI": "10.1016/j.procir.2021.11.011",
+        "article-title": "Towards data acquisition for predictive maintenance of industrial robots",
+        "volume": "104",
+        "author": "Nentwich",
+        "year": "2021",
+        "journal-title": "Procedia CIRP"
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0135",
+        "doi-asserted-by": "crossref",
+        "first-page": "3251",
+        "DOI": "10.1007/s00170-018-2093-8",
+        "article-title": "Initiating predictive maintenance for a conveyor motor in a bottling plant using industry 4.0 concepts",
+        "volume": "97",
+        "author": "Kiangala",
+        "year": "2018",
+        "journal-title": "Int. J. Adv. Manuf. Technol."
+      },
+      {
+        "key": "10.1016/j.cogr.2023.05.003_bib0136",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1186/s40887-019-0029-5",
+        "article-title": "The quality management ecosystem for predictive maintenance in the Industry 4.0 era",
+        "volume": "5",
+        "author": "Lee",
+        "year": "2019",
+        "journal-title": "Int. J. Qual. Innov."
+      }
+    ],
+    "container-title": [
+      "Cognitive Robotics"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S2667241323000174?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S2667241323000174?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          9,
+          9
+        ]
+      ],
+      "date-time": "2025-09-09T08:08:08Z",
+      "timestamp": 1757405288000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2667241323000174"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "references-count": 136,
+    "alternative-id": [
+      "S2667241323000174"
+    ],
+    "URL": "https://doi.org/10.1016/j.cogr.2023.05.003",
+    "relation": {},
+    "ISSN": [
+      "2667-2413"
+    ],
+    "issn-type": [
+      {
+        "value": "2667-2413",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "Optimization of energy consumption in industrial robots, a review",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Cognitive Robotics",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.cogr.2023.05.003",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "© 2023 The Authors. Publishing Services by Elsevier B.V. on behalf of KeAi Communications Co. Ltd.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ]
+  },
+  "accepted": true
+}

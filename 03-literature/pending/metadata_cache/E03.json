@@ -1,0 +1,376 @@
+{
+  "id": "E03",
+  "checked_at": "2026-12-06",
+  "source_title": "Time-optimal path tracking for robots under dynamics constraints based on convex optimization",
+  "source_url": "https://www.cambridge.org/core/journals/robotica/article/abs/timeoptimal-path-tracking-for-robots-under-dynamics-constraints-based-on-convex-optimization/AC2CEFF7B754F846499CE072D2DB2CDE",
+  "endpoint": "https://api.crossref.org/works?query.title=Time-optimal+path+tracking+for+robots+under+dynamics+constraints+based+on+convex+optimization&rows=3",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          9
+        ]
+      ],
+      "date-time": "2026-01-09T23:36:34Z",
+      "timestamp": 1768001794427,
+      "version": "3.49.0"
+    },
+    "reference-count": 29,
+    "publisher": "Cambridge University Press (CUP)",
+    "issue": "9",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2015,
+              4,
+              15
+            ]
+          ],
+          "date-time": "2015-04-15T00:00:00Z",
+          "timestamp": 1429056000000
+        },
+        "content-version": "unspecified",
+        "delay-in-days": 0,
+        "URL": "https://www.cambridge.org/core/terms"
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Robotica"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2016,
+          9
+        ]
+      ]
+    },
+    "abstract": "<jats:title>SUMMARY</jats:title><jats:p>To fully utilize the dynamic performance of robotic manipulators and enforce minimum motion time in path tracking, the problem of minimum time path tracking for robotic manipulators under confined torque, change rate of the torque, and voltage of the DC motor is considered. The main contribution is the introduction of the concepts of virtual change rate of the torque and the virtual voltage, which are linear functions in the state and control variables and are shown to be very tight approximation to the real ones. As a result, the computationally challenging non-convex minimum time path tracking problem is reduced to a convex optimization problem which can be solved efficiently. It is also shown that introducing dynamics constraints can significantly improve the motion precision without costing much in motion time, especially in the case of high speed motion. Extensive simulations are presented to demonstrate the effectiveness of the proposed approach.</jats:p>",
+    "DOI": "10.1017/s0263574715000247",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2015,
+          4,
+          15
+        ]
+      ],
+      "date-time": "2015-04-15T05:07:06Z",
+      "timestamp": 1429074426000
+    },
+    "page": "2116-2139",
+    "source": "Crossref",
+    "is-referenced-by-count": 25,
+    "title": [
+      "Time-optimal path tracking for robots under dynamics constraints based on convex optimization"
+    ],
+    "prefix": "10.1017",
+    "volume": "34",
+    "author": [
+      {
+        "given": "Qiang",
+        "family": "Zhang",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Shurong",
+        "family": "Li",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Jian-Xin",
+        "family": "Guo",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Xiao-Shan",
+        "family": "Gao",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "member": "56",
+    "published-online": {
+      "date-parts": [
+        [
+          2015,
+          4,
+          15
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "S0263574715000247_ref29",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1007/978-3-642-04074-0",
+        "volume-title": "Shape Interrogation for Computer Aided Design and Manufacturing",
+        "author": "Patrikalakis",
+        "year": "2002"
+      },
+      {
+        "key": "S0263574715000247_ref16",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.15837/ijccc.2015.1.1571"
+      },
+      {
+        "key": "S0263574715000247_ref22",
+        "first-page": "2111",
+        "article-title": "Robust adaptive motion/force tracking control design for uncertain constrained robot manipulators",
+        "volume": "40",
+        "author": "Chiu",
+        "year": "2004",
+        "journal-title": "Automatica"
+      },
+      {
+        "key": "S0263574715000247_ref5",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.ijmachtools.2008.01.002"
+      },
+      {
+        "key": "S0263574715000247_ref28",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/JRA.1987.1087090"
+      },
+      {
+        "key": "S0263574715000247_ref23",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0377-0427(00)00305-8"
+      },
+      {
+        "key": "S0263574715000247_ref18",
+        "doi-asserted-by": "crossref",
+        "unstructured": "M. Tarkiainen and Z. Shiller , “Time Optimal Motions of Manipulators with Actuator Dynamics,” IEEE International Conference on Robotics and Automation Atlanta (1993).",
+        "DOI": "10.1109/ROBOT.1993.291873"
+      },
+      {
+        "key": "S0263574715000247_ref17",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/70.68075"
+      },
+      {
+        "key": "S0263574715000247_ref9",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/(SICI)1097-4563(200005)17:5<233::AID-ROB1>3.0.CO;2-Y"
+      },
+      {
+        "key": "S0263574715000247_ref1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/70.313107"
+      },
+      {
+        "key": "S0263574715000247_ref15",
+        "doi-asserted-by": "crossref",
+        "unstructured": "P. Reynoso-Mora , W. Chen and M. Tomizuka , “On the time-optimal trajectory planning and control of robotic manipulators along predefined paths,” Proceedings of the 2013 American Control Conference Washington DC, USA (2013) pp. 371–377.",
+        "DOI": "10.1109/ACC.2013.6579865"
+      },
+      {
+        "key": "S0263574715000247_ref25",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s00170-012-4450-3"
+      },
+      {
+        "key": "S0263574715000247_ref19",
+        "doi-asserted-by": "crossref",
+        "unstructured": "T. Ardeshiri , M. Norrlof , J. Lofberg and A. Hansson , “Convex Optimization Approach for Time-Optimal Path Tracking of Robots with Speed Dependent Constraints,” 18th IFAC World Congress Milano, Italy (2011).",
+        "DOI": "10.3182/20110828-6-IT-1002.01136"
+      },
+      {
+        "key": "S0263574715000247_ref20",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Q. Zhang , S. Li and X. S. Gao , “Practical Smooth Minimum Time Trajectory Planning for Path Following Robotic Manipulators,” Proceedings of The 2013 American Control Conference, Washington DC (2013) pp. 2784–2789.",
+        "DOI": "10.1109/ACC.2013.6580255"
+      },
+      {
+        "key": "S0263574715000247_ref13",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1017/S0263574713000039"
+      },
+      {
+        "key": "S0263574715000247_ref21",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TRO.2013.2277565"
+      },
+      {
+        "key": "S0263574715000247_ref11",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1017/S0263574712000628"
+      },
+      {
+        "key": "S0263574715000247_ref8",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1177/027836498500400301"
+      },
+      {
+        "key": "S0263574715000247_ref10",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TAC.2009.2028959"
+      },
+      {
+        "key": "S0263574715000247_ref24",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s00170-013-5083-x"
+      },
+      {
+        "key": "S0263574715000247_ref3",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.ijmachtools.2007.03.006"
+      },
+      {
+        "key": "S0263574715000247_ref6",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TRO.2009.2035744"
+      },
+      {
+        "key": "S0263574715000247_ref4",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.rcim.2007.04.001"
+      },
+      {
+        "key": "S0263574715000247_ref27",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1201/9781420036114"
+      },
+      {
+        "key": "S0263574715000247_ref26",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s11424-013-3180-4"
+      },
+      {
+        "key": "S0263574715000247_ref2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.rcim.2006.07.002"
+      },
+      {
+        "key": "S0263574715000247_ref7",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.rcim.2012.02.006"
+      },
+      {
+        "key": "S0263574715000247_ref14",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/70.56659"
+      },
+      {
+        "key": "S0263574715000247_ref12",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s11424-013-3175-1"
+      }
+    ],
+    "container-title": [
+      "Robotica"
+    ],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0263574715000247",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2023,
+          8,
+          9
+        ]
+      ],
+      "date-time": "2023-08-09T13:05:11Z",
+      "timestamp": 1691586311000
+    },
+    "score": 61.063232,
+    "resource": {
+      "primary": {
+        "URL": "https://www.cambridge.org/core/product/identifier/S0263574715000247/type/journal_article"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          4,
+          15
+        ]
+      ]
+    },
+    "references-count": 29,
+    "journal-issue": {
+      "issue": "9",
+      "published-print": {
+        "date-parts": [
+          [
+            2016,
+            9
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "S0263574715000247"
+    ],
+    "URL": "https://doi.org/10.1017/s0263574715000247",
+    "ISSN": [
+      "0263-5747",
+      "1469-8668"
+    ],
+    "issn-type": [
+      {
+        "value": "0263-5747",
+        "type": "print"
+      },
+      {
+        "value": "1469-8668",
+        "type": "electronic"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2015,
+          4,
+          15
+        ]
+      ]
+    }
+  },
+  "accepted": true
+}

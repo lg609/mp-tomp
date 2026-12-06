@@ -1,0 +1,14 @@
+{
+  "imported": 176,
+  "canonical": 176,
+  "duplicates": 0,
+  "metadata_matched": 78,
+  "conflicts": 88,
+  "incomplete": 98,
+  "by_topic": {
+    "D": 34,
+    "V": 47,
+    "E": 22,
+    "L": 73
+  }
+}

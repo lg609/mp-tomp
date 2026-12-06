@@ -1,0 +1,821 @@
+{
+  "id": "V13",
+  "checked_at": "2026-12-06",
+  "source_title": "An adaptive trajectory vibration suppression method for robots considering pose-dependent dynamics",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S0736584526002772",
+  "endpoint": "https://api.crossref.org/works?query.title=An+adaptive+trajectory+vibration+suppression+method+for+robots+considering+pose-dependent+dynamics&rows=3",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ],
+      "date-time": "2026-12-01T06:07:22Z",
+      "timestamp": 1796105242693,
+      "version": "4.11.3"
+    },
+    "reference-count": 45,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2027,
+              4,
+              1
+            ]
+          ],
+          "date-time": "2027-04-01T00:00:00Z",
+          "timestamp": 1806537600000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2027,
+              4,
+              1
+            ]
+          ],
+          "date-time": "2027-04-01T00:00:00Z",
+          "timestamp": 1806537600000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2027,
+              4,
+              1
+            ]
+          ],
+          "date-time": "2027-04-01T00:00:00Z",
+          "timestamp": 1806537600000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-017"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2027,
+              4,
+              1
+            ]
+          ],
+          "date-time": "2027-04-01T00:00:00Z",
+          "timestamp": 1806537600000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-037"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2027,
+              4,
+              1
+            ]
+          ],
+          "date-time": "2027-04-01T00:00:00Z",
+          "timestamp": 1806537600000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-012"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2027,
+              4,
+              1
+            ]
+          ],
+          "date-time": "2027-04-01T00:00:00Z",
+          "timestamp": 1806537600000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-029"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2027,
+              4,
+              1
+            ]
+          ],
+          "date-time": "2027-04-01T00:00:00Z",
+          "timestamp": 1806537600000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-004"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100001809",
+        "name": "National Natural Science Foundation of China",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/501100001809",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Robotics and Computer-Integrated Manufacturing"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2027,
+          4
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.rcim.2026.103457",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          10
+        ]
+      ],
+      "date-time": "2026-11-10T17:37:30Z",
+      "timestamp": 1794332250000
+    },
+    "page": "103457",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "special_numbering": "C",
+    "title": [
+      "An adaptive trajectory vibration suppression method for robots considering pose-dependent dynamics"
+    ],
+    "prefix": "10.1016",
+    "volume": "104",
+    "author": [
+      {
+        "given": "Hongwei",
+        "family": "Sun",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xu",
+        "family": "Tang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jixiang",
+        "family": "Yang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Han",
+        "family": "Ding",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "key": "10.1016/j.rcim.2026.103457_b1",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.rcim.2026.103340",
+        "article-title": "PAEAR: Point clouds area exploration and active recognition method driven by reinforcement learning for robotic welding",
+        "volume": "102",
+        "author": "Tao",
+        "year": "2026",
+        "journal-title": "Robot. Comput.-Integr. Manuf."
+      },
+      {
+        "key": "10.1016/j.rcim.2026.103457_b2",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.rcim.2026.103315",
+        "article-title": "Innovation in robot welding trajectory control: Online synchronous planning of welding paths and torch postures for structures with unknown spatial geometries",
+        "volume": "101",
+        "author": "Wang",
+        "year": "2026",
+        "journal-title": "Robot. Comput.-Integr. Manuf."
+      },
+      {
+        "key": "10.1016/j.rcim.2026.103457_b3",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.ymssp.2024.112056",
+        "article-title": "Robotic MAG welding defects and quality assessment with a defect threshold decision model-driven method",
+        "volume": "224",
+        "author": "Zhu",
+        "year": "2025",
+        "journal-title": "Mech. Syst. Signal Process."
+      },
+      {
+        "key": "10.1016/j.rcim.2026.103457_b4",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.rcim.2026.103243",
+        "article-title": "A novel robotic welding trajectory planning system for steel structure workpieces based on vision-guided virtual assembly",
+        "volume": "100",
+        "author": "Sun",
+        "year": "2026",
+        "journal-title": "Robot. Comput.-Integr. Manuf."
+      },
+      {
+        "key": "10.1016/j.rcim.2026.103457_b5",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.rcim.2026.103263",
+        "article-title": "An MVUN-DP skill library-driven embodied AI robotic assembly method with LLMs",
+        "volume": "100",
+        "author": "Wang",
+        "year": "2026",
+        "journal-title": "Robot. Comput.-Integr. Manuf."
+      },
+      {
+        "key": "10.1016/j.rcim.2026.103457_b6",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.rcim.2026.103268",
+        "article-title": "Vlabot: A human vision–language–action models interaction framework for robotic assembly",
+        "volume": "100",
+        "author": "Wang",
+        "year": "2026",
+        "journal-title": "Robot. Comput.-Integr. Manuf."
+      },
+      {
+        "key": "10.1016/j.rcim.2026.103457_b7",
+        "doi-asserted-by": "crossref",
+        "first-page": "1081",
+        "DOI": "10.1016/j.jmsy.2026.04.025",
+        "article-title": "An improved soft actor-critic for multi-objective human-robot collaborative scheduling in aircraft moving assembly lines",
+        "volume": "86",
+        "author": "Wei",
+        "year": "2026",
+        "journal-title": "J. Manuf. Syst."
+      },
+      {
+        "key": "10.1016/j.rcim.2026.103457_b8",
+        "doi-asserted-by": "crossref",
+        "first-page": "1202",
+        "DOI": "10.1016/j.jmsy.2026.04.038",
+        "article-title": "Handedness-aware motion mapping for human-robot teleoperation via meta-motion alignment and trajectory reconstruction",
+        "volume": "86",
+        "author": "Tao",
+        "year": "2026",
+        "journal-title": "J. Manuf. Syst."
+      },
+      {
+        "key": "10.1016/j.rcim.2026.103457_b9",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.ymssp.2025.113483",
+        "article-title": "An online monitoring approach of grinding wheel wear condition for robotic weld grinding based on enhanced CNN-GRU model",
+        "volume": "241",
+        "author": "Ge",
+        "year": "2025",
+        "journal-title": "Mech. Syst. Signal Process."
+      },
+      {
+        "key": "10.1016/j.rcim.2026.103457_b10",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.rcim.2026.103345",
+        "article-title": "Compliant manipulation in robotics manufacturing: Theories, technologies, applications, and trends",
+        "volume": "103",
+        "author": "Tang",
+        "year": "2027",
+        "journal-title": "Robot. Comput.-Integr. Manuf."
+      },
+      {
+        "key": "10.1016/j.rcim.2026.103457_b11",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.ymssp.2024.111379",
+        "article-title": "Active vibration control in robotic grinding using six-axis acceleration feedback",
+        "volume": "214",
+        "author": "Wu",
+        "year": "2024",
+        "journal-title": "Mech. Syst. Signal Process."
+      },
+      {
+        "key": "10.1016/j.rcim.2026.103457_b12",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.ymssp.2025.113130",
+        "article-title": "Vibration control for thin-walled parts grinding through parallel magnetorheological absorber",
+        "volume": "237",
+        "author": "Xu",
+        "year": "2025",
+        "journal-title": "Mech. Syst. Signal Process."
+      },
+      {
+        "key": "10.1016/j.rcim.2026.103457_b13",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.rcim.2025.103219",
+        "article-title": "A review on cutting chatter detection and suppression in robotic milling",
+        "volume": "100",
+        "author": "Li",
+        "year": "2026",
+        "journal-title": "Robot. Comput.-Integr. Manuf."
+      },
+      {
+        "key": "10.1016/j.rcim.2026.103457_b14",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.rcim.2026.103237",
+        "article-title": "Physics-informed prediction of modal parameters and stability analysis for robotic mirror milling",
+        "volume": "100",
+        "author": "Chen",
+        "year": "2026",
+        "journal-title": "Robot. Comput.-Integr. Manuf."
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.rcim.2026.103457_b15",
+        "doi-asserted-by": "crossref",
+        "first-page": "874",
+        "DOI": "10.1016/j.dt.2020.04.013",
+        "article-title": "Finite-time tracking control and vibration suppression based on the concept of virtual control force for flexible two-link space robot",
+        "volume": "17",
+        "author": "Lei",
+        "year": "2021",
+        "journal-title": "Def. Technol."
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.rcim.2026.103457_b16",
+        "doi-asserted-by": "crossref",
+        "first-page": "4840",
+        "DOI": "10.1109/TIE.2017.2772157",
+        "article-title": "Position control for flexible joint robot based on online gravity compensation with vibration suppression",
+        "volume": "65",
+        "author": "Sun",
+        "year": "2017",
+        "journal-title": "IEEE Trans. Ind. Electron."
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.rcim.2026.103457_b17",
+        "doi-asserted-by": "crossref",
+        "first-page": "2035",
+        "DOI": "10.1007/s11071-012-0596-7",
+        "article-title": "Fuzzy adaptive dynamic surface control for a single-link flexible-joint robot",
+        "volume": "70",
+        "author": "Li",
+        "year": "2012",
+        "journal-title": "Nonlinear Dynam."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.rcim.2026.103457_b18",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1115/1.4037265",
+        "article-title": "Robust iterative learning control for vibration suppression of industrial robot manipulators",
+        "volume": "140",
+        "author": "Wang",
+        "year": "2018",
+        "journal-title": "J. Dyn. Syst. Meas. Control."
+      },
+      {
+        "issue": "14",
+        "key": "10.1016/j.rcim.2026.103457_b19",
+        "doi-asserted-by": "crossref",
+        "first-page": "2187",
+        "DOI": "10.1177/1077546311403181",
+        "article-title": "An intelligent sliding mode controller for vibration suppression in flexible structures",
+        "volume": "17",
+        "author": "Li",
+        "year": "2011",
+        "journal-title": "J. Vib. Control"
+      },
+      {
+        "key": "10.1016/j.rcim.2026.103457_b20",
+        "series-title": "2018 International Power Electronics Conference (IPEC-Niigata 2018-ECCE Asia)",
+        "first-page": "1666",
+        "article-title": "H∞ control-based vibration suppression in robot arm with strain wave gearing",
+        "author": "Trung",
+        "year": "2018"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.rcim.2026.103457_b21",
+        "doi-asserted-by": "crossref",
+        "first-page": "1256",
+        "DOI": "10.1177/14613484251315522",
+        "article-title": "Active disturbance rejection control for reducing vehicle body displacement based on an extended state observer and dynamic fuzzy techniques",
+        "volume": "44",
+        "author": "Nguyen",
+        "year": "2025",
+        "journal-title": "J. Low Freq. Noise, Vib. Act. Control."
+      },
+      {
+        "issue": "10",
+        "key": "10.1016/j.rcim.2026.103457_b22",
+        "doi-asserted-by": "crossref",
+        "first-page": "1971",
+        "DOI": "10.1109/TSMC.2018.2882734",
+        "article-title": "Boundary adaptive robust control of a flexible riser system with input nonlinearities",
+        "volume": "49",
+        "author": "Zhao",
+        "year": "2018",
+        "journal-title": "IEEE Trans. Syst. Man, Cybern.: Syst."
+      },
+      {
+        "issue": "8",
+        "key": "10.1016/j.rcim.2026.103457_b23",
+        "doi-asserted-by": "crossref",
+        "first-page": "5023",
+        "DOI": "10.1109/TIE.2015.2400427",
+        "article-title": "Vibration control of a flexible beam with output constraint",
+        "volume": "62",
+        "author": "He",
+        "year": "2015",
+        "journal-title": "IEEE Trans. Ind. Electron."
+      },
+      {
+        "key": "10.1016/j.rcim.2026.103457_b24",
+        "doi-asserted-by": "crossref",
+        "first-page": "318",
+        "DOI": "10.1016/j.jsv.2018.02.034",
+        "article-title": "Dynamic modeling and adaptive vibration suppression of a high-speed macro-micro manipulator",
+        "volume": "422",
+        "author": "Yang",
+        "year": "2018",
+        "journal-title": "J. Sound Vib."
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.rcim.2026.103457_b25",
+        "doi-asserted-by": "crossref",
+        "first-page": "5973",
+        "DOI": "10.1109/TCYB.2021.3064865",
+        "article-title": "Vibration control of a constrained two-link flexible robotic manipulator with fixed-time convergence",
+        "volume": "52",
+        "author": "He",
+        "year": "2021",
+        "journal-title": "IEEE Trans. Cybern."
+      },
+      {
+        "key": "10.1016/j.rcim.2026.103457_b26",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.engappai.2022.105028",
+        "article-title": "Error model-oriented vibration suppression control of free-floating space robot with flexible joints based on adaptive neural network",
+        "volume": "114",
+        "author": "Zhang",
+        "year": "2022",
+        "journal-title": "Eng. Appl. Artif. Intell."
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.rcim.2026.103457_b27",
+        "doi-asserted-by": "crossref",
+        "first-page": "753",
+        "DOI": "10.1109/TNNLS.2015.2511658",
+        "article-title": "Model-based reinforcement learning for infinite-horizon approximate optimal tracking",
+        "volume": "28",
+        "author": "Kamalapurkar",
+        "year": "2016",
+        "journal-title": "IEEE Trans. Neural Networks Learn. Syst."
+      },
+      {
+        "issue": "12",
+        "key": "10.1016/j.rcim.2026.103457_b28",
+        "doi-asserted-by": "crossref",
+        "first-page": "7326",
+        "DOI": "10.1109/TSMC.2020.2975232",
+        "article-title": "Reinforcement learning control of a flexible two-link manipulator: An experimental investigation",
+        "volume": "51",
+        "author": "He",
+        "year": "2020",
+        "journal-title": "IEEE Trans. Syst. Man, Cybern.: Syst."
+      },
+      {
+        "key": "10.1016/j.rcim.2026.103457_b29",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.asoc.2023.110756",
+        "article-title": "Deep reinforcement learning with reward shaping for tracking control and vibration suppression of flexible link manipulator",
+        "volume": "152",
+        "author": "Viswanadhapalli",
+        "year": "2024",
+        "journal-title": "Appl. Soft Comput."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.rcim.2026.103457_b30",
+        "doi-asserted-by": "crossref",
+        "first-page": "76",
+        "DOI": "10.1115/1.2894142",
+        "article-title": "Preshaping command inputs to reduce system vibration",
+        "volume": "112",
+        "author": "Singer",
+        "year": "1990",
+        "journal-title": "J. Dyn. Syst. Meas. Control."
+      },
+      {
+        "key": "10.1016/j.rcim.2026.103457_b31",
+        "doi-asserted-by": "crossref",
+        "first-page": "364",
+        "DOI": "10.1016/j.ymssp.2017.01.036",
+        "article-title": "An improved input shaping design for an efficient sway control of a nonlinear 3D overhead crane with friction",
+        "volume": "92",
+        "author": "Maghsoudi",
+        "year": "2017",
+        "journal-title": "Mech. Syst. Signal Process."
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.rcim.2026.103457_b32",
+        "doi-asserted-by": "crossref",
+        "first-page": "1410",
+        "DOI": "10.1109/TCST.2010.2093135",
+        "article-title": "Reducing vibration by digital filtering and input shaping",
+        "volume": "19",
+        "author": "Singhose",
+        "year": "2011",
+        "journal-title": "IEEE Trans. Control Syst. Technol."
+      },
+      {
+        "key": "10.1016/j.rcim.2026.103457_b33",
+        "article-title": "A hybrid vibration suppression method based on PID control and input shaping in minimally invasive surgical robots",
+        "author": "Zhou",
+        "year": "2025",
+        "journal-title": "Measurement"
+      },
+      {
+        "key": "10.1016/j.rcim.2026.103457_b34",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.rineng.2025.108010",
+        "article-title": "Residual vibration suppression of a flexible heavy-duty multi-joint robotic manipulator using linear quadratic regulator and optimal input shaper",
+        "author": "Wang",
+        "year": "2025",
+        "journal-title": "Results Eng."
+      },
+      {
+        "key": "10.1016/j.rcim.2026.103457_b35",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.mechmachtheory.2020.104072",
+        "article-title": "Vibration control of industrial robot arms by multi-mode time-varying input shaping",
+        "volume": "155",
+        "author": "Thomsen",
+        "year": "2021",
+        "journal-title": "Mech. Mach. Theory"
+      },
+      {
+        "key": "10.1016/j.rcim.2026.103457_b36",
+        "doi-asserted-by": "crossref",
+        "first-page": "584",
+        "DOI": "10.1016/j.ymssp.2018.09.003",
+        "article-title": "Comparison of various input shaping methods in rest-to-rest motion of the end-effecter of a rigid-flexible robotic system with large deformations capability",
+        "volume": "118",
+        "author": "Ghorbani",
+        "year": "2019",
+        "journal-title": "Mech. Syst. Signal Process."
+      },
+      {
+        "key": "10.1016/j.rcim.2026.103457_b37",
+        "article-title": "Global vibration suppression of an industrial manipulator through trajectory planning based on local flexible mode identification",
+        "author": "Hu",
+        "year": "2026",
+        "journal-title": "IEEE Trans. Autom. Sci. Eng."
+      },
+      {
+        "key": "10.1016/j.rcim.2026.103457_b38",
+        "doi-asserted-by": "crossref",
+        "first-page": "35",
+        "DOI": "10.1016/j.rcim.2018.05.009",
+        "article-title": "Preshaping input trajectories of industrial robots for vibration suppression",
+        "volume": "54",
+        "author": "Kim",
+        "year": "2018",
+        "journal-title": "Robot. Comput.-Integr. Manuf."
+      },
+      {
+        "issue": "10",
+        "key": "10.1016/j.rcim.2026.103457_b39",
+        "doi-asserted-by": "crossref",
+        "first-page": "1208",
+        "DOI": "10.1109/9.90238",
+        "article-title": "A simple PD controller for robots with elastic joints",
+        "volume": "36",
+        "author": "Tomei",
+        "year": "1991",
+        "journal-title": "IEEE Trans. Autom. Control"
+      },
+      {
+        "key": "10.1016/j.rcim.2026.103457_b40",
+        "doi-asserted-by": "crossref",
+        "first-page": "228",
+        "DOI": "10.1016/j.jmapro.2026.01.001",
+        "article-title": "A robotic grinding parameter optimization approach considering tool wear to guarantee material removal accuracy and surface quality",
+        "volume": "159",
+        "author": "Chen",
+        "year": "2026",
+        "journal-title": "J. Manuf. Process."
+      },
+      {
+        "key": "10.1016/j.rcim.2026.103457_b41",
+        "doi-asserted-by": "crossref",
+        "first-page": "1702",
+        "DOI": "10.1016/j.neucom.2017.10.028",
+        "article-title": "How priors of initial hyperparameters affect Gaussian process regression models",
+        "volume": "275",
+        "author": "Chen",
+        "year": "2018",
+        "journal-title": "Neurocomputing"
+      },
+      {
+        "key": "10.1016/j.rcim.2026.103457_b42",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.ymssp.2024.111817",
+        "article-title": "Vibration suppression of series elastic actuator used for robotic grinding based on reconstructed hybrid optimized input shaper",
+        "volume": "223",
+        "author": "Tang",
+        "year": "2025",
+        "journal-title": "Mech. Syst. Signal Process."
+      },
+      {
+        "key": "10.1016/j.rcim.2026.103457_b43",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.rcim.2023.102646",
+        "article-title": "Robotic compliant grinding of curved parts based on a designed active force-controlled end-effector with optimized series elastic component",
+        "volume": "86",
+        "author": "Chen",
+        "year": "2024",
+        "journal-title": "Robot. Comput.-Integr. Manuf."
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.rcim.2026.103457_b44",
+        "doi-asserted-by": "crossref",
+        "first-page": "7500",
+        "DOI": "10.1109/TMECH.2025.3580401",
+        "article-title": "A feedrate-force planning algorithm considering the hybrid dynamic constraints of the robotic compliant grinding system with active force control",
+        "volume": "30",
+        "author": "Qi",
+        "year": "2025",
+        "journal-title": "IEEE/ASME Trans. Mechatronics"
+      },
+      {
+        "key": "10.1016/j.rcim.2026.103457_b45",
+        "first-page": "1",
+        "article-title": "A novel data-driven prediction and compensation method for robot contour errors considering the joint dynamics",
+        "author": "Sun",
+        "year": "2026",
+        "journal-title": "IEEE/ASME Trans. Mechatronics"
+      }
+    ],
+    "container-title": [
+      "Robotics and Computer-Integrated Manufacturing"
+    ],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0736584526002772?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0736584526002772?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ],
+      "date-time": "2026-12-01T05:23:14Z",
+      "timestamp": 1796102594000
+    },
+    "score": 64.107216,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0736584526002772"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2027,
+          4
+        ]
+      ]
+    },
+    "references-count": 45,
+    "alternative-id": [
+      "S0736584526002772"
+    ],
+    "URL": "https://doi.org/10.1016/j.rcim.2026.103457",
+    "ISSN": [
+      "0736-5845"
+    ],
+    "issn-type": [
+      {
+        "value": "0736-5845",
+        "type": "print"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2027,
+          4
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "An adaptive trajectory vibration suppression method for robots considering pose-dependent dynamics",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Robotics and Computer-Integrated Manufacturing",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.rcim.2026.103457",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "© 2026 Elsevier Ltd. All rights are reserved, including those for text and data mining, AI training, and similar technologies.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ],
+    "article-number": "103457"
+  },
+  "accepted": true
+}

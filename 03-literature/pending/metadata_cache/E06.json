@@ -1,0 +1,1010 @@
+{
+  "id": "E06",
+  "checked_at": "2026-12-06",
+  "source_title": "A Review on Energy-Saving Optimization Methods for Robotic and Automatic Systems",
+  "source_url": "https://doi.org/10.3390/robotics6040039",
+  "endpoint": "https://api.crossref.org/works/10.3390%2Frobotics6040039",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ],
+      "date-time": "2026-11-28T17:08:43Z",
+      "timestamp": 1795885723547,
+      "version": "4.11.3"
+    },
+    "reference-count": 99,
+    "publisher": "MDPI AG",
+    "issue": "4",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2017,
+              12,
+              7
+            ]
+          ],
+          "date-time": "2017-12-07T00:00:00Z",
+          "timestamp": 1512604800000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Robotics"
+    ],
+    "abstract": "<jats:p>In the last decades, increasing energy prices and growing environmental awareness have driven engineers and scientists to find new solutions for reducing energy consumption in manufacturing. Although many processes of a high energy consumption (e.g., chemical, heating, etc.) are considered to have reached high levels of efficiency, this is not the case for many other industrial manufacturing activities. Indeed, this is the case for robotic and automatic systems, for which, in the past, the minimization of energy demand was not considered a design objective. The proper design and operation of industrial robots and automation systems represent a great opportunity for reducing energy consumption in the industry, for example, by the substitution with more efficient systems and the energy optimization of operation. This review paper classifies and analyses several methodologies and technologies that have been developed with the aim of providing a reference of existing methods, techniques and technologies for enhancing the energy performance of industrial robotic and mechatronic systems. Hardware and software methods, including several subcategories, are considered and compared, and emerging ideas and possible future perspectives are discussed.</jats:p>",
+    "DOI": "10.3390/robotics6040039",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2017,
+          12,
+          7
+        ]
+      ],
+      "date-time": "2017-12-07T11:49:10Z",
+      "timestamp": 1512647350000
+    },
+    "page": "39",
+    "update-policy": "https://doi.org/10.3390/mdpi_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 197,
+    "title": [
+      "A Review on Energy-Saving Optimization Methods for Robotic and Automatic Systems"
+    ],
+    "prefix": "10.3390",
+    "volume": "6",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-9226-5361",
+        "authenticated-orcid": false,
+        "given": "Giovanni",
+        "family": "Carabin",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Faculty of Science and Technology, Free University of Bozen-Bolzano, 39100 Bolzano, Italy"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5760-4468",
+        "authenticated-orcid": false,
+        "given": "Erich",
+        "family": "Wehrle",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Faculty of Science and Technology, Free University of Bozen-Bolzano, 39100 Bolzano, Italy"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Renato",
+        "family": "Vidoni",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Faculty of Science and Technology, Free University of Bozen-Bolzano, 39100 Bolzano, Italy"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "1968",
+    "published-online": {
+      "date-parts": [
+        [
+          2017,
+          12,
+          7
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "ref_1",
+        "doi-asserted-by": "crossref",
+        "first-page": "376",
+        "DOI": "10.1108/01439910710774386",
+        "article-title": "The DLR lightweight robot: Design and control concepts for robots in human environments",
+        "volume": "34",
+        "author": "Haddadin",
+        "year": "2007",
+        "journal-title": "Ind. Robot"
+      },
+      {
+        "key": "ref_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Aziz, M., Zhanibek, M., Elsayed, A., Abdulrazic, M., Yahya, S., Almurib, H., and Moghavvemi, M. (2016, January 2–6). Design and analysis of a proposed light weight three DOF planar industrial manipulator. Proceedings of the IAS IEEE 52nd Annual Meeting on Industry Application Society, Portland, OR, USA.",
+        "DOI": "10.1109/IAS.2016.7731858"
+      },
+      {
+        "key": "ref_3",
+        "doi-asserted-by": "crossref",
+        "first-page": "576",
+        "DOI": "10.3182/20120905-3-HR-2030.00148",
+        "article-title": "Development of the fragmented-motion-segment concept for flexible joint robots to raise energy efficiency in handling tasks",
+        "volume": "45",
+        "year": "2012",
+        "journal-title": "IFAC Proce. Vol."
+      },
+      {
+        "key": "ref_4",
+        "unstructured": "Li, Y., and Bone, G. (August, January 29). Are parallel manipulators more energy efficient?. Proceedings of the IEEE International Symposium on Computational Intelligence in Robotics and Automation, Banff, AB, Canada."
+      },
+      {
+        "key": "ref_5",
+        "doi-asserted-by": "crossref",
+        "first-page": "127",
+        "DOI": "10.1016/j.procir.2014.10.087",
+        "article-title": "Energy efficiency evaluation of an underactuated robot in comparison to traditional robot kinematics",
+        "volume": "23",
+        "author": "Glodde",
+        "year": "2014",
+        "journal-title": "Procedia CIRP"
+      },
+      {
+        "key": "ref_6",
+        "doi-asserted-by": "crossref",
+        "first-page": "324",
+        "DOI": "10.1108/01439910810876427",
+        "article-title": "The DLR MIRO: A versatile lightweight robot for surgical applications",
+        "volume": "35",
+        "author": "Hagn",
+        "year": "2008",
+        "journal-title": "Ind. Robot"
+      },
+      {
+        "key": "ref_7",
+        "unstructured": "Hirzinger, G., Sporer, N., Albu-Schäffer, A., Hähnle, M., Krenn, R., Pascucci, A., and Schedl, M. (2002, January 11–15). DLR’s torque-controlled light weight robot III - Are we reaching the technological limits now?. Proceedings of the IEEE International Conference on Robotics and Automation, Washington, DC, USA."
+      },
+      {
+        "key": "ref_8",
+        "doi-asserted-by": "crossref",
+        "first-page": "529",
+        "DOI": "10.1016/j.mechatronics.2008.07.001",
+        "article-title": "A reduction ratio for minimizing dissipated energy in a mechatronic system with a gear train",
+        "volume": "18",
+        "author": "Izumi",
+        "year": "2008",
+        "journal-title": "Mechatronics"
+      },
+      {
+        "key": "ref_9",
+        "doi-asserted-by": "crossref",
+        "first-page": "551",
+        "DOI": "10.1109/TASE.2008.2010880",
+        "article-title": "Optimal design of gear ratios and offset for energy conservation of an articulated manipulator",
+        "volume": "6",
+        "author": "Izumi",
+        "year": "2009",
+        "journal-title": "IEEE Trans. Autom. Sci. Eng."
+      },
+      {
+        "key": "ref_10",
+        "unstructured": "Kim, Y.J. (October, January 28). Design of low inertia manipulator with high stiffness and strength using tension amplifying mechanisms. Proceedings of the IEEE International Conference on Intelligent Robots and Systems, Hamburg, Germany."
+      },
+      {
+        "key": "ref_11",
+        "doi-asserted-by": "crossref",
+        "first-page": "345",
+        "DOI": "10.1007/s40684-015-0042-7",
+        "article-title": "Energy-saving method of parallel mechanism by redundant actuation",
+        "volume": "2",
+        "author": "Lee",
+        "year": "2015",
+        "journal-title": "Int. J. Precis. Eng. Manuf. Green Technol."
+      },
+      {
+        "key": "ref_12",
+        "doi-asserted-by": "crossref",
+        "first-page": "30",
+        "DOI": "10.1109/37.184790",
+        "article-title": "Design and experiments for a coupled tendon-driven manipulator",
+        "volume": "13",
+        "author": "Ma",
+        "year": "1993",
+        "journal-title": "IEEE Control Syst."
+      },
+      {
+        "key": "ref_13",
+        "unstructured": "Pratt, G.A., and Williamson, M.M. (1995, January 5–9). Series elastic actuators. Proceedings of the IEEE International Conference on Intelligent Robots and Systems, Pittsburgh, PA, USA."
+      },
+      {
+        "key": "ref_14",
+        "doi-asserted-by": "crossref",
+        "first-page": "63",
+        "DOI": "10.1016/j.mechatronics.2005.08.001",
+        "article-title": "Optimal selection of motor and gearhead in mechatronic applications",
+        "volume": "16",
+        "author": "Roos",
+        "year": "2006",
+        "journal-title": "Mechatronics"
+      },
+      {
+        "key": "ref_15",
+        "doi-asserted-by": "crossref",
+        "first-page": "877",
+        "DOI": "10.1016/j.rser.2009.10.018",
+        "article-title": "A review on electrical motors energy use and energy savings",
+        "volume": "14",
+        "author": "Saidur",
+        "year": "2010",
+        "journal-title": "Renew. Sustain. Energy Rev."
+      },
+      {
+        "key": "ref_16",
+        "doi-asserted-by": "crossref",
+        "first-page": "6869",
+        "DOI": "10.3390/s120606869",
+        "article-title": "Joint torque reduction of a three dimensional redundant planar manipulator",
+        "volume": "12",
+        "author": "Yahya",
+        "year": "2012",
+        "journal-title": "Sensors"
+      },
+      {
+        "key": "ref_17",
+        "doi-asserted-by": "crossref",
+        "first-page": "623",
+        "DOI": "10.1016/j.conengprac.2008.10.013",
+        "article-title": "By-pass valve control to improve energy efficiency of pneumatic drive system",
+        "volume": "17",
+        "author": "Yang",
+        "year": "2009",
+        "journal-title": "Control Eng. Pract."
+      },
+      {
+        "key": "ref_18",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Yin, H., Huang, S., He, M., and Li, J. (2016, January 5–7). An overall structure optimization for a light-weight robotic arm. Proceedings of the IEEE 11th Conference on Industrial Electronics and Applications, Hefei, China.",
+        "DOI": "10.1109/ICIEA.2016.7603872"
+      },
+      {
+        "key": "ref_19",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Ruiz, A., Fontes, J., and Da Silva, M. (2015, January 13–19). The influence of kinematic redundancies in the energy efficiency of planar parallel manipulators. Proceedings of the ASME International Mechanical Engineering Congress and Exposition, Houston, TX, USA.",
+        "DOI": "10.1115/IMECE2015-50278"
+      },
+      {
+        "key": "ref_20",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Gale, S., Eielsen, A., and Gravdahl, J. (2015, January 17–19). Modelling and simulation of a flywheel based energy storage system for an industrial manipulator. Proceedings of the IEEE International Conference on Industrial Technology, Seville, Spain.",
+        "DOI": "10.1109/ICIT.2015.7125120"
+      },
+      {
+        "key": "ref_21",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Xu, J., Yang, J., and Gao, J. (2011, January 20–22). An integrated kinetic energy recovery system for peak power transfer in 3-DOF mobile crane robot. Proceedings of the IEEE/SICE International Symposium on System Integration, Kyoto, Japan.",
+        "DOI": "10.1109/SII.2011.6147469"
+      },
+      {
+        "key": "ref_22",
+        "doi-asserted-by": "crossref",
+        "first-page": "444",
+        "DOI": "10.1016/j.autcon.2011.11.004",
+        "article-title": "Design and control of a closed-loop hydraulic energy-regenerative system",
+        "volume": "22",
+        "author": "Ho",
+        "year": "2012",
+        "journal-title": "Autom. Constr."
+      },
+      {
+        "key": "ref_23",
+        "doi-asserted-by": "crossref",
+        "first-page": "570",
+        "DOI": "10.1109/TMECH.2013.2250296",
+        "article-title": "An energy-saving pressure-compensated hydraulic system with electrical approach",
+        "volume": "19",
+        "author": "Wang",
+        "year": "2014",
+        "journal-title": "IEEE/ASME Trans. Mechatron."
+      },
+      {
+        "key": "ref_24",
+        "unstructured": "Luo, X., Sun, H., and Wang, J. (July, January 29). An energy efficient pneumatic-electrical system and control strategy development. Proceedings of the American Control Conference, San Francisco, CA, USA."
+      },
+      {
+        "key": "ref_25",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Wang, T., and Ren, H. (2016, January 1–3). Reduction of power consumption for fluidic soft robots using energy recovery technique. Proceedings of the IEEE International Conference on Information and Automation, Ningbo, China.",
+        "DOI": "10.1109/ICInfA.2016.7832039"
+      },
+      {
+        "key": "ref_26",
+        "first-page": "1969",
+        "article-title": "Comparative study on various KERS",
+        "volume": "3",
+        "author": "Kapoor",
+        "year": "2013",
+        "journal-title": "Lect. Notes Eng. Comput. Sci."
+      },
+      {
+        "key": "ref_27",
+        "doi-asserted-by": "crossref",
+        "first-page": "429",
+        "DOI": "10.1007/978-3-642-25553-3_53",
+        "article-title": "Research and application of elevator energy-saving devices with super capacitor to store energy",
+        "volume": "122",
+        "author": "Yao",
+        "year": "2011",
+        "journal-title": "Lect. Notes Electr. Eng."
+      },
+      {
+        "key": "ref_28",
+        "unstructured": "Wijenayake, A., Gilmore, T., Lukaszewski, R., Anderson, D., and Waltersdorf, G. (1997, January 5–9). Modeling and analysis of shared/common DC bus operation of AC drives (Part I). Proceedings of the IEEE Industry Applications Society Annual Meeting, New Orleans, LA, USA."
+      },
+      {
+        "key": "ref_29",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Meike, D., and Ribickis, L. (2011, January 24–27). Recuperated energy savings potential and approaches in industrial robotics. Proceedings of the IEEE International Conference on Automation Science and Engineering, Trieste, Italy.",
+        "DOI": "10.1109/CASE.2011.6042435"
+      },
+      {
+        "key": "ref_30",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Meike, D., and Rankis, I. (2012, January 9–12). New type of power converter for common-ground DC bus sharing to increase the energy efficiency in drive systems. Proceedings of the IEEE International Energy Conference and Exhibition, Florence, Italy.",
+        "DOI": "10.1109/EnergyCon.2012.6347757"
+      },
+      {
+        "key": "ref_31",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Meike, D., Senfelds, A., and Ribickis, L. (2013, January 10–13). Power converter for DC bus sharing to increase the energy efficiency in drive systems. Proceedings of the Industrial Electronics Conference, Vienna, Austria.",
+        "DOI": "10.1109/IECON.2013.6700329"
+      },
+      {
+        "key": "ref_32",
+        "first-page": "95",
+        "article-title": "Utilization of regeneration energy in industrial robots system",
+        "volume": "31",
+        "author": "Rankis",
+        "year": "2013",
+        "journal-title": "Power Electr. Eng."
+      },
+      {
+        "key": "ref_33",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Hunt, T., Berthelette, C., and Popovic, M. (2013, January 22–23). Linear One-to-Many (OTM) system. Proceedings of the IEEE Conference on Technologies for Practical Robot Applications, Woburn, MA, USA.",
+        "DOI": "10.1109/TePRA.2013.6556359"
+      },
+      {
+        "key": "ref_34",
+        "unstructured": "Jeoung, H., and Choi, J. (2000, January 23–27). High efficiency energy conversion and drives of flywheel energy storage system using high temperature superconductive magnetic bearings. Proceedings of the IEEE Conference on Power Engineering Society, Singapore."
+      },
+      {
+        "key": "ref_35",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Khalaf, P., and Richter, H. (2016, January 12–15). Parametric optimization of stored energy in robots with regenerative drive systems. Proceedings of the IEEE/ASME International Conference on Advanced Intelligent Mechatronics, Banff, AB, Canada.",
+        "DOI": "10.1109/AIM.2016.7576970"
+      },
+      {
+        "key": "ref_36",
+        "doi-asserted-by": "crossref",
+        "first-page": "10244",
+        "DOI": "10.3182/20140824-6-ZA-1003.00332",
+        "article-title": "Semiactive virtual control method for robots with regenerative energy-storing joints",
+        "volume": "19",
+        "author": "Richter",
+        "year": "2014",
+        "journal-title": "IFAC Proc. Vol."
+      },
+      {
+        "key": "ref_37",
+        "doi-asserted-by": "crossref",
+        "first-page": "131",
+        "DOI": "10.1016/j.procir.2014.10.091",
+        "article-title": "Energy consumption and dynamic behavior analysis of a six-axis industrial robot in an assembly system",
+        "volume": "23",
+        "author": "Paryanto",
+        "year": "2014",
+        "journal-title": "Procedia CIRP"
+      },
+      {
+        "key": "ref_38",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Abe, A. (2013, January 23–26). Minimum energy trajectory planning method for robot manipulator mounted on flexible base. Proceedings of the 9th Asian Control Conference, Istanbul, Turkey.",
+        "DOI": "10.1109/ASCC.2013.6606088"
+      },
+      {
+        "key": "ref_39",
+        "first-page": "19",
+        "article-title": "An effective trajectory planning method for simultaneously suppressing residual vibration and energy consumption of flexible structures",
+        "volume": "4",
+        "author": "Abe",
+        "year": "2016",
+        "journal-title": "Case Stud. Mech. Syst. Signal Process."
+      },
+      {
+        "key": "ref_40",
+        "first-page": "493",
+        "article-title": "Optimum trajectory generation for redundant/hyper-redundant manipulators",
+        "volume": "49",
+        "author": "Ayten",
+        "year": "2016",
+        "journal-title": "IFAC Proc. Vol."
+      },
+      {
+        "key": "ref_41",
+        "unstructured": "Bailón, W., Cardiel, E., Campos, I., and Paz, A. (2010, January 8–10). Mechanical energy optimization in trajectory planning for six DOF robot manipulators based on eighth-degree polynomial functions and a genetic algorithm. Proceedings of the 7th International Conference on Electrical Engineering, Computing Science and Automatic Control, Tuxtla Gutierrez, Mexico."
+      },
+      {
+        "key": "ref_42",
+        "unstructured": "Field, G., and Stepanenko, Y. (1996, January 22–28). Iterative dynamic programming: An approach to minimum energy trajectory planning for robotic manipulators. Proceedings of the IEEE International Conference on Robotics and Automation, Minneapolis, MN, USA."
+      },
+      {
+        "key": "ref_43",
+        "first-page": "1",
+        "article-title": "An minimum-energy-based high-degree polynomial trajectory planning and tracking control for an LCD glass-handling robot",
+        "volume": "4",
+        "author": "Fung",
+        "year": "2011",
+        "journal-title": "Int. J. Intell. Eng. Syst."
+      },
+      {
+        "key": "ref_44",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Fung, R.F., and Cheng, Y.H. (2011, January 1–3). Minimum-energy trajectory planning for an LCD glass-handling robot. Proceedings of the 4th International Conference on Intelligent Networks and Intelligent Systems, Kunming, China.",
+        "DOI": "10.1109/ICINIS.2011.28"
+      },
+      {
+        "key": "ref_45",
+        "unstructured": "Hsu, Y.L., Huang, M.S., and Fung, R.F. (July, January 30). Minimum-absolute-energy trajectory planning for a toggle mechanism driven by a PMSM. Proceedings of the International Conference on System Science and Engineering, Dalian, Liaoning, China."
+      },
+      {
+        "key": "ref_46",
+        "doi-asserted-by": "crossref",
+        "first-page": "2837",
+        "DOI": "10.1016/j.apm.2013.11.017",
+        "article-title": "Trajectory planning based on minimum absolute input energy for an LCD glass-handling robot",
+        "volume": "38",
+        "author": "Fung",
+        "year": "2014",
+        "journal-title": "Appl. Math. Model."
+      },
+      {
+        "key": "ref_47",
+        "doi-asserted-by": "crossref",
+        "first-page": "23",
+        "DOI": "10.1016/j.mechatronics.2013.11.004",
+        "article-title": "Energy-saving trajectory planning for a toggle mechanism driven by a PMSM",
+        "volume": "24",
+        "author": "Hsu",
+        "year": "2014",
+        "journal-title": "Mechatronics"
+      },
+      {
+        "key": "ref_48",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Hansen, C., Oltjen, J., Meike, D., and Ortmaier, T. (2012, January 20–24). Enhanced approach for energy-efficient trajectory generation of industrial robots. Proceedings of the IEEE International Conference on Automation Science and Engineering, Seoul, Korea.",
+        "DOI": "10.1109/CoASE.2012.6386343"
+      },
+      {
+        "key": "ref_49",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Hansen, C., Kotlarski, J., and Ortmaier, T. (2013, January 25–29). Experimental validation of advanced minimum energy robot trajectory optimization. Proceedings of the 16th International Conference on Advanced Robotics, Montevideo, Uruguay.",
+        "DOI": "10.1109/ICAR.2013.6766463"
+      },
+      {
+        "key": "ref_50",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Ho, P., Uchiyama, N., Sano, S., Sawada, K., Kato, A., and Yonezawa, T. (2012, January 16–18). Simple motion trajectory generation for energy saving of industrial machines. Proceedings of the IEEE/SICE International Symposium on System Integration, Fukuoka, Japan.",
+        "DOI": "10.1109/SII.2012.6427362"
+      },
+      {
+        "key": "ref_51",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Hsu, Y.L., Huang, M.S., and Fung, R.F. (2011, January 25–28). Trajectory planning and control for precision positioning table driven by a PMSM. Proceedings of the 2nd International Conference on Intelligent Control and Information Processing, Harbin, China.",
+        "DOI": "10.1109/ICICIP.2011.6008192"
+      },
+      {
+        "key": "ref_52",
+        "unstructured": "Huang, M.S., Hsu, Y.L., and Fung, R.F. (2011, January 15–18). Minimum-energy point-to-point trajectory planning of a simple mechatronic system. Proceedings of the 8th Asian Control Conference, Kaohsiung, Taiwan."
+      },
+      {
+        "key": "ref_53",
+        "doi-asserted-by": "crossref",
+        "first-page": "337",
+        "DOI": "10.1109/TMECH.2010.2103366",
+        "article-title": "Minimum-energy point-to-point trajectory planning for a motor-toggle servomechanism",
+        "volume": "17",
+        "author": "Huang",
+        "year": "2012",
+        "journal-title": "IEEE/ASME Trans. Mechatron."
+      },
+      {
+        "key": "ref_54",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Khoukhi, A., Baron, L., Balazinski, M., and Demirli, K. (2006, January 3–6). Fuzzy-neuro optimal time-energy control of a three degrees of freedom planar manipulator. Proceedings of the Annual Conference of the North American Fuzzy Information Processing Society, Montreal, QC, Canada.",
+        "DOI": "10.1109/NAFIPS.2006.365416"
+      },
+      {
+        "key": "ref_55",
+        "doi-asserted-by": "crossref",
+        "first-page": "649",
+        "DOI": "10.1016/0957-4158(96)00012-8",
+        "article-title": "Motion profile planning of repetitive point-to-point control for maximum energy conversion efficiency under acceleration conditions",
+        "volume": "6",
+        "author": "Park",
+        "year": "1996",
+        "journal-title": "Mechatronics"
+      },
+      {
+        "key": "ref_56",
+        "doi-asserted-by": "crossref",
+        "first-page": "187",
+        "DOI": "10.1023/A:1014643401778",
+        "article-title": "Optimal robot speed trajectory by minimization of the actuator motor electromechanical losses",
+        "volume": "33",
+        "author": "Sergaki",
+        "year": "2002",
+        "journal-title": "J. Intell. Robot. Syst. Theory Appl."
+      },
+      {
+        "key": "ref_57",
+        "unstructured": "Boscariol, P., Carabin, G., Gasparetto, A., Lever, N., and Vidoni, R. (–2, January 29). Energy-efficient point-to-point trajectory generation for industrial robotic machines. Proceedings of the ECCOMAS Thematic Conference on Multibody Dynamics, Barcelona, Spain."
+      },
+      {
+        "key": "ref_58",
+        "doi-asserted-by": "crossref",
+        "first-page": "1175",
+        "DOI": "10.1109/TIE.2014.2360077",
+        "article-title": "A real-time energy-optimal trajectory generation method for a servomotor system",
+        "volume": "62",
+        "author": "Wang",
+        "year": "2015",
+        "journal-title": "IEEE Trans. Ind. Electron."
+      },
+      {
+        "key": "ref_59",
+        "unstructured": "Wilson, D., Robinett, R., and Eisler, G. (October, January 28). Discrete dynamic programming for optimized path planning of flexible robots. Proceedings of the IEEE/RSJ International Conference on Intelligent Robots and Systems, Sendai, Japan."
+      },
+      {
+        "key": "ref_60",
+        "doi-asserted-by": "crossref",
+        "first-page": "174",
+        "DOI": "10.1007/978-3-319-61276-8_20",
+        "article-title": "Real-time computation of inexact minimum-energy trajectories using parametric sensitivities",
+        "volume": "49",
+        "author": "Reiter",
+        "year": "2018",
+        "journal-title": "Mech. Mach. Sci."
+      },
+      {
+        "key": "ref_61",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Wigstrom, O., and Lennartson, B. (2011, January 24–27). Energy optimization of trajectories for high level scheduling. Proceedings of the IEEE International Conference on Automation Science and Engineering, Trieste, Italy.",
+        "DOI": "10.1109/CASE.2011.6042472"
+      },
+      {
+        "key": "ref_62",
+        "doi-asserted-by": "crossref",
+        "first-page": "39",
+        "DOI": "10.3182/20120606-3-NL-3011.00098",
+        "article-title": "Optimization of hybrid systems with known paths",
+        "volume": "45",
+        "author": "Wigstrom",
+        "year": "2012",
+        "journal-title": "IFAC Proc. Vol."
+      },
+      {
+        "key": "ref_63",
+        "doi-asserted-by": "crossref",
+        "first-page": "57",
+        "DOI": "10.1109/TASE.2012.2198816",
+        "article-title": "High-level scheduling of energy optimal trajectories",
+        "volume": "10",
+        "author": "Wigstrom",
+        "year": "2013",
+        "journal-title": "IEEE Trans. Autom. Sci. Eng."
+      },
+      {
+        "key": "ref_64",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Wigstrom, O., and Lennartson, B. (2013, January 6–10). Sustainable production automation—Energy optimization of robot cells. Proceedings of the IEEE International Conference on Robotics and Automation, Karlsruhe, Germany.",
+        "DOI": "10.1109/ICRA.2013.6630584"
+      },
+      {
+        "key": "ref_65",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Pellicciari, M., Berselli, G., Leali, F., and Vergnano, A. (2011, January 20–23). A minimal touch approach for optimizing energy efficiency in pick-and-place manipulators. Proceedings of the IEEE 15th International Conference on Advanced Robotics: New Boundaries for Robotics, Tallinn, Estonia.",
+        "DOI": "10.1109/ICAR.2011.6088620"
+      },
+      {
+        "key": "ref_66",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Riazi, S., Bengtsson, K., Wigstrom, O., Vidarsson, E., and Lennartson, B. (2015, January 24–28). Energy optimization of multi-robot systems. Proceedings of the IEEE International Conference on Automation Science and Engineering, Gothenburg, Sweden.",
+        "DOI": "10.1109/CoASE.2015.7294285"
+      },
+      {
+        "key": "ref_67",
+        "doi-asserted-by": "crossref",
+        "first-page": "646",
+        "DOI": "10.1109/TASE.2016.2641743",
+        "article-title": "Energy and peak power optimization of time-bounded robot trajectories",
+        "volume": "14",
+        "author": "Riazi",
+        "year": "2017",
+        "journal-title": "IEEE Trans. Autom. Sci. Eng."
+      },
+      {
+        "key": "ref_68",
+        "unstructured": "Hirakawa, A.R., and Kawamura, A. (1997, January 25–25). Trajectory planning of redundant manipulators for minimum energy consumption without matrix inversion. Proceedings of the IEEE International Conference on Robotics and Automation, Albuquerque, NM, USA."
+      },
+      {
+        "key": "ref_69",
+        "doi-asserted-by": "crossref",
+        "first-page": "105",
+        "DOI": "10.1016/j.procir.2014.06.043",
+        "article-title": "Energy efficient trajectories for an industrial ABB robot",
+        "volume": "15",
+        "author": "Paes",
+        "year": "2014",
+        "journal-title": "Procedia CIRP"
+      },
+      {
+        "key": "ref_70",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Sengupta, A., Chakraborti, T., Konar, A., and Nagar, A. (2011, January 19–21). Energy efficient trajectory planning by a robot arm using invasive weed optimization technique. Proceedings of the 3rd World Congress on Nature and Biologically Inspired Computing, Salamanca, Spain.",
+        "DOI": "10.1109/NaBIC.2011.6089465"
+      },
+      {
+        "key": "ref_71",
+        "doi-asserted-by": "crossref",
+        "first-page": "2037",
+        "DOI": "10.1016/j.apm.2013.10.026",
+        "article-title": "Dynamic modelling and input-energy comparison for the elevator system",
+        "volume": "38",
+        "author": "Chen",
+        "year": "2014",
+        "journal-title": "Appl. Math. Model."
+      },
+      {
+        "key": "ref_72",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Hansen, C., Eggers, K., Kotlarski, J., and Ortmaier, T. (2014, January 9–11). Task specific trajectory profile selection for energy efficient servo drive movements. Proceedings of the 31st International Symposium on Automation and Robotics in Construction and Mining, Sydney, Australia.",
+        "DOI": "10.22260/ISARC2014/0068"
+      },
+      {
+        "key": "ref_73",
+        "doi-asserted-by": "crossref",
+        "first-page": "147",
+        "DOI": "10.1016/j.mechatronics.2016.05.004",
+        "article-title": "Analytical computation of the energy-efficient optimal planning in rest-to-rest motion of constant inertia systems",
+        "volume": "39",
+        "author": "Richiedei",
+        "year": "2016",
+        "journal-title": "Mechatronics"
+      },
+      {
+        "key": "ref_74",
+        "first-page": "1",
+        "article-title": "Der Einfluss kinematischer Parameter auf den Energiebedarf eines Regalbediengerätes",
+        "volume": "8",
+        "author": "Schulz",
+        "year": "2012",
+        "journal-title": "Logist. J."
+      },
+      {
+        "key": "ref_75",
+        "first-page": "1",
+        "article-title": "Modellierung des Energiebedarfs von Regalbediengeräten und Verschiedener Lagerbetriebsstrategien zur Reduzierung des Energiebedarfs",
+        "volume": "2092",
+        "author": "Siegel",
+        "year": "2013",
+        "journal-title": "Logist. J."
+      },
+      {
+        "key": "ref_76",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Meike, D., Pellicciari, M., Berselli, G., Vergnano, A., and Ribickis, L. (2012, January 20–24). Increasing the energy efficiency of multi-robot production lines in the automotive industry. Proceedings of the IEEE International Conference on Automation Science and Engineering, Seoul, Korea.",
+        "DOI": "10.1109/CoASE.2012.6386391"
+      },
+      {
+        "key": "ref_77",
+        "doi-asserted-by": "crossref",
+        "first-page": "798",
+        "DOI": "10.1109/TASE.2013.2285813",
+        "article-title": "Energy efficient use of multirobot production lines in the automotive industry: Detailed system modeling and optimization",
+        "volume": "11",
+        "author": "Meike",
+        "year": "2014",
+        "journal-title": "IEEE Trans. Autom. Sci. Eng."
+      },
+      {
+        "key": "ref_78",
+        "doi-asserted-by": "crossref",
+        "first-page": "326",
+        "DOI": "10.1016/j.mechatronics.2013.01.013",
+        "article-title": "A method for reducing the energy consumption of pick-and-place industrial robots",
+        "volume": "23",
+        "author": "Pellicciari",
+        "year": "2013",
+        "journal-title": "Mechatronics"
+      },
+      {
+        "key": "ref_79",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Fenucci, A., Indri, M., and Romanelli, F. (2016, January 6–9). An off-line robot motion planning approach for the reduction of the energy consumption. Proceedings of the IEEE International Conference on Emerging Technologies and Factory Automation, Berlin, Germany.",
+        "DOI": "10.1109/ETFA.2016.7733595"
+      },
+      {
+        "key": "ref_80",
+        "doi-asserted-by": "crossref",
+        "unstructured": "He, T., Zhang, Y., Sun, F., and Shi, X. (2016, January 12–15). Immune optimization based multi-objective six-DOF trajectory planning for industrial robot manipulators. Proceedings of the World Congress on Intelligent Control and Automation, Guilin, China.",
+        "DOI": "10.1109/WCICA.2016.7578610"
+      },
+      {
+        "key": "ref_81",
+        "doi-asserted-by": "crossref",
+        "first-page": "400",
+        "DOI": "10.1016/j.procir.2014.10.055",
+        "article-title": "Minimizing energy consumption for robot arm movement",
+        "volume": "25",
+        "author": "Mohammed",
+        "year": "2014",
+        "journal-title": "Procedia CIRP"
+      },
+      {
+        "key": "ref_82",
+        "doi-asserted-by": "crossref",
+        "first-page": "256",
+        "DOI": "10.1016/j.promfg.2017.07.359",
+        "article-title": "Energy consumption modeling of a turning table and standardized integration into virtual commissioning",
+        "volume": "11",
+        "author": "Hauf",
+        "year": "2017",
+        "journal-title": "Procedia Manuf."
+      },
+      {
+        "key": "ref_83",
+        "doi-asserted-by": "crossref",
+        "first-page": "19",
+        "DOI": "10.4028/www.scientific.net/AMR.769.19",
+        "article-title": "An integrated simulation approach to the development of assembly system components",
+        "volume": "769",
+        "author": "Paryanto",
+        "year": "2013",
+        "journal-title": "Adv. Mater. Res."
+      },
+      {
+        "key": "ref_84",
+        "doi-asserted-by": "crossref",
+        "first-page": "1315",
+        "DOI": "10.1007/s00170-014-6737-z",
+        "article-title": "Reducing the energy consumption of industrial robots in manufacturing systems",
+        "volume": "78",
+        "author": "Paryanto",
+        "year": "2015",
+        "journal-title": "Int. J. Adv. Manuf. Technol."
+      },
+      {
+        "key": "ref_85",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Brunoe, T.D., Nielsen, K., Joergensen, K.A., and Taps, S.B. (2014, January 4–7). Mechatronic behavior analysis of a customized manufacturing cell. Proceedings of the 7th World Conference on Mass Customization, Personalization, and Co-Creation (MCPC 2014), Aalborg, Denmark.",
+        "DOI": "10.1007/978-3-319-04271-8"
+      },
+      {
+        "key": "ref_86",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Kaviani, A., Hadley, B., and Mirafzal, B. (2011, January 17–22). Regenerative energy saving in multi-axis servo-motor-drives. Proceedings of the IEEE Energy Conversion Congress and Exposition: Energy Conversion Innovation for a Clean Energy Future, Phoenix, AZ, USA.",
+        "DOI": "10.1109/ECCE.2011.6064235"
+      },
+      {
+        "key": "ref_87",
+        "doi-asserted-by": "crossref",
+        "first-page": "407",
+        "DOI": "10.1016/S0019-0578(07)60221-3",
+        "article-title": "Time-scaling of trajectories for point-to-point robotic tasks",
+        "volume": "45",
+        "year": "2006",
+        "journal-title": "ISA Trans."
+      },
+      {
+        "key": "ref_88",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Kobetski, A., and Fabian, M. (2008, January 28–30). Velocity balancing in flexible manufacturing systems. Proceedings of the 9th International Workshop on Discrete Event Systems, Goteborg, Sweden.",
+        "DOI": "10.1109/WODES.2008.4605972"
+      },
+      {
+        "key": "ref_89",
+        "doi-asserted-by": "crossref",
+        "first-page": "311",
+        "DOI": "10.1016/j.jclepro.2014.11.041",
+        "article-title": "An investigation on minimizing cycle time and total energy consumption in robotic assembly line systems",
+        "volume": "90",
+        "author": "Huang",
+        "year": "2015",
+        "journal-title": "J. Clean. Prod."
+      },
+      {
+        "key": "ref_90",
+        "unstructured": "Tang, H.Y., Bao, D., Qi, W.G., and Zhang, Y.M. (2008, January 12–15). Optimization of elevator group control scheduling with multi-strategy switch. Proceedings of the 7th International Conference on Machine Learning and Cybernetics, Kunming, China."
+      },
+      {
+        "key": "ref_91",
+        "doi-asserted-by": "crossref",
+        "first-page": "423",
+        "DOI": "10.1109/TASE.2011.2182509",
+        "article-title": "Modeling and optimization of energy consumption in cooperative multi-robot systems",
+        "volume": "9",
+        "author": "Vergnano",
+        "year": "2012",
+        "journal-title": "IEEE Trans. Autom. Sci. Eng."
+      },
+      {
+        "key": "ref_92",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Vergnano, A., Thorstensson, C., Lennartson, B., Falkman, P., Pellicciari, M., Yuan, C., Biller, S., and Leali, F. (2010, January 21–24). Embedding detailed robot energy optimization into high-level scheduling. Proceedings of the IEEE International Conference on Automation Science and Engineering, Toronto, ON, Canada.",
+        "DOI": "10.1109/COASE.2010.5584686"
+      },
+      {
+        "key": "ref_93",
+        "doi-asserted-by": "crossref",
+        "first-page": "3",
+        "DOI": "10.1007/978-3-319-14705-5_1",
+        "article-title": "Path planning and trajectory planning algorithms: A general overview",
+        "volume": "29",
+        "author": "Gasparetto",
+        "year": "2015",
+        "journal-title": "Mech. Mach. Sci."
+      },
+      {
+        "key": "ref_94",
+        "doi-asserted-by": "crossref",
+        "first-page": "89",
+        "DOI": "10.1007/978-3-319-45450-4_9",
+        "article-title": "The concept of natural motion for pick and place operations",
+        "volume": "46",
+        "author": "Barreto",
+        "year": "2017",
+        "journal-title": "Mech. Mach. Sci."
+      },
+      {
+        "key": "ref_95",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Goya, H., Matsusaka, K., Uemura, M., Nishioka, Y., and Kawamura, S. (2012, January 7–12). Realization of high-energy efficient pick-and-place tasks of SCARA robots by resonance. Proceedings of the IEEE International Conference on Intelligent Robots and Systems, Vilamoura, Portugal.",
+        "DOI": "10.1109/IROS.2012.6386084"
+      },
+      {
+        "key": "ref_96",
+        "doi-asserted-by": "crossref",
+        "first-page": "277",
+        "DOI": "10.1007/978-3-319-30614-8_13",
+        "article-title": "Design and control of an energy-saving robot using storage elements and reactionwheels",
+        "volume": "42",
+        "author": "Iwamura",
+        "year": "2016",
+        "journal-title": "Comput. Methods Appl. Sci."
+      },
+      {
+        "key": "ref_97",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Shushtari, M., Nasiri, R., Yazdanpanah, M., and Ahmadabadi, M. (2017). Compliance and frequency optimization for energy efficiency in cyclic tasks. Robotica, 1–18.",
+        "DOI": "10.1017/S0263574717000030"
+      },
+      {
+        "key": "ref_98",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Uemura, M., and Kawamura, S. (2008, January 22–26). An energy saving control method of robot motions based on adaptive stiffness optimization— Cases of multi-frequency components. Proceedings of the IEEE/RSJ International Conference on Intelligent Robots and Systems, Nice, France.",
+        "DOI": "10.1109/IROS.2008.4651144"
+      },
+      {
+        "key": "ref_99",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Hansen, C., Eggers, K., Kotlarski, J., and Ortmaier, T. (2015, January 15–17). Concurrent energy efficiency optimization of multi-axis positioning tasks. Proceedings of the 10th IEEE Conference on Industrial Electronics and Applications, Auckland, New Zealand.",
+        "DOI": "10.1109/ICIEA.2015.7334167"
+      }
+    ],
+    "container-title": [
+      "Robotics"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://www.mdpi.com/2218-6581/6/4/39/pdf",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          11
+        ]
+      ],
+      "date-time": "2025-10-11T18:52:59Z",
+      "timestamp": 1760208779000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://www.mdpi.com/2218-6581/6/4/39"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          12,
+          7
+        ]
+      ]
+    },
+    "references-count": 99,
+    "journal-issue": {
+      "issue": "4",
+      "published-online": {
+        "date-parts": [
+          [
+            2017,
+            12
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "robotics6040039"
+    ],
+    "URL": "https://doi.org/10.3390/robotics6040039",
+    "relation": {},
+    "ISSN": [
+      "2218-6581"
+    ],
+    "issn-type": [
+      {
+        "value": "2218-6581",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2017,
+          12,
+          7
+        ]
+      ]
+    }
+  },
+  "accepted": true
+}

@@ -1,0 +1,1304 @@
+{
+  "id": "E10",
+  "checked_at": "2026-12-06",
+  "source_title": "Constant power loads and their effects in DC distributed power systems: A review",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S1364032117300412",
+  "endpoint": "https://api.crossref.org/works?query.title=Constant+power+loads+and+their+effects+in+DC+distributed+power+systems%3A+A+review&rows=3",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          3
+        ]
+      ],
+      "date-time": "2026-12-03T16:19:07Z",
+      "timestamp": 1796314747389,
+      "version": "4.11.3"
+    },
+    "reference-count": 109,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2017,
+              5,
+              1
+            ]
+          ],
+          "date-time": "2017-05-01T00:00:00Z",
+          "timestamp": 1493596800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2017,
+              5,
+              1
+            ]
+          ],
+          "date-time": "2017-05-01T00:00:00Z",
+          "timestamp": 1493596800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2017,
+              5,
+              1
+            ]
+          ],
+          "date-time": "2017-05-01T00:00:00Z",
+          "timestamp": 1493596800000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-017"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2017,
+              5,
+              1
+            ]
+          ],
+          "date-time": "2017-05-01T00:00:00Z",
+          "timestamp": 1493596800000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-037"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2017,
+              5,
+              1
+            ]
+          ],
+          "date-time": "2017-05-01T00:00:00Z",
+          "timestamp": 1493596800000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-012"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2017,
+              5,
+              1
+            ]
+          ],
+          "date-time": "2017-05-01T00:00:00Z",
+          "timestamp": 1493596800000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-029"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2017,
+              5,
+              1
+            ]
+          ],
+          "date-time": "2017-05-01T00:00:00Z",
+          "timestamp": 1493596800000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-004"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Renewable and Sustainable Energy Reviews"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2017,
+          5
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.rser.2017.01.027",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2017,
+          1,
+          17
+        ]
+      ],
+      "date-time": "2017-01-17T06:32:23Z",
+      "timestamp": 1484634743000
+    },
+    "page": "407-421",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 256,
+    "special_numbering": "C",
+    "title": [
+      "Constant power loads and their effects in DC distributed power systems: A review"
+    ],
+    "prefix": "10.1016",
+    "volume": "72",
+    "author": [
+      {
+        "given": "Suresh",
+        "family": "Singh",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Aditya R.",
+        "family": "Gautam",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Deepak",
+        "family": "Fulwani",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Emadi A, Ehsani M. Multi-converter power electronic systems: definition and applications, In: Proceedings of the Power Electronics Specialists Conference, 2001. PESC. 2001 IEEE 32nd Annual, vol. 2. IEEE, 2001. p. 1230–6.",
+        "DOI": "10.1109/PESC.2001.954287"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib2",
+        "unstructured": "Ito Y, Zhongqing Y, Akagi H. Dc microgrid based distribution power generation system. In: Proceedings of the Power Electronics and Motion Control Conference, 2004. IPEMC 2004. The 4th International, vol. 3. IEEE, 2004. p. 1740–5."
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.rser.2017.01.027_bib3",
+        "doi-asserted-by": "crossref",
+        "first-page": "2009",
+        "DOI": "10.1016/j.rser.2010.03.019",
+        "article-title": "Controls for microgrids with storage: review, challenges, and research needs",
+        "volume": "14",
+        "author": "Zamora",
+        "year": "2010",
+        "journal-title": "Renew Sustain Energy Rev"
+      },
+      {
+        "issue": "9",
+        "key": "10.1016/j.rser.2017.01.027_bib4",
+        "doi-asserted-by": "crossref",
+        "first-page": "2472",
+        "DOI": "10.1016/j.rser.2007.06.004",
+        "article-title": "A review on distributed energy resources and microgrid",
+        "volume": "12",
+        "author": "Jiayi",
+        "year": "2008",
+        "journal-title": "Renew Sustain Energy Rev"
+      },
+      {
+        "issue": "12",
+        "key": "10.1016/j.rser.2017.01.027_bib5",
+        "doi-asserted-by": "crossref",
+        "first-page": "3066",
+        "DOI": "10.1109/TPEL.2010.2077682",
+        "article-title": "Low-voltage bipolar-type dc microgrid for super high quality distribution",
+        "volume": "25",
+        "author": "Kakigano",
+        "year": "2010",
+        "journal-title": "IEEE Trans Power Electron"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.rser.2017.01.027_bib6",
+        "doi-asserted-by": "crossref",
+        "first-page": "506",
+        "DOI": "10.1016/j.rser.2009.08.007",
+        "article-title": "Distributed photovoltaic generation and energy storage systems: a review",
+        "volume": "14",
+        "author": "Toledo",
+        "year": "2010",
+        "journal-title": "Renew Sustain Energy Rev"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib7",
+        "doi-asserted-by": "crossref",
+        "first-page": "387",
+        "DOI": "10.1016/j.rser.2013.03.067",
+        "article-title": "Ac-microgrids versus dc-microgrids with distributed energy resources: a review",
+        "volume": "24",
+        "author": "Justo",
+        "year": "2013",
+        "journal-title": "Renew Sustain Energy Rev"
+      },
+      {
+        "issue": "8",
+        "key": "10.1016/j.rser.2017.01.027_bib8",
+        "doi-asserted-by": "crossref",
+        "first-page": "5",
+        "DOI": "10.1109/MAES.2005.1499272",
+        "article-title": "A review of distributed power systems part i: Dc distributed power system",
+        "volume": "20",
+        "author": "Luo",
+        "year": "2005",
+        "journal-title": "IEEE Aerosp Electron Syst Mag"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib9",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Shekel J. Nonlinear problems in the design of cable-powered distribution networks. IEEE Transactions on Cable Television 1976;(1):11–7.",
+        "DOI": "10.1109/TCATV.1976.285674"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib10",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Kislovski A. Optimizing the reliability of dc power plants with backup batteries and constant-power loads. In: Proceedings of the Applied Power Electronics Conference and Exposition, 1995. APEC'95. 1995. Tenth Annual, IEEE, 1995. p. 957–64.",
+        "DOI": "10.1109/APEC.1995.469056"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib11",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Olsson E. Constant-power rectifiers for constant-power telecom loads. In: Proceedings of the Telecommunications Energy Conference, 2002. INTELEC. 24th Annual International, IEEE, 2002. p. 591–5.",
+        "DOI": "10.1109/INTLEC.2002.1048717"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib12",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Hodge C, Flower J, Macalindin A. Dc power system stability. In: Proceedings of the IEEE Electric Ship Technologies Symposium, 2009. ESTS 2009. p. 433–9.",
+        "DOI": "10.1109/ESTS.2009.4906548"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.rser.2017.01.027_bib13",
+        "doi-asserted-by": "crossref",
+        "first-page": "2596",
+        "DOI": "10.1109/TSG.2014.2361630",
+        "article-title": "Why ideal constant power loads are not the worst case condition from a control standpoint",
+        "volume": "6",
+        "author": "Cupelli",
+        "year": "2015",
+        "journal-title": "IEEE Trans Smart Grid"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib14",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Grigore V, Hatonen J, Kyyra J, Suntio T. Dynamics of a buck converter with a constant power load. In: Proceedings of the Power Electronics Specialists Conference, 1998. PESC 98 Record. 29th Annual IEEE, vol. 1, 1998. p. 72–8.",
+        "DOI": "10.1109/PESC.1998.701881"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib15",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Smithson SC, Williamson SS. Constant power loads in more electric vehicles-an overview. In: Proceedings of the IECON 38th Annual Conference on IEEE Industrial Electronics Society, 2012. p. 2914–22.",
+        "DOI": "10.1109/IECON.2012.6389432"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.rser.2017.01.027_bib16",
+        "doi-asserted-by": "crossref",
+        "first-page": "1318",
+        "DOI": "10.1109/TIE.2009.2029514",
+        "article-title": "Discontinuous-conduction mode dc/dc converters feeding constant-power loads",
+        "volume": "57",
+        "author": "Rahimi",
+        "year": "2010",
+        "journal-title": "IEEE Trans Ind Electron"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib17",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Xu Z-y, Yu Y-l., Xu W-s, et al. Controllability of nonisolated dc-dc converters with constant-power-load. In: Proceedings of the IEEE 24th Chinese Control and Decision Conference (CCDC), 2012, p. 669–73.",
+        "DOI": "10.1109/CCDC.2012.6244100"
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.rser.2017.01.027_bib18",
+        "first-page": "2204",
+        "article-title": "Conditions for existence of equilibria of systems with constant power loads",
+        "volume": "61",
+        "author": "Sanchez",
+        "year": "2014",
+        "journal-title": "IEEE Trans Circuits Syst I: Regul Pap"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib19",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Zhao F, Li N, Yin Z, Tang X. Small-signal modeling and stability analysis of dc microgrid with multiple type of loads. In: Proceedings of the 2014 International Conference on IEEE 24th Chinese Power System Technology (POWERCON, 2014. p. 3309–15.",
+        "DOI": "10.1109/POWERCON.2014.6993873"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib20",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Arcidiacono V, Monti A, Sulligoi G. An innovative generation control system for improving design and stability of shipboard medium-voltage dc integrated power system. In: Proceedings of the IEEE Electric Ship Technologies Symposium, ESTS, IEEE, 2009. p. 152–6.",
+        "DOI": "10.1109/ESTS.2009.4906508"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib21",
+        "doi-asserted-by": "crossref",
+        "unstructured": "LeSage JR, Longoria RG, Shutt W. Power system stability analysis of synthesized complex impedance loads on an electric ship. In: Proceedings of the IEEE Electric Ship Technologies Symposium (ESTS), 2011. p. 34–7.",
+        "DOI": "10.1109/ESTS.2011.5770835"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib22",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Brombach J, Jordan M, Grumm F, Schulz D. Influence of small constant-power-loads on the power supply system of an aircraft. In: Proceedings of the 8th IEEE International Conference on Compatibility and Power Electronics (CPE), 2013, p. 97–102.",
+        "DOI": "10.1109/CPE.2013.6601136"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.rser.2017.01.027_bib23",
+        "doi-asserted-by": "crossref",
+        "first-page": "2689",
+        "DOI": "10.1109/TVT.2008.2010516",
+        "article-title": "An analytical investigation of dc/dc power electronic converters with constant power loads in vehicular power systems",
+        "volume": "58",
+        "author": "Rahimi",
+        "year": "2009",
+        "journal-title": "IEEE Trans Veh Technol"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.rser.2017.01.027_bib24",
+        "doi-asserted-by": "crossref",
+        "first-page": "233",
+        "DOI": "10.1007/s40565-014-0066-y",
+        "article-title": "Active stabilization methods of electric power systems with constant power loads: a review",
+        "volume": "2",
+        "author": "Mingfei",
+        "year": "2014",
+        "journal-title": "J Mod Power Syst Clean Energy"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.rser.2017.01.027_bib25",
+        "doi-asserted-by": "crossref",
+        "first-page": "3525",
+        "DOI": "10.1109/TIA.2014.2309800",
+        "article-title": "Comprehensive review of stability criteria for dc power distribution systems",
+        "volume": "50",
+        "author": "Riccobono",
+        "year": "2014",
+        "journal-title": "IEEE Trans Ind Appl"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.rser.2017.01.027_bib26",
+        "doi-asserted-by": "crossref",
+        "first-page": "157",
+        "DOI": "10.1109/63.988825",
+        "article-title": "Impedance specifications for stable dc distributed power systems",
+        "volume": "17",
+        "author": "Feng",
+        "year": "2002",
+        "journal-title": "IEEE Trans Power Electron"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.rser.2017.01.027_bib27",
+        "doi-asserted-by": "crossref",
+        "first-page": "280",
+        "DOI": "10.1109/63.387992",
+        "article-title": "A method of defining the load impedance specification for a stable distributed power system",
+        "volume": "10",
+        "author": "Wildrick",
+        "year": "1995",
+        "journal-title": "IEEE Trans Power Electron"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib28",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Rykov K, Duarte J, Szpek M, Olsson J, Zeltner S. L. Ott, Converter impedance characterization for stability analysis of low-voltage dc-grids. In: Proceedings of the IEEE PES Innovative Smart Grid Technologies Conference (ISGT), 2014, p. 1–5.",
+        "DOI": "10.1109/ISGT.2014.6816385"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.rser.2017.01.027_bib29",
+        "doi-asserted-by": "crossref",
+        "first-page": "628",
+        "DOI": "10.23919/CJE.2014.10851220",
+        "article-title": "Necessary and sufficient stability criterion and new forbidden region for load impedance specification",
+        "volume": "23",
+        "author": "Li",
+        "year": "2014",
+        "journal-title": "Chin J Electron"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.rser.2017.01.027_bib30",
+        "doi-asserted-by": "crossref",
+        "first-page": "965",
+        "DOI": "10.1109/7.869516",
+        "article-title": "Admittance space stability analysis of power electronic systems",
+        "volume": "36",
+        "author": "Sudhoff",
+        "year": "2000",
+        "journal-title": "IEEE Trans Aerosp Electron Syst"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.rser.2017.01.027_bib31",
+        "doi-asserted-by": "crossref",
+        "first-page": "83",
+        "DOI": "10.1109/LPEL.2003.822371",
+        "article-title": "Three-step impedance criterion for small-signal stability analysis in two-stage dc distributed power systems",
+        "volume": "1",
+        "author": "Wang",
+        "year": "2003",
+        "journal-title": "IEEE Power Electron Lett"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib32",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Barruel F, Retière N, Schanen J-L, Caisley A. Stability approach for vehicles dc power network: Application to aircraft on-board system. In: Proceedings of the IEEE 36th Power Electronics Specialists Conference, 2005, PESC'05, 2005. p. 1163–1169.",
+        "DOI": "10.1109/PESC.2005.1581776"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib33",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Kuhn M, Ji Y, Schrder D. Stability studies of critical dc power system component for more electric aircraft using μ sensitivity. In: Proceedings of the IEEE Mediterranean Conference on Control & Automation, MED'07, 2007. p. 1–6.",
+        "DOI": "10.1109/MED.2007.4433751"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib34",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Riccobono A, Santi E. A novel passivity-based stability criterion (pbsc) for switching converter dc distribution systems. In: Proceedings of the Twenty-Seventh Annual IEEE Applied Power Electronics Conference and Exposition (APEC), 2012. p. 2560–7.",
+        "DOI": "10.1109/APEC.2012.6166184"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib35",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Riccobono A, Santi E. Stability analysis of an all-electric ship mvdc power distribution system using a novel passivity-based stability criterion. In: Proceedings of the IEEE Electric Ship Technologies Symposium (ESTS), 2013. p. 411–9.",
+        "DOI": "10.1109/ESTS.2013.6523769"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.rser.2017.01.027_bib36",
+        "doi-asserted-by": "crossref",
+        "first-page": "313",
+        "DOI": "10.1002/rnc.4590050407",
+        "article-title": "On passivity-based output feedback global stabilization of euler-lagrange systems",
+        "volume": "5",
+        "author": "Ortega",
+        "year": "1995",
+        "journal-title": "Int J Robust Nonlinear Control"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib37",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Belkhayat M, Cooley R, Witulski A. Large signal stability criteria for distributed systems with constant power loads. In: Proceedings of the 26th Annual IEEE Power Electronics Specialists Conference, 1995. PESC'95 Record., vol. 2, 1995. p. 1333–8.",
+        "DOI": "10.1109/PESC.1995.474987"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.rser.2017.01.027_bib38",
+        "doi-asserted-by": "crossref",
+        "first-page": "1843",
+        "DOI": "10.1109/TPEL.2012.2211619",
+        "article-title": "Stability criterion for cascaded system with constant power load",
+        "volume": "28",
+        "author": "Du",
+        "year": "2013",
+        "journal-title": "IEEE Trans Power Electron"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.rser.2017.01.027_bib39",
+        "doi-asserted-by": "crossref",
+        "first-page": "1773",
+        "DOI": "10.1109/TPEL.2011.2170202",
+        "article-title": "Large signal stability analysis tools in dc power systems with constant power loads and variable power loadsa review",
+        "volume": "27",
+        "author": "Marx",
+        "year": "2012",
+        "journal-title": "IEEE Trans Power Electron"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib40",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Rivetta C, Williamson GA. Large-signal analysis of a dc-dc buck power converter operating with constant power load. in: Industrial Electronics Society, 2003. IECON'03. In: Proceedings of the 29th Annual Conference of the IEEE, vol. 1, 2003. p. 732–7.",
+        "DOI": "10.1109/IECON.2003.1280073"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib41",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Rivetta C, Williamson GA. Global behaviour analysis of a dc-dc boost power converter operating with constant power load. in: Circuits and Systems, 2004. ISCAS'04. In: Proceedings of the 2004 IEEE International Symposium on, vol. 5, 2004. p. 956–9.",
+        "DOI": "10.1109/ISCAS.2004.1329968"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.rser.2017.01.027_bib42",
+        "doi-asserted-by": "crossref",
+        "first-page": "298",
+        "DOI": "10.1109/TIE.2010.2045316",
+        "article-title": "Start-up process and step response of a dc–dc converter loaded by constant power loads",
+        "volume": "58",
+        "author": "Zhang",
+        "year": "2011",
+        "journal-title": "IEEE Trans Ind Electron"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib43",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Sanchez S, Molinas M. Assessment of a stability analysis tool for constant power loads in dc-grids. In: Proceedings of the 15th International Power Electron. Motion Control Conference, 2012. p. 1–5.",
+        "DOI": "10.1109/EPEPEMC.2012.6397317"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib44",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Grillo S, Musolino V, Sulligoi G, Tironi E. Stability enhancement in dc distribution systems with constant power controlled converters. In: Proceedings of the 15th International Conference on IEEE Harmonics and Quality of Power (ICHQP), 2012. p. 848–54.",
+        "DOI": "10.1109/ICHQP.2012.6381291"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.rser.2017.01.027_bib45",
+        "doi-asserted-by": "crossref",
+        "first-page": "54",
+        "DOI": "10.1109/31.45691",
+        "article-title": "Realization of loss-free resistive elements",
+        "volume": "37",
+        "author": "Singer",
+        "year": "1990",
+        "journal-title": "IEEE Trans Circuits Syst"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib46",
+        "unstructured": "Jusoh AB. The instability effect of constant power loads. In: Proceedings of the IEEE National Power and Energy Conference, 2004. PECon, 2004. p. 175–9."
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.rser.2017.01.027_bib47",
+        "doi-asserted-by": "crossref",
+        "first-page": "1832",
+        "DOI": "10.1109/TPEL.2011.2151880",
+        "article-title": "Constant-power load system stabilization by passive damping",
+        "volume": "26",
+        "author": "Cespedes",
+        "year": "2011",
+        "journal-title": "IEEE Trans Power Electron"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib48",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Gao F, Bozhko S, Yeoh S, Asher G, Wheeler P. Stability of multi-source droop-controlled electrical power system for more-electric aircraft. In: Proceedings of the IEEE International Conference on Intelligent Energy and Power Systems (IEPS), 2014. p. 122–6.",
+        "DOI": "10.1109/IEPS.2014.6874163"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.rser.2017.01.027_bib49",
+        "doi-asserted-by": "crossref",
+        "first-page": "2295",
+        "DOI": "10.1109/TIE.2008.918395",
+        "article-title": "Realization of parasitics in stability of dc–dc converters loaded by constant power loads in advanced multiconverter automotive systems",
+        "volume": "55",
+        "author": "Khaligh",
+        "year": "2008",
+        "journal-title": "IEEE Trans Ind Electron"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.rser.2017.01.027_bib50",
+        "doi-asserted-by": "crossref",
+        "first-page": "1428",
+        "DOI": "10.1109/TIE.2009.2013748",
+        "article-title": "Active damping in dc/dc power electronic converters: a novel method to overcome the problems of constant power loads",
+        "volume": "56",
+        "author": "Rahimi",
+        "year": "2009",
+        "journal-title": "IEEE Trans Ind Electron"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.rser.2017.01.027_bib51",
+        "doi-asserted-by": "crossref",
+        "first-page": "559",
+        "DOI": "10.1109/TIA.2005.863903",
+        "article-title": "Analysis and control of a buck dc-dc converter operating with constant power load in sea and undersea vehicles",
+        "volume": "42",
+        "author": "Rivetta",
+        "year": "2006",
+        "journal-title": "IEEE Trans Ind Appl"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.rser.2017.01.027_bib52",
+        "first-page": "198",
+        "article-title": "Current mode control for boost converters with constant power loads",
+        "volume": "59",
+        "author": "Li",
+        "year": "2012",
+        "journal-title": "IEEE Trans Circuits Syst I: Regul Pap"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.rser.2017.01.027_bib53",
+        "doi-asserted-by": "crossref",
+        "first-page": "203",
+        "DOI": "10.1109/TSG.2011.2162430",
+        "article-title": "Linear active stabilization of converter-dominated dc microgrids",
+        "volume": "3",
+        "author": "Radwan",
+        "year": "2012",
+        "journal-title": "IEEE Trans Smart Grid"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.rser.2017.01.027_bib54",
+        "doi-asserted-by": "crossref",
+        "first-page": "1382",
+        "DOI": "10.1109/TSG.2012.2201965",
+        "article-title": "Assessment and mitigation of interaction dynamics in hybrid ac/dc distribution generation systems",
+        "volume": "3",
+        "author": "Radwan",
+        "year": "2012",
+        "journal-title": "IEEE Trans Smart Grid"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.rser.2017.01.027_bib55",
+        "doi-asserted-by": "crossref",
+        "first-page": "2553",
+        "DOI": "10.1109/TSG.2014.2319267",
+        "article-title": "Improving the performance of a line regulating converter in a converter-dominated dc microgrid system",
+        "volume": "5",
+        "author": "Ahmadi",
+        "year": "2014",
+        "journal-title": "IEEE Trans Smart Grid"
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.rser.2017.01.027_bib56",
+        "doi-asserted-by": "crossref",
+        "first-page": "4552",
+        "DOI": "10.1109/TIE.2014.2367005",
+        "article-title": "A novel stabilization method of lc input filter with constant power loads without load performance compromise in dc microgrids",
+        "volume": "62",
+        "author": "Wu",
+        "year": "2015",
+        "journal-title": "IEEE Trans Ind Electron"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib57",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Shafiee Q, Dragicevic T, Vasquez JC, Guerrero JM. Modeling, stability analysis and active stabilization of multiple dc-microgrid clusters. In: Proceedings of the IEEE International Energy Conference (ENERGYCON), 2014, p. 1284–1290.",
+        "DOI": "10.1109/ENERGYCON.2014.6850588"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib58",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Cai W, Fahimi B, Cosoroaba E, Yi F. Stability analysis and voltage control method based on virtual resistor and proportional voltage feedback loop for cascaded dc-dc converters. In: Proceedings of the IEEE Energy Conversion Congress and Exposition (ECCE), 2014, p. 3016–22.",
+        "DOI": "10.1109/ECCE.2014.6953810"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib59",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Lu X, Sun K, Huang L, Guerrero JM, Vasquez JC, Xing Y. Virtual impedance based stability improvement for dc microgrids with constant power loads. In: Proceedings of the IEEE Energy Conversion Congress and Exposition (ECCE), 2014, p. 2670–5.",
+        "DOI": "10.1109/ECCE.2014.6953759"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib60",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Xuhui Z, Wen X, Qiujian G, Feng Z. A new control scheme for dc-dc converter feeding constant power load in electric vehicle. In: Proceedings of the International Conference on IEEE Electrical Machines and Systems (ICEMS), 2011, p. 1–4.",
+        "DOI": "10.1109/ICEMS.2011.6073869"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib61",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Ashourloo M, Khorsandi A, Mokhtari H. Stabilization of dc microgrids with constant-power loads by an active damping method. In: Proceedings of the 4th IEEE Power Electronics, Drive Systems and Technologies Conference (PEDSTC), 2013, p. 471–5.",
+        "DOI": "10.1109/PEDSTC.2013.6506754"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib62",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Glover SF, Sudhoff SD. An experimentally validated nonlinear stabilizing control for power electronics based power systems, Tech. rep., SAE Technical Paper, 1998.",
+        "DOI": "10.4271/981255"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.rser.2017.01.027_bib63",
+        "doi-asserted-by": "crossref",
+        "first-page": "27",
+        "DOI": "10.1109/60.658200",
+        "article-title": "Dc link stabilized field oriented control of electric propulsion systems",
+        "volume": "13",
+        "author": "Sudhoff",
+        "year": "1998",
+        "journal-title": "IEEE Trans Energy Convers"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.rser.2017.01.027_bib64",
+        "doi-asserted-by": "crossref",
+        "first-page": "3188",
+        "DOI": "10.1109/TIE.2007.896474",
+        "article-title": "Negative input-resistance compensator for a constant power load",
+        "volume": "54",
+        "author": "Liu",
+        "year": "2007",
+        "journal-title": "IEEE Trans Ind Electron"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.rser.2017.01.027_bib65",
+        "doi-asserted-by": "crossref",
+        "first-page": "306",
+        "DOI": "10.1049/iet-epa:20070455",
+        "article-title": "Input filter state feed-forward stabilising controller for constant power load systems",
+        "volume": "2",
+        "author": "Liu",
+        "year": "2008",
+        "journal-title": "IET Electr Power Appl"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.rser.2017.01.027_bib66",
+        "doi-asserted-by": "crossref",
+        "first-page": "475",
+        "DOI": "10.1109/TPEL.2009.2025274",
+        "article-title": "Linear stabilization of a dc bus supplying a constant power load",
+        "volume": "25",
+        "author": "Liutanakul",
+        "year": "2010",
+        "journal-title": "IEEE Trans Power Electron"
+      },
+      {
+        "issue": "12",
+        "key": "10.1016/j.rser.2017.01.027_bib67",
+        "doi-asserted-by": "crossref",
+        "first-page": "4523",
+        "DOI": "10.1109/TIE.2011.2182013",
+        "article-title": "Decoupled reference-voltage-based active dc-link stabilization for pmsm drives with tight-speed regulation",
+        "volume": "59",
+        "author": "Mohamed",
+        "year": "2012",
+        "journal-title": "IEEE Trans Ind Electron"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.rser.2017.01.027_bib68",
+        "doi-asserted-by": "crossref",
+        "first-page": "1788",
+        "DOI": "10.1109/TPEL.2011.2168426",
+        "article-title": "General active global stabilization of multiloads dc-power networks",
+        "volume": "27",
+        "author": "Magne",
+        "year": "2012",
+        "journal-title": "IEEE Trans Power Electron"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.rser.2017.01.027_bib69",
+        "doi-asserted-by": "crossref",
+        "first-page": "2352",
+        "DOI": "10.1109/TIA.2013.2262031",
+        "article-title": "Active stabilization of dc microgrids without remote sensors for more electric aircraft",
+        "volume": "49",
+        "author": "Magne",
+        "year": "2013",
+        "journal-title": "IEEE Trans Ind Appl"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.rser.2017.01.027_bib70",
+        "doi-asserted-by": "crossref",
+        "first-page": "878",
+        "DOI": "10.1109/TIA.2012.2191250",
+        "article-title": "Large-signal stabilization of a dc-link supplying a constant power load using a virtual capacitor: impact on the domain of attraction",
+        "volume": "48",
+        "author": "Magne",
+        "year": "2012",
+        "journal-title": "IEEE Trans Ind Appl"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.rser.2017.01.027_bib71",
+        "doi-asserted-by": "crossref",
+        "first-page": "562",
+        "DOI": "10.1109/JESTPE.2014.2305979",
+        "article-title": "Dynamic consideration of dc microgrids with constant power loads and active damping system: a design method for fault-tolerant stabilizing system",
+        "volume": "2",
+        "author": "Magne",
+        "year": "2014",
+        "journal-title": "IEEE J Emerg Sel Top Power Electron"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib72",
+        "doi-asserted-by": "crossref",
+        "first-page": "61",
+        "DOI": "10.1016/j.conengprac.2014.02.015",
+        "article-title": "Optimal stabilization of constant power loads with input lc-filters",
+        "volume": "27",
+        "author": "Mosskull",
+        "year": "2014",
+        "journal-title": "Control Eng Pract"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib73",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Awan A-B, Nahid-Mobarakeh B, Pierfederici S, Meibody-Tabar F. Nonlinear stabilization of a dc-bus supplying a constant power load. In: Proceedings of the IEEE Industry Applications Society Annual Meeting, 2009. IAS, 2009. p. 1–8.",
+        "DOI": "10.1109/IAS.2009.5324842"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib74",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Inoue K, Kato T, Inoue M, Moriyama Y, Nishii K. An oscillation suppression method of a dc power supply system with a constant power load and a lc filter. In: Proceedings of the 13th Workshop on IEEE Control and Modeling for Power Electronics (COMPEL), 2012, p. 1–4.",
+        "DOI": "10.1109/COMPEL.2012.6251798"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib75",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Carmeli MS, Forlani D, Grillo S, Pinetti R, Ragaini E, Tironi E. A stabilization method for dc networks with constant-power loads. In: Proceedings of the IEEE International Energy Conference and Exhibition (ENERGYCON), 2012, p. 617–22.",
+        "DOI": "10.1109/EnergyCon.2012.6348226"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib76",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Pizniur O, Shan Z, Jatskevich J. Ensuring dynamic stability of constant power loads in dc telecom power systems and data centers using active damping. In: Proceedings of the 2014 IEEE 36th International Telecommunications Energy Conference (INTELEC), 2014, p. 1–8.",
+        "DOI": "10.1109/INTLEC.2014.6972193"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib77",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Emadi A, Ehsani M. Negative impedance stabilizing controls for pwm dc-dc converters using feedback linearization techniques. In: Proceedings of the Energy Conversion Engineering Conference and Exhibit, (IECEC) 35th Intersociety, vol. 1, 2000, p. 613–20.",
+        "DOI": "10.1109/IECEC.2000.870842"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib78",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Ciezki J, Ashton R. The application of feedback linearization techniques to the stabilization of dc-to-dc converters with constant power loads. In: Proceedings of the 1998 IEEE International Symposium on Circuits and Systems, ISCAS'98, vol. 3, 1998, p. 526–9.",
+        "DOI": "10.1109/ISCAS.1998.704065"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib79",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Singh S, Fulwani D. Constant power loads: a solution using sliding mode control. In: Proceedings of the 40th Annual Conference of the IEEE Industrial Electronics Society, IECON, 2014, p. 1989–95.",
+        "DOI": "10.1109/IECON.2014.7048775"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib80",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Cupelli M, Moghimi M, Riccobono A, Monti A. A comparison between synergetic control and feedback linearization for stabilizing mvdc microgrids with constant power load. In: Proceedings of the IEEE Innovative Smart Grid Technologies Conference Europe (ISGT-Europe), PES, 2014. p. 1–6.",
+        "DOI": "10.1109/ISGTEurope.2014.7028870"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.rser.2017.01.027_bib81",
+        "doi-asserted-by": "crossref",
+        "first-page": "650",
+        "DOI": "10.1109/TVT.2009.2037429",
+        "article-title": "Loop-cancellation technique: a novel nonlinear feedback to overcome the destabilizing effect of constant-power loads",
+        "volume": "59",
+        "author": "Rahimi",
+        "year": "2010",
+        "journal-title": "IEEE Trans Veh Technol"
+      },
+      {
+        "issue": "12",
+        "key": "10.1016/j.rser.2017.01.027_bib82",
+        "doi-asserted-by": "crossref",
+        "first-page": "7193",
+        "DOI": "10.1109/TPEL.2015.2392371",
+        "article-title": "Nonlinear control of a buck converter which feeds a constant power load",
+        "volume": "30",
+        "author": "Solsona",
+        "year": "2015",
+        "journal-title": "IEEE Trans Power Electron"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.rser.2017.01.027_bib83",
+        "doi-asserted-by": "crossref",
+        "first-page": "2543",
+        "DOI": "10.1109/TSG.2014.2305904",
+        "article-title": "Multiconverter medium voltage dc power systems on ships: constant-power loads instability solution using linearization via state feedback control",
+        "volume": "5",
+        "author": "Sulligoi",
+        "year": "2014",
+        "journal-title": "IEEE Trans Smart Grid"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.rser.2017.01.027_bib84",
+        "doi-asserted-by": "crossref",
+        "first-page": "2005",
+        "DOI": "10.1109/TVT.2007.897248",
+        "article-title": "Negative impedance stabilizing pulse adjustment control technique for dc/dc converters operating in discontinuous conduction mode and driving constant power loads",
+        "volume": "56",
+        "author": "Khaligh",
+        "year": "2007",
+        "journal-title": "IEEE Trans Veh Technol"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.rser.2017.01.027_bib85",
+        "doi-asserted-by": "crossref",
+        "first-page": "1133",
+        "DOI": "10.1109/TIE.2007.909757",
+        "article-title": "Modified pulse-adjustment technique to control dc/dc converters driving variable constant-power loads",
+        "volume": "55",
+        "author": "Khaligh",
+        "year": "2008",
+        "journal-title": "IEEE Trans Ind Electron"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib86",
+        "unstructured": "Xu H, Wen X, Lipo TA. Digital charge control of boost converter with constant power machine load. In: Proceedings of the IEEE International Conference on Electrical Machines and Systems, ICEMS, 2008. p. 999–1004."
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.rser.2017.01.027_bib87",
+        "doi-asserted-by": "crossref",
+        "first-page": "212",
+        "DOI": "10.1109/TAC.1977.1101446",
+        "article-title": "Variable structure systems with sliding modes",
+        "volume": "22",
+        "author": "Utkin",
+        "year": "1977",
+        "journal-title": "IEEE Trans Autom Control"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.rser.2017.01.027_bib88",
+        "doi-asserted-by": "crossref",
+        "first-page": "1112",
+        "DOI": "10.1109/TVT.2006.877483",
+        "article-title": "Constant power loads and negative impedance instability in automotive systems: definition, modeling, stability, and control of power electronic converters and motor drives",
+        "volume": "55",
+        "author": "Emadi",
+        "year": "2006",
+        "journal-title": "IEEE Trans Veh Technol"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.rser.2017.01.027_bib89",
+        "doi-asserted-by": "crossref",
+        "first-page": "1448",
+        "DOI": "10.1109/TIA.2013.2273751",
+        "article-title": "A sliding-mode duty-ratio controller for dc/dc buck converters with constant power loads",
+        "volume": "50",
+        "author": "Zhao",
+        "year": "2014",
+        "journal-title": "IEEE Trans Ind Appl"
+      },
+      {
+        "issue": "8",
+        "key": "10.1016/j.rser.2017.01.027_bib90",
+        "doi-asserted-by": "crossref",
+        "first-page": "4560",
+        "DOI": "10.1109/TPEL.2014.2358259",
+        "article-title": "Circular switching surface technique: high-performance constant power load stabilization for electric vehicle systems",
+        "volume": "30",
+        "author": "Anun",
+        "year": "2015",
+        "journal-title": "IEEE Trans Power Electron"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib91",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Tahim AP, Pagano DJ, Heldwein ML, Ponce E. Control of interconnected power electronic converters in dc distribution systems. In: Proceedings of the IEEE Power Electronics Conference (COBEP), Brazilian, 2011, p. 269–74.",
+        "DOI": "10.1109/COBEP.2011.6085269"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib92",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Singh S, Fulwani D. Voltage regulation and stabilization of dc/dc buck converter under constant power loading. In: Proceedings of the 2014 IEEE International Conference on Power Electronics, Drives and Energy Systems (PEDES), 2014, p. 1–6.",
+        "DOI": "10.1109/PEDES.2014.7042054"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib93",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Singh S, Fulwani D. On design of a robust controller to mitigate cpl effect: a dc micro-grid application. In: Proceedings of the 2014 IEEE International Conference on Industrial Technology (ICIT), 2014, p. 448–54.",
+        "DOI": "10.1109/ICIT.2014.6894982"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib94",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Kondratiev I, Santi E, Dougal R. Nonlinear synergetic control for m parallel-connected dc-dc buck converters: droop current sharing. In: Proceedings of the IEEE 37th Power Electronics Specialists Conference, PESC'06., 2006, p. 1–7.",
+        "DOI": "10.1109/pesc.2006.1711766"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.rser.2017.01.027_bib95",
+        "doi-asserted-by": "crossref",
+        "first-page": "1803",
+        "DOI": "10.1109/TIA.2003.818967",
+        "article-title": "Synergetic control for dc-dc boost converter: implementation options",
+        "volume": "39",
+        "author": "Santi",
+        "year": "2003",
+        "journal-title": "IEEE Trans Ind Appl"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib96",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Kondratiev I, Santi E, Dougal R, Veselov G. Synergetic control for dc-dc buck converters with constant power load. In: Proceedings of the IEEE 35th Annual Power Electronics Specialists Conference, PESC 04., vol. 5, 2004, p. 3758–64.",
+        "DOI": "10.1109/PESC.2004.1355139"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib97",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Kondratiev I, Dougal R. General synergetic control strategies for arbitrary number of paralleled buck converters feeding constant power load: implementation of dynamic current sharing. In: Proceedings of the IEEE International Symposium on Industrial Electronics, vol. 1, IEEE, 2006, p. 257–61.",
+        "DOI": "10.1109/ISIE.2006.295602"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib98",
+        "unstructured": "Guo X, Feng Q, et al. Passivity-based controller design for pwm dc/dc buck current regulator. In: Lect Notes Eng Comp, 2008. p. 875–8."
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib99",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Sira-Ramirez H, Ortega R. Passivity-based controllers for the stabilization of dc-to-dc power converters. In: Proceedings of the 34th IEEE Conference on Decision and Control, vol. 4, 1995, p. 3471–476.",
+        "DOI": "10.1109/CDC.1995.479122"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.rser.2017.01.027_bib100",
+        "doi-asserted-by": "crossref",
+        "first-page": "139",
+        "DOI": "10.1049/ip-cta:20045223",
+        "article-title": "Passivity-based integral control of a boost converter for large-signal stability",
+        "volume": "153",
+        "author": "Leyva",
+        "year": "2006",
+        "journal-title": "IEE Proc-Control Theory Appl"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.rser.2017.01.027_bib101",
+        "doi-asserted-by": "crossref",
+        "first-page": "822",
+        "DOI": "10.1109/TPEL.2010.2091285",
+        "article-title": "Dynamic behavior and stabilization of dc microgrids with instantaneous constant-power loads",
+        "volume": "26",
+        "author": "Kwasinski",
+        "year": "2011",
+        "journal-title": "IEEE Trans Power Electron"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.rser.2017.01.027_bib102",
+        "doi-asserted-by": "crossref",
+        "first-page": "2314",
+        "DOI": "10.1109/TIA.2013.2290872",
+        "article-title": "An interconnection and damping assignment passivity-based controller for a dc–dc boost converter with a constant power load",
+        "volume": "50",
+        "author": "Zeng",
+        "year": "2014",
+        "journal-title": "IEEE Trans Ind Appl"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib103",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Lenz Cesar E, Pagano DJ. Nonlinear control for bidirectional power converter in a dc microgrid. In: Nonlinear Control Systems, vol. 9, 2013, p. 359–64.",
+        "DOI": "10.3182/20130904-3-FR-2041.00121"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.rser.2017.01.027_bib104",
+        "doi-asserted-by": "crossref",
+        "first-page": "2982",
+        "DOI": "10.1109/TPEL.2008.2004594",
+        "article-title": "A power shaping stabilizing control strategy for dc power systems with constant power loads",
+        "volume": "23",
+        "author": "Wang",
+        "year": "2008",
+        "journal-title": "IEEE Trans Power Electron"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.rser.2017.01.027_bib105",
+        "doi-asserted-by": "crossref",
+        "first-page": "247",
+        "DOI": "10.1109/TPEL.2012.2196056",
+        "article-title": "Amplitude death solutions for stabilization of dc microgrids with instantaneous constant-power loads",
+        "volume": "28",
+        "author": "Huddy",
+        "year": "2013",
+        "journal-title": "IEEE Trans Power Electron"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.rser.2017.01.027_bib106",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1103/PhysRevE.89.022906",
+        "article-title": "Analysis of a dc bus system with a nonlinear constant power load and its delayed feedback control",
+        "volume": "89",
+        "author": "Konishi",
+        "year": "2014",
+        "journal-title": "Phys Rev E"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.rser.2017.01.027_bib107",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1103/PhysRevE.91.012911",
+        "article-title": "Dynamics of dc bus networks and their stabilization by decentralized delayed feedback",
+        "volume": "91",
+        "author": "Konishi",
+        "year": "2015",
+        "journal-title": "Phys Rev E"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib108",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Kim S, Williamson SS. Negative impedance instability compensation in more electric aircraft dc power systems using state space pole placement control. In: Proceedings of the IEEE Vehicle Power and Propulsion Conference (VPPC), 2011, p. 1–6.",
+        "DOI": "10.1109/VPPC.2011.6043193"
+      },
+      {
+        "key": "10.1016/j.rser.2017.01.027_bib109",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Hou R, Magne P, Bilgin B, Wirasingha S, Emadi A. Dynamic analysis of the interaction between an interleaved boost converter with coupled inductor and a constant power load. In: Proceedings of the IEEE Transportation Electrification Conference and Expo (ITEC), 2014, p. 1–6.",
+        "DOI": "10.1109/ITEC.2014.6861853"
+      }
+    ],
+    "container-title": [
+      "Renewable and Sustainable Energy Reviews"
+    ],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S1364032117300412?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S1364032117300412?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          23
+        ]
+      ],
+      "date-time": "2025-10-23T19:45:11Z",
+      "timestamp": 1761248711000
+    },
+    "score": 51.969906,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1364032117300412"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          5
+        ]
+      ]
+    },
+    "references-count": 109,
+    "alternative-id": [
+      "S1364032117300412"
+    ],
+    "URL": "https://doi.org/10.1016/j.rser.2017.01.027",
+    "ISSN": [
+      "1364-0321"
+    ],
+    "issn-type": [
+      {
+        "value": "1364-0321",
+        "type": "print"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2017,
+          5
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "Constant power loads and their effects in DC distributed power systems: A review",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Renewable and Sustainable Energy Reviews",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.rser.2017.01.027",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "© 2017 Elsevier Ltd. All rights reserved.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ]
+  },
+  "accepted": true
+}

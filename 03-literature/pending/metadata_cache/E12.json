@@ -1,0 +1,607 @@
+{
+  "id": "E12",
+  "checked_at": "2026-12-06",
+  "source_title": "Comparative Study of Control Strategies for Stabilization and Performance Improvement of DC Microgrids with a CPL Connected",
+  "source_url": "https://doi.org/10.3390/en13102663",
+  "endpoint": "https://api.crossref.org/works/10.3390%2Fen13102663",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          20
+        ]
+      ],
+      "date-time": "2026-08-20T16:06:15Z",
+      "timestamp": 1787241975944,
+      "version": "build-2736575974"
+    },
+    "reference-count": 33,
+    "publisher": "MDPI AG",
+    "issue": "10",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2020,
+              5,
+              25
+            ]
+          ],
+          "date-time": "2020-05-25T00:00:00Z",
+          "timestamp": 1590364800000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "funder": [
+      {
+        "name": "Fundação de Pesquisa do Estado do Amazonas - FAPEAM under PAPAC program EDITAL N° 005/2019",
+        "award": [
+          "Edital 005/2019"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "Edital 005/2019"
+            ]
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Energies"
+    ],
+    "abstract": "<jats:p>The DC microgrid system is composed by converters that operate like feeders and loads. Among these loads, we highlight the constant power loads (CPLs) that may cause instability in the microgrid, observed in the form of undesired oscillations due to its negative impedance behavior. Therefore, this work proposes to use performance indices and stability margins to evaluate state and output feedback control strategies for stabilization of DC microgrids. In particular, it is proposed to evaluate the stability margin of the proposed methodologies by means of the impedance relations in the microgrid based on the Middlebrook criterion. Our simulations and tests showed the relation between the performance and stability degradation and the microgrid impedances variation.</jats:p>",
+    "DOI": "10.3390/en13102663",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2020,
+          5,
+          26
+        ]
+      ],
+      "date-time": "2020-05-26T03:29:10Z",
+      "timestamp": 1590463750000
+    },
+    "page": "2663",
+    "update-policy": "https://doi.org/10.3390/mdpi_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 7,
+    "title": [
+      "Comparative Study of Control Strategies for Stabilization and Performance Improvement of DC Microgrids with a CPL Connected"
+    ],
+    "prefix": "10.3390",
+    "volume": "13",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-7973-4239",
+        "authenticated-orcid": false,
+        "given": "Isaías V.",
+        "family": "de Bessa",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Electricity, Federal University of Amazonas, Manaus-AM 69080-900, Brazil"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1645-2736",
+        "authenticated-orcid": false,
+        "given": "Renan L. P.",
+        "family": "de Medeiros",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Electricity, Federal University of Amazonas, Manaus-AM 69080-900, Brazil"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6603-3476",
+        "authenticated-orcid": false,
+        "given": "Iury",
+        "family": "Bessa",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Electricity, Federal University of Amazonas, Manaus-AM 69080-900, Brazil"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0266-1019",
+        "authenticated-orcid": false,
+        "given": "Florindo A. C.",
+        "family": "Ayres Junior",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Electricity, Federal University of Amazonas, Manaus-AM 69080-900, Brazil"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5417-7616",
+        "authenticated-orcid": false,
+        "given": "Alessandra R.",
+        "family": "de Menezes",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Electricity, Federal University of Amazonas, Manaus-AM 69080-900, Brazil"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Gustavo M.",
+        "family": "Torres",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Electricity, Federal University of Amazonas, Manaus-AM 69080-900, Brazil"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5066-1243",
+        "authenticated-orcid": false,
+        "given": "João Edgar",
+        "family": "Chaves Filho",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Electricity, Federal University of Amazonas, Manaus-AM 69080-900, Brazil"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "1968",
+    "published-online": {
+      "date-parts": [
+        [
+          2020,
+          5,
+          25
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "ref_1",
+        "doi-asserted-by": "crossref",
+        "first-page": "688",
+        "DOI": "10.1016/j.conengprac.2011.03.004",
+        "article-title": "Robust optimal control of bilinear DC-DC converters",
+        "volume": "19",
+        "author": "Olalla",
+        "year": "2011",
+        "journal-title": "Control. Eng. Pract."
+      },
+      {
+        "key": "ref_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Lu, Y., Zhu, H., Huang, X., and Lorenz, R.D. (2019). Inverse-System decoupling control of DC/DC converters. Energies, 12.",
+        "DOI": "10.3390/en12010179"
+      },
+      {
+        "key": "ref_3",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Marcillo, K.E.L., Guingla, D.A.P., Barra, W., de Medeiros, R.L.P., Rocha, E.M., Benavides, D.A.V., and Nogueira, F.G. (2019). Interval Robust Controller to Minimize Oscillations Effects Caused by Constant Power Load in a DC Multi-Converter Buck-Buck System. IEEE Access, 7.",
+        "DOI": "10.1109/ACCESS.2019.2901441"
+      },
+      {
+        "key": "ref_4",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Aldhaheri, A., and Etemadi, A. (2018). Adaptive stabilization and dynamic performance preservation of cascaded DC-DC systems by incorporating low pass filters. Energies, 11.",
+        "DOI": "10.3390/en11020440"
+      },
+      {
+        "key": "ref_5",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Bonfiglio, A., Brignone, M., Invernizzi, M., Labella, A., Mestriner, D., and Procopio, R. (2017). A Simplified Microgrid Model for the Validation of Islanded Control Logics. Energies, 10.",
+        "DOI": "10.3390/en10081141"
+      },
+      {
+        "key": "ref_6",
+        "doi-asserted-by": "crossref",
+        "first-page": "822",
+        "DOI": "10.1109/TPEL.2010.2091285",
+        "article-title": "Dynamic behavior and stabilization of DC microgrids with instantaneous constant-power loads",
+        "volume": "26",
+        "author": "Kwasinski",
+        "year": "2011",
+        "journal-title": "IEEE Trans. Power Electron."
+      },
+      {
+        "key": "ref_7",
+        "first-page": "4876",
+        "article-title": "DC Microgrids-Part I: A Review of Control Strategies and Stabilization Techniques",
+        "volume": "31",
+        "author": "Dragicevic",
+        "year": "2016",
+        "journal-title": "IEEE Trans. Power Electron."
+      },
+      {
+        "key": "ref_8",
+        "doi-asserted-by": "crossref",
+        "first-page": "407",
+        "DOI": "10.1016/j.epsr.2014.10.017",
+        "article-title": "DC microgrids and distribution systems: An overview",
+        "volume": "119",
+        "author": "Elsayed",
+        "year": "2015",
+        "journal-title": "Electr. Power Syst. Res."
+      },
+      {
+        "key": "ref_9",
+        "doi-asserted-by": "crossref",
+        "first-page": "407",
+        "DOI": "10.1016/j.rser.2017.01.027",
+        "article-title": "Constant power loads and their effects in DC distributed power systems: A review",
+        "volume": "72",
+        "author": "Singh",
+        "year": "2017",
+        "journal-title": "Renew. Sustain. Energy Rev."
+      },
+      {
+        "key": "ref_10",
+        "doi-asserted-by": "crossref",
+        "first-page": "3355",
+        "DOI": "10.1109/TSG.2018.2825199",
+        "article-title": "Decentralized High-Performance Control of DC Microgrids",
+        "volume": "10",
+        "author": "Wang",
+        "year": "2019",
+        "journal-title": "IEEE Trans. Smart Grid"
+      },
+      {
+        "key": "ref_11",
+        "doi-asserted-by": "crossref",
+        "first-page": "3525",
+        "DOI": "10.1109/TIA.2014.2309800",
+        "article-title": "Comprehensive Review of Stability Criteria for DC Power Distribution Systems",
+        "volume": "50",
+        "author": "Riccobono",
+        "year": "2014",
+        "journal-title": "IEEE Trans. Ind. Appl."
+      },
+      {
+        "key": "ref_12",
+        "doi-asserted-by": "crossref",
+        "first-page": "10872",
+        "DOI": "10.1109/TPEL.2018.2801886",
+        "article-title": "Dynamic Stabilization of DC Microgrids with Predictive Control of Point-of-Load Converters",
+        "volume": "33",
+        "year": "2018",
+        "journal-title": "IEEE Trans. Power Electron."
+      },
+      {
+        "key": "ref_13",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Liu, S., Su, P., and Zhang, L. (2018). Article a nonlinear disturbance observer based virtual negative inductor stabilizing strategy for dc microgrid with constant power loads. Energies, 11.",
+        "DOI": "10.3390/en11113174"
+      },
+      {
+        "key": "ref_14",
+        "doi-asserted-by": "crossref",
+        "unstructured": "AL-Nussairi, M.K., Bayindir, R., Padmanaban, S., Mihet-Popa, L., and Siano, P. (2017). Constant power loads (CPL) with Microgrids: Problem definition, stability analysis and compensation techniques. Energies, 10.",
+        "DOI": "10.3390/en10101656"
+      },
+      {
+        "key": "ref_15",
+        "doi-asserted-by": "crossref",
+        "first-page": "114",
+        "DOI": "10.1016/j.conengprac.2017.12.002",
+        "article-title": "Constant power load stabilization",
+        "volume": "72",
+        "author": "Mosskull",
+        "year": "2018",
+        "journal-title": "Control. Eng. Pract."
+      },
+      {
+        "key": "ref_16",
+        "doi-asserted-by": "crossref",
+        "first-page": "6999",
+        "DOI": "10.1109/TPWRS.2018.2849974",
+        "article-title": "Existence and stability of equilibrium of DC microgrid with constant power loads",
+        "volume": "33",
+        "author": "Liu",
+        "year": "2018",
+        "journal-title": "IEEE Trans. Power Syst."
+      },
+      {
+        "key": "ref_17",
+        "doi-asserted-by": "crossref",
+        "unstructured": "El Aroudi, A., Martínez-Treviño, B.A., Vidal-Idiarte, E., and Cid-Pastor, A. (2019). Fixed switching frequency digital sliding-mode control of DC-DC power supplies loaded by constant power loads with inrush current limitation capability. Energies, 12.",
+        "DOI": "10.3390/en12061055"
+      },
+      {
+        "key": "ref_18",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Azzano, J.L.A., Moré, J.J., and Puleston, P.F. (2019). Stability criteria for input filter design in converters with CPL: Applications in sliding mode controlled power systems. Energies, 12.",
+        "DOI": "10.3390/en12214048"
+      },
+      {
+        "key": "ref_19",
+        "doi-asserted-by": "crossref",
+        "first-page": "2287",
+        "DOI": "10.1109/TSG.2016.2521652",
+        "article-title": "Large Signal Lyapunov-Based Stability Studies in Microgrids: A Review",
+        "volume": "8",
+        "author": "Kabalan",
+        "year": "2017",
+        "journal-title": "IEEE Trans. Smart Grid"
+      },
+      {
+        "key": "ref_20",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Hossain, E., Perez, R., Padmanaban, S., Mihet-Popa, L., Blaabjerg, F., and Ramachandaramurthy, V.K. (2017). Sliding mode controller and lyapunov redesign controller to improve microgrid stability: A comparative analysis with CPL power variation. Energies, 10.",
+        "DOI": "10.3390/en10121959"
+      },
+      {
+        "key": "ref_21",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Liang, H., Liu, Z., and Liu, H. (2019). Stabilization method considering disturbance mitigation for DC microgrids with constant power loads. Energies, 12.",
+        "DOI": "10.3390/en12050873"
+      },
+      {
+        "key": "ref_22",
+        "doi-asserted-by": "crossref",
+        "first-page": "1784",
+        "DOI": "10.3390/en8031784",
+        "article-title": "Microgrid stability controller based on adaptive robust total SMC",
+        "volume": "8",
+        "author": "Su",
+        "year": "2015",
+        "journal-title": "Energies"
+      },
+      {
+        "key": "ref_23",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Rodríguez-Licea, M.A., Pérez-Pinal, F.J., Nuñez-Perez, J.C., and Herrera-Ramirez, C.A. (2018). Nonlinear robust control for low voltage direct-current residential microgrids with constant power loads. Energies, 11.",
+        "DOI": "10.3390/en11051130"
+      },
+      {
+        "key": "ref_24",
+        "doi-asserted-by": "crossref",
+        "first-page": "4805",
+        "DOI": "10.1109/TIE.2018.2851971",
+        "article-title": "Design of Quadratic D-Stable Fuzzy Controller for DC Microgrids With Multiple CPLs",
+        "volume": "66",
+        "author": "Mardani",
+        "year": "2019",
+        "journal-title": "IEEE Trans. Ind. Electron."
+      },
+      {
+        "key": "ref_25",
+        "doi-asserted-by": "crossref",
+        "first-page": "133",
+        "DOI": "10.1016/j.conengprac.2019.06.018",
+        "article-title": "Model Predictive DC Voltage Control for all-electric ships",
+        "volume": "90",
+        "author": "Haseltalab",
+        "year": "2019",
+        "journal-title": "Control. Eng. Pract."
+      },
+      {
+        "key": "ref_26",
+        "doi-asserted-by": "crossref",
+        "first-page": "901",
+        "DOI": "10.1109/JESTPE.2018.2889971",
+        "article-title": "EKF-Based Predictive Stabilization of Shipboard DC Microgrids with Uncertain Time-Varying Load",
+        "volume": "7",
+        "author": "Yousefizadeh",
+        "year": "2019",
+        "journal-title": "IEEE J. Emerg. Sel. Top. Power Electron."
+      },
+      {
+        "key": "ref_27",
+        "doi-asserted-by": "crossref",
+        "first-page": "370",
+        "DOI": "10.1016/j.est.2018.12.009",
+        "article-title": "Small-signal model predictive control based resilient energy storage management strategy for all electric ship MVDC voltage stabilization",
+        "volume": "21",
+        "author": "Saad",
+        "year": "2019",
+        "journal-title": "J. Energy Storage"
+      },
+      {
+        "key": "ref_28",
+        "doi-asserted-by": "crossref",
+        "first-page": "64206",
+        "DOI": "10.1109/ACCESS.2019.2915027",
+        "article-title": "Novel robust methodology for controller design aiming to ensure DC microgrid stability under CPL power variation",
+        "volume": "7",
+        "author": "Barra",
+        "year": "2019",
+        "journal-title": "IEEE Access"
+      },
+      {
+        "key": "ref_29",
+        "doi-asserted-by": "crossref",
+        "first-page": "3082",
+        "DOI": "10.1109/TIE.2018.2840506",
+        "article-title": "A Distributed Architecture for Robust and Optimal Control of DC Microgrids",
+        "volume": "66",
+        "author": "Baranwal",
+        "year": "2019",
+        "journal-title": "IEEE Trans. Ind. Electron."
+      },
+      {
+        "key": "ref_30",
+        "doi-asserted-by": "crossref",
+        "first-page": "7239",
+        "DOI": "10.1109/TIE.2018.2795574",
+        "article-title": "A New Delay-Compensation Scheme for Networked Control Systems in Controller Area Networks",
+        "volume": "65",
+        "author": "Zhang",
+        "year": "2018",
+        "journal-title": "IEEE Trans. Ind. Electron."
+      },
+      {
+        "key": "ref_31",
+        "doi-asserted-by": "crossref",
+        "first-page": "5543",
+        "DOI": "10.1109/TSG.2017.2690566",
+        "article-title": "Optimal and Robust Control in DC Microgrids",
+        "volume": "9",
+        "author": "Sanchez",
+        "year": "2018",
+        "journal-title": "IEEE Trans. Smart Grid"
+      },
+      {
+        "key": "ref_32",
+        "doi-asserted-by": "crossref",
+        "first-page": "2689",
+        "DOI": "10.1109/TVT.2008.2010516",
+        "article-title": "An Analytical Investigation of DC/DC Power Electronic Converters With Constant Power Loads in Vehicular Power Systems",
+        "volume": "58",
+        "author": "Rahimi",
+        "year": "2009",
+        "journal-title": "IEEE Trans. Veh. Technol."
+      },
+      {
+        "key": "ref_33",
+        "first-page": "133",
+        "article-title": "Performance index for quality response of dynamical systems",
+        "volume": "43",
+        "author": "Prieto",
+        "year": "2007",
+        "journal-title": "ISA Trans."
+      }
+    ],
+    "container-title": [
+      "Energies"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://www.mdpi.com/1996-1073/13/10/2663/pdf",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          11
+        ]
+      ],
+      "date-time": "2025-10-11T09:32:27Z",
+      "timestamp": 1760175147000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://www.mdpi.com/1996-1073/13/10/2663"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          5,
+          25
+        ]
+      ]
+    },
+    "references-count": 33,
+    "journal-issue": {
+      "issue": "10",
+      "published-online": {
+        "date-parts": [
+          [
+            2020,
+            5
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "en13102663"
+    ],
+    "URL": "https://doi.org/10.3390/en13102663",
+    "relation": {},
+    "ISSN": [
+      "1996-1073"
+    ],
+    "issn-type": [
+      {
+        "value": "1996-1073",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          5,
+          25
+        ]
+      ]
+    }
+  },
+  "accepted": true
+}

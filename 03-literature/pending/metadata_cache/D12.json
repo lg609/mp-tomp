@@ -1,0 +1,720 @@
+{
+  "id": "D12",
+  "checked_at": "2026-12-06",
+  "source_title": "Sampling-based time-optimal path parameterization with jerk constraints",
+  "source_url": "https://doi.org/10.1016/j.robot.2023.104530",
+  "endpoint": "https://api.crossref.org/works/10.1016%2Fj.robot.2023.104530",
+  "score": 0.8513513513513513,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          2
+        ]
+      ],
+      "date-time": "2026-10-02T17:13:09Z",
+      "timestamp": 1790961189243,
+      "version": "4.1.0"
+    },
+    "reference-count": 33,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              12,
+              1
+            ]
+          ],
+          "date-time": "2023-12-01T00:00:00Z",
+          "timestamp": 1701388800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              12,
+              1
+            ]
+          ],
+          "date-time": "2023-12-01T00:00:00Z",
+          "timestamp": 1701388800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              12,
+              1
+            ]
+          ],
+          "date-time": "2023-12-01T00:00:00Z",
+          "timestamp": 1701388800000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-017"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              12,
+              1
+            ]
+          ],
+          "date-time": "2023-12-01T00:00:00Z",
+          "timestamp": 1701388800000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-037"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              12,
+              1
+            ]
+          ],
+          "date-time": "2023-12-01T00:00:00Z",
+          "timestamp": 1701388800000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-012"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              12,
+              1
+            ]
+          ],
+          "date-time": "2023-12-01T00:00:00Z",
+          "timestamp": 1701388800000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-029"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              12,
+              1
+            ]
+          ],
+          "date-time": "2023-12-01T00:00:00Z",
+          "timestamp": 1701388800000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-004"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Robotics and Autonomous Systems"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2023,
+          12
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.robot.2023.104530",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2023,
+          9,
+          28
+        ]
+      ],
+      "date-time": "2023-09-28T16:54:32Z",
+      "timestamp": 1695920072000
+    },
+    "page": "104530",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 9,
+    "special_numbering": "C",
+    "title": [
+      "Sampling-based time-optimal path parameterization with jerk constraints for robotic manipulation"
+    ],
+    "prefix": "10.1016",
+    "volume": "170",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0003-2520-9188",
+        "authenticated-orcid": false,
+        "given": "Huanhuan",
+        "family": "Huang",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Houde",
+        "family": "Liu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Chongkun",
+        "family": "Xia",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Hongwei",
+        "family": "Mei",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xuehai",
+        "family": "Gao",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Bin",
+        "family": "Liang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "issue": "3",
+        "key": "10.1016/j.robot.2023.104530_b1",
+        "doi-asserted-by": "crossref",
+        "first-page": "3",
+        "DOI": "10.1177/027836498500400301",
+        "article-title": "Time-optimal control of robotic manipulators along specified paths",
+        "volume": "4",
+        "author": "Bobrow",
+        "year": "1985",
+        "journal-title": "Int. J. Robot. Res."
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.robot.2023.104530_b2",
+        "doi-asserted-by": "crossref",
+        "first-page": "531",
+        "DOI": "10.1109/TAC.1985.1104009",
+        "article-title": "Minimum-time control of robotic manipulators with geometric path constraints",
+        "volume": "30",
+        "author": "Shin",
+        "year": "1985",
+        "journal-title": "IEEE Trans. Automat. Control"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.robot.2023.104530_b3",
+        "doi-asserted-by": "crossref",
+        "first-page": "42",
+        "DOI": "10.1109/TRA.2002.807548",
+        "article-title": "Jerk-bounded manipulator trajectory planning: design for real-time applications",
+        "volume": "19",
+        "author": "Macfarlane",
+        "year": "2003",
+        "journal-title": "IEEE Trans. Robot. Autom."
+      },
+      {
+        "key": "10.1016/j.robot.2023.104530_b4",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.mechmachtheory.2019.103632",
+        "article-title": "Optimization of trajectory durations based on flow rate scaling for a 4-DoF semi-automated hydraulic rockreaker",
+        "volume": "143",
+        "author": "Arsenault",
+        "year": "2020",
+        "journal-title": "Mech. Mach. Theory"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.robot.2023.104530_b5",
+        "doi-asserted-by": "crossref",
+        "first-page": "573",
+        "DOI": "10.1109/9.53526",
+        "article-title": "Constrained minimum-time path planning for robot manipulators via virtual knots of the cubic B-spline functions",
+        "volume": "35",
+        "author": "Wang",
+        "year": "1990",
+        "journal-title": "IEEE Trans. Automat. Control"
+      },
+      {
+        "key": "10.1016/j.robot.2023.104530_b6",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.rcim.2019.101930",
+        "article-title": "An error-bounded B-spline curve approximation scheme using dominant points for CNC interpolation of micro-line toolpath",
+        "volume": "64",
+        "author": "Du",
+        "year": "2020",
+        "journal-title": "Robot. Comput.-Integr. Manuf."
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.robot.2023.104530_b7",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1115/1.4045723",
+        "article-title": "Dynamic trajectory planning for a three degrees-of-freedom cable-driven parallel robot using quintic B-splines",
+        "volume": "142",
+        "author": "Qian",
+        "year": "2020",
+        "journal-title": "J. Mech. Des."
+      },
+      {
+        "issue": "12",
+        "key": "10.1016/j.robot.2023.104530_b8",
+        "doi-asserted-by": "crossref",
+        "first-page": "1066",
+        "DOI": "10.1109/TAC.1983.1103181",
+        "article-title": "Formulation and optimization of cubic polynomial joint trajectories for industrial robots",
+        "volume": "28",
+        "author": "Lin",
+        "year": "1983",
+        "journal-title": "IEEE Trans. Automat. Control"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.robot.2023.104530_b9",
+        "doi-asserted-by": "crossref",
+        "first-page": "415",
+        "DOI": "10.1016/j.rcim.2007.04.001",
+        "article-title": "A technique for time-jerk optimal planning of robot trajectories",
+        "volume": "24",
+        "author": "Gasparetto",
+        "year": "2008",
+        "journal-title": "Robot. Comput.-Integr. Manuf."
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.robot.2023.104530_b10",
+        "doi-asserted-by": "crossref",
+        "first-page": "164",
+        "DOI": "10.1016/j.rcim.2011.08.003",
+        "article-title": "Experimental validation and comparative analysis of optimal time-jerk algorithms for trajectory planning",
+        "volume": "28",
+        "author": "Gasparetto",
+        "year": "2012",
+        "journal-title": "Robot. Comput.-Integr. Manuf."
+      },
+      {
+        "key": "10.1016/j.robot.2023.104530_b11",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1016/j.ijmachtools.2016.12.007",
+        "article-title": "A NURBS interpolator with constant speed at feedrate-sensitive regions under drive and contour-error constraints",
+        "volume": "116",
+        "author": "Jia",
+        "year": "2017",
+        "journal-title": "Int. J. Mach. Tools Manuf."
+      },
+      {
+        "key": "10.1016/j.robot.2023.104530_b12",
+        "doi-asserted-by": "crossref",
+        "first-page": "284",
+        "DOI": "10.1016/j.mechmachtheory.2019.05.002",
+        "article-title": "Smooth point-to-point trajectory planning for industrial robots with kinematical constraints based on high-order polynomial curve",
+        "volume": "139",
+        "author": "Wang",
+        "year": "2019",
+        "journal-title": "Mech. Mach. Theory"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.robot.2023.104530_b13",
+        "doi-asserted-by": "crossref",
+        "first-page": "1892",
+        "DOI": "10.1109/TCST.2020.2998094",
+        "article-title": "Optimization process for polynomial motion profiles to achieve fast movement with low vibration",
+        "volume": "28",
+        "author": "Lee",
+        "year": "2020",
+        "journal-title": "IEEE Trans. Control Syst. Technol."
+      },
+      {
+        "key": "10.1016/j.robot.2023.104530_b14",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.mechmachtheory.2020.103957",
+        "article-title": "An approach for jerk-continuous trajectory generation of robotic manipulators with kinematical constraints",
+        "volume": "153",
+        "author": "Fang",
+        "year": "2020",
+        "journal-title": "Mech. Mach. Theory"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.robot.2023.104530_b15",
+        "doi-asserted-by": "crossref",
+        "first-page": "645",
+        "DOI": "10.1109/TRO.2018.2819195",
+        "article-title": "A new approach to time-optimal path parameterization based on reachability analysis",
+        "volume": "34",
+        "author": "Pham",
+        "year": "2018",
+        "journal-title": "IEEE Trans. Robot."
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.robot.2023.104530_b16",
+        "doi-asserted-by": "crossref",
+        "first-page": "733",
+        "DOI": "10.1016/j.ijmachtools.2008.01.002",
+        "article-title": "Feed optimization for five-axis CNC machine tools with drive constraints",
+        "volume": "48",
+        "author": "Sencer",
+        "year": "2008",
+        "journal-title": "Int. J. Mach. Tools Manuf."
+      },
+      {
+        "key": "10.1016/j.robot.2023.104530_b17",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1186/s10033-021-00665-1",
+        "article-title": "Application of optimal-jerk trajectory planning in gait-balance training robot",
+        "volume": "35",
+        "author": "Yuan",
+        "year": "2022",
+        "journal-title": "Chin. J. Mech. Eng."
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.robot.2023.104530_b18",
+        "doi-asserted-by": "crossref",
+        "first-page": "3169",
+        "DOI": "10.1109/LRA.2018.2849827",
+        "article-title": "Online robot-object synchronization with geometric constraints and limits on velocity, acceleration, and jerk",
+        "volume": "3",
+        "author": "Kaserer",
+        "year": "2018",
+        "journal-title": "IEEE Robot. Autom. Lett."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.robot.2023.104530_b19",
+        "doi-asserted-by": "crossref",
+        "first-page": "393",
+        "DOI": "10.1016/j.cirp.2017.04.058",
+        "article-title": "Linear programming and windowing based feedrate optimization for spline toolpaths",
+        "volume": "66",
+        "author": "Erkorkmaz",
+        "year": "2017",
+        "journal-title": "CIRP Ann-Manuf. Technol."
+      },
+      {
+        "key": "10.1016/j.robot.2023.104530_b20",
+        "doi-asserted-by": "crossref",
+        "first-page": "1373",
+        "DOI": "10.1007/s00170-013-5083-x",
+        "article-title": "Time-optimal interpolation for five-axis CNC machining along parametric tool path based on linear programming",
+        "volume": "69",
+        "author": "Fan",
+        "year": "2013",
+        "journal-title": "Int. J. Adv. Manuf. Technol."
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.robot.2023.104530_b21",
+        "doi-asserted-by": "crossref",
+        "first-page": "1485",
+        "DOI": "10.1109/TRO.2013.2277565",
+        "article-title": "Time-optimal path following for robots with convex–concave constraints using sequential convex programming",
+        "volume": "29",
+        "author": "Debrouwere",
+        "year": "2013",
+        "journal-title": "IEEE Trans. Robot."
+      },
+      {
+        "key": "10.1016/j.robot.2023.104530_b22",
+        "first-page": "1",
+        "article-title": "A sequential algorithm for jerk limited speed planning",
+        "author": "Consolini",
+        "year": "2021",
+        "journal-title": "IEEE Trans. Autom. Sci. Eng."
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.robot.2023.104530_b23",
+        "doi-asserted-by": "crossref",
+        "first-page": "521",
+        "DOI": "10.1109/TRO.2018.2880120",
+        "article-title": "Nearly optimal path following with jerk and torque rate limits using dynamic programming",
+        "volume": "35",
+        "author": "Kaserer",
+        "year": "2019",
+        "journal-title": "IEEE Trans. Robot."
+      },
+      {
+        "key": "10.1016/j.robot.2023.104530_b24",
+        "doi-asserted-by": "crossref",
+        "first-page": "138788",
+        "DOI": "10.1109/ACCESS.2020.3012564",
+        "article-title": "Motion planning of redundant manipulator with variable joint velocity limit based on beetle antennae search algorithm",
+        "volume": "8",
+        "author": "Cheng",
+        "year": "2020",
+        "journal-title": "IEEE Access"
+      },
+      {
+        "key": "10.1016/j.robot.2023.104530_b25",
+        "series-title": "2020 5th International Conference on Mechanical, Control and Computer Engineering",
+        "first-page": "207",
+        "article-title": "Minimum-time trajectory planning for a 4-dof manipulator considering motion stability and obstacle avoidance",
+        "author": "Pei",
+        "year": "2020"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.robot.2023.104530_b26",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/pr10051014",
+        "article-title": "Time-jerk optimal trajectory planning of industrial robots based on a hybrid WOA-GA algorithm",
+        "volume": "10",
+        "author": "Wang",
+        "year": "2022",
+        "journal-title": "Processes"
+      },
+      {
+        "key": "10.1016/j.robot.2023.104530_b27",
+        "series-title": "2017 IEEE International Conference on Robotics and Automation",
+        "first-page": "679",
+        "article-title": "On the structure of the time-optimal path parameterization problem with third-order constraints",
+        "author": "Pham",
+        "year": "2017"
+      },
+      {
+        "key": "10.1016/j.robot.2023.104530_b28",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.robot.2021.103744",
+        "article-title": "A new approach to time-optimal trajectory planning with torque and jerk limits for robot",
+        "volume": "140",
+        "author": "Ma",
+        "year": "2021",
+        "journal-title": "Robot. Auton. Syst."
+      },
+      {
+        "key": "10.1016/j.robot.2023.104530_b29",
+        "series-title": "Robotics: Science and Systems VI",
+        "first-page": "267",
+        "article-title": "Incremental sampling-based algorithms for optimal motion planning",
+        "author": "Karaman",
+        "year": "2011"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.robot.2023.104530_b30",
+        "doi-asserted-by": "crossref",
+        "first-page": "528",
+        "DOI": "10.1177/0278364915614386",
+        "article-title": "Asymptotically optimal sampling-based kinodynamic planning",
+        "volume": "35",
+        "author": "Li",
+        "year": "2016",
+        "journal-title": "Int. J. Robot. Res."
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.robot.2023.104530_b31",
+        "doi-asserted-by": "crossref",
+        "first-page": "674",
+        "DOI": "10.1109/LRA.2021.3132923",
+        "article-title": "On the efficiency of the SST planner to find time optimal trajectories among obstacles with a DDR under second order dynamics",
+        "volume": "7",
+        "author": "Arteaga",
+        "year": "2022",
+        "journal-title": "IEEE Robot. Autom. Lett."
+      },
+      {
+        "key": "10.1016/j.robot.2023.104530_b32",
+        "series-title": "Predictive Control for Linear and Hybrid Systems",
+        "author": "Francesco",
+        "year": "2017"
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.robot.2023.104530_b33",
+        "doi-asserted-by": "crossref",
+        "first-page": "883",
+        "DOI": "10.1177/0278364915577958",
+        "article-title": "Fast marching tree: A fast marching sampling-based method for optimal motion planning in many dimensions",
+        "volume": "34",
+        "author": "Janson",
+        "year": "2015",
+        "journal-title": "Int. J. Robot. Res."
+      }
+    ],
+    "container-title": [
+      "Robotics and Autonomous Systems"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0921889023001690?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0921889023001690?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          13
+        ]
+      ],
+      "date-time": "2025-10-13T04:37:54Z",
+      "timestamp": 1760330274000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0921889023001690"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          12
+        ]
+      ]
+    },
+    "references-count": 33,
+    "alternative-id": [
+      "S0921889023001690"
+    ],
+    "URL": "https://doi.org/10.1016/j.robot.2023.104530",
+    "relation": {},
+    "ISSN": [
+      "0921-8890"
+    ],
+    "issn-type": [
+      {
+        "value": "0921-8890",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          12
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "Sampling-based time-optimal path parameterization with jerk constraints for robotic manipulation",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Robotics and Autonomous Systems",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.robot.2023.104530",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "© 2023 Elsevier B.V. All rights reserved.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ],
+    "article-number": "104530"
+  },
+  "accepted": false
+}

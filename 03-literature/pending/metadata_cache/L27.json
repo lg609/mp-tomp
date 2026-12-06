@@ -1,0 +1,446 @@
+{
+  "id": "L27",
+  "checked_at": "2026-12-06",
+  "source_title": "Adaptive Scenario-Based Predictive Control with Set Membership（题名待核）",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S2405896325027314",
+  "endpoint": "https://api.crossref.org/works?query.title=Adaptive+Scenario-Based+Predictive+Control+with+Set+Membership%EF%BC%88%E9%A2%98%E5%90%8D%E5%BE%85%E6%A0%B8%EF%BC%89&rows=3",
+  "score": 0.8292682926829268,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          17
+        ]
+      ],
+      "date-time": "2026-08-17T18:11:31Z",
+      "timestamp": 1786990291738,
+      "version": "build-2736575974"
+    },
+    "reference-count": 16,
+    "publisher": "Elsevier BV",
+    "issue": "26",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2025-01-01T00:00:00Z",
+          "timestamp": 1735689600000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2025-01-01T00:00:00Z",
+          "timestamp": 1735689600000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "IFAC-PapersOnLine"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.ifacol.2025.12.055",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2025,
+          12,
+          11
+        ]
+      ],
+      "date-time": "2025-12-11T12:27:19Z",
+      "timestamp": 1765456039000
+    },
+    "page": "323-328",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 1,
+    "title": [
+      "Adaptive Scenario-Based Predictive Control: A Set Membership Learning Approach"
+    ],
+    "prefix": "10.1016",
+    "volume": "59",
+    "author": [
+      {
+        "given": "Erick",
+        "family": "Meza",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Alessandro",
+        "family": "Del Duca",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Fredy",
+        "family": "Ruiz",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Carlos",
+        "family": "Ocampo-Martinez",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "issue": "21",
+        "key": "10.1016/j.ifacol.2025.12.055_bib1",
+        "doi-asserted-by": "crossref",
+        "first-page": "547",
+        "DOI": "10.1016/j.ifacol.2016.10.659",
+        "article-title": "Design and fast prototyping of a wearable safety device for divers.",
+        "volume": "49",
+        "author": "Allotta",
+        "year": "2016",
+        "journal-title": "IFAC-PapersOnLine"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.ifacol.2025.12.055_bib2",
+        "doi-asserted-by": "crossref",
+        "first-page": "185",
+        "DOI": "10.1109/PROC.1987.13721",
+        "article-title": "Adaptive feedback control.",
+        "volume": "75",
+        "author": "Astrom",
+        "year": "1987",
+        "journal-title": "Proceedings of the IEEE"
+      },
+      {
+        "key": "10.1016/j.ifacol.2025.12.055_bib3",
+        "doi-asserted-by": "crossref",
+        "first-page": "2305",
+        "DOI": "10.1109/LCSYS.2023.3286776",
+        "article-title": "Data-driven robust backward reachable sets for set-theoretic model predictive control.",
+        "volume": "7",
+        "author": "Attar",
+        "year": "2023",
+        "journal-title": "IEEE Control Systems Letters"
+      },
+      {
+        "issue": "17",
+        "key": "10.1016/j.ifacol.2025.12.055_bib4",
+        "doi-asserted-by": "crossref",
+        "first-page": "502",
+        "DOI": "10.3182/20120823-5-NL-3013.00070",
+        "article-title": "Towards dual MPC.",
+        "volume": "45",
+        "author": "Heirung",
+        "year": "2012",
+        "journal-title": "IFAC Proceedings Volumes"
+      },
+      {
+        "issue": "32",
+        "key": "10.1016/j.ifacol.2025.12.055_bib5",
+        "doi-asserted-by": "crossref",
+        "first-page": "69",
+        "DOI": "10.3182/20131218-3-IN-2045.00151",
+        "article-title": "An MPC approach to dual control.",
+        "volume": "46",
+        "author": "Heirung",
+        "year": "2013",
+        "journal-title": "IFAC Proceedings Volumes"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.ifacol.2025.12.055_bib6",
+        "doi-asserted-by": "crossref",
+        "first-page": "76",
+        "DOI": "10.1109/MCS.2012.2214134",
+        "article-title": "Reinforcement learning and feedback control: Using natural decision methods to design optimal adaptive controllers.",
+        "volume": "32",
+        "author": "Lewis",
+        "year": "2012",
+        "journal-title": "IEEE Control Systems Magazine"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.ifacol.2025.12.055_bib7",
+        "doi-asserted-by": "crossref",
+        "first-page": "3313",
+        "DOI": "10.1016/j.ifacol.2017.08.512",
+        "article-title": "Adaptive model predictive control with robust constraint satisfaction.",
+        "volume": "50",
+        "author": "Lorenzen",
+        "year": "2017",
+        "journal-title": "IFAC-PapersOnLine"
+      },
+      {
+        "issue": "12",
+        "key": "10.1016/j.ifacol.2025.12.055_bib8",
+        "doi-asserted-by": "crossref",
+        "first-page": "2967",
+        "DOI": "10.1016/j.automatica.2014.10.128",
+        "article-title": "Model predictive control: Recent developments and future promise.",
+        "volume": "50",
+        "author": "Mayne",
+        "year": "2014",
+        "journal-title": "Automatica"
+      },
+      {
+        "key": "10.1016/j.ifacol.2025.12.055_bib9",
+        "doi-asserted-by": "crossref",
+        "first-page": "107",
+        "DOI": "10.1016/j.arcontrol.2017.11.001",
+        "article-title": "Stochastic model predictive control with active uncertainty learning: A survey on dual control.",
+        "volume": "45",
+        "author": "Mesbah",
+        "year": "2018",
+        "journal-title": "Annual Reviews in Control"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.ifacol.2025.12.055_bib10",
+        "doi-asserted-by": "crossref",
+        "first-page": "997",
+        "DOI": "10.1016/0005-1098(91)90134-N",
+        "article-title": "Optimal estimation theory for dynamic systems with set membership uncertainty: An overview.",
+        "volume": "27",
+        "author": "Milanese",
+        "year": "1991",
+        "journal-title": "Automatica"
+      },
+      {
+        "issue": "12",
+        "key": "10.1016/j.ifacol.2025.12.055_bib11",
+        "doi-asserted-by": "crossref",
+        "first-page": "3009",
+        "DOI": "10.1016/j.automatica.2014.10.035",
+        "article-title": "The scenario approach for stochastic model predictive control with bounds on closed-loop constraint violations.",
+        "volume": "50",
+        "author": "Schildbach",
+        "year": "2014",
+        "journal-title": "Automatica"
+      },
+      {
+        "issue": "12",
+        "key": "10.1016/j.ifacol.2025.12.055_bib12",
+        "doi-asserted-by": "crossref",
+        "first-page": "3019",
+        "DOI": "10.1016/j.automatica.2014.10.036",
+        "article-title": "Adaptive receding horizon control for constrained MIMO systems.",
+        "volume": "50",
+        "author": "Tanaskovic",
+        "year": "2014",
+        "journal-title": "Automatica"
+      },
+      {
+        "key": "10.1016/j.ifacol.2025.12.055_bib13",
+        "doi-asserted-by": "crossref",
+        "first-page": "161",
+        "DOI": "10.1016/j.jpowsour.2017.01.015",
+        "article-title": "On the comparison of stochastic model predictive control strategies applied to a hydrogen-based microgrid.",
+        "volume": "343",
+        "author": "Velarde",
+        "year": "2017",
+        "journal-title": "Journal of Power Sources"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.ifacol.2025.12.055_bib14",
+        "doi-asserted-by": "crossref",
+        "first-page": "2071",
+        "DOI": "10.1109/TAC.2016.2594204",
+        "article-title": "Event-triggered adaptive control for a class of uncertain nonlinear systems.",
+        "volume": "62",
+        "author": "Xing",
+        "year": "2017",
+        "journal-title": "IEEE Transactions on Automatic Control"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.ifacol.2025.12.055_bib15",
+        "doi-asserted-by": "crossref",
+        "first-page": "890",
+        "DOI": "10.1109/TCYB.2018.2869084",
+        "article-title": "Event-triggered adaptive tracking control for multiagent systems with unknown disturbances.",
+        "volume": "50",
+        "author": "Zhang",
+        "year": "2020",
+        "journal-title": "IEEE Transactions on Cybernetics"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.ifacol.2025.12.055_bib16",
+        "doi-asserted-by": "crossref",
+        "first-page": "1476",
+        "DOI": "10.1109/TCYB.2015.2447153",
+        "article-title": "Fuzzy adaptive control design and discretization for a class of nonlinear uncertain systems.",
+        "volume": "46",
+        "author": "Zhao",
+        "year": "2016",
+        "journal-title": "IEEE Transactions on Cybernetics"
+      }
+    ],
+    "container-title": [
+      "IFAC-PapersOnLine"
+    ],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S2405896325027314?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S2405896325027314?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          12,
+          11
+        ]
+      ],
+      "date-time": "2025-12-11T12:29:28Z",
+      "timestamp": 1765456168000
+    },
+    "score": 45.593388,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2405896325027314"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "references-count": 16,
+    "journal-issue": {
+      "issue": "26",
+      "published-print": {
+        "date-parts": [
+          [
+            2025
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "S2405896325027314"
+    ],
+    "URL": "https://doi.org/10.1016/j.ifacol.2025.12.055",
+    "ISSN": [
+      "2405-8963"
+    ],
+    "issn-type": [
+      {
+        "value": "2405-8963",
+        "type": "print"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "Adaptive Scenario-Based Predictive Control: A Set Membership Learning Approach",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "IFAC-PapersOnLine",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.ifacol.2025.12.055",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "Copyright © 2025. The Authors. Peer review under responsibility of International Federation of Automatic Control.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ]
+  },
+  "accepted": false
+}

@@ -1,0 +1,531 @@
+{
+  "id": "V26",
+  "checked_at": "2026-12-06",
+  "source_title": "Shao, Zhang, Liu (2012) — Trajectory optimization method of special operation redundant robot for vibration suppression",
+  "source_url": "https://journals.sagepub.com/doi/full/10.1177/17298806261431130",
+  "endpoint": "https://api.crossref.org/works/10.1177%2F17298806261431130",
+  "score": 0.44680851063829785,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          4,
+          29
+        ]
+      ],
+      "date-time": "2026-04-29T04:37:16Z",
+      "timestamp": 1777437436988,
+      "version": "3.51.4"
+    },
+    "reference-count": 40,
+    "publisher": "SAGE Publications",
+    "issue": "2",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              1
+            ]
+          ],
+          "date-time": "2026-03-01T00:00:00Z",
+          "timestamp": 1772323200000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by-nc/4.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              1
+            ]
+          ],
+          "date-time": "2026-03-01T00:00:00Z",
+          "timestamp": 1772323200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://journals.sagepub.com/page/policies/text-and-data-mining-license"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100012166",
+        "name": "National Key Research and Development Program of China",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "2022YFB4702100"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "2022YFB4702100"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100012166",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "journals.sagepub.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "International Journal of Advanced Robotic Systems"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          3
+        ]
+      ]
+    },
+    "abstract": "<jats:p>This paper presents an improved S-curve motion profile to address vibration issues in industrial robots. While numerous studies have optimized motion commands based on the S-curve feedrate profile for vibration suppression, their performance in damped systems has often been suboptimal. To this end, the proposed profile integrates an improved S-curve feedrate motion with local input shaping to accelerate vibration attenuation. The design method is also introduced to minimize its total motion time. Compared with the optimized S-curve, and the time-optimal smooth S-curve, the proposed method based on the improved S-curve possesses superior vibration suppression capability. Furthermore, the improved S-curve achieves this with less time delay than the optimized smooth S-curve. Experimental validations on a serial industrial robot and a gantry platform confirm the practical effectiveness of the proposed motion profile in reducing vibrations, supporting its applicability in robotic systems.</jats:p>",
+    "DOI": "10.1177/17298806261431130",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          4,
+          4
+        ]
+      ],
+      "date-time": "2026-04-04T07:11:59Z",
+      "timestamp": 1775286719000
+    },
+    "update-policy": "https://doi.org/10.1177/sage-journals-update-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+      "An improved S-curve motion profile with local input shaping for vibration suppression in robotic systems"
+    ],
+    "prefix": "10.1177",
+    "volume": "23",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-5244-8830",
+        "authenticated-orcid": false,
+        "given": "Zhengyong",
+        "family": "Liu",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "School of Mechanical Engineering and Automation"
+          },
+          {
+            "name": "Beihang University"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0001-9682-4359",
+        "authenticated-orcid": false,
+        "given": "Weiming",
+        "family": "Li",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Mechanical Engineering and Automation"
+          },
+          {
+            "name": "Beihang University"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-4540-3463",
+        "authenticated-orcid": false,
+        "given": "Ziping",
+        "family": "Yang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Mechanical Engineering and Automation"
+          },
+          {
+            "name": "Beihang University"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1388-9297",
+        "authenticated-orcid": false,
+        "given": "Youdong",
+        "family": "Chen",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Mechanical Engineering and Automation"
+          },
+          {
+            "name": "Beihang University"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "member": "179",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          4,
+          4
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "e_1_3_2_2_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/37.45791"
+      },
+      {
+        "key": "e_1_3_2_3_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TIE.2012.2188869"
+      },
+      {
+        "key": "e_1_3_2_4_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2514/3.10451"
+      },
+      {
+        "key": "e_1_3_2_5_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.isatra.2014.05.023"
+      },
+      {
+        "key": "e_1_3_2_6_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3901/CJME.2013.01.011"
+      },
+      {
+        "key": "e_1_3_2_7_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/s10033-018-0237-2"
+      },
+      {
+        "key": "e_1_3_2_8_2",
+        "first-page": "567",
+        "article-title": "An algorithm of sampled-data linear and S shape acceleration and deceleration for CNC controller",
+        "volume": "21",
+        "author": "Chen YD",
+        "year": "2010",
+        "unstructured": "Chen YD, Wei HX, Wang QK. An algorithm of sampled-data linear and S shape acceleration and deceleration for CNC controller. China Mech Eng 2010; 21: 567–570.",
+        "journal-title": "China Mech Eng"
+      },
+      {
+        "key": "e_1_3_2_9_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/s10033-022-00679-3"
+      },
+      {
+        "key": "e_1_3_2_10_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TMECH.2020.2999743"
+      },
+      {
+        "key": "e_1_3_2_11_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TMECH.2014.2307473"
+      },
+      {
+        "key": "e_1_3_2_12_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TMECH.2010.2103366"
+      },
+      {
+        "key": "e_1_3_2_13_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1115/1.2801257"
+      },
+      {
+        "key": "e_1_3_2_14_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.rcim.2018.05.009"
+      },
+      {
+        "key": "e_1_3_2_15_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3901/JME.2012.01.013"
+      },
+      {
+        "key": "e_1_3_2_16_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1115/1.3140620"
+      },
+      {
+        "key": "e_1_3_2_17_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TMECH.2020.3045504"
+      },
+      {
+        "key": "e_1_3_2_18_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TCST.2020.2998094"
+      },
+      {
+        "key": "e_1_3_2_19_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TMECH.2008.2012160"
+      },
+      {
+        "key": "e_1_3_2_20_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Nguyen KD Chen I-M Ng T-C. Planning algorithms for s-curve trajectories. In: 2007 IEEE/ASME international conference on advanced intelligent mechatronics. Zurich Switzerland: IEEE pp.1–6.",
+        "DOI": "10.1109/AIM.2007.4412440"
+      },
+      {
+        "key": "e_1_3_2_21_2",
+        "first-page": "1600",
+        "article-title": "Linear and S-shape acceleration and deceleration for CNC machine tools",
+        "volume": "17",
+        "author": "Chen YD",
+        "year": "2006",
+        "unstructured": "Chen YD, Wang TM, Wei HX, et al. Linear and S-shape acceleration and deceleration for CNC machine tools. China Mech Eng 2006; 17: 1600–1604.",
+        "journal-title": "China Mech Eng"
+      },
+      {
+        "key": "e_1_3_2_22_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/s23063074"
+      },
+      {
+        "key": "e_1_3_2_23_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TMECH.2022.3164247"
+      },
+      {
+        "key": "e_1_3_2_24_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TMECH.2018.2835830"
+      },
+      {
+        "key": "e_1_3_2_25_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TIE.2012.2206334"
+      },
+      {
+        "key": "e_1_3_2_26_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Ha C-W Rew K-H Kim K-S. Formulating a laplace domain approach for tuning motion profiles. In: 2011 IEEE/ASME international conference on advanced intelligent mechatronics (AIM). Budapest Hungary: IEEE pp. 356–360.",
+        "DOI": "10.1109/AIM.2011.6027031"
+      },
+      {
+        "key": "e_1_3_2_27_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Ha C-W Rew K-H Kim K-S et al. Tuning the S-curve motion profile in short distance case. In: 2013 American control conference. Washington DC: IEEE pp.4975–4980.",
+        "DOI": "10.1109/ACC.2013.6580610"
+      },
+      {
+        "key": "e_1_3_2_28_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1155/2015/952708"
+      },
+      {
+        "key": "e_1_3_2_29_2",
+        "first-page": "712",
+        "article-title": "The discovery in uncertain-social-relationship communities of opportunistic network",
+        "volume": "76",
+        "author": "Xu G",
+        "year": "2019",
+        "unstructured": "Xu G, Wang J-Y, Jin H-H, et al. The discovery in uncertain-social-relationship communities of opportunistic network. IJCSE 2019; 76: 712–725.",
+        "journal-title": "IJCSE"
+      },
+      {
+        "key": "e_1_3_2_30_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.asoc.2019.01.004"
+      },
+      {
+        "key": "e_1_3_2_31_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.precisioneng.2022.11.009"
+      },
+      {
+        "key": "e_1_3_2_32_2",
+        "unstructured": "Zhao Y Tomizuka M. Modified zero time delay input shaping for industrial robot with flexibility. In: Volume 3: Vibration in Mechanical Systems; Modeling and Validation; Dynamic Systems and Control Education; Vibrations and Control of Systems; Modeling and Estimation for Vehicle Safety and Integrity; Modeling and Control of IC Engines and Aftertreatment Systems; Unmanned Aerial Vehicles (uavs) and Their Applications; Dynamics and Control of Renewable Energy Systems; Energy Harvesting; Control of Smart Buildings and Microgrids; Energy Systems. Tysons Virginia USA: American Society of Mechanical Engineers p.V003T22A003."
+      },
+      {
+        "key": "e_1_3_2_33_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.ymssp.2013.02.021"
+      },
+      {
+        "key": "e_1_3_2_34_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.conengprac.2019.04.003"
+      },
+      {
+        "key": "e_1_3_2_35_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2514/1.24441"
+      },
+      {
+        "key": "e_1_3_2_36_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1108/IR-11-2017-0201"
+      },
+      {
+        "key": "e_1_3_2_37_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.conengprac.2020.104390"
+      },
+      {
+        "key": "e_1_3_2_38_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1115/1.3143860"
+      },
+      {
+        "key": "e_1_3_2_39_2",
+        "unstructured": "Readman MC Belanger PR. Analysis and control of a flexible joint robot. In: 29th IEEE conference on decision and control vol. 4. Honolulu HI USA: IEEE pp.2551–2559."
+      },
+      {
+        "key": "e_1_3_2_40_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Yoshikawa T Murakami H Hosoda K. Modelling and control of a three degree of freedom manipulator with two flexible links. In: 29th IEEE conference on decision and control vol. 4. Honolulu HI USA: IEEE pp.2532–2537.",
+        "DOI": "10.1109/CDC.1990.203524"
+      },
+      {
+        "key": "e_1_3_2_41_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1115/1.2894142"
+      }
+    ],
+    "container-title": [
+      "International Journal of Advanced Robotic Systems"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://journals.sagepub.com/doi/pdf/10.1177/17298806261431130",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://journals.sagepub.com/doi/full-xml/10.1177/17298806261431130",
+        "content-type": "application/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://journals.sagepub.com/doi/pdf/10.1177/17298806261431130",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          4,
+          28
+        ]
+      ],
+      "date-time": "2026-04-28T12:02:08Z",
+      "timestamp": 1777377728000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://journals.sagepub.com/doi/10.1177/17298806261431130"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          3
+        ]
+      ]
+    },
+    "references-count": 40,
+    "journal-issue": {
+      "issue": "2",
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            3
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "10.1177/17298806261431130"
+    ],
+    "URL": "https://doi.org/10.1177/17298806261431130",
+    "relation": {},
+    "ISSN": [
+      "1729-8806",
+      "1729-8814"
+    ],
+    "issn-type": [
+      {
+        "value": "1729-8806",
+        "type": "print"
+      },
+      {
+        "value": "1729-8814",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          3
+        ]
+      ]
+    },
+    "article-number": "17298806261431130"
+  },
+  "accepted": false
+}

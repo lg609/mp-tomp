@@ -1,0 +1,324 @@
+{
+  "id": "V15",
+  "checked_at": "2026-12-06",
+  "source_title": "Flexible robot manipulator path design to reduce the endpoint residual vibration under torque constraints",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S0022460X03008253",
+  "endpoint": "https://api.crossref.org/works?query.title=Flexible+robot+manipulator+path+design+to+reduce+the+endpoint+residual+vibration+under+torque+constraints&rows=3",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          20
+        ]
+      ],
+      "date-time": "2026-09-20T12:01:44Z",
+      "timestamp": 1789905704578,
+      "version": "4.0.1"
+    },
+    "reference-count": 15,
+    "publisher": "Elsevier BV",
+    "issue": "3-5",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2004,
+              8,
+              1
+            ]
+          ],
+          "date-time": "2004-08-01T00:00:00Z",
+          "timestamp": 1091318400000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Journal of Sound and Vibration"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2004,
+          8
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.jsv.2003.07.001",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2003,
+          10,
+          11
+        ]
+      ],
+      "date-time": "2003-10-11T19:19:26Z",
+      "timestamp": 1065899966000
+    },
+    "page": "1051-1068",
+    "source": "Crossref",
+    "is-referenced-by-count": 49,
+    "title": [
+      "Flexible robot manipulator path design to reduce the endpoint residual vibration under torque constraints"
+    ],
+    "prefix": "10.1016",
+    "volume": "275",
+    "author": [
+      {
+        "given": "Kyung-Jo",
+        "family": "Park",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "key": "10.1016/j.jsv.2003.07.001_BIB1",
+        "doi-asserted-by": "crossref",
+        "first-page": "3",
+        "DOI": "10.1115/1.3140620",
+        "article-title": "Acceleration profiles for minimizing residual response",
+        "volume": "102",
+        "author": "Aspinwall",
+        "year": "1980",
+        "journal-title": "Journal of Dynamic Systems, Measurements and Control"
+      },
+      {
+        "key": "10.1016/j.jsv.2003.07.001_BIB2",
+        "unstructured": "H. Sehitoglu, J.H. Aristizabal, Design of a trajectory controller for industrial robots using bang-bang and cycloidal motion profiles, American Society of Mechanical Engineers, Winter Annual Meeting, 1986, pp. 169–175."
+      },
+      {
+        "key": "10.1016/j.jsv.2003.07.001_BIB3",
+        "doi-asserted-by": "crossref",
+        "first-page": "460",
+        "DOI": "10.2514/3.56021",
+        "article-title": "Shaped torque techniques",
+        "volume": "3",
+        "author": "Swigert",
+        "year": "1980",
+        "journal-title": "Journal of Guidance and Control"
+      },
+      {
+        "key": "10.1016/j.jsv.2003.07.001_BIB4",
+        "doi-asserted-by": "crossref",
+        "first-page": "257",
+        "DOI": "10.2514/3.19853",
+        "article-title": "Optimal distributed control of a flexible spacecraft during a large-angle manoeuver",
+        "volume": "7",
+        "author": "Turner",
+        "year": "1984",
+        "journal-title": "Journal of Guidance and Control"
+      },
+      {
+        "key": "10.1016/j.jsv.2003.07.001_BIB5",
+        "doi-asserted-by": "crossref",
+        "first-page": "267",
+        "DOI": "10.1016/0094-114X(84)90049-1",
+        "article-title": "Optimal trajectory control of robotic manipulators",
+        "volume": "19",
+        "author": "Hanafi",
+        "year": "1984",
+        "journal-title": "Mechanism and Machine Theory"
+      },
+      {
+        "key": "10.1016/j.jsv.2003.07.001_BIB6",
+        "unstructured": "T.E. Alberts, G.G. Hastings, W.J. Book, S.L. Dickerson, Experiments in optimal control of a flexible arm with passive damping, Proceedings of the Fifth VPI & SUAIAA Symposium on Dynamics and Control of Large Structures, 1985, pp. 423–435."
+      },
+      {
+        "key": "10.1016/j.jsv.2003.07.001_BIB7",
+        "doi-asserted-by": "crossref",
+        "first-page": "221",
+        "DOI": "10.2514/3.20093",
+        "article-title": "Uniform damping control of spacecraft",
+        "volume": "9",
+        "author": "Sliverberg",
+        "year": "1986",
+        "journal-title": "Journal of Guidance, Control and Dynamics"
+      },
+      {
+        "key": "10.1016/j.jsv.2003.07.001_BIB8",
+        "doi-asserted-by": "crossref",
+        "first-page": "403",
+        "DOI": "10.2514/3.19775",
+        "article-title": "Space telescope pointing control system",
+        "volume": "5",
+        "author": "Doughrty",
+        "year": "1982",
+        "journal-title": "Journal of Guidance, Control and Dynamics"
+      },
+      {
+        "key": "10.1016/j.jsv.2003.07.001_BIB9",
+        "doi-asserted-by": "crossref",
+        "first-page": "62",
+        "DOI": "10.1177/027836498400300303",
+        "article-title": "Initial experiments on the end-point control of a flexible one-link robot",
+        "volume": "3",
+        "author": "Cannon",
+        "year": "1984",
+        "journal-title": "International Journal of Robotics Research"
+      },
+      {
+        "key": "10.1016/j.jsv.2003.07.001_BIB10",
+        "doi-asserted-by": "crossref",
+        "first-page": "378",
+        "DOI": "10.1115/1.3269276",
+        "article-title": "Minimizing residual vibration for point-to-point motion",
+        "volume": "107",
+        "author": "Meckl",
+        "year": "1985",
+        "journal-title": "Journal of Vibration, Acoustics and Stress Reliability in Design"
+      },
+      {
+        "key": "10.1016/j.jsv.2003.07.001_BIB11",
+        "doi-asserted-by": "crossref",
+        "first-page": "283",
+        "DOI": "10.1016/0022-460X(91)90716-W",
+        "article-title": "Vibration reduction of a flexible arm by time-optimal open-loop control",
+        "volume": "147",
+        "author": "Önsay",
+        "year": "1991",
+        "journal-title": "Journal of Sound and Vibration"
+      },
+      {
+        "key": "10.1016/j.jsv.2003.07.001_BIB12",
+        "doi-asserted-by": "crossref",
+        "first-page": "76",
+        "DOI": "10.1115/1.2894142",
+        "article-title": "Pre-shaping command inputs to reduce system vibration",
+        "volume": "112",
+        "author": "Singer",
+        "year": "1990",
+        "journal-title": "Journal of Dynamic Systems, Measurements and Control"
+      },
+      {
+        "key": "10.1016/j.jsv.2003.07.001_BIB13",
+        "doi-asserted-by": "crossref",
+        "first-page": "117",
+        "DOI": "10.1016/0022-460X(91)90823-3",
+        "article-title": "On the finite settling time and residual vibration control of flexible structures",
+        "volume": "148",
+        "author": "Jayasuriya",
+        "year": "1991",
+        "journal-title": "Journal of Sound and Vibration"
+      },
+      {
+        "key": "10.1016/j.jsv.2003.07.001_BIB14",
+        "doi-asserted-by": "crossref",
+        "first-page": "334",
+        "DOI": "10.1115/1.2805406",
+        "article-title": "Position control of flexible robot arms using mechanical waves",
+        "volume": "120",
+        "author": "William",
+        "year": "1998",
+        "journal-title": "Journal of Dynamic Systems, Measurements and Control"
+      },
+      {
+        "key": "10.1016/j.jsv.2003.07.001_BIB15",
+        "doi-asserted-by": "crossref",
+        "first-page": "263",
+        "DOI": "10.1017/S0263574700016131",
+        "article-title": "Fourier-based optimal design of a flexible manipulator path to reduce residual vibration of the endpoint",
+        "volume": "11",
+        "author": "Park",
+        "year": "1993",
+        "journal-title": "Robotica"
+      }
+    ],
+    "container-title": [
+      "Journal of Sound and Vibration"
+    ],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0022460X03008253?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0022460X03008253?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2019,
+          2,
+          20
+        ]
+      ],
+      "date-time": "2019-02-20T00:55:57Z",
+      "timestamp": 1550624157000
+    },
+    "score": 76.39385,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0022460X03008253"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2004,
+          8
+        ]
+      ]
+    },
+    "references-count": 15,
+    "journal-issue": {
+      "issue": "3-5",
+      "published-print": {
+        "date-parts": [
+          [
+            2004,
+            8
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "S0022460X03008253"
+    ],
+    "URL": "https://doi.org/10.1016/j.jsv.2003.07.001",
+    "ISSN": [
+      "0022-460X"
+    ],
+    "issn-type": [
+      {
+        "value": "0022-460X",
+        "type": "print"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2004,
+          8
+        ]
+      ]
+    }
+  },
+  "accepted": true
+}

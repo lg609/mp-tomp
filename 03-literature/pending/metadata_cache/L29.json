@@ -1,0 +1,402 @@
+{
+  "id": "L29",
+  "checked_at": "2026-12-06",
+  "source_title": "Dual adaptive MPC using exact set-membership reformulation",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S2405896323015355",
+  "endpoint": "https://api.crossref.org/works?query.title=Dual+adaptive+MPC+using+exact+set-membership+reformulation&rows=3",
+  "score": 0.9807692307692307,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          17
+        ]
+      ],
+      "date-time": "2026-08-17T18:11:31Z",
+      "timestamp": 1786990291694,
+      "version": "build-2736575974"
+    },
+    "reference-count": 16,
+    "publisher": "Elsevier BV",
+    "issue": "2",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2023-01-01T00:00:00Z",
+          "timestamp": 1672531200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2023-01-01T00:00:00Z",
+          "timestamp": 1672531200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "IFAC-PapersOnLine"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.ifacol.2023.10.1132",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2023,
+          11,
+          22
+        ]
+      ],
+      "date-time": "2023-11-22T07:05:52Z",
+      "timestamp": 1700636752000
+    },
+    "page": "8457-8463",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 5,
+    "title": [
+      "Dual adaptive MPC using an exact set-membership reformulation"
+    ],
+    "prefix": "10.1016",
+    "volume": "56",
+    "author": [
+      {
+        "given": "Anilkumar",
+        "family": "Parsi",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Diyou",
+        "family": "Liu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Andrea",
+        "family": "Iannelli",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Roy S.",
+        "family": "Smith",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "key": "10.1016/j.ifacol.2023.10.1132_bib0001",
+        "series-title": "Convex optimization",
+        "author": "Boyd",
+        "year": "2004"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.ifacol.2023.10.1132_bib0002",
+        "doi-asserted-by": "crossref",
+        "first-page": "2840",
+        "DOI": "10.1109/TAC.2020.3009362",
+        "article-title": "Adaptive stochastic MPC under time-varying uncertainty",
+        "volume": "66",
+        "author": "Bujarbaruah",
+        "year": "2020",
+        "journal-title": "IEEE Transactions on Automatic Control"
+      },
+      {
+        "issue": "9",
+        "key": "10.1016/j.ifacol.2023.10.1132_bib0003",
+        "first-page": "1240",
+        "article-title": "Dual control theory. I-IV",
+        "volume": "21",
+        "author": "Feldbaum",
+        "year": "1960",
+        "journal-title": "Av-tomatika i Telemekhanika"
+      },
+      {
+        "key": "10.1016/j.ifacol.2023.10.1132_bib0004",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1146/annurev-control-090419-075625",
+        "article-title": "Learning-based model predictive control: Toward safe learning in control",
+        "volume": "3",
+        "author": "Hewing",
+        "year": "2020",
+        "journal-title": "Annual Review of Control, Robotics, and Autonomous Systems"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.ifacol.2023.10.1132_bib0005",
+        "first-page": "4354",
+        "article-title": "Dual control for approximate Bayesian reinforcement learning",
+        "volume": "17",
+        "author": "Klenske",
+        "year": "2016",
+        "journal-title": "The Journal of Machine Learning Research"
+      },
+      {
+        "key": "10.1016/j.ifacol.2023.10.1132_bib0006",
+        "series-title": "58th Conference on Decision and Control (CDC)",
+        "first-page": "1383",
+        "article-title": "Linear robust adaptive model predictive control: Computational complexity and conservatism",
+        "author": "Köhler",
+        "year": "2019"
+      },
+      {
+        "issue": "18",
+        "key": "10.1016/j.ifacol.2023.10.1132_bib0007",
+        "doi-asserted-by": "crossref",
+        "first-page": "8725",
+        "DOI": "10.1002/rnc.5147",
+        "article-title": "A robust adaptive model predictive control framework for nonlinear uncertain systems",
+        "volume": "31",
+        "author": "Köhler",
+        "year": "2021",
+        "journal-title": "International Journal of Robust and Nonlinear Control"
+      },
+      {
+        "key": "10.1016/j.ifacol.2023.10.1132_bib0008",
+        "series-title": "Model Predictive Control: Classical, Robust and Stochastic",
+        "author": "Kouvaritakis",
+        "year": "2015"
+      },
+      {
+        "key": "10.1016/j.ifacol.2023.10.1132_bib0009",
+        "series-title": "Dual adaptive MPC using an exact reformulation of set-membership identification",
+        "author": "Liu",
+        "year": "2022"
+      },
+      {
+        "key": "10.1016/j.ifacol.2023.10.1132_bib0010",
+        "unstructured": "Liu, D. (2022b). Supplementary material for the conference paper titled “Dual adaptive MPC using an exact set-membership reformulation”. doi:10.3929/ethz-b-000578725."
+      },
+      {
+        "key": "10.1016/j.ifacol.2023.10.1132_bib0011",
+        "doi-asserted-by": "crossref",
+        "first-page": "461",
+        "DOI": "10.1016/j.automatica.2019.02.023",
+        "article-title": "Robust MPC with recursive model update",
+        "volume": "103",
+        "author": "Lorenzen",
+        "year": "2019",
+        "journal-title": "Automatica"
+      },
+      {
+        "key": "10.1016/j.ifacol.2023.10.1132_bib0012",
+        "series-title": "2019 American Control Conference (ACC)",
+        "first-page": "3695",
+        "article-title": "Robust adaptive tube model predictive control",
+        "author": "Lu",
+        "year": "2019"
+      },
+      {
+        "key": "10.1016/j.ifacol.2023.10.1132_bib0013",
+        "doi-asserted-by": "crossref",
+        "first-page": "107",
+        "DOI": "10.1016/j.arcontrol.2017.11.001",
+        "article-title": "Stochastic model predictive control with active uncertainty learning: A survey on dual control",
+        "volume": "45",
+        "author": "Mesbah",
+        "year": "2018",
+        "journal-title": "Annual Reviews in Control"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.ifacol.2023.10.1132_bib0014",
+        "doi-asserted-by": "crossref",
+        "first-page": "997",
+        "DOI": "10.1016/0005-1098(91)90134-N",
+        "article-title": "Optimal estimation theory for dynamic systems with set membership uncertainty: an overview",
+        "volume": "27",
+        "author": "Milanese",
+        "year": "1991",
+        "journal-title": "Automatica"
+      },
+      {
+        "key": "10.1016/j.ifacol.2023.10.1132_bib0015",
+        "article-title": "An explicit dual control approach for constrained reference tracking of uncertain linear systems",
+        "author": "Parsi",
+        "year": "2022",
+        "journal-title": "IEEE Transactions on Automatic Control"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.ifacol.2023.10.1132_bib0016",
+        "doi-asserted-by": "crossref",
+        "first-page": "713",
+        "DOI": "10.1109/LCSYS.2020.2983384",
+        "article-title": "Augmenting MPC schemes with active learning: Intuitive tuning and guaranteed performance",
+        "volume": "4",
+        "author": "Soloperto",
+        "year": "2020",
+        "journal-title": "IEEE Control Systems Letters"
+      }
+    ],
+    "container-title": [
+      "IFAC-PapersOnLine"
+    ],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S2405896323015355?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S2405896323015355?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2024,
+          10,
+          21
+        ]
+      ],
+      "date-time": "2024-10-21T10:45:56Z",
+      "timestamp": 1729507556000
+    },
+    "score": 63.55248,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2405896323015355"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "references-count": 16,
+    "journal-issue": {
+      "issue": "2",
+      "published-print": {
+        "date-parts": [
+          [
+            2023
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "S2405896323015355"
+    ],
+    "URL": "https://doi.org/10.1016/j.ifacol.2023.10.1132",
+    "ISSN": [
+      "2405-8963"
+    ],
+    "issn-type": [
+      {
+        "value": "2405-8963",
+        "type": "print"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "Dual adaptive MPC using an exact set-membership reformulation",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "IFAC-PapersOnLine",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.ifacol.2023.10.1132",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "Copyright © 2023. The Authors. Peer review under responsibility of International Federation of Automatic Control.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ]
+  },
+  "accepted": true
+}

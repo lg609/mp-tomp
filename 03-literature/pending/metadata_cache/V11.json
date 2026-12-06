@@ -1,0 +1,1018 @@
+{
+  "id": "V11",
+  "checked_at": "2026-12-06",
+  "source_title": "Trajectory generation for NURBS toolpath via reparameterization function with low residual vibration",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S0888327026008277",
+  "endpoint": "https://api.crossref.org/works?query.title=Trajectory+generation+for+NURBS+toolpath+via+reparameterization+function+with+low+residual+vibration&rows=3",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          7
+        ]
+      ],
+      "date-time": "2026-08-07T17:10:23Z",
+      "timestamp": 1786122623650,
+      "version": "build-2736575974"
+    },
+    "reference-count": 60,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              1
+            ]
+          ],
+          "date-time": "2026-08-01T00:00:00Z",
+          "timestamp": 1785542400000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              1
+            ]
+          ],
+          "date-time": "2026-08-01T00:00:00Z",
+          "timestamp": 1785542400000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              1
+            ]
+          ],
+          "date-time": "2026-08-01T00:00:00Z",
+          "timestamp": 1785542400000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-017"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              1
+            ]
+          ],
+          "date-time": "2026-08-01T00:00:00Z",
+          "timestamp": 1785542400000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-037"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              1
+            ]
+          ],
+          "date-time": "2026-08-01T00:00:00Z",
+          "timestamp": 1785542400000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-012"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              1
+            ]
+          ],
+          "date-time": "2026-08-01T00:00:00Z",
+          "timestamp": 1785542400000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-029"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              1
+            ]
+          ],
+          "date-time": "2026-08-01T00:00:00Z",
+          "timestamp": 1785542400000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-004"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100002358",
+        "name": "Beihang University",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/501100002358",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100007930",
+        "name": "Xiangtan University",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/501100007930",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100004826",
+        "name": "Beijing Natural Science Foundation",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/501100004826",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Mechanical Systems and Signal Processing"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          8
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.ymssp.2026.114670",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          10
+        ]
+      ],
+      "date-time": "2026-07-10T04:37:45Z",
+      "timestamp": 1783658265000
+    },
+    "page": "114670",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "special_numbering": "C",
+    "title": [
+      "Trajectory generation for NURBS toolpath via reparameterization function with low residual vibration"
+    ],
+    "prefix": "10.1016",
+    "volume": "258",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0007-8585-5356",
+        "authenticated-orcid": false,
+        "given": "Hexiong",
+        "family": "Li",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-4762-3101",
+        "authenticated-orcid": false,
+        "given": "Xin",
+        "family": "Jiang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yifei",
+        "family": "Hu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yizhang",
+        "family": "Luo",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "issue": "5–8",
+        "key": "10.1016/j.ymssp.2026.114670_b0005",
+        "doi-asserted-by": "crossref",
+        "first-page": "2089",
+        "DOI": "10.1007/s00170-016-9914-4",
+        "article-title": "Research on adaptive non- uniform rational B-spline real-time interpolation technology based on acceleration constraints",
+        "volume": "91",
+        "author": "Wang",
+        "year": "2017",
+        "journal-title": "Int. J. Adv. Manuf. Technol."
+      },
+      {
+        "issue": "8",
+        "key": "10.1016/j.ymssp.2026.114670_b0010",
+        "doi-asserted-by": "crossref",
+        "first-page": "1223",
+        "DOI": "10.1016/j.mechatronics.2013.09.001",
+        "article-title": "Simple rotary crane dynamics modeling and open-loop control for residual load sway suppression by only horizontal boom motion",
+        "volume": "23",
+        "author": "Uchiyama",
+        "year": "2013",
+        "journal-title": "Mechatronics"
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0015",
+        "doi-asserted-by": "crossref",
+        "first-page": "358",
+        "DOI": "10.1016/j.isatra.2020.01.026",
+        "article-title": "Experimental development of levitation control for a high-accuracy magnetic levitation transport system",
+        "volume": "101",
+        "author": "Kim",
+        "year": "2020",
+        "journal-title": "ISA Trans."
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.ymssp.2026.114670_b0020",
+        "doi-asserted-by": "crossref",
+        "first-page": "826",
+        "DOI": "10.1109/TMECH.2016.2625309",
+        "article-title": "Batch-to-batch rational feedforward control: from iterative learning to identification approaches, with application to a wafer stage",
+        "volume": "22",
+        "author": "Blanken",
+        "year": "2016",
+        "journal-title": "IEEE/ASME Trans. Mech."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.ymssp.2026.114670_b0025",
+        "doi-asserted-by": "crossref",
+        "first-page": "317",
+        "DOI": "10.1016/j.cirp.2024.04.007",
+        "article-title": "Data-driven feedforward control of inertial dampers for accuracy improvement",
+        "volume": "73",
+        "author": "Bahtiyar",
+        "year": "2024",
+        "journal-title": "CIRP Ann."
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0030",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.mechmachtheory.2020.104072",
+        "article-title": "Vibration control of industrial robot arms by multi-mode time-varying input shaping",
+        "volume": "155",
+        "author": "Thomsen",
+        "year": "2021",
+        "journal-title": "Mech. Mach. Theory"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.ymssp.2026.114670_b0035",
+        "doi-asserted-by": "crossref",
+        "first-page": "76",
+        "DOI": "10.1115/1.2894142",
+        "article-title": "Preshaping command inputs to reduce system vibration",
+        "volume": "112",
+        "author": "Singer",
+        "year": "1990",
+        "journal-title": "J. Dyn. Sys. Meas. Control"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.ymssp.2026.114670_b0040",
+        "doi-asserted-by": "crossref",
+        "first-page": "1410",
+        "DOI": "10.1109/TCST.2010.2093135",
+        "article-title": "Reducing vibration by digital filtering and input shaping",
+        "volume": "19",
+        "author": "Singhose",
+        "year": "2010",
+        "journal-title": "IEEE Trans. Contr. Syst. Tech"
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0045",
+        "doi-asserted-by": "crossref",
+        "first-page": "35",
+        "DOI": "10.1016/j.rcim.2018.05.009",
+        "article-title": "Preshaping input trajectories of industrial robots for vibration suppression",
+        "volume": "54",
+        "author": "Kim",
+        "year": "2018",
+        "journal-title": "Robot. Comput.-Integr. Manuf."
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.ymssp.2026.114670_b0050",
+        "doi-asserted-by": "crossref",
+        "first-page": "264",
+        "DOI": "10.1109/TMECH.2008.2012160",
+        "article-title": "Motion profile design to reduce residual vibration of high-speed positioning stages",
+        "volume": "14",
+        "author": "Li",
+        "year": "2009",
+        "journal-title": "IEEE/ASME Trans. Mech."
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0055",
+        "series-title": "IEEE/RSJ International Conference on Intelligent Robots and Systems",
+        "first-page": "5153",
+        "article-title": "Residual vibration analysis and suppression for scara robot arm in semiconductor manufacturing",
+        "author": "Tao",
+        "year": "2006"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.ymssp.2026.114670_b0060",
+        "doi-asserted-by": "crossref",
+        "first-page": "6977",
+        "DOI": "10.1109/TIA.2021.3062587",
+        "article-title": "Novel generalized notch filter for harmonic vibration suppression in magnetic bearing systems",
+        "volume": "57",
+        "author": "Gallego",
+        "year": "2021",
+        "journal-title": "IEEE Trans. Ind. Appl."
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0065",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.mechatronics.2021.102487",
+        "article-title": "Industrial robot accurate trajectory generation by nested loop iterative learning control",
+        "volume": "74",
+        "author": "Lee",
+        "year": "2021",
+        "journal-title": "Mechatronics"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.ymssp.2026.114670_b0070",
+        "doi-asserted-by": "crossref",
+        "first-page": "2724",
+        "DOI": "10.1109/TMECH.2020.3045504",
+        "article-title": "Optimization of generalized S-curve trajectories for residual vibration suppression and compliance with kinematic bounds",
+        "volume": "26",
+        "author": "Biagiotti",
+        "year": "2020",
+        "journal-title": "IEEE/ASME Trans. Mech."
+      },
+      {
+        "issue": "9",
+        "key": "10.1016/j.ymssp.2026.114670_b0075",
+        "doi-asserted-by": "crossref",
+        "first-page": "1323",
+        "DOI": "10.1016/S0890-6955(01)00002-5",
+        "article-title": "High speed CNC system design. Part I: jerk limited trajectory generation and quintic spline interpolation",
+        "volume": "41",
+        "author": "Erkorkmaz",
+        "year": "2001",
+        "journal-title": "Int. J. Mach. Tools Manuf"
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0080",
+        "doi-asserted-by": "crossref",
+        "first-page": "275",
+        "DOI": "10.1007/s10846-004-4002-7",
+        "article-title": "Influence of a jerk-controlled movement law on the vibratory behaviour of high-dynamics systems",
+        "volume": "42",
+        "author": "Barre",
+        "year": "2005",
+        "journal-title": "J. Intell. Robot. Syst."
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.ymssp.2026.114670_b0085",
+        "doi-asserted-by": "crossref",
+        "first-page": "1892",
+        "DOI": "10.1109/TCST.2020.2998094",
+        "article-title": "Optimization process for polynomial motion profiles to achieve fast movement with low vibration",
+        "volume": "28",
+        "author": "Lee",
+        "year": "2020",
+        "journal-title": "IEEE Trans. Control Syst. Technol."
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0090",
+        "doi-asserted-by": "crossref",
+        "first-page": "467",
+        "DOI": "10.1016/j.isatra.2024.06.013",
+        "article-title": "Optimal placement of inherent zeros in polynomial-based motion profiles for minimizing residual vibration and travel time under system uncertainties",
+        "volume": "152",
+        "author": "Ha",
+        "year": "2024",
+        "journal-title": "ISA Trans."
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0095",
+        "doi-asserted-by": "crossref",
+        "first-page": "47",
+        "DOI": "10.1016/j.precisioneng.2021.02.009",
+        "article-title": "Analytical time constant design for jerk-limited acceleration profiles to minimize residual vibration after positioning operation in nc machine tools",
+        "volume": "71",
+        "author": "Sato",
+        "year": "2021",
+        "journal-title": "Precis. Eng."
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0100",
+        "doi-asserted-by": "crossref",
+        "first-page": "36",
+        "DOI": "10.1016/j.precisioneng.2021.11.001",
+        "article-title": "Positioning command design method for shorter distance positioning operations based on analyzed residual vibration amplitude",
+        "volume": "74",
+        "author": "Kondo",
+        "year": "2022",
+        "journal-title": "Precis. Eng."
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0105",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.ymssp.2022.109978",
+        "article-title": "Time-optimal general asymmetric S-curve profile with low residual vibration",
+        "volume": "188",
+        "author": "Li",
+        "year": "2023",
+        "journal-title": "Mech. Syst. Sig. Process."
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0110",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.engappai.2023.107223",
+        "article-title": "Time-energy-jerk optimal trajectory planning for high-speed parallel manipulator based on quantum-behaved particle swarm optimization algorithm and quintic B-spline",
+        "volume": "126",
+        "author": "Chen",
+        "year": "2023",
+        "journal-title": "Eng. Appl. Artif. Intell."
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0115",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.rcim.2025.103080",
+        "article-title": "Autogeneration and optimization of pick-and-place trajectories in robotic systems: a data-driven approach",
+        "volume": "97",
+        "author": "Wu",
+        "year": "2026",
+        "journal-title": "Robot. Comput.-Integr. Manuf."
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0120",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.mechmachtheory.2024.105885",
+        "article-title": "NURBS curve interpolation strategy for smooth motion of industrial robots",
+        "volume": "205",
+        "author": "Guo",
+        "year": "2025",
+        "journal-title": "Mech. Mach. Theory"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.ymssp.2026.114670_b0125",
+        "first-page": "294",
+        "article-title": "A novel feed rate scheduling method with acc-jerk-continuity and round-off error elimination for non-uniform rational B-spline interpolation",
+        "volume": "10",
+        "author": "Hu",
+        "year": "2023",
+        "journal-title": "J. Comput. Des. Eng."
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.ymssp.2026.114670_b0130",
+        "doi-asserted-by": "crossref",
+        "first-page": "1531",
+        "DOI": "10.1007/s00170-021-08092-1",
+        "article-title": "A novel feedrate scheduling method based on Sigmoid function with chord error and kinematic constraints",
+        "volume": "119",
+        "author": "Li",
+        "year": "2022",
+        "journal-title": "Int. J. Adv. Manuf. Technol."
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0135",
+        "doi-asserted-by": "crossref",
+        "first-page": "633",
+        "DOI": "10.1016/j.isatra.2021.12.003",
+        "article-title": "An interpolation method based on adaptive smooth feedrate scheduling and parameter increment compensation for NURBS curve",
+        "volume": "128",
+        "author": "Xu",
+        "year": "2022",
+        "journal-title": "ISA Trans."
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0140",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1016/j.ijmachtools.2016.12.007",
+        "article-title": "A NURBS interpolator with constant speed at feedrate-sensitive regions under drive and contour-error constraints",
+        "volume": "116",
+        "author": "Jia",
+        "year": "2017",
+        "journal-title": "Int. J. Mach. Tools Manuf"
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0145",
+        "article-title": "Snap-bounded and time-optimal feedrate scheduling for robotic milling of complex surface parts with analytical solution",
+        "author": "Chen",
+        "year": "2025",
+        "journal-title": "IEEE Trans. Ind Inform."
+      },
+      {
+        "issue": "7–8",
+        "key": "10.1016/j.ymssp.2026.114670_b0150",
+        "doi-asserted-by": "crossref",
+        "first-page": "733",
+        "DOI": "10.1016/j.ijmachtools.2008.01.002",
+        "article-title": "Feed optimization for five-axis CNC machine tools with drive constraints",
+        "volume": "48",
+        "author": "Sencer",
+        "year": "2008",
+        "journal-title": "Int. J. Mach. Tools Manuf"
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0155",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.rcim.2022.102396",
+        "article-title": "A jerk-limited heuristic feedrate scheduling method based on particle swarm optimization for a 5-DOF hybrid robot",
+        "volume": "78",
+        "author": "Xiao",
+        "year": "2022",
+        "journal-title": "Rob. Comput. Integr. Manuf."
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0160",
+        "doi-asserted-by": "crossref",
+        "first-page": "229",
+        "DOI": "10.1016/S0010-4485(01)00082-3",
+        "article-title": "Adaptive-feedrate interpolation for parametric curves with a confined chord error",
+        "volume": "34",
+        "author": "Yeh",
+        "year": "2002",
+        "journal-title": "Comput. Aid. Des."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.ymssp.2026.114670_b0165",
+        "doi-asserted-by": "crossref",
+        "first-page": "227",
+        "DOI": "10.1007/s00170-009-2261-y",
+        "article-title": "Design of a real-time adaptive NURBS interpolator with axis acceleration limit",
+        "volume": "48",
+        "author": "Feng",
+        "year": "2010",
+        "journal-title": "Int. J. Adv. Manuf. Technol."
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0170",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1016/j.ijmachtools.2013.09.009",
+        "article-title": "Smooth feedrate planning for continuous short line tool path with contour error constraint",
+        "volume": "76",
+        "author": "Dong",
+        "year": "2014",
+        "journal-title": "Int. J. Mach. Tools Manuf"
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0175",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.robot.2021.103744",
+        "article-title": "A new approach to time-optimal trajectory planning with torque and jerk limits for robot",
+        "volume": "140",
+        "author": "Ma",
+        "year": "2021",
+        "journal-title": "Robot. Auton. Syst."
+      },
+      {
+        "issue": "7–8",
+        "key": "10.1016/j.ymssp.2026.114670_b0180",
+        "doi-asserted-by": "crossref",
+        "first-page": "2095",
+        "DOI": "10.1007/s00170-020-06258-x",
+        "article-title": "A NURBS curve interpolator with small feedrate fluctuation based on arc length prediction and correction",
+        "volume": "111",
+        "author": "Ji",
+        "year": "2020",
+        "journal-title": "Int. J. Adv. Manuf. Technol."
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0185",
+        "first-page": "109",
+        "article-title": "Augmented Taylor's expansion method for B-spline curve interpolation for CNC machine tools",
+        "volume": "94",
+        "author": "Chen",
+        "year": "2015",
+        "journal-title": "Int. J. Adv. Manuf. Technol."
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.ymssp.2026.114670_b0190",
+        "doi-asserted-by": "crossref",
+        "first-page": "225",
+        "DOI": "10.1016/0010-4485(94)90045-0",
+        "article-title": "Parametric interpolator versus linear interpolator for precision CNC machining",
+        "volume": "26",
+        "author": "Yang",
+        "year": "1994",
+        "journal-title": "Comput. Aided Des."
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.ymssp.2026.114670_b0195",
+        "doi-asserted-by": "crossref",
+        "first-page": "155",
+        "DOI": "10.1016/S0010-4485(00)00085-3",
+        "article-title": "Exact Taylor series coefficients for variable-feedrate CNC curve interpolators",
+        "volume": "33",
+        "author": "Farouki",
+        "year": "2001",
+        "journal-title": "Comput. Aided Des."
+      },
+      {
+        "issue": "5–6",
+        "key": "10.1016/j.ymssp.2026.114670_b0200",
+        "first-page": "1",
+        "article-title": "A novel method for calculating interpolation points of NURBS curves based on chord length-parameter ratio",
+        "volume": "129",
+        "author": "Hu",
+        "year": "2023",
+        "journal-title": "Int. J. Adv. Manuf. Technol."
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0205",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1016/j.ijmachtools.2013.08.002",
+        "article-title": "A parametric interpolator with minimal feed fluctuation for CNC machine tools using arc-length compensation and feed-back correction",
+        "volume": "75",
+        "author": "Zhao",
+        "year": "2013",
+        "journal-title": "Int. J. Mach. Tools Manuf"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.ymssp.2026.114670_b0210",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1177/1729881419828188",
+        "article-title": "A parametric interpolation method based on prediction and iterative compensation",
+        "volume": "16",
+        "author": "Ni",
+        "year": "2019",
+        "journal-title": "Int. J. Adv. Robot. Syst."
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.ymssp.2026.114670_b0215",
+        "doi-asserted-by": "crossref",
+        "first-page": "339",
+        "DOI": "10.1115/1.1830493",
+        "article-title": "Quintic spline interpolation with minimal feed fluctuation",
+        "volume": "127",
+        "author": "Erkorkmaz",
+        "year": "2005",
+        "journal-title": "J. Manuf. Sci. Eng."
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.ymssp.2026.114670_b0220",
+        "doi-asserted-by": "crossref",
+        "first-page": "281",
+        "DOI": "10.1016/j.ijmachtools.2009.11.005",
+        "article-title": "Design of a NURBS interpolator with minimal feed fluctuation and continuous feed modulation capability",
+        "volume": "50",
+        "author": "Heng",
+        "year": "2010",
+        "journal-title": "Int. J. Mach. Tools Manuf"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.ymssp.2026.114670_b0225",
+        "doi-asserted-by": "crossref",
+        "first-page": "911",
+        "DOI": "10.3901/CJME.2016.0407.047",
+        "article-title": "High accurate interpolation of NURBS tool path for CNC machine tools",
+        "volume": "29",
+        "author": "Liu",
+        "year": "2016",
+        "journal-title": "Chin. J. Mech. Eng."
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0230",
+        "doi-asserted-by": "crossref",
+        "first-page": "27",
+        "DOI": "10.1016/j.ijmachtools.2016.05.009",
+        "article-title": "Kinematic corner smoothing for high-speed machine tools",
+        "volume": "108",
+        "author": "Tajima",
+        "year": "2016",
+        "journal-title": "Int. J. Mach. Tools Manuf"
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0235",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Wang W, Hu C, Zhou K, et al. (b. 6) Corner trajectory smoothing with asymmetrical transition profile for CNC machine tools. Int. J. Mach. Tools Manuf. 144 (2019) 103423.",
+        "DOI": "10.1016/j.ijmachtools.2019.05.007"
+      },
+      {
+        "issue": "9",
+        "key": "10.1016/j.ymssp.2026.114670_b0240",
+        "doi-asserted-by": "crossref",
+        "first-page": "1227",
+        "DOI": "10.1177/0954405420911336",
+        "article-title": "A corner smoothing method with feedrate blending for linear segments under geometric and kinematic constraints",
+        "volume": "234",
+        "author": "Zhang",
+        "year": "2020",
+        "journal-title": "Proc. Inst. Mech. Eng. B J. Eng. Manuf."
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0245",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.ijmecsci.2020.106262",
+        "article-title": "Feedrate blending method for five-axis linear tool path under geometric and kinematic constraints",
+        "volume": "195",
+        "author": "Zhang",
+        "year": "2021",
+        "journal-title": "Int. J. Mech. Sci."
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0250",
+        "doi-asserted-by": "crossref",
+        "first-page": "242",
+        "DOI": "10.1016/j.jmapro.2023.04.017",
+        "article-title": "An integrated trajectory smoothing method for lines and arcs mixed toolpath based on motion overlapping strategy",
+        "volume": "95",
+        "author": "Li",
+        "year": "2023",
+        "journal-title": "J. Manuf. Process."
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0255",
+        "doi-asserted-by": "crossref",
+        "first-page": "169",
+        "DOI": "10.1016/j.conengprac.2017.06.015",
+        "article-title": "FIR filter-based online jerk-constrained trajectory generation",
+        "volume": "66",
+        "author": "Besset",
+        "year": "2017",
+        "journal-title": "Control Eng. Pract."
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0260",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.ijmachtools.2022.103862",
+        "article-title": "Online interpolation of 5-axis machining toolpaths with global blending",
+        "volume": "175",
+        "author": "Tajima",
+        "year": "2022",
+        "journal-title": "Int. J. Mach. Tools Manuf"
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0265",
+        "doi-asserted-by": "crossref",
+        "first-page": "332",
+        "DOI": "10.1016/j.precisioneng.2018.01.016",
+        "article-title": "Accurate interpolation of machining toolpaths based on FIR filtering",
+        "volume": "52",
+        "author": "Tajima",
+        "year": "2018",
+        "journal-title": "Precis. Eng."
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0270",
+        "doi-asserted-by": "crossref",
+        "first-page": "13",
+        "DOI": "10.1016/j.cad.2018.08.001",
+        "article-title": "Certified space curve fitting and trajectory planning for CNC machining with cubic B-splines",
+        "volume": "106",
+        "author": "Lin",
+        "year": "2019",
+        "journal-title": "Comput. Aid. Des."
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0275",
+        "doi-asserted-by": "crossref",
+        "first-page": "193",
+        "DOI": "10.1016/j.jmapro.2025.02.060",
+        "article-title": "Implicit feedrate planning method for high- efficient parametric CNC interpolation with multi-constraints",
+        "volume": "141",
+        "author": "Lv",
+        "year": "2025",
+        "journal-title": "J. Manuf. Process."
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0280",
+        "series-title": "The NURBS Book",
+        "author": "Piegl",
+        "year": "2012"
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0285",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Kennedy, J., Eberhart, R. Particle swarm optimization. In Proceedings of ICNN'95-international conference on neural networks 4 (1995) 1942–1948.",
+        "DOI": "10.1109/ICNN.1995.488968"
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0290",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.eswa.2020.113353",
+        "article-title": "A modified particle swarm optimization using adaptive strategy",
+        "volume": "152",
+        "author": "Liu",
+        "year": "2020",
+        "journal-title": "Expert Syst. Appl."
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.ymssp.2026.114670_b0295",
+        "doi-asserted-by": "crossref",
+        "first-page": "1715",
+        "DOI": "10.1016/j.chaos.2007.09.063",
+        "article-title": "Chaos embedded particle swarm optimization algorithms",
+        "volume": "40",
+        "author": "Alatas",
+        "year": "2009",
+        "journal-title": "Chaos Soliton Fract"
+      },
+      {
+        "key": "10.1016/j.ymssp.2026.114670_b0300",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.jocs.2020.101086",
+        "article-title": "Sensitivity analysis of control parameters in particle swarm optimization",
+        "volume": "41",
+        "author": "Isiet",
+        "year": "2020",
+        "journal-title": "J. Comput. Sci."
+      }
+    ],
+    "container-title": [
+      "Mechanical Systems and Signal Processing"
+    ],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0888327026008277?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0888327026008277?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          7
+        ]
+      ],
+      "date-time": "2026-08-07T11:39:12Z",
+      "timestamp": 1786102752000
+    },
+    "score": 76.45579,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0888327026008277"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8
+        ]
+      ]
+    },
+    "references-count": 60,
+    "alternative-id": [
+      "S0888327026008277"
+    ],
+    "URL": "https://doi.org/10.1016/j.ymssp.2026.114670",
+    "ISSN": [
+      "0888-3270"
+    ],
+    "issn-type": [
+      {
+        "value": "0888-3270",
+        "type": "print"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          8
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "Trajectory generation for NURBS toolpath via reparameterization function with low residual vibration",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Mechanical Systems and Signal Processing",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.ymssp.2026.114670",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "© 2026 Elsevier Ltd. All rights are reserved, including those for text and data mining, AI training, and similar technologies.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ],
+    "article-number": "114670"
+  },
+  "accepted": true
+}

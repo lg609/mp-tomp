@@ -1,0 +1,707 @@
+[
+  {
+    "path": ".gitignore",
+    "size": 219,
+    "sha256": "7629602c59debbb510222a320dcf958fd0cfc6a66ec339c3078bf820e935160a"
+  },
+  {
+    "path": "AGENTS.md",
+    "size": 1427,
+    "sha256": "4263dfb316e97597c6776535f29d1b5ccd993f99c723dd44e02a608ebab82dcb"
+  },
+  {
+    "path": "CHANGELOG.md",
+    "size": 537,
+    "sha256": "36b734c78dab99f5bd4f2cda68bb8ebd3ddb485dc52872c93eb6948b0494c378"
+  },
+  {
+    "path": "motion-planning-home.md",
+    "size": 3092,
+    "sha256": "7aaa5206c4b52923cddef2a33a9d750069a73c8c1dfac701a7ea1fc15d4d4299"
+  },
+  {
+    "path": "README.md",
+    "size": 1071,
+    "sha256": "c9a782c834fd46ab6c03c9580c19c6e07065d1adcfda4e178c3e71239bffc071"
+  },
+  {
+    "path": "专业实践的实践计划与内容.md",
+    "size": 5469,
+    "sha256": "d08b2c1577edfad7f428ed0e4869c3b040e810e650df1eac7dddb7c96f50572a"
+  },
+  {
+    "path": "博士学位论文_多物理约束时间最优运动规划_V0.1.docx",
+    "size": 1620145,
+    "sha256": "918286287d4a805a0c03689ac2f1769aad5cdb1c48cef7e272ef0bdda4e05844"
+  },
+  {
+    "path": "博士论文研究框架与核心思路_V0.1.pptx",
+    "size": 1683846,
+    "sha256": "9edfb0772521d02e45141e0a050eece76f68cc5163bb81e2b452988441f0a923"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/SKILL.md",
+    "size": 3296,
+    "sha256": "7756618131fa807007a1ecfbe64d2791f9cbd5a00ef03823f315068224b591dd"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/agents/openai.yaml",
+    "size": 275,
+    "sha256": "450ae92a1076b9794ba0975a67f308c0b215842f2b652661f7b8e07a52d3acf3"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/assets/experiment_metadata_template.yaml",
+    "size": 586,
+    "sha256": "eacf9895004ce961d76f8aeab7ebd2170f4796c04848d3bfcdc9faba029c5fcb"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/assets/figure_index_template.csv",
+    "size": 230,
+    "sha256": "754b8947c7ff49f1545f7043f0296883761bb5641ed19ba04a090ebcae66ec0e"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/assets/figure_style.yaml",
+    "size": 1632,
+    "sha256": "0e74b33de48408d0bd652c16567d6b75f876b5db6e8f9b32145aa4f32389647b"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/assets/gitignore.txt",
+    "size": 220,
+    "sha256": "50154b59147e8d09723dce8b23c4df21833afe0e804aefb98227aa0a19017733"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/assets/project_rules.md",
+    "size": 1427,
+    "sha256": "4263dfb316e97597c6776535f29d1b5ccd993f99c723dd44e02a608ebab82dcb"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/assets/thesis.mplstyle",
+    "size": 634,
+    "sha256": "8247f42f1fd13a87861327aab19a41497786c801be6f1bf15bd2fb681e455833"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/assets/thesis_config_template.yaml",
+    "size": 1178,
+    "sha256": "c2837af83500ed5e165bef2330d3ebb607cfd4a5cb8fbb5ea3b65690e29ab9b3"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/references/beihang.md",
+    "size": 3309,
+    "sha256": "8319b3c2ed770f03df1c814308789445c2068df46ed435802da62cb4cb063545"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/references/collaboration.md",
+    "size": 4588,
+    "sha256": "b91f54889bd2f9ce4c097071f21387c437000d124a16ce678ec4e048f34f16c0"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/references/commands.md",
+    "size": 4473,
+    "sha256": "a1dfce8ea764ccf5128f6cdcc6712eb586a9dbd2a313f1e0cf3e3cbed9b179e6"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/references/decisions.md",
+    "size": 1683,
+    "sha256": "d8aa3ca34f6a4af03a3fc1087a42dbc1bd83b5f6d9bc9ccd68dd99345ce14f83"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/references/experiments.md",
+    "size": 2652,
+    "sha256": "7c3efcf9e461c694bb655e49f2a90df510c07d7b52e83b92f90c3d0ccb67fc8f"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/references/export.md",
+    "size": 4437,
+    "sha256": "b7f66153845c0df597ffb24f7adf0f0c50545435a3ac6e04a5e21d3bdb94873c"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/references/figures.md",
+    "size": 7852,
+    "sha256": "fe22b7a2b92be2f534f1980b80c75a8bb11d57d74b2cfba75d2c3564d1ca466d"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/references/integrity.md",
+    "size": 1371,
+    "sha256": "d8cec826e97ed5ea5d1f07254c4988ad5131c3fd90415c52f499a2224edeee08"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/references/project.md",
+    "size": 2002,
+    "sha256": "42b5c708f2b89465b8bac1e008edad30ad684e9a02a5f6e7480fe4f28960a100"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/references/quality.md",
+    "size": 2161,
+    "sha256": "a238d4c89e1fabd82063037dc75490a3b8a75091b5d595ecfe8b6b463e9ff963"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/references/release.yaml",
+    "size": 503,
+    "sha256": "eef9689b4e53ebebda63ff0eb9b69367e4d5991edc31be89746c75fc56a3dfeb"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/references/research.md",
+    "size": 5897,
+    "sha256": "fb60e541d651ce1902de6104187f93ac9fd2c5dd1ad0bcc881265222cc8f809a"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/references/sync.md",
+    "size": 1843,
+    "sha256": "7df8361501fd569e6b93a9469437f1858f60edfcbe8d6b6a6f9243c32d29a53a"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/references/verification.md",
+    "size": 1533,
+    "sha256": "37c52709903c44fd1d9d115ed1a9f9a12cfa5b29ff3517d9faa278d94d886a8c"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/references/web_instructions.md",
+    "size": 2018,
+    "sha256": "d6883ee537e9bd66e4f0e2f99dd3e3124599bd323e2156b6ff57e4eb0bb06afe"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/references/web_setup.md",
+    "size": 3016,
+    "sha256": "9e604c21d747b4b1bc3cca88f5a9065e143eaebbbd8372a6e6fbace0ca61957c"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/references/web_skill.md",
+    "size": 1810,
+    "sha256": "380cbf49e20e138f4b8cfa53593b3561522a78513ea695688ec7473e578b8841"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/scripts/audit_samples.py",
+    "size": 1924,
+    "sha256": "6612a82e64297cbb4975400e615c57f147c5024a93d2810830f233257a02942f"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/scripts/build_web.py",
+    "size": 8885,
+    "sha256": "e2168da226182ad035b0e568bbc17ebd4037c38fc3b038ac4c228673b8074ef1"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/scripts/common.py",
+    "size": 1770,
+    "sha256": "26cd8b1165ceb3984b35306de65c4af0b75854fc0b0157664de2bdbefb0481f9"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/scripts/demo.py",
+    "size": 4728,
+    "sha256": "edabe0e4b862eff54b42e61a692998f992936e56c84b126aa623054ca4bff414"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/scripts/export_figures.py",
+    "size": 7796,
+    "sha256": "206e186645f68ee56b40ccad76fcfdb13b05d8f64d4ce2a871c3a5c0208927f5"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/scripts/init_thesis_project.py",
+    "size": 2491,
+    "sha256": "7c14c570de30537d31f1bdde35e53bc9ddb29e714d72bf0b3d3ea4d91aa1fa8f"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/scripts/register_experiment.py",
+    "size": 1600,
+    "sha256": "709fc8939d54b3cf24f68f3566e2e83be85fa95452dc80b5935c20c018ecaeb9"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/scripts/requirements.txt",
+    "size": 103,
+    "sha256": "6604163aa7a9ba5650717b4ebed028d535c8cbde2596f2b115a71cfde4eee85f"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/scripts/test_workflow.py",
+    "size": 2662,
+    "sha256": "8b2894c13ee22147a1d3bbc16d71e56d2493d502382bbfbc9b4eb8fa54ee82ca"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/scripts/update_figure_index.py",
+    "size": 931,
+    "sha256": "03557d5398c3ff844ec3fdae305d1cbda6d4e5fadf0e99f4d2e877b22c6acef3"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/scripts/validate_figures.py",
+    "size": 2693,
+    "sha256": "f8c2d5d95b1818cbbc0bb6f5965dbf6fb1b274c51a3afb7bb4a2de92cbedee4b"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/scripts/__pycache__/audit_samples.cpython-310.pyc",
+    "size": 2051,
+    "sha256": "a97704cef2593159907bba5b3ac46a53a5f5e480ffc9b5e266934b0003f87d4c"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/scripts/__pycache__/build_web.cpython-310.pyc",
+    "size": 10324,
+    "sha256": "a05615edce8bf090148e5e209ba8e3db3ecef2ad143f272c8cfe02c7869124c5"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/scripts/__pycache__/common.cpython-310.pyc",
+    "size": 2942,
+    "sha256": "de630137e28351f3279cbf787b2a02485a05147f4951e5c3a2e9952a8ccbfa89"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/scripts/__pycache__/demo.cpython-310.pyc",
+    "size": 5492,
+    "sha256": "b86facfedab04f97fd14b1f9b3d8584e721eaa558d344f90ff8bc446c02c7fb1"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/scripts/__pycache__/export_figures.cpython-310.pyc",
+    "size": 8357,
+    "sha256": "5ca52c7926a341463d0566daf47e63db5e3d86e98723be3133f5cba7dd24cf41"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/scripts/__pycache__/init_thesis_project.cpython-310.pyc",
+    "size": 2915,
+    "sha256": "b78bdd8bf6999e45fa6d1e5b779e002b4630960221eec8ad5ef5efe8ac84ee57"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/scripts/__pycache__/register_experiment.cpython-310.pyc",
+    "size": 2349,
+    "sha256": "848151c9375fa3280e3e3b2827c8f033abc152a4506a6bca300ac5c08b9b35e1"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/scripts/__pycache__/test_workflow.cpython-310.pyc",
+    "size": 3272,
+    "sha256": "1cadc2a581074e4e09ae0cbff7530d7da2d2223a87dfd04e1ecb9709ca9f423d"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/scripts/__pycache__/update_figure_index.cpython-310.pyc",
+    "size": 1419,
+    "sha256": "38db648fed5ea2ce2c8b7a553d8b7348ff8965e3d79a36803babef2a5b7cf856"
+  },
+  {
+    "path": ".agents/skills/phd-thesis-workflow/scripts/__pycache__/validate_figures.cpython-310.pyc",
+    "size": 3813,
+    "sha256": "624e0ef6e8a24593cd1ab3a01cdb4fe2163609c361c306f593cb64b4e95a5e47"
+  },
+  {
+    "path": "01-thesis/motion-planning-research-framework.md",
+    "size": 3862,
+    "sha256": "3b5990415ad3d35524d1d7e6fd244e6c1f57e5f6b99167a5915bb8ebe4550f08"
+  },
+  {
+    "path": "01-thesis/论文思路/HANDOFF.md",
+    "size": 7244,
+    "sha256": "9a76747cd2a76a5acaa66ad0b8c63a6b2df024d3e30c3870ca901048071289e6"
+  },
+  {
+    "path": "01-thesis/论文思路/reference_index.csv",
+    "size": 44308,
+    "sha256": "d918462737464282fba46049f0dadc32a540f4161cb7686835db2f020467a9bc"
+  },
+  {
+    "path": "01-thesis/论文思路/博士论文思路.md",
+    "size": 107587,
+    "sha256": "654bf0905f935681406e16048f0b44db9f1fea11b350dd8abffc16cd4b001c10"
+  },
+  {
+    "path": "01-thesis/论文思路/博士论文思路_2.md",
+    "size": 60911,
+    "sha256": "b9602e476884759b60ad13324507f36e01c021a03ead602ea5f4daa3e0726819"
+  },
+  {
+    "path": "01-thesis/论文思路/参考文献调研.md",
+    "size": 49579,
+    "sha256": "d24ac193dcdc4bcf18f520312eab30e21741b758086e031aa7f2d63c4c3ebc3a"
+  },
+  {
+    "path": "01-thesis/论文思路/思路2.md",
+    "size": 45643,
+    "sha256": "d9075688181c19d9b87787794fa4b7bc20d5cc75e835fa19187a1e72aadbbf64"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/pdf/01_总体研究框架.pdf",
+    "size": 247546,
+    "sha256": "ca196313f45e62345bdf7731fe57aaae3d0c4ac56304187ad728b85fb7e082be"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/pdf/02_运动时间与有效作业时间.pdf",
+    "size": 247357,
+    "sha256": "8e88d4db036456df2a1ac5b6eded0ba49600ebff09c7b8465caef7b49293ee03"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/pdf/03_过程振动与残余振动对比.pdf",
+    "size": 251116,
+    "sha256": "476383aa910b5c377ae41aeb9591e9a621eaeff559e515326fcc6b7993c50dbc"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/pdf/04_串行输入整形与联合规划.pdf",
+    "size": 247531,
+    "sha256": "f7fccf7f7978a3d7c99a81082d2a3261b781ccf1d39840def3b13b21602b9ac9"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/pdf/05_机电耦合预测与约束反馈.pdf",
+    "size": 247836,
+    "sha256": "028cee5862dd160176955d4a1cd8fdca7a30ccc1174c68ed9baf24865f54e627"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/pdf/06_机理与数据融合鲁棒规划.pdf",
+    "size": 247834,
+    "sha256": "83c216e1306f0c9d33b279df036d98e3d981d5333c8b2aa74e4af3a0ccc6c557"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/pdf/07_不确定性与动态鲁棒约束.pdf",
+    "size": 247675,
+    "sha256": "ecf923bd8d60706e9cffefefd6eef7343192c4620b472d5120bb9c46f3ea7d68"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/pdf/08_强化学习辅助规划.pdf",
+    "size": 248320,
+    "sha256": "b83dc95476ea3a550fc5ba0bd50b06a3d424250bb52ac7f276ad8387082620c5"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/pdf/09_多物理联合与鲁棒可行域.pdf",
+    "size": 251008,
+    "sha256": "4ddff96af4beb64564089fb5f200e6d950ba1838b3e34b52f40e81b0151417e0"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/pdf/10_重复作业迭代学习.pdf",
+    "size": 248120,
+    "sha256": "a2a4eb9e9d22e924dc3810d72cc0cc2117bf9491ad96eafabd86a538d5e3d64a"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/pdf/11_技术演进路线.pdf",
+    "size": 247464,
+    "sha256": "18443a01cff09273cc02760cac16716e9c97fbb8f14322d7decefd0140e5cab1"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/pdf/12_多物理约束耦合与联合规划.pdf",
+    "size": 248479,
+    "sha256": "4b644bf87ca2ab17b15e8c9adfc34c07e2bcaaa733ae4dd5ab652642a1d6ae0a"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/pdf/13_拟解决的关键科学问题.pdf",
+    "size": 247489,
+    "sha256": "3c11e3437fddda63a39575130e0e2c825b31bb857a6327edfeeae17cce0cba8f"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/pdf/14_拟形成的主要创新点.pdf",
+    "size": 247696,
+    "sha256": "c3e08279b971f9c989b592985d5d2203d946cb48490fe2bef0ec2312c11bb98f"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/pdf/15_论文预期成果.pdf",
+    "size": 247474,
+    "sha256": "c8402494793da646241d05042c9787b3135f2a9a385790931da1a78fea815348"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/png_600dpi/01_总体研究框架.png",
+    "size": 314006,
+    "sha256": "a6f972141bf7382708dab3e5107352923387b731577ef9a276324e2411109e98"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/png_600dpi/02_运动时间与有效作业时间.png",
+    "size": 187571,
+    "sha256": "30834ed55ce1551135547036119882296950ed1c6bcc96acccddea7f5e270ea0"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/png_600dpi/03_过程振动与残余振动对比.png",
+    "size": 299806,
+    "sha256": "5cd9094b4247ad592c53b9a77480c83549ed2204b1d28076a0c6477b70986440"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/png_600dpi/04_串行输入整形与联合规划.png",
+    "size": 328736,
+    "sha256": "f8652a21d5426e2f3f4cf258247e0eff94458ef75854b70c3c26831207510de3"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/png_600dpi/05_机电耦合预测与约束反馈.png",
+    "size": 266937,
+    "sha256": "9751146dc20d77c9c528c3a909b7c991d96eb906db146becd2fbace40fef90c7"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/png_600dpi/06_机理与数据融合鲁棒规划.png",
+    "size": 315907,
+    "sha256": "49b3c209ddeb237f3ffb1750ae09599e8b7add282d0d5c34ef98604b64dac555"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/png_600dpi/07_不确定性与动态鲁棒约束.png",
+    "size": 227633,
+    "sha256": "010f2496146793a6024293b3ab53f581ca4dccc0052054d56bce91fa9a3ad52f"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/png_600dpi/08_强化学习辅助规划.png",
+    "size": 413587,
+    "sha256": "83fb9f2bb3f7ba5fe72311f7e81c321ded79ca5b8ac121058ce83d40c5b4bce0"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/png_600dpi/09_多物理联合与鲁棒可行域.png",
+    "size": 392629,
+    "sha256": "8fe7b2c2a404126270ca14119c556869bcc569ff603208b85df9e3ea3db8d185"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/png_600dpi/10_重复作业迭代学习.png",
+    "size": 416228,
+    "sha256": "756068331189c6060258174a600527d8ebd8a1859396e980dd407318d77a5ab9"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/png_600dpi/11_技术演进路线.png",
+    "size": 296544,
+    "sha256": "5f72d8ded7384fb31a480efd404f6747bf8d49d4bbb777e6230e4f552857e4a2"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/png_600dpi/12_多物理约束耦合与联合规划.png",
+    "size": 376136,
+    "sha256": "21e098129cd49b440b872b4b2d01798d9613e55d64ff91afc96d6a04d1cef72d"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/png_600dpi/13_拟解决的关键科学问题.png",
+    "size": 272832,
+    "sha256": "f4665dbf0ffa3a0ccc6c259e26940b7e3b27d4745739d32b89a6af1545671159"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/png_600dpi/14_拟形成的主要创新点.png",
+    "size": 365608,
+    "sha256": "048f839d09e8827eadadbcb89ea8da2e88395a2000d597ef79e5406834ac3e74"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/png_600dpi/15_论文预期成果.png",
+    "size": 277853,
+    "sha256": "740aa499e443b977923762eb38b7fda4f707e793eb286520f922e34bafef120f"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/svg/01_总体研究框架.svg",
+    "size": 175640,
+    "sha256": "00fb9610e901cd5d2e058f5b633289c428abc151e69b2567817b742f4ff78d88"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/svg/02_运动时间与有效作业时间.svg",
+    "size": 101406,
+    "sha256": "007e01de181821137e17b32ee320c5fcc9a5207366418e7c479cc05d003574d0"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/svg/03_过程振动与残余振动对比.svg",
+    "size": 137821,
+    "sha256": "401569a708f52bf814f982db51d82f4dde408e40fe188425bc5d8a5d91a0a960"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/svg/04_串行输入整形与联合规划.svg",
+    "size": 166751,
+    "sha256": "cc34ef02dfbc27a8c5c3a946600ee33d1cb1d42dc6dc78392aed58d521c19d81"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/svg/05_机电耦合预测与约束反馈.svg",
+    "size": 159738,
+    "sha256": "4e4b29a75e680ff91f7355ebb2df9e3bddd3430174b604f0b21957933e776dd2"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/svg/06_机理与数据融合鲁棒规划.svg",
+    "size": 192774,
+    "sha256": "d63120342f3903f102c228f88537656b9d13b9b9fd5dd6a0336c383552203b58"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/svg/07_不确定性与动态鲁棒约束.svg",
+    "size": 134710,
+    "sha256": "1feea597e91b04a72bf2042ff1f5721d8df566fbb0b7c530b8fed8fabc25b512"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/svg/08_强化学习辅助规划.svg",
+    "size": 256812,
+    "sha256": "976f334d5c06f64afec8c5ea8be834dfb2571dc220e034f454b211a3d05e0891"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/svg/09_多物理联合与鲁棒可行域.svg",
+    "size": 160436,
+    "sha256": "50f6cb26cc2ca5cd528451bbaf801f9cbbe0cd3c7395fcc6c02cefe4d5400790"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/svg/10_重复作业迭代学习.svg",
+    "size": 260255,
+    "sha256": "09606c1ab4bfda02bbb0ee87815368dda7e77b66b17a82c52037b76bc4aa7745"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/svg/11_技术演进路线.svg",
+    "size": 160217,
+    "sha256": "ed5cd2ca28c21c9c6e7d637ffb03c284421736ec0deac21c4e833359194a27c6"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/svg/12_多物理约束耦合与联合规划.svg",
+    "size": 245407,
+    "sha256": "e5bbc81875dcaf0c4eee4d20ef25121dae8b1c34572a1b238d28fe041955a254"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/svg/13_拟解决的关键科学问题.svg",
+    "size": 171884,
+    "sha256": "7e28f3d8f98cbfaa6e253acec3e181bc1139a4f12c281c842c0d95f75d2504f7"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/svg/14_拟形成的主要创新点.svg",
+    "size": 223895,
+    "sha256": "a63105cc86d6dea552821a756318363bfb41dcc9948ca98b95441aab2f2a7668"
+  },
+  {
+    "path": "01-thesis/论文思路/figures/svg/15_论文预期成果.svg",
+    "size": 180357,
+    "sha256": "7cb2e933aceba2e70829aaf597e3a58e03eff5da8c8033da900ac0eef61b228d"
+  },
+  {
+    "path": "03-literature/dc-bus-literature-map.md",
+    "size": 3879,
+    "sha256": "6ff23297baf6150319e82c3f912aca62f05e56c4d8c8c396c217f7fddecd24c8"
+  },
+  {
+    "path": "03-literature/reference_index.csv",
+    "size": 60,
+    "sha256": "50ad20a79b4feaeabcb5240da26c7acf46f9135a74a6a3e2545941ac951c6744"
+  },
+  {
+    "path": "04-methods/dc-bus-model-and-constraints.md",
+    "size": 4288,
+    "sha256": "8f6be0c9df594b406b74b1b946df52c55518280771e89ebd98eadd4f55540984"
+  },
+  {
+    "path": "05-experiments/dc-bus-validation-plan.md",
+    "size": 4634,
+    "sha256": "c6ff6dbf0fcc0831b652370ea8c5eeec590db9f6613a2b6e3e46273ae59cf6d4"
+  },
+  {
+    "path": "05-experiments/experiment_index.csv",
+    "size": 43,
+    "sha256": "97421924904a45d75750092d5a88e3f9d140b77903f12d303d802614b0b93cb2"
+  },
+  {
+    "path": "05-experiments/motion-planning-first-benchmark.md",
+    "size": 2841,
+    "sha256": "059b101d2723b2cac7cd7bab7020d25c9c5bc693390d7917116a35b78b59a62f"
+  },
+  {
+    "path": "05-experiments/metadata/template.yaml",
+    "size": 585,
+    "sha256": "ed48c5dc734b154c2e84cc3024bf1f6fe66d818063e0c802f193847beacab8db"
+  },
+  {
+    "path": "90-sources/material_index.csv",
+    "size": 62,
+    "sha256": "f5515f764b94e34365f8092e23e597e35c641c5a07e1f03747edfc4f5cf5f51e"
+  },
+  {
+    "path": "90-sources/motion-planning-discussion-2026-12-03.txt",
+    "size": 37655,
+    "sha256": "35fa2766e7d38659336ec638f22be6827eb2221b37aaa4a882edabdff60876ee"
+  },
+  {
+    "path": "90-sources/research-audit-2026-11-12.md",
+    "size": 10544,
+    "sha256": "ce3eb7c0e5c712e23f4181e3e38ae5513b90b1778ac2fb81777e6fc9a71047aa"
+  },
+  {
+    "path": "90-sources/博士论文插图合集_矢量版.pdf",
+    "size": 368255,
+    "sha256": "e82a0c7e341cb82f6a1bcb52b2ad54de1ddd591ee2952793c83c182a96d88581"
+  },
+  {
+    "path": "90-sources/四类实验平台.png",
+    "size": 1094530,
+    "sha256": "fdba52053074ac74a8d5cd9b523689fbd6fc42ec4f54d187810495e7f90972bc"
+  },
+  {
+    "path": "90-sources/实验验证场景.png",
+    "size": 1145363,
+    "sha256": "f74a7a9972f4ca605dd87c2b3700dd6411542b8a2f21183fb780255a8b84a703"
+  },
+  {
+    "path": "90-sources/论文插图_可编辑源图.pptx",
+    "size": 120864,
+    "sha256": "32639cda828d5c7bf015bf696e8aea3b75de14d28e033c4e60809693286f1525"
+  },
+  {
+    "path": "90-sources/phd-thesis-workflow-chatgpt-web/chatgpt_web/academic_figure_standard.md",
+    "size": 7852,
+    "sha256": "fe22b7a2b92be2f534f1980b80c75a8bb11d57d74b2cfba75d2c3564d1ca466d"
+  },
+  {
+    "path": "90-sources/phd-thesis-workflow-chatgpt-web/chatgpt_web/academic_integrity.md",
+    "size": 1371,
+    "sha256": "d8cec826e97ed5ea5d1f07254c4988ad5131c3fd90415c52f499a2224edeee08"
+  },
+  {
+    "path": "90-sources/phd-thesis-workflow-chatgpt-web/chatgpt_web/beihang.md",
+    "size": 3309,
+    "sha256": "8319b3c2ed770f03df1c814308789445c2068df46ed435802da62cb4cb063545"
+  },
+  {
+    "path": "90-sources/phd-thesis-workflow-chatgpt-web/chatgpt_web/chatgpt_codex_collaboration.md",
+    "size": 4588,
+    "sha256": "b91f54889bd2f9ce4c097071f21387c437000d124a16ce678ec4e048f34f16c0"
+  },
+  {
+    "path": "90-sources/phd-thesis-workflow-chatgpt-web/chatgpt_web/experiment_data_management.md",
+    "size": 2652,
+    "sha256": "7c3efcf9e461c694bb655e49f2a90df510c07d7b52e83b92f90c3d0ccb67fc8f"
+  },
+  {
+    "path": "90-sources/phd-thesis-workflow-chatgpt-web/chatgpt_web/figure_export_workflow.md",
+    "size": 4437,
+    "sha256": "b7f66153845c0df597ffb24f7adf0f0c50545435a3ac6e04a5e21d3bdb94873c"
+  },
+  {
+    "path": "90-sources/phd-thesis-workflow-chatgpt-web/chatgpt_web/figure_style.yaml",
+    "size": 1632,
+    "sha256": "0e74b33de48408d0bd652c16567d6b75f876b5db6e8f9b32145aa4f32389647b"
+  },
+  {
+    "path": "90-sources/phd-thesis-workflow-chatgpt-web/chatgpt_web/PROJECT_INSTRUCTIONS.md",
+    "size": 2018,
+    "sha256": "d6883ee537e9bd66e4f0e2f99dd3e3124599bd323e2156b6ff57e4eb0bb06afe"
+  },
+  {
+    "path": "90-sources/phd-thesis-workflow-chatgpt-web/chatgpt_web/quality_checklist.md",
+    "size": 2160,
+    "sha256": "60dba9dc403e6feaee0044ccf7d923836c0c49508bee3a7c383367d49cd1f009"
+  },
+  {
+    "path": "90-sources/phd-thesis-workflow-chatgpt-web/chatgpt_web/SETUP.md",
+    "size": 3016,
+    "sha256": "9e604c21d747b4b1bc3cca88f5a9065e143eaebbbd8372a6e6fbace0ca61957c"
+  },
+  {
+    "path": "90-sources/phd-thesis-workflow-chatgpt-web/chatgpt_web/SKILL.md",
+    "size": 1809,
+    "sha256": "d25c929750acfe9dd07263808e733d8d9caa9c54224a89825787e4a81401cd0e"
+  },
+  {
+    "path": "90-sources/phd-thesis-workflow-chatgpt-web/chatgpt_web/thesis_project_structure.md",
+    "size": 2002,
+    "sha256": "42b5c708f2b89465b8bac1e008edad30ad684e9a02a5f6e7480fe4f28960a100"
+  },
+  {
+    "path": "90-sources/phd-thesis-workflow-chatgpt-web/chatgpt_web/thesis_research_context.md",
+    "size": 15656,
+    "sha256": "9286059aa9cabb1838bfff7b6a9f29768dfc911ef21e0fd9f48a8d105091543d"
+  },
+  {
+    "path": "90-sources/phd-thesis-workflow-chatgpt-web/chatgpt_web/VERSION.md",
+    "size": 1932,
+    "sha256": "5e8afa0fb488f7ba5ed3924add924416c2b10487527d6dfdc2f91ac22db0de44"
+  },
+  {
+    "path": "90-sources/规范/论文撰写要求.pdf",
+    "size": 672360,
+    "sha256": "595c539f539366f5664ea53a28e68119d3d8c5dcbc38d41c9afa0e435f04ae25"
+  },
+  {
+    "path": "config/figure_style.yaml",
+    "size": 1632,
+    "sha256": "0e74b33de48408d0bd652c16567d6b75f876b5db6e8f9b32145aa4f32389647b"
+  },
+  {
+    "path": "config/thesis.mplstyle",
+    "size": 634,
+    "sha256": "8247f42f1fd13a87861327aab19a41497786c801be6f1bf15bd2fb681e455833"
+  },
+  {
+    "path": "config/thesis_config.yaml",
+    "size": 1178,
+    "sha256": "c2837af83500ed5e165bef2330d3ebb607cfd4a5cb8fbb5ea3b65690e29ab9b3"
+  },
+  {
+    "path": "figures/figure_index.csv",
+    "size": 229,
+    "sha256": "a0128767172ade4c1f6f1ce69a04389db0bb1be99b008c5c417a2aaab3e8f53e"
+  },
+  {
+    "path": "presentations/博士论文研究示意图_学术风格_可编辑_V11.pptx",
+    "size": 173606,
+    "sha256": "5f153cf036b5cb5d022f13aeeb5a30b8790fc70382f5de6920ae794fdf0c157f"
+  }
+]

@@ -1,0 +1,715 @@
+{
+  "id": "E16",
+  "checked_at": "2026-12-06",
+  "source_title": "Stability analysis of DC microgrids with constant power load under distributed control methods",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S0005109817306386",
+  "endpoint": "https://api.crossref.org/works?query.title=Stability+analysis+of+DC+microgrids+with+constant+power+load+under+distributed+control+methods&rows=3",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "date-time": "2026-12-05T17:57:52Z",
+      "timestamp": 1796493472345,
+      "version": "4.11.3"
+    },
+    "reference-count": 33,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2018,
+              4,
+              1
+            ]
+          ],
+          "date-time": "2018-04-01T00:00:00Z",
+          "timestamp": 1522540800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2018,
+              4,
+              1
+            ]
+          ],
+          "date-time": "2018-04-01T00:00:00Z",
+          "timestamp": 1522540800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100001809",
+        "name": "National Natural Science Foundation of China",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "51677195"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "51677195"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100001809",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100001809",
+        "name": "National Natural Science Foundation of China",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "61622311"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "61622311"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100001809",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100001809",
+        "name": "National Natural Science Foundation of China",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "61573384"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "61573384"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100001809",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100002822",
+        "name": "Central Universities of Central South University",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "2016zzts052"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "2016zzts052"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100002822",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Automatica"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2018,
+          4
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.automatica.2017.12.051",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2018,
+          2,
+          17
+        ]
+      ],
+      "date-time": "2018-02-17T08:08:17Z",
+      "timestamp": 1518854897000
+    },
+    "page": "62-72",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 103,
+    "special_numbering": "C",
+    "title": [
+      "Stability analysis of DC microgrids with constant power load under distributed control methods"
+    ],
+    "prefix": "10.1016",
+    "volume": "90",
+    "author": [
+      {
+        "given": "Zhangjie",
+        "family": "Liu",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mei",
+        "family": "Su",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yao",
+        "family": "Sun",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Hua",
+        "family": "Han",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xiaochao",
+        "family": "Hou",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Josep M.",
+        "family": "Guerrero",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "issue": "1",
+        "key": "10.1016/j.automatica.2017.12.051_b1",
+        "doi-asserted-by": "crossref",
+        "first-page": "132",
+        "DOI": "10.1109/TSTE.2014.2360628",
+        "article-title": "Adaptive droop control strategy for load sharing and circulating current minimization in low-voltage standalone DC microgrid",
+        "volume": "6",
+        "author": "Augustine",
+        "year": "2015",
+        "journal-title": "IEEE Transactions on Sustainable Energy"
+      },
+      {
+        "issue": "12",
+        "key": "10.1016/j.automatica.2017.12.051_b2",
+        "doi-asserted-by": "crossref",
+        "first-page": "6725",
+        "DOI": "10.1109/TPEL.2014.2303192",
+        "article-title": "Modular DC-DC converters on graphs: cooperative control",
+        "volume": "29",
+        "author": "Behjati",
+        "year": "2014",
+        "journal-title": "IEEE Transactions on Power Electronics"
+      },
+      {
+        "key": "10.1016/j.automatica.2017.12.051_b3",
+        "doi-asserted-by": "crossref",
+        "first-page": "2578",
+        "DOI": "10.1016/j.automatica.2014.08.016",
+        "article-title": "Synchronization of nonlinear heterogeneous cooperative systems using input–output feedback linearization",
+        "volume": "50",
+        "author": "Bidram1",
+        "year": "2014",
+        "journal-title": "Automatica"
+      },
+      {
+        "key": "10.1016/j.automatica.2017.12.051_b4",
+        "doi-asserted-by": "crossref",
+        "first-page": "85",
+        "DOI": "10.1016/j.automatica.2015.12.014",
+        "article-title": "Distributed control of inverter-based lossy microgrids for power sharing and frequency regulation under voltage constraints",
+        "volume": "66",
+        "author": "Chang",
+        "year": "2016",
+        "journal-title": "Automatica"
+      },
+      {
+        "key": "10.1016/j.automatica.2017.12.051_b5",
+        "doi-asserted-by": "crossref",
+        "first-page": "385",
+        "DOI": "10.1142/9789812701732_0035",
+        "article-title": "On the zeros of a transcendental function",
+        "author": "DeFazio",
+        "year": "2005",
+        "journal-title": "Advances in Analysis"
+      },
+      {
+        "key": "10.1016/j.automatica.2017.12.051_b6",
+        "doi-asserted-by": "crossref",
+        "first-page": "320",
+        "DOI": "10.1016/j.automatica.2015.01.012",
+        "article-title": "Bounded droop controller for parallel operation of inverters",
+        "volume": "53",
+        "author": "George",
+        "year": "2015",
+        "journal-title": "Automatica"
+      },
+      {
+        "key": "10.1016/j.automatica.2017.12.051_b7",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Guo, L., Feng, Y., Li, X., & Wang, C. (2014). Stability analysis of a DC microgrid with master–slave control structure. In Proc. IEEE energy conversion congress and exposition, Pittsburgh, PA (pp. 5682–5689).",
+        "DOI": "10.1109/ECCE.2014.6954180"
+      },
+      {
+        "issue": "17",
+        "key": "10.1016/j.automatica.2017.12.051_b8",
+        "doi-asserted-by": "crossref",
+        "first-page": "4193",
+        "DOI": "10.1049/iet-gtd.2016.1716",
+        "article-title": "A distributed control scheme on cost optimization under communication delays for DC microgrids",
+        "volume": "11",
+        "author": "Han",
+        "year": "2017",
+        "journal-title": "IET Generation Transmission & Distribution"
+      },
+      {
+        "key": "10.1016/j.automatica.2017.12.051_b9",
+        "doi-asserted-by": "crossref",
+        "first-page": "373",
+        "DOI": "10.1016/0024-3795(91)90239-S",
+        "article-title": "The Jordan canonical form of a Hermitian and a positive semidefinite matrix",
+        "volume": "147",
+        "author": "Hong",
+        "year": "1991",
+        "journal-title": "Linear Algebra and its Application"
+      },
+      {
+        "key": "10.1016/j.automatica.2017.12.051_b10",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Horn, R. A., & Johnson, C. R. (1986). Topics in matrix analysis. Cambridge.",
+        "DOI": "10.1017/CBO9780511810817"
+      },
+      {
+        "key": "10.1016/j.automatica.2017.12.051_b11",
+        "series-title": "Matrix analysis",
+        "author": "Horn",
+        "year": "2012"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.automatica.2017.12.051_b12",
+        "doi-asserted-by": "crossref",
+        "first-page": "1096",
+        "DOI": "10.1109/TSG.2014.2357179",
+        "article-title": "A novel droop-based average voltage sharing control strategy for DC microgrids",
+        "volume": "6",
+        "author": "Huang",
+        "year": "2015",
+        "journal-title": "IEEE Transactions on Smart Grid"
+      },
+      {
+        "issue": "12",
+        "key": "10.1016/j.automatica.2017.12.051_b13",
+        "doi-asserted-by": "crossref",
+        "first-page": "3066",
+        "DOI": "10.1109/TPEL.2010.2077682",
+        "article-title": "Low-voltage bipolar-type DC microgrid for super high quality distribution",
+        "volume": "25",
+        "author": "Kakigano",
+        "year": "2010",
+        "journal-title": "IEEE Transactions on Power Electronics"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.automatica.2017.12.051_b14",
+        "doi-asserted-by": "crossref",
+        "first-page": "2508",
+        "DOI": "10.1109/TSG.2014.2325855",
+        "article-title": "Optimal, nonlinear, and distributed designs of droop controls for DC microgrids",
+        "volume": "5",
+        "author": "Maknouninejad",
+        "year": "2014",
+        "journal-title": "IEEE Transactions on Smart Grid"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.automatica.2017.12.051_b15",
+        "doi-asserted-by": "crossref",
+        "first-page": "1504",
+        "DOI": "10.1109/TSG.2015.2422714",
+        "article-title": "Modeling and sensitivity study of consensus algorithm-based distributed hierarchical control for DC microgrids",
+        "volume": "7",
+        "author": "Meng",
+        "year": "2016",
+        "journal-title": "IEEE Transactions on Smart Grid"
+      },
+      {
+        "key": "10.1016/j.automatica.2017.12.051_b16",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Meyer, C. D. (2000). Matrix analysis and applied linear algebra. Society for industrial and applied mathematics. Philadelphia.",
+        "DOI": "10.1137/1.9780898719512"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.automatica.2017.12.051_b17",
+        "doi-asserted-by": "crossref",
+        "first-page": "1717",
+        "DOI": "10.1109/TPEL.2015.2424672",
+        "article-title": "Distributed tertiary control of DC microgrid clusters",
+        "volume": "31",
+        "author": "Moayedi",
+        "year": "2016",
+        "journal-title": "IEEE Transactions on Power Electronics"
+      },
+      {
+        "key": "10.1016/j.automatica.2017.12.051_b18",
+        "series-title": "Applications of combinatorial matrix theory to Laplacian matrices of graphs",
+        "author": "Molitierno",
+        "year": "2012"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.automatica.2017.12.051_b19",
+        "doi-asserted-by": "crossref",
+        "first-page": "944",
+        "DOI": "10.1109/TEC.2014.2350458",
+        "article-title": "Distributed adaptive droop control for DC distribution systems",
+        "volume": "29",
+        "author": "Nasirian",
+        "year": "2014",
+        "journal-title": "IEEE Transactions on Energy Conversion"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.automatica.2017.12.051_b20",
+        "first-page": "2288",
+        "article-title": "Distributed cooperative control of DC microgrids",
+        "volume": "30",
+        "author": "Nasirian",
+        "year": "2015",
+        "journal-title": "IEEE Transactions on Industry Applications"
+      },
+      {
+        "issue": "9",
+        "key": "10.1016/j.automatica.2017.12.051_b21",
+        "doi-asserted-by": "crossref",
+        "first-page": "1520",
+        "DOI": "10.1109/TAC.2004.834113",
+        "article-title": "Consensus problems in networks of agents with switching topology and time-delays",
+        "volume": "49",
+        "author": "Olfati-Saber",
+        "year": "2004",
+        "journal-title": "IEEE Transactions on Automatic Control"
+      },
+      {
+        "key": "10.1016/j.automatica.2017.12.051_b22",
+        "doi-asserted-by": "crossref",
+        "first-page": "72",
+        "DOI": "10.1016/0022-247X(62)90030-6",
+        "article-title": "Some theorems on the inertia of general matrices",
+        "volume": "4",
+        "author": "Ostrowski",
+        "year": "1962",
+        "journal-title": "Journal of Mathematical Analysis and Applications"
+      },
+      {
+        "issue": "11",
+        "key": "10.1016/j.automatica.2017.12.051_b23",
+        "doi-asserted-by": "crossref",
+        "first-page": "5040",
+        "DOI": "10.1109/TIE.2012.2227902",
+        "article-title": "Reduced-order model and stability analysis of low-voltage DC microgrid",
+        "volume": "60",
+        "author": "Sandeep",
+        "year": "2013",
+        "journal-title": "IEEE Transactions on Industrial Electronics"
+      },
+      {
+        "key": "10.1016/j.automatica.2017.12.051_b24",
+        "doi-asserted-by": "crossref",
+        "first-page": "2457",
+        "DOI": "10.1016/j.automatica.2014.08.009",
+        "article-title": "Conditions for stability of droop-controlled inverter-based microgrids",
+        "volume": "50",
+        "author": "Schiffer",
+        "year": "2014",
+        "journal-title": "Automatica"
+      },
+      {
+        "key": "10.1016/j.automatica.2017.12.051_b25",
+        "doi-asserted-by": "crossref",
+        "first-page": "135",
+        "DOI": "10.1016/j.automatica.2016.07.036",
+        "article-title": "A survey on modeling of microgrids—From fundamental physics tophasors and voltage sources",
+        "volume": "74",
+        "author": "Schiffer",
+        "year": "2016",
+        "journal-title": "Automatica"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.automatica.2017.12.051_b26",
+        "doi-asserted-by": "crossref",
+        "first-page": "922",
+        "DOI": "10.1109/TEC.2014.2362191",
+        "article-title": "Hierarchical control for multiple DC-microgrids clusters",
+        "volume": "29",
+        "author": "Shafiee",
+        "year": "2014",
+        "journal-title": "IEEE Transactions on Energy Conversion"
+      },
+      {
+        "key": "10.1016/j.automatica.2017.12.051_b27",
+        "doi-asserted-by": "crossref",
+        "first-page": "2603",
+        "DOI": "10.1016/j.automatica.2013.05.018",
+        "article-title": "Synchroniza-tion and power sharing for droop-controlled inverters in islanded microgrids",
+        "volume": "49",
+        "author": "Simpson-Porco",
+        "year": "2013",
+        "journal-title": "Automatica"
+      },
+      {
+        "key": "10.1016/j.automatica.2017.12.051_b28",
+        "doi-asserted-by": "crossref",
+        "first-page": "670",
+        "DOI": "10.1016/j.apenergy.2016.12.132",
+        "article-title": "Wind estimation with a non-standard extended Kalman filter and its application on maximum power extraction for variable speed wind turbines",
+        "volume": "190",
+        "author": "Song",
+        "year": "2017",
+        "journal-title": "Applied Energy"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.automatica.2017.12.051_b29",
+        "doi-asserted-by": "crossref",
+        "first-page": "132",
+        "DOI": "10.1109/TSG.2016.2546551",
+        "article-title": "Stability analysis and stabilization methods of DC microgrid with multiple parallel-connected DC-DC converters loaded by CPLs",
+        "volume": "9",
+        "author": "Su",
+        "year": "2018",
+        "journal-title": "IEEE Transactions on Smart Grid"
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.automatica.2017.12.051_b30",
+        "doi-asserted-by": "crossref",
+        "first-page": "5741",
+        "DOI": "10.1109/TIE.2017.2677328",
+        "article-title": "New perspectives on droop control in AC microgrid",
+        "volume": "64",
+        "author": "Sun",
+        "year": "2017",
+        "journal-title": "IEEE Transactions on Industrial Electronics"
+      },
+      {
+        "issue": "8",
+        "key": "10.1016/j.automatica.2017.12.051_b31",
+        "doi-asserted-by": "crossref",
+        "first-page": "4597",
+        "DOI": "10.1109/TPEL.2014.2360171",
+        "article-title": "Modeling and stability analysis of islanded DC microgrids under droop control",
+        "volume": "30",
+        "author": "Tahim",
+        "year": "2015",
+        "journal-title": "IEEE Transactions on Power Electronics"
+      },
+      {
+        "key": "10.1016/j.automatica.2017.12.051_b32",
+        "doi-asserted-by": "crossref",
+        "first-page": "235",
+        "DOI": "10.1137/S0036144500381988",
+        "article-title": "The quadratic eigenvalue problem",
+        "volume": "43",
+        "author": "Tisseur",
+        "year": "2001",
+        "journal-title": "SIAM Review"
+      },
+      {
+        "key": "10.1016/j.automatica.2017.12.051_b33",
+        "doi-asserted-by": "crossref",
+        "first-page": "18",
+        "DOI": "10.1016/j.automatica.2015.07.015",
+        "article-title": "Distributed control and optimization in DC microgrids",
+        "volume": "61",
+        "author": "Zhao",
+        "year": "2015",
+        "journal-title": "Automatica"
+      }
+    ],
+    "container-title": [
+      "Automatica"
+    ],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0005109817306386?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0005109817306386?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          9,
+          13
+        ]
+      ],
+      "date-time": "2025-09-13T07:39:19Z",
+      "timestamp": 1757749159000
+    },
+    "score": 60.87474,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0005109817306386"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          4
+        ]
+      ]
+    },
+    "references-count": 33,
+    "alternative-id": [
+      "S0005109817306386"
+    ],
+    "URL": "https://doi.org/10.1016/j.automatica.2017.12.051",
+    "ISSN": [
+      "0005-1098"
+    ],
+    "issn-type": [
+      {
+        "value": "0005-1098",
+        "type": "print"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2018,
+          4
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "Stability analysis of DC microgrids with constant power load under distributed control methods",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Automatica",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.automatica.2017.12.051",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "© 2018 Elsevier Ltd. All rights reserved.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ]
+  },
+  "accepted": true
+}

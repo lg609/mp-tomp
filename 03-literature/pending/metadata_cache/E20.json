@@ -1,0 +1,1145 @@
+{
+  "id": "E20",
+  "checked_at": "2026-12-06",
+  "source_title": "Trajectory Planning for Robotic Manipulators in Automated Palletizing: A Comprehensive Review",
+  "source_url": "https://doi.org/10.3390/robotics14050055",
+  "endpoint": "https://api.crossref.org/works/10.3390%2Frobotics14050055",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "date-time": "2026-12-05T12:27:06Z",
+      "timestamp": 1796473626567,
+      "version": "4.11.3"
+    },
+    "reference-count": 93,
+    "publisher": "MDPI AG",
+    "issue": "5",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              4,
+              26
+            ]
+          ],
+          "date-time": "2025-04-26T00:00:00Z",
+          "timestamp": 1745625600000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "funder": [
+      {
+        "name": "PATRIMONIO AUTÓNOMO FONDO NACIONAL DE FINANCIAMIENTO PARA LA CIENCIA, LA TECNOLOGÍA Y LA INNOVACIÓN FRANCISCO JOSÉ DE CALDAS"
+      },
+      {
+        "name": "Integra S.A."
+      },
+      {
+        "name": "Universidad de los Andes"
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Robotics"
+    ],
+    "abstract": "<jats:p>Recent industrial production paradigms have seen the promotion of the outsourcing of low-value-added operations to robotic cells as a service, particularly end-of-line packaging. As a result, various types of research have emerged, offering different approaches to the trajectory design optimization of robotic manipulators and their applications. Over time, numerous improvements and updates have been made to the proposed methodologies, addressing the limitations and restrictions of earlier work. This survey-type article compiles research articles published in recent years that focus on the main algorithms proposed for addressing placement and minimum-time path planning for a manipulator responsible for performing pick-and-place tasks. Specifically, the research examines the construction of an automated robotic cell for the palletizing of regular heterogeneous boxes on a collision-free mixed pallet. By reviewing and synthesizing the most recent research, this article sheds light on the state-of-the-art manipulator planning algorithms for pick-and-place tasks in palletizing applications.</jats:p>",
+    "DOI": "10.3390/robotics14050055",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2025,
+          5,
+          1
+        ]
+      ],
+      "date-time": "2025-05-01T03:50:43Z",
+      "timestamp": 1746071443000
+    },
+    "page": "55",
+    "update-policy": "https://doi.org/10.3390/mdpi_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 18,
+    "title": [
+      "Trajectory Planning for Robotic Manipulators in Automated Palletizing: A Comprehensive Review"
+    ],
+    "prefix": "10.3390",
+    "volume": "14",
+    "author": [
+      {
+        "given": "Samuel",
+        "family": "Romero",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Industrial Engineering, University of Los Andes, Bogotá 111711, Colombia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jorge",
+        "family": "Valero",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Industrial Engineering, University of Los Andes, Bogotá 111711, Colombia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Andrea Valentina",
+        "family": "García",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Integra S.A., Pereira 660003, Colombia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Carlos F.",
+        "family": "Rodríguez",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Mechanical Engineering, University of Los Andes, Bogotá 111711, Colombia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0003-5416-9434",
+        "authenticated-orcid": false,
+        "given": "Ana Maria",
+        "family": "Montes",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Industrial Engineering, University of Los Andes, Bogotá 111711, Colombia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7354-7838",
+        "authenticated-orcid": false,
+        "given": "Cesar",
+        "family": "Marín",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Integra S.A., Pereira 660003, Colombia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0910-6579",
+        "authenticated-orcid": false,
+        "given": "Ruben",
+        "family": "Bolaños",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Integra S.A., Pereira 660003, Colombia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "David",
+        "family": "Álvarez-Martínez",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Industrial Engineering, University of Los Andes, Bogotá 111711, Colombia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "1968",
+    "published-online": {
+      "date-parts": [
+        [
+          2025,
+          4,
+          26
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "ref_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Valero, S., Martinez, J.C., Montes, A.M., Marín, C., Bolaños, R., and Álvarez, D. (2025). Machine Vision-Assisted Design of End Effector Pose in Robotic Mixed Depalletizing of Heterogeneous Cargo. Sensors, 25.",
+        "DOI": "10.3390/s25041137"
+      },
+      {
+        "key": "ref_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Nguyen-Vinh, K., Dewasurendra, H., Gonapaladeniya, S., Sarbahi, U., and Le, N. (2022, January 26). Stack Algorithm Implementation in Robot-Based Mixed Case Palletizing System. Proceedings of the 2022 4th International Conference on Electrical, Control and Instrumentation Engineering (ICECIE), Kuala Lumpur, Malaysia.",
+        "DOI": "10.1109/ICECIE55199.2022.10000343"
+      },
+      {
+        "key": "ref_3",
+        "doi-asserted-by": "crossref",
+        "first-page": "395",
+        "DOI": "10.1109/ETFA46521.2020.9212124",
+        "article-title": "Development of a mobile robotized system for palletizing applications",
+        "volume": "Volume 1",
+        "author": "Baldassarri",
+        "year": "2020",
+        "journal-title": "Proceedings of the 2020 25th IEEE International Conference on Emerging Technologies and Factory Automation (ETFA)"
+      },
+      {
+        "key": "ref_4",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Parisi, F., Mangini, A.M., and Fanti, M.P. (2020, January 11–14). Optimal trajectory planning for a robotic manipulator palletizing tasks. Proceedings of the 2020 IEEE International Conference on Systems, Man, and Cybernetics (SMC), Toronto, ON, Canada.",
+        "DOI": "10.1109/SMC42975.2020.9282868"
+      },
+      {
+        "key": "ref_5",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Lamon, E., Leonori, M., Kim, W., and Ajoudani, A. (August, January 31). Towards an intelligent collaborative robotic system for mixed case palletizing. Proceedings of the 2020 IEEE International Conference on Robotics and Automation (ICRA), Paris, France.",
+        "DOI": "10.1109/ICRA40945.2020.9196850"
+      },
+      {
+        "key": "ref_6",
+        "doi-asserted-by": "crossref",
+        "first-page": "584",
+        "DOI": "10.1016/j.ejor.2024.02.007",
+        "article-title": "3D dynamic heterogeneous robotic palletization problem",
+        "volume": "316",
+        "author": "Zhu",
+        "year": "2024",
+        "journal-title": "Eur. J. Oper. Res."
+      },
+      {
+        "key": "ref_7",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Boshoff, M., Kuhlenkötter, B., and Koslowski, P. (2025). Dynamic Camera Planning for Robot-Integrated Manufacturing Processes Using a UAV. Robotics, 14.",
+        "DOI": "10.20944/preprints202501.1105.v1"
+      },
+      {
+        "key": "ref_8",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Song, Y., Zhao, J., Huang, T., Lau, D., and Liu, Y.H. (2025). A Light-Weight Robotic System for Flexible and Efficient Heavy-Load Palletizing in Cuboid Spaces. IEEE/ASME Trans. Mechatronics.",
+        "DOI": "10.1109/TMECH.2025.3549272"
+      },
+      {
+        "key": "ref_9",
+        "doi-asserted-by": "crossref",
+        "first-page": "051009",
+        "DOI": "10.1115/1.4067616",
+        "article-title": "Adaptive Robot Motion Planning for Smart Manufacturing Based on Digital Twin and Bayesian Optimization-Enhanced Reinforcement Learning",
+        "volume": "147",
+        "author": "Zhou",
+        "year": "2025",
+        "journal-title": "J. Manuf. Sci. Eng."
+      },
+      {
+        "key": "ref_10",
+        "first-page": "29",
+        "article-title": "Trajectory Planning of Palletizing Robot Based on Fourier Series Expansion",
+        "volume": "42",
+        "author": "Zhixiang",
+        "year": "2024",
+        "journal-title": "Light Ind. Mach."
+      },
+      {
+        "key": "ref_11",
+        "unstructured": "(2024, December 12). Available online: https://www.esneca.lat/blog/tipos-robots-industriales-caracteristicas/."
+      },
+      {
+        "key": "ref_12",
+        "unstructured": "González, V.R. (2024, December 12). Robots Industriales. Available online: https://www.iso.org/standard/62996.html."
+      },
+      {
+        "key": "ref_13",
+        "doi-asserted-by": "crossref",
+        "first-page": "040802",
+        "DOI": "10.1115/1.4046238",
+        "article-title": "Collaborative robotics: A survey",
+        "volume": "143",
+        "author": "Vicentini",
+        "year": "2021",
+        "journal-title": "J. Mech. Des."
+      },
+      {
+        "key": "ref_14",
+        "doi-asserted-by": "crossref",
+        "first-page": "351",
+        "DOI": "10.4995/riai.2018.9207",
+        "article-title": "Robots hiper-redundantes: Clasificación, estado del arte y problemática",
+        "volume": "15",
+        "author": "Terrile",
+        "year": "2018",
+        "journal-title": "Rev. Iberoam. Autom. E Inform. Ind."
+      },
+      {
+        "key": "ref_15",
+        "doi-asserted-by": "crossref",
+        "first-page": "111",
+        "DOI": "10.1016/j.riai.2012.02.005",
+        "article-title": "Índices de desempeño de robots manipuladores: Una revisión del estado del arte",
+        "volume": "9",
+        "author": "Moreno",
+        "year": "2012",
+        "journal-title": "Rev. Iberoam. Autom. Inform. Ind."
+      },
+      {
+        "key": "ref_16",
+        "doi-asserted-by": "crossref",
+        "first-page": "547",
+        "DOI": "10.1007/s10846-014-0024-y",
+        "article-title": "Manipulator performance measures-a comprehensive literature survey",
+        "volume": "77",
+        "author": "Patel",
+        "year": "2015",
+        "journal-title": "J. Intell. Robot. Syst."
+      },
+      {
+        "key": "ref_17",
+        "doi-asserted-by": "crossref",
+        "first-page": "293",
+        "DOI": "10.1007/s12541-017-0037-0",
+        "article-title": "Design optimization method for 7 DOF robot manipulator using performance indices",
+        "volume": "18",
+        "author": "Hwang",
+        "year": "2017",
+        "journal-title": "Int. J. Precis. Eng. Manuf."
+      },
+      {
+        "key": "ref_18",
+        "first-page": "32",
+        "article-title": "Optimal trajectory planning of manipulators: A review",
+        "volume": "2",
+        "author": "Ata",
+        "year": "2007",
+        "journal-title": "J. Eng. Sci. Technol."
+      },
+      {
+        "key": "ref_19",
+        "doi-asserted-by": "crossref",
+        "first-page": "02005",
+        "DOI": "10.1051/matecconf/201712602005",
+        "article-title": "Industrial robot trajectory optimization-a review",
+        "volume": "Volume 126",
+        "author": "Ratiu",
+        "year": "2017",
+        "journal-title": "MATEC Web of Conferences"
+      },
+      {
+        "key": "ref_20",
+        "doi-asserted-by": "crossref",
+        "first-page": "63",
+        "DOI": "10.1080/01691864.2013.839079",
+        "article-title": "Dynamic analysis and intelligent control techniques for flexible manipulators: A review",
+        "volume": "28",
+        "author": "Rahimi",
+        "year": "2014",
+        "journal-title": "Adv. Robot."
+      },
+      {
+        "key": "ref_21",
+        "doi-asserted-by": "crossref",
+        "first-page": "1292",
+        "DOI": "10.1109/TRO.2017.2723903",
+        "article-title": "Robot collisions: A survey on detection, isolation, and identification",
+        "volume": "33",
+        "author": "Haddadin",
+        "year": "2017",
+        "journal-title": "IEEE Trans. Robot."
+      },
+      {
+        "key": "ref_22",
+        "doi-asserted-by": "crossref",
+        "first-page": "162",
+        "DOI": "10.1016/j.rcim.2009.07.003",
+        "article-title": "Optimal location of a general position and orientation end-effector’s path relative to manipulator’s base, considering velocity performance",
+        "volume": "26",
+        "author": "Nektarios",
+        "year": "2010",
+        "journal-title": "Robot. Comput.-Integr. Manuf."
+      },
+      {
+        "key": "ref_23",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Schneider, U., Posada, J.R.D., and Verl, A. (2015, January 26–30). Automatic pose optimization for robotic processes. Proceedings of the 2015 IEEE International Conference on Robotics and Automation (ICRA), Seattle, DC, USA.",
+        "DOI": "10.1109/ICRA.2015.7139468"
+      },
+      {
+        "key": "ref_24",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Malhan, R.K., Kabir, A.M., Shah, B., and Gupta, S.K. (2019, January 20–24). Identifying feasible workpiece placement with respect to redundant manipulator for complex manufacturing tasks. Proceedings of the 2019 International Conference on Robotics and Automation (ICRA), Montreal, QC, Canada.",
+        "DOI": "10.1109/ICRA.2019.8794353"
+      },
+      {
+        "key": "ref_25",
+        "doi-asserted-by": "crossref",
+        "first-page": "297",
+        "DOI": "10.1023/B:JINT.0000004973.29102.33",
+        "article-title": "Motion planning for redundant manipulators using a floating point genetic algorithm",
+        "volume": "38",
+        "author": "Tian",
+        "year": "2003",
+        "journal-title": "J. Intell. Robot. Syst."
+      },
+      {
+        "key": "ref_26",
+        "doi-asserted-by": "crossref",
+        "first-page": "517",
+        "DOI": "10.1016/j.rcim.2010.04.001",
+        "article-title": "Improving feasibility of robotic milling through robot placement optimisation",
+        "volume": "26",
+        "author": "Vosniakos",
+        "year": "2010",
+        "journal-title": "Robot. Comput.-Integr. Manuf."
+      },
+      {
+        "key": "ref_27",
+        "first-page": "231",
+        "article-title": "Single and multi-objective optimization of path placement for redundant robotic manipulators",
+        "volume": "9",
+        "author": "Zeghloul",
+        "year": "2008",
+        "journal-title": "Ing. Investig. Tecnol."
+      },
+      {
+        "key": "ref_28",
+        "doi-asserted-by": "crossref",
+        "first-page": "151",
+        "DOI": "10.1108/AA-12-2012-092",
+        "article-title": "Development of pallet pattern placement strategies in robotic palletisation",
+        "volume": "34",
+        "author": "Masood",
+        "year": "2014",
+        "journal-title": "Assem. Autom."
+      },
+      {
+        "key": "ref_29",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Weingartshofer, T., Hartl-Nesic, C., and Kugi, A. (June, January 30). Optimal TCP and Robot Base Placement for a Set of Complex Continuous Paths. Proceedings of the 2021 IEEE International Conference on Robotics and Automation (ICRA), Xi’an, China.",
+        "DOI": "10.1109/ICRA48506.2021.9561900"
+      },
+      {
+        "key": "ref_30",
+        "first-page": "2779",
+        "article-title": "Optimal task placement of a serial robot manipulator for manipulability and mechanical power optimization",
+        "volume": "2",
+        "author": "Steffen",
+        "year": "2010",
+        "journal-title": "Sci. Res."
+      },
+      {
+        "key": "ref_31",
+        "doi-asserted-by": "crossref",
+        "first-page": "395",
+        "DOI": "10.1016/j.procir.2016.02.105",
+        "article-title": "Optimal robot placement for tasks execution",
+        "volume": "44",
+        "author": "Spensieri",
+        "year": "2016",
+        "journal-title": "Procedia CIRP"
+      },
+      {
+        "key": "ref_32",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Zacharias, F., Borst, C., and Hirzinger, G. (November, January 29). Capturing robot workspace structure: Representing robot capabilities. Proceedings of the 2007 IEEE/RSJ International Conference on Intelligent Robots and Systems, San Diego, CA, USA.",
+        "DOI": "10.1109/IROS.2007.4399105"
+      },
+      {
+        "key": "ref_33",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Makhal, A., and Goins, A.K. (February, January 31). Reuleaux: Robot base placement by reachability analysis. Proceedings of the 2018 Second IEEE International Conference on Robotic Computing (IRC), Laguna Hills, CA, USA.",
+        "DOI": "10.1109/IRC.2018.00028"
+      },
+      {
+        "key": "ref_34",
+        "doi-asserted-by": "crossref",
+        "first-page": "233",
+        "DOI": "10.1016/j.rcim.2017.04.007",
+        "article-title": "Optimal robot placement with consideration of redundancy problem for wrist-partitioned 6R articulated robots",
+        "volume": "48",
+        "author": "Doan",
+        "year": "2017",
+        "journal-title": "Robot. Comput.-Integr. Manuf."
+      },
+      {
+        "key": "ref_35",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Xu, J., Harada, K., Wan, W., Ueshiba, T., and Domae, Y. (August, January 31). Planning an efficient and robust base sequence for a mobile manipulator performing multiple pick-and-place tasks. Proceedings of the 2020 IEEE International Conference on Robotics and Automation (ICRA), Paris, France.",
+        "DOI": "10.1109/ICRA40945.2020.9196999"
+      },
+      {
+        "key": "ref_36",
+        "unstructured": "Julián, P.P., and María., M. (2024, December 12). Definición Trayectoria. Definicion.de. Available online: https://definicion.de/trayectoria/."
+      },
+      {
+        "key": "ref_37",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Siciliano, B., Sciavicco, L., Villani, L., and Oriolo, G. (2009). Trajectory Planning. Robotics: Modelling, Planning and Control, Springer.",
+        "DOI": "10.1007/978-1-84628-642-1"
+      },
+      {
+        "key": "ref_38",
+        "unstructured": "Saha, S.K. (2010). Control de Trayectoria. Proceedings of the Introducción a la Robotica, McGraw Hill."
+      },
+      {
+        "key": "ref_39",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Romero, S., Montes, A.M., Rodríguez, C.F., Martínez, D.Á., and Valero, J.S. (2023, January 17–20). Time-optimal trajectory planning for industrial robots with end-effector acceleration constraints. Proceedings of the 2023 IEEE 6th Colombian Conference on Automatic Control (CCAC), Popayán, Colombia.",
+        "DOI": "10.1109/CCAC58200.2023.10333544"
+      },
+      {
+        "key": "ref_40",
+        "first-page": "210",
+        "article-title": "Improved algorithm of RRT path planning based on comparison optimization",
+        "volume": "47",
+        "author": "Feng",
+        "year": "2011",
+        "journal-title": "Jisuanji Gongcheng Yu Yingyong (Computer. Eng. Appl.)"
+      },
+      {
+        "key": "ref_41",
+        "doi-asserted-by": "crossref",
+        "first-page": "531",
+        "DOI": "10.1109/TAC.1985.1104009",
+        "article-title": "Minimum-time control of robotic manipulators with geometric path constraints",
+        "volume": "30",
+        "author": "Shin",
+        "year": "1985",
+        "journal-title": "IEEE Trans. Autom. Control"
+      },
+      {
+        "key": "ref_42",
+        "doi-asserted-by": "crossref",
+        "first-page": "33",
+        "DOI": "10.1016/j.rcim.2015.06.003",
+        "article-title": "Computationally efficient and robust kinematic calibration methodologies and their application to industrial robots",
+        "volume": "37",
+        "author": "Messay",
+        "year": "2016",
+        "journal-title": "Robot. Comput.-Integr. Manuf."
+      },
+      {
+        "key": "ref_43",
+        "doi-asserted-by": "crossref",
+        "first-page": "954",
+        "DOI": "10.1109/TRO.2010.2062090",
+        "article-title": "Trajectory planning of unicycle mobile robots with a trapezoidal-velocity constraint",
+        "volume": "26",
+        "author": "Haddad",
+        "year": "2010",
+        "journal-title": "IEEE Trans. Robot."
+      },
+      {
+        "key": "ref_44",
+        "doi-asserted-by": "crossref",
+        "first-page": "162",
+        "DOI": "10.1108/01439911211201627",
+        "article-title": "Optimum motion control of palletizing robots based on iterative learning",
+        "volume": "39",
+        "author": "Luan",
+        "year": "2012",
+        "journal-title": "Ind. Robot. Int. J."
+      },
+      {
+        "key": "ref_45",
+        "unstructured": "Zhang, Q., Li, S.R., and Gao, X.S. (2013, January 17–19). Practical smooth minimum time trajectory planning for path following robotic manipulators. Proceedings of the 2013 American Control Conference, Washington, DC, USA."
+      },
+      {
+        "key": "ref_46",
+        "doi-asserted-by": "crossref",
+        "first-page": "658",
+        "DOI": "10.4028/www.scientific.net/AMM.470.658",
+        "article-title": "Time optimal path planning of palletizing robot",
+        "volume": "470",
+        "author": "Xu",
+        "year": "2014",
+        "journal-title": "Appl. Mech. Mater."
+      },
+      {
+        "key": "ref_47",
+        "doi-asserted-by": "crossref",
+        "first-page": "389",
+        "DOI": "10.1007/s00170-016-9050-1",
+        "article-title": "Statistical evaluation of an evolutionary algorithm for minimum time trajectory planning problem for industrial robots",
+        "volume": "89",
+        "author": "Assad",
+        "year": "2017",
+        "journal-title": "Int. J. Adv. Manuf. Technol."
+      },
+      {
+        "key": "ref_48",
+        "doi-asserted-by": "crossref",
+        "first-page": "689",
+        "DOI": "10.1109/TII.2018.2809514",
+        "article-title": "Exponential tracking control of robotic manipulators with uncertain dynamics and kinematics",
+        "volume": "15",
+        "author": "Xiao",
+        "year": "2018",
+        "journal-title": "IEEE Trans. Ind. Informatics"
+      },
+      {
+        "key": "ref_49",
+        "doi-asserted-by": "crossref",
+        "first-page": "140",
+        "DOI": "10.1109/41.824136",
+        "article-title": "Global minimum-jerk trajectory planning of robot manipulators",
+        "volume": "47",
+        "author": "Piazzi",
+        "year": "2000",
+        "journal-title": "IEEE Trans. Ind. Electron."
+      },
+      {
+        "key": "ref_50",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Gasparetto, A., Boscariol, P., Lanzutti, A., and Vidoni, R. (2015). Path planning and trajectory planning algorithms: A general overview. Motion and Operation Planning of Robotic Systems, Springer.",
+        "DOI": "10.1007/978-3-319-14705-5_1"
+      },
+      {
+        "key": "ref_51",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Tonan, M., Bottin, M., Doria, A., and Rosati, G. (2024). Motion planning of differentially flat planar underactuated robots. Robotics, 13.",
+        "DOI": "10.3390/robotics13040057"
+      },
+      {
+        "key": "ref_52",
+        "doi-asserted-by": "crossref",
+        "first-page": "59",
+        "DOI": "10.1016/j.proeng.2014.12.098",
+        "article-title": "Path planning with modified a star algorithm for a mobile robot",
+        "volume": "96",
+        "author": "Babinec",
+        "year": "2014",
+        "journal-title": "Procedia Eng."
+      },
+      {
+        "key": "ref_53",
+        "first-page": "1085",
+        "article-title": "Indoor mobile-robot path planning based on an improved A* algorithm",
+        "volume": "52",
+        "author": "Wang",
+        "year": "2012",
+        "journal-title": "J. Tsinghua Univ. Sci. Technol."
+      },
+      {
+        "key": "ref_54",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Zidane, I.M., and Ibrahim, K. (2017, January 9–11). Wavefront and a-star algorithms for mobile robot path planning. Proceedings of the International Conference on Advanced Intelligent Systems and Informatics, Cairo, Egypt.",
+        "DOI": "10.1007/978-3-319-64861-3_7"
+      },
+      {
+        "key": "ref_55",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Nieto, J., Slawinski, E., Mut, V., and Wagner, B. (2010, January 14–17). Online path planning based on rapidly-exploring random trees. Proceedings of the 2010 IEEE International Conference on Industrial Technology, Via del Mar, Chile.",
+        "DOI": "10.1109/ICIT.2010.5472492"
+      },
+      {
+        "key": "ref_56",
+        "doi-asserted-by": "crossref",
+        "first-page": "378",
+        "DOI": "10.1177/02783640122067453",
+        "article-title": "Randomized kinodynamic planning",
+        "volume": "20",
+        "author": "LaValle",
+        "year": "2001",
+        "journal-title": "Int. J. Robot. Res."
+      },
+      {
+        "key": "ref_57",
+        "doi-asserted-by": "crossref",
+        "first-page": "566",
+        "DOI": "10.1109/70.508439",
+        "article-title": "Probabilistic roadmaps for path planning in high-dimensional configuration spaces",
+        "volume": "12",
+        "author": "Kavraki",
+        "year": "1996",
+        "journal-title": "IEEE Trans. Robot. Autom."
+      },
+      {
+        "key": "ref_58",
+        "doi-asserted-by": "crossref",
+        "first-page": "021001",
+        "DOI": "10.1115/1.4034748",
+        "article-title": "Trajectory planning for robot manipulators considering kinematic constraints using probabilistic roadmap approach",
+        "volume": "139",
+        "author": "Yu",
+        "year": "2017",
+        "journal-title": "J. Dyn. Syst. Meas. Control"
+      },
+      {
+        "key": "ref_59",
+        "first-page": "674",
+        "article-title": "Path planning for a robot manipulator based on probabilistic roadmap and reinforcement learning",
+        "volume": "5",
+        "author": "Park",
+        "year": "2007",
+        "journal-title": "Int. J. Control Autom. Syst."
+      },
+      {
+        "key": "ref_60",
+        "doi-asserted-by": "crossref",
+        "first-page": "1401",
+        "DOI": "10.1007/s00170-016-9074-6",
+        "article-title": "Semi-lazy probabilistic roadmap: A parameter-tuned, resilient and robust path planning method for manipulator robots",
+        "volume": "89",
+        "author": "Akbaripour",
+        "year": "2017",
+        "journal-title": "Int. J. Adv. Manuf. Technol."
+      },
+      {
+        "key": "ref_61",
+        "doi-asserted-by": "crossref",
+        "first-page": "102196",
+        "DOI": "10.1016/j.rcim.2021.102196",
+        "article-title": "Path planning for manipulators based on an improved probabilistic roadmap method",
+        "volume": "72",
+        "author": "Chen",
+        "year": "2021",
+        "journal-title": "Robot. Comput.-Integr. Manuf."
+      },
+      {
+        "key": "ref_62",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Wei, K., and Ren, B. (2018). A method on dynamic path planning for robotic manipulator autonomous obstacle avoidance based on an improved RRT algorithm. Sensors, 18.",
+        "DOI": "10.3390/s18020571"
+      },
+      {
+        "key": "ref_63",
+        "doi-asserted-by": "crossref",
+        "first-page": "53296",
+        "DOI": "10.1109/ACCESS.2018.2871222",
+        "article-title": "Path planning of industrial robot based on improved RRT algorithm in complex environments",
+        "volume": "6",
+        "author": "Zhang",
+        "year": "2018",
+        "journal-title": "IEEE Access"
+      },
+      {
+        "key": "ref_64",
+        "first-page": "55",
+        "article-title": "Obstacle avoidance path planning of hybrid harvesting manipulator based on joint configuration space",
+        "volume": "33",
+        "author": "Yang",
+        "year": "2017",
+        "journal-title": "Trans. Chin. Soc. Agric. Eng."
+      },
+      {
+        "key": "ref_65",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Jaryani, M.H. (2007, January 7–10). An effective manipulator trajectory planning with obstacles using virtual potential field method. Proceedings of the 2007 IEEE International Conference on Systems, Man and Cybernetics, Montreal, QC, Canada.",
+        "DOI": "10.1109/ICSMC.2007.4413685"
+      },
+      {
+        "key": "ref_66",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Li, G., Yamashita, A., Asama, H., and Tamura, Y. (2012, January 5–8). An efficient improved artificial potential field based regression search method for robot path planning. Proceedings of the 2012 IEEE International Conference on Mechatronics and Automation, Chengdu, China.",
+        "DOI": "10.1109/ICMA.2012.6283526"
+      },
+      {
+        "key": "ref_67",
+        "doi-asserted-by": "crossref",
+        "first-page": "271",
+        "DOI": "10.1108/IR-06-2021-0120",
+        "article-title": "Mechanical arm obstacle avoidance path planning based on improved artificial potential field method",
+        "volume": "49",
+        "author": "Xu",
+        "year": "2022",
+        "journal-title": "Ind. Robot. Int. J. Robot. Res. Appl."
+      },
+      {
+        "key": "ref_68",
+        "doi-asserted-by": "crossref",
+        "first-page": "229",
+        "DOI": "10.1016/j.cja.2014.12.031",
+        "article-title": "Three-dimensional path planning for unmanned aerial vehicle based on interfered fluid dynamical system",
+        "volume": "28",
+        "author": "Wang",
+        "year": "2015",
+        "journal-title": "Chin. J. Aeronaut."
+      },
+      {
+        "key": "ref_69",
+        "doi-asserted-by": "crossref",
+        "first-page": "23",
+        "DOI": "10.1016/j.neucom.2018.01.002",
+        "article-title": "Robot manipulator control using neural networks: A survey",
+        "volume": "285",
+        "author": "Jin",
+        "year": "2018",
+        "journal-title": "Neurocomputing"
+      },
+      {
+        "key": "ref_70",
+        "first-page": "469",
+        "article-title": "An L1-Norm Based Optimization Method for Sparse Redundancy Resolution of Robotic Manipulators",
+        "volume": "69",
+        "author": "Li",
+        "year": "2021",
+        "journal-title": "IEEE Trans. Circuits Syst. II Express Briefs"
+      },
+      {
+        "key": "ref_71",
+        "doi-asserted-by": "crossref",
+        "first-page": "5172",
+        "DOI": "10.1109/TII.2019.2899909",
+        "article-title": "On generalized RMP scheme for redundant robot manipulators aided with dynamic neural networks and nonconvex bound constraints",
+        "volume": "15",
+        "author": "Xie",
+        "year": "2019",
+        "journal-title": "IEEE Trans. Ind. Inform."
+      },
+      {
+        "key": "ref_72",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Iqdymat, A., and Stamatescu, G. (2025). Reinforcement Learning of a Six-DOF Industrial Manipulator for Pick-and-Place Application Using Efficient Control in Warehouse Management. Sustainability, 17.",
+        "DOI": "10.3390/su17020432"
+      },
+      {
+        "key": "ref_73",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Martínez-Franco, J.C., Rojas-Álvarez, A., Tabares, A., Álvarez-Martínez, D., and Marín-Moreno, C.A. (2024). Latent Space Representations for Marker-Less Realtime Hand–Eye Calibration. Sensors, 24.",
+        "DOI": "10.3390/s24144662"
+      },
+      {
+        "key": "ref_74",
+        "doi-asserted-by": "crossref",
+        "first-page": "309",
+        "DOI": "10.1016/j.rcim.2012.08.002",
+        "article-title": "Time-optimal and jerk-continuous trajectory planning for robot manipulators with kinematic constraints",
+        "volume": "29",
+        "author": "Liu",
+        "year": "2013",
+        "journal-title": "Robot. Comput.-Integr. Manuf."
+      },
+      {
+        "key": "ref_75",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Xu, Z., Li, S., Chen, Q., and Hou, B. (2015, January 24–26). MOPSO based multi-objective trajectory planning for robot manipulators. Proceedings of the 2015 2nd International Conference on Information Science and Control Engineering, Shanghai, China.",
+        "DOI": "10.1109/ICISCE.2015.188"
+      },
+      {
+        "key": "ref_76",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Wan, N., Xu, D., and Ye, H. (December, January 30). Improved cubic B-spline curve method for path optimization of manipulator obstacle avoidance. Proceedings of the 2018 Chinese Automation Congress (CAC), Xi’an, China.",
+        "DOI": "10.1109/CAC.2018.8623056"
+      },
+      {
+        "key": "ref_77",
+        "doi-asserted-by": "crossref",
+        "first-page": "9",
+        "DOI": "10.3901/JME.2016.19.009",
+        "article-title": "Trajectory planning of 3-DOF delta parallel manipulator",
+        "volume": "52",
+        "author": "Mei",
+        "year": "2016",
+        "journal-title": "J. Mech. Eng"
+      },
+      {
+        "key": "ref_78",
+        "doi-asserted-by": "crossref",
+        "first-page": "032058",
+        "DOI": "10.1088/1757-899X/912/3/032058",
+        "article-title": "Optimization approaches of industrial serial manipulators to improve energy efficiency: A review",
+        "volume": "Volume 912",
+        "author": "Srinivas",
+        "year": "2020",
+        "journal-title": "Proceedings of the IOP Conference Series: Materials Science and Engineering"
+      },
+      {
+        "key": "ref_79",
+        "doi-asserted-by": "crossref",
+        "first-page": "1315",
+        "DOI": "10.1007/s00170-014-6737-z",
+        "article-title": "Reducing the energy consumption of industrial robots in manufacturing systems",
+        "volume": "78",
+        "author": "Paryanto",
+        "year": "2015",
+        "journal-title": "Int. J. Adv. Manuf. Technol."
+      },
+      {
+        "key": "ref_80",
+        "doi-asserted-by": "crossref",
+        "first-page": "337",
+        "DOI": "10.1109/TMECH.2010.2103366",
+        "article-title": "Minimum-energy point-to-point trajectory planning for a motor-toggle servomechanism",
+        "volume": "17",
+        "author": "Huang",
+        "year": "2011",
+        "journal-title": "IEEE/ASME Trans. Mechatronics"
+      },
+      {
+        "key": "ref_81",
+        "doi-asserted-by": "crossref",
+        "first-page": "326",
+        "DOI": "10.1016/j.mechatronics.2013.01.013",
+        "article-title": "A method for reducing the energy consumption of pick-and-place industrial robots",
+        "volume": "23",
+        "author": "Pellicciari",
+        "year": "2013",
+        "journal-title": "Mechatronics"
+      },
+      {
+        "key": "ref_82",
+        "doi-asserted-by": "crossref",
+        "first-page": "80",
+        "DOI": "10.1007/s10957-013-0516-0",
+        "article-title": "Energy-optimal multi-goal motion planning for planar robot manipulators",
+        "volume": "163",
+        "author": "Bonami",
+        "year": "2014",
+        "journal-title": "J. Optim. Theory Appl."
+      },
+      {
+        "key": "ref_83",
+        "doi-asserted-by": "crossref",
+        "first-page": "1175",
+        "DOI": "10.1109/TIE.2014.2360077",
+        "article-title": "A real-time energy-optimal trajectory generation method for a servomotor system",
+        "volume": "62",
+        "author": "Wang",
+        "year": "2014",
+        "journal-title": "IEEE Trans. Ind. Electron."
+      },
+      {
+        "key": "ref_84",
+        "doi-asserted-by": "crossref",
+        "first-page": "2837",
+        "DOI": "10.1016/j.apm.2013.11.017",
+        "article-title": "Trajectory planning based on minimum absolute input energy for an LCD glass-handling robot",
+        "volume": "38",
+        "author": "Fung",
+        "year": "2014",
+        "journal-title": "Appl. Math. Model."
+      },
+      {
+        "key": "ref_85",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Liu, Y., Liang, L., Han, H., and Zhang, S. (2017). A method of energy-optimal trajectory planning for palletizing robot. Math. Probl. Eng., 2017.",
+        "DOI": "10.1155/2017/5862457"
+      },
+      {
+        "key": "ref_86",
+        "doi-asserted-by": "crossref",
+        "first-page": "354",
+        "DOI": "10.1016/j.procir.2015.02.174",
+        "article-title": "Minimization of the energy consumption in motion planning for single-robot tasks",
+        "volume": "29",
+        "author": "Pellegrinelli",
+        "year": "2015",
+        "journal-title": "Procedia CIRP"
+      },
+      {
+        "key": "ref_87",
+        "doi-asserted-by": "crossref",
+        "first-page": "7247093",
+        "DOI": "10.1155/2018/7247093",
+        "article-title": "Minimum energy trajectory optimization for driving systems of palletizing robot joints",
+        "volume": "2018",
+        "author": "He",
+        "year": "2018",
+        "journal-title": "Math. Probl. Eng."
+      },
+      {
+        "key": "ref_88",
+        "doi-asserted-by": "crossref",
+        "first-page": "105",
+        "DOI": "10.1016/j.procir.2014.06.043",
+        "article-title": "Energy efficient trajectories for an industrial ABB robot",
+        "volume": "15",
+        "author": "Paes",
+        "year": "2014",
+        "journal-title": "Procedia Cirp"
+      },
+      {
+        "key": "ref_89",
+        "doi-asserted-by": "crossref",
+        "first-page": "021018",
+        "DOI": "10.1115/1.4049972",
+        "article-title": "Local and trajectory-based indexes for task-related energetic performance optimization of robotic manipulators",
+        "volume": "13",
+        "author": "Vidussi",
+        "year": "2021",
+        "journal-title": "J. Mech. Robot."
+      },
+      {
+        "key": "ref_90",
+        "doi-asserted-by": "crossref",
+        "first-page": "798",
+        "DOI": "10.1109/TASE.2013.2285813",
+        "article-title": "Energy efficient use of multirobot production lines in the automotive industry: Detailed system modeling and optimization",
+        "volume": "11",
+        "author": "Meike",
+        "year": "2013",
+        "journal-title": "IEEE Trans. Autom. Sci. Eng."
+      },
+      {
+        "key": "ref_91",
+        "doi-asserted-by": "crossref",
+        "first-page": "240",
+        "DOI": "10.2991/jrnal.k.200222.009",
+        "article-title": "Real-time planning robotic palletizing tasks using reusable roadmaps",
+        "volume": "6",
+        "author": "Sakamoto",
+        "year": "2020",
+        "journal-title": "J. Robot. Netw. Artif. Life"
+      },
+      {
+        "key": "ref_92",
+        "doi-asserted-by": "crossref",
+        "first-page": "69",
+        "DOI": "10.3724/SP.J.1004.2013.00069",
+        "article-title": "Study on trajectory planning of dual-arm space robot keeping the base stabilized",
+        "volume": "39",
+        "author": "Xu",
+        "year": "2013",
+        "journal-title": "Acta Autom. Sin."
+      },
+      {
+        "key": "ref_93",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Pantoja-Benavides, G., Giraldo, D., Montes, A., García, A., Rodríguez, C., Marín, C., and Álvarez-Martínez, D. (2024). Comprehensive Review of Robotized Freight Packing. Logistics, 8.",
+        "DOI": "10.3390/logistics8030069"
+      }
+    ],
+    "container-title": [
+      "Robotics"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://www.mdpi.com/2218-6581/14/5/55/pdf",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          9
+        ]
+      ],
+      "date-time": "2025-10-09T17:22:00Z",
+      "timestamp": 1760030520000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://www.mdpi.com/2218-6581/14/5/55"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          4,
+          26
+        ]
+      ]
+    },
+    "references-count": 93,
+    "journal-issue": {
+      "issue": "5",
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            5
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "robotics14050055"
+    ],
+    "URL": "https://doi.org/10.3390/robotics14050055",
+    "relation": {},
+    "ISSN": [
+      "2218-6581"
+    ],
+    "issn-type": [
+      {
+        "value": "2218-6581",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          4,
+          26
+        ]
+      ]
+    }
+  },
+  "accepted": true
+}

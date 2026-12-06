@@ -1,0 +1,731 @@
+{
+  "id": "L12",
+  "checked_at": "2026-12-06",
+  "source_title": "A robust and adaptive MPC formulation for Gaussian process models",
+  "source_url": "https://spiral.imperial.ac.uk/entities/publication/dcab53a9-a1a1-46e2-9fc1-5e63d6516499",
+  "endpoint": "https://api.crossref.org/works?query.title=A+robust+and+adaptive+MPC+formulation+for+Gaussian+process+models&rows=3",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          6
+        ]
+      ],
+      "date-time": "2026-10-06T08:51:04Z",
+      "timestamp": 1791276664318,
+      "version": "4.1.0"
+    },
+    "reference-count": 44,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              1
+            ]
+          ],
+          "date-time": "2026-12-01T00:00:00Z",
+          "timestamp": 1796083200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              1
+            ]
+          ],
+          "date-time": "2026-12-01T00:00:00Z",
+          "timestamp": 1796083200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              28
+            ]
+          ],
+          "date-time": "2026-08-28T00:00:00Z",
+          "timestamp": 1787875200000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/100010665",
+        "name": "Horizon 2020 Marie Skłodowska-Curie Actions",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "953348"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "953348"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/100010665",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100010661",
+        "name": "Horizon 2020 Framework Programme",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/100010661",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100001711",
+        "name": "Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "51NF40 180545"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "51NF40 180545"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100001711",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Automatica"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          12
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.automatica.2026.113276",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          4
+        ]
+      ],
+      "date-time": "2026-09-04T12:10:58Z",
+      "timestamp": 1788523858000
+    },
+    "page": "113276",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "special_numbering": "C",
+    "title": [
+      "A robust and adaptive MPC formulation for Gaussian process models"
+    ],
+    "prefix": "10.1016",
+    "volume": "194",
+    "author": [
+      {
+        "given": "Mathieu",
+        "family": "Dubied",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Amon",
+        "family": "Lahr",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Melanie N.",
+        "family": "Zeilinger",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Johannes",
+        "family": "Köhler",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "key": "10.1016/j.automatica.2026.113276_b1",
+        "series-title": "Online learning for linearly parametrized control problems",
+        "author": "Abbasi-Yadkori",
+        "year": "2013"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.automatica.2026.113276_b2",
+        "doi-asserted-by": "crossref",
+        "first-page": "155",
+        "DOI": "10.1002/acs.1193",
+        "article-title": "Robust adaptive MPC for constrained uncertain nonlinear systems",
+        "volume": "25",
+        "author": "Adetola",
+        "year": "2011",
+        "journal-title": "International Journal of Adaptive Control and Signal Processing"
+      },
+      {
+        "key": "10.1016/j.automatica.2026.113276_b3",
+        "series-title": "High performance optimization",
+        "first-page": "197",
+        "article-title": "The MOSEK interior point optimizer for linear programming: an implementation of the homogeneous algorithm",
+        "author": "Andersen",
+        "year": "2000"
+      },
+      {
+        "key": "10.1016/j.automatica.2026.113276_b4",
+        "series-title": "Stochastic model predictive control for sub-Gaussian noise",
+        "author": "Ao",
+        "year": "2025"
+      },
+      {
+        "key": "10.1016/j.automatica.2026.113276_b5",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.automatica.2025.112263",
+        "article-title": "An optimistic approach to cost-aware predictive control",
+        "volume": "176",
+        "author": "Cao",
+        "year": "2025",
+        "journal-title": "Automatica"
+      },
+      {
+        "key": "10.1016/j.automatica.2026.113276_b6",
+        "series-title": "International conference on machine learning",
+        "first-page": "844",
+        "article-title": "On kernelized multi-armed bandits",
+        "author": "Chowdhury",
+        "year": "2017"
+      },
+      {
+        "key": "10.1016/j.automatica.2026.113276_b7",
+        "series-title": "A robust and adaptive MPC formulation for Gaussian process models",
+        "author": "Dubied",
+        "year": "2025"
+      },
+      {
+        "key": "10.1016/j.automatica.2026.113276_b8",
+        "series-title": "A comparison on robust MPC methods for nonlinear systems",
+        "author": "Erdin",
+        "year": "2024"
+      },
+      {
+        "key": "10.1016/j.automatica.2026.113276_b9",
+        "series-title": "Proceedings of the AAAI conference on artificial intelligence",
+        "first-page": "7439",
+        "article-title": "Practical and rigorous uncertainty bounds for gaussian process regression",
+        "volume": "vol. 35",
+        "author": "Fiedler",
+        "year": "2021"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.automatica.2026.113276_b10",
+        "doi-asserted-by": "crossref",
+        "first-page": "127",
+        "DOI": "10.1016/S0167-6911(00)00084-0",
+        "article-title": "A general framework to design stabilizing nonlinear model predictive controllers",
+        "volume": "42",
+        "author": "Fontes",
+        "year": "2001",
+        "journal-title": "Systems & Control Letters"
+      },
+      {
+        "key": "10.1016/j.automatica.2026.113276_b11",
+        "series-title": "Advances in neural information processing systems",
+        "article-title": "GPyTorch: Blackbox matrix-matrix Gaussian process inference with gpu acceleration",
+        "author": "Gardner",
+        "year": "2018"
+      },
+      {
+        "key": "10.1016/j.automatica.2026.113276_b12",
+        "article-title": "Gaussian process priors with uncertain inputs application to multiple-step ahead time series forecasting",
+        "volume": "15",
+        "author": "Girard",
+        "year": "2002",
+        "journal-title": "Advances in Neural Information Processing Systems"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.automatica.2026.113276_b13",
+        "doi-asserted-by": "crossref",
+        "first-page": "2736",
+        "DOI": "10.1109/TCST.2019.2949757",
+        "article-title": "Cautious model predictive control using gaussian process regression",
+        "volume": "28",
+        "author": "Hewing",
+        "year": "2019",
+        "journal-title": "IEEE Transactions on Control Systems Technology"
+      },
+      {
+        "key": "10.1016/j.automatica.2026.113276_b14",
+        "doi-asserted-by": "crossref",
+        "first-page": "413",
+        "DOI": "10.1007/978-3-319-77489-3_18",
+        "article-title": "Robust optimization for MPC",
+        "author": "Houska",
+        "year": "2019",
+        "journal-title": "Handbook of Model Predictive Control"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.automatica.2026.113276_b15",
+        "doi-asserted-by": "crossref",
+        "first-page": "3363",
+        "DOI": "10.1109/LRA.2019.2926677",
+        "article-title": "Learning-based model predictive control for autonomous racing",
+        "volume": "4",
+        "author": "Kabzan",
+        "year": "2019",
+        "journal-title": "IEEE Robotics and Automation Letters"
+      },
+      {
+        "issue": "18",
+        "key": "10.1016/j.automatica.2026.113276_b16",
+        "doi-asserted-by": "crossref",
+        "first-page": "8725",
+        "DOI": "10.1002/rnc.5147",
+        "article-title": "A robust adaptive model predictive control framework for nonlinear uncertain systems",
+        "volume": "31",
+        "author": "Köhler",
+        "year": "2021",
+        "journal-title": "International Journal of Robust and Nonlinear Control"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.automatica.2026.113276_b17",
+        "doi-asserted-by": "crossref",
+        "first-page": "794",
+        "DOI": "10.1109/TAC.2020.2982585",
+        "article-title": "A computationally efficient robust model predictive control framework for uncertain nonlinear systems",
+        "volume": "66",
+        "author": "Köhler",
+        "year": "2020",
+        "journal-title": "IEEE Transactions on Automatic Control"
+      },
+      {
+        "key": "10.1016/j.automatica.2026.113276_b18",
+        "series-title": "Proc. IEEE conference on decision and control",
+        "first-page": "6059",
+        "article-title": "Learning-based model predictive control for safe exploration",
+        "author": "Koller",
+        "year": "2018"
+      },
+      {
+        "key": "10.1016/j.automatica.2026.113276_b19",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1109/TCST.2025.3638421",
+        "article-title": "L4acados: Learning-based models for acados, applied to Gaussian process-based predictive control",
+        "author": "Lahr",
+        "year": "2026",
+        "journal-title": "IEEE Transactions on Control Systems Technology"
+      },
+      {
+        "key": "10.1016/j.automatica.2026.113276_b20",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.ejcon.2023.100862",
+        "article-title": "Zero-order optimization for Gaussian process-based model predictive control",
+        "volume": "74",
+        "author": "Lahr",
+        "year": "2023",
+        "journal-title": "European Journal of Control"
+      },
+      {
+        "key": "10.1016/j.automatica.2026.113276_b21",
+        "series-title": "2004 IEEE international conference on robotics and automation (IEEE cat. no. 04CH37508)",
+        "first-page": "284",
+        "article-title": "YALMIP: A toolbox for modeling and optimization in MATLAB",
+        "author": "Lofberg",
+        "year": "2004"
+      },
+      {
+        "key": "10.1016/j.automatica.2026.113276_b22",
+        "series-title": "Adaptive robust model predictive control for nonlinear systems",
+        "author": "Lopez",
+        "year": "2019"
+      },
+      {
+        "key": "10.1016/j.automatica.2026.113276_b23",
+        "series-title": "Learning for dynamics and control",
+        "first-page": "1015",
+        "article-title": "KPC: Learning-based model predictive control with deterministic guarantees",
+        "author": "Maddalena",
+        "year": "2021"
+      },
+      {
+        "issue": "18",
+        "key": "10.1016/j.automatica.2026.113276_b24",
+        "doi-asserted-by": "crossref",
+        "first-page": "8785",
+        "DOI": "10.1002/rnc.5361",
+        "article-title": "Online learning-based model predictive control with Gaussian process models and stability guarantees",
+        "volume": "31",
+        "author": "Maiworm",
+        "year": "2021",
+        "journal-title": "International Journal of Robust and Nonlinear Control"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.automatica.2026.113276_b25",
+        "doi-asserted-by": "crossref",
+        "first-page": "3046",
+        "DOI": "10.1109/TAC.2017.2668380",
+        "article-title": "Control contraction metrics: Convex and intrinsic criteria for nonlinear feedback design",
+        "volume": "62",
+        "author": "Manchester",
+        "year": "2017",
+        "journal-title": "IEEE Transactions on Automatic Control"
+      },
+      {
+        "issue": "13",
+        "key": "10.1016/j.automatica.2026.113276_b26",
+        "doi-asserted-by": "crossref",
+        "first-page": "1547",
+        "DOI": "10.1177/0278364916645661",
+        "article-title": "Robust constrained learning-based NMPC enabling reliable mobile robot path tracking",
+        "volume": "35",
+        "author": "Ostafew",
+        "year": "2016",
+        "journal-title": "The International Journal of Robotics Research"
+      },
+      {
+        "key": "10.1016/j.automatica.2026.113276_b27",
+        "series-title": "Proc. American control conference",
+        "first-page": "2829",
+        "article-title": "Exact multiple-step predictions in Gaussian process-based model predictive control: observations, possibilities, and challenges",
+        "author": "Pfefferkorn",
+        "year": "2022"
+      },
+      {
+        "issue": "8",
+        "key": "10.1016/j.automatica.2026.113276_b28",
+        "doi-asserted-by": "crossref",
+        "first-page": "968",
+        "DOI": "10.1049/cth2.12430",
+        "article-title": "Efficient implementation of Gaussian process–based predictive control by quadratic programming",
+        "volume": "17",
+        "author": "Polcz",
+        "year": "2023",
+        "journal-title": "IET Control Theory & Applications"
+      },
+      {
+        "key": "10.1016/j.automatica.2026.113276_b29",
+        "series-title": "Robust contractive model predictive control based on Gaussian processes",
+        "author": "Polver",
+        "year": "2025"
+      },
+      {
+        "key": "10.1016/j.automatica.2026.113276_b30",
+        "doi-asserted-by": "crossref",
+        "first-page": "113204",
+        "DOI": "10.1016/j.automatica.2026.113204",
+        "article-title": "Finite-sample-based reachability for safe control with gaussian process dynamics",
+        "volume": "193",
+        "author": "Prajapat",
+        "year": "2026",
+        "journal-title": "Automatica"
+      },
+      {
+        "issue": "8",
+        "key": "10.1016/j.automatica.2026.113276_b31",
+        "doi-asserted-by": "crossref",
+        "first-page": "5333",
+        "DOI": "10.1109/TAC.2025.3541577",
+        "article-title": "Safe guaranteed exploration for non-linear systems",
+        "volume": "70",
+        "author": "Prajapat",
+        "year": "2025",
+        "journal-title": "IEEE Transactions on Automatic Control"
+      },
+      {
+        "issue": "8",
+        "key": "10.1016/j.automatica.2026.113276_b32",
+        "doi-asserted-by": "crossref",
+        "first-page": "4554",
+        "DOI": "10.1109/TAC.2022.3207415",
+        "article-title": "Homothetic tube model predictive control for nonlinear systems",
+        "volume": "68",
+        "author": "Raković",
+        "year": "2022",
+        "journal-title": "IEEE Transactions on Automatic Control"
+      },
+      {
+        "key": "10.1016/j.automatica.2026.113276_b33",
+        "series-title": "Gaussian processes for machine learning",
+        "volume": "vol. 1",
+        "author": "Rasmussen",
+        "year": "2006"
+      },
+      {
+        "key": "10.1016/j.automatica.2026.113276_b34",
+        "series-title": "Model predictive control: theory, computation, and design",
+        "volume": "vol. 2",
+        "author": "Rawlings",
+        "year": "2017"
+      },
+      {
+        "key": "10.1016/j.automatica.2026.113276_b35",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.automatica.2023.111169",
+        "article-title": "Robust adaptive MPC using control contraction metrics",
+        "volume": "155",
+        "author": "Sasfi",
+        "year": "2023",
+        "journal-title": "Automatica"
+      },
+      {
+        "key": "10.1016/j.automatica.2026.113276_b36",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.arcontrol.2025.101034",
+        "article-title": "Gaussian processes for dynamics learning in model predictive control",
+        "volume": "60",
+        "author": "Scampicchio",
+        "year": "2025",
+        "journal-title": "Annual Reviews in Control"
+      },
+      {
+        "key": "10.1016/j.automatica.2026.113276_b37",
+        "series-title": "Applied nonlinear control",
+        "author": "Slotine",
+        "year": "1991"
+      },
+      {
+        "key": "10.1016/j.automatica.2026.113276_b38",
+        "series-title": "Support vector machines",
+        "author": "Steinwart",
+        "year": "2008"
+      },
+      {
+        "key": "10.1016/j.automatica.2026.113276_b39",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1109/TAC.2025.3558871",
+        "article-title": "Automatic nonlinear MPC approximation with closed-loop guarantees",
+        "author": "Tokmak",
+        "year": "2025",
+        "journal-title": "IEEE Transactions on Automatic Control"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.automatica.2026.113276_b40",
+        "doi-asserted-by": "crossref",
+        "first-page": "3769",
+        "DOI": "10.1109/LRA.2021.3061307",
+        "article-title": "Data-driven MPC for quadrotors",
+        "volume": "6",
+        "author": "Torrente",
+        "year": "2021",
+        "journal-title": "IEEE Robotics and Automation Letters"
+      },
+      {
+        "key": "10.1016/j.automatica.2026.113276_b41",
+        "doi-asserted-by": "crossref",
+        "first-page": "135",
+        "DOI": "10.1016/j.arcontrol.2021.10.001",
+        "article-title": "Contraction theory for nonlinear stability analysis and learning-based control: A tutorial overview",
+        "volume": "52",
+        "author": "Tsukamoto",
+        "year": "2021",
+        "journal-title": "Annual Reviews in Control"
+      },
+      {
+        "key": "10.1016/j.automatica.2026.113276_b42",
+        "article-title": "Acados – a modular open-source framework for fast embedded optimal control",
+        "author": "Verschueren",
+        "year": "2021",
+        "journal-title": "Mathematical Programming Computation"
+      },
+      {
+        "key": "10.1016/j.automatica.2026.113276_b43",
+        "series-title": "High-dimensional probability: An introduction with applications in data science",
+        "volume": "vol. 47",
+        "author": "Vershynin",
+        "year": "2018"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.automatica.2026.113276_b44",
+        "doi-asserted-by": "crossref",
+        "first-page": "5528",
+        "DOI": "10.1109/LRA.2022.3153712",
+        "article-title": "Tube-certified trajectory tracking for nonlinear systems with robust control contraction metrics",
+        "volume": "7",
+        "author": "Zhao",
+        "year": "2022",
+        "journal-title": "IEEE Robotics and Automation Letters"
+      }
+    ],
+    "container-title": [
+      "Automatica"
+    ],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0005109826004607?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0005109826004607?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          6
+        ]
+      ],
+      "date-time": "2026-10-06T07:56:24Z",
+      "timestamp": 1791273384000
+    },
+    "score": 48.835384,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0005109826004607"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12
+        ]
+      ]
+    },
+    "references-count": 44,
+    "alternative-id": [
+      "S0005109826004607"
+    ],
+    "URL": "https://doi.org/10.1016/j.automatica.2026.113276",
+    "ISSN": [
+      "0005-1098"
+    ],
+    "issn-type": [
+      {
+        "value": "0005-1098",
+        "type": "print"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          12
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "A robust and adaptive MPC formulation for Gaussian process models",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Automatica",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.automatica.2026.113276",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "© 2026 The Author(s). Published by Elsevier Ltd.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ],
+    "article-number": "113276"
+  },
+  "accepted": true
+}

@@ -1,0 +1,324 @@
+{
+  "id": "L20",
+  "checked_at": "2026-12-06",
+  "source_title": "Conformal Inference for Online Prediction with Arbitrary Distribution Shifts",
+  "source_url": "https://www.jmlr.org/beta/papers/v25/22-1218.html",
+  "endpoint": "https://api.crossref.org/works?query.title=Conformal+Inference+for+Online+Prediction+with+Arbitrary+Distribution+Shifts&rows=3",
+  "score": 0.5185185185185185,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          30
+        ]
+      ],
+      "date-time": "2026-09-30T06:41:45Z",
+      "timestamp": 1790750505631,
+      "version": "4.1.0"
+    },
+    "reference-count": 7,
+    "publisher": "Wiley",
+    "issue": "1",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2019,
+              2,
+              14
+            ]
+          ],
+          "date-time": "2019-02-14T00:00:00Z",
+          "timestamp": 1550102400000
+        },
+        "content-version": "am",
+        "delay-in-days": 409,
+        "URL": "http://onlinelibrary.wiley.com/termsAndConditions#am"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2018,
+              2,
+              14
+            ]
+          ],
+          "date-time": "2018-02-14T00:00:00Z",
+          "timestamp": 1518566400000
+        },
+        "content-version": "vor",
+        "delay-in-days": 44,
+        "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/100000001",
+        "name": "National Science Foundation",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "DMS1654076"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "DMS1654076"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/100000001",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Stat"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2018,
+          1
+        ]
+      ]
+    },
+    "abstract": "<jats:p>In regression problems where there is no known true underlying model, conformal prediction methods enable prediction intervals to be constructed without any assumptions on the distribution of the underlying data, except that the training and test data are assumed to be exchangeable. However, these methods bear a heavy computational cost—and, to be carried out exactly, the regression algorithm would need to be fitted infinitely many times. In practice, the conformal prediction method is run by simply considering only a finite grid of finely spaced values for the response variable. This paper develops discretized conformal prediction algorithms that are guaranteed to cover the target value with the desired probability and that offer a trade‐off between computational cost and prediction accuracy. Copyright © 2018 John Wiley &amp; Sons, Ltd.</jats:p>",
+    "DOI": "10.1002/sta4.173",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2018,
+          2,
+          14
+        ]
+      ],
+      "date-time": "2018-02-14T23:30:16Z",
+      "timestamp": 1518651016000
+    },
+    "source": "Crossref",
+    "is-referenced-by-count": 13,
+    "title": [
+      "Discretized conformal prediction for efficient distribution‐free inference"
+    ],
+    "prefix": "10.1002",
+    "volume": "7",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0003-0593-6046",
+        "authenticated-orcid": false,
+        "given": "Wenyu",
+        "family": "Chen",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Statistics The University of Chicago  George Herbert Jones Laboratory, Suite 222, 5747 S. Ellis Avenue Chicago IL 60637 USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kelli‐Jean",
+        "family": "Chun",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Statistics The University of Chicago  George Herbert Jones Laboratory, Suite 222, 5747 S. Ellis Avenue Chicago IL 60637 USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Rina Foygel",
+        "family": "Barber",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Statistics The University of Chicago  George Herbert Jones Laboratory, Suite 222, 5747 S. Ellis Avenue Chicago IL 60637 USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "311",
+    "published-online": {
+      "date-parts": [
+        [
+          2018,
+          2,
+          14
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "e_1_2_7_2_1",
+        "first-page": "605",
+        "volume-title": "Conference on Learning Theory",
+        "author": "Burnaev E",
+        "year": "2014"
+      },
+      {
+        "key": "e_1_2_7_3_1",
+        "unstructured": "Chen W Wang Z Ha W&Barber RF (2016) Trimmed conformal prediction for high‐dimensional models. arXiv preprint arXiv:1611.09933."
+      },
+      {
+        "key": "e_1_2_7_4_1",
+        "unstructured": "Lei J (2017) Fast exact conformalization of Lasso using piecewise linear homotopy. arXiv preprint arXiv:1708.00427."
+      },
+      {
+        "key": "e_1_2_7_5_1",
+        "unstructured": "Lei J G'Sell M Rinaldo A Tibshirani RJ&Wasserman L (2016) Distribution‐free predictive inference for regression. arXiv preprint arXiv:1604.04173."
+      },
+      {
+        "key": "e_1_2_7_6_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1214/08-AOS622"
+      },
+      {
+        "key": "e_1_2_7_7_1",
+        "first-page": "444",
+        "volume-title": "Proceedings of the 16th International Conference on Machine Learning",
+        "author": "Vovk V",
+        "year": "1999"
+      },
+      {
+        "key": "e_1_2_7_8_1",
+        "volume-title": "Algorithmic Learning in a Random World",
+        "author": "Vovk V",
+        "year": "2005"
+      }
+    ],
+    "container-title": [
+      "Stat"
+    ],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1002%2Fsta4.173",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/sta4.173",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://onlinelibrary.wiley.com/doi/full-xml/10.1002/sta4.173",
+        "content-type": "application/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://onlinelibrary.wiley.com/doi/am-pdf/10.1002/sta4.173",
+        "content-type": "application/pdf",
+        "content-version": "am",
+        "intended-application": "syndication"
+      },
+      {
+        "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/sta4.173",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2023,
+          9,
+          3
+        ]
+      ],
+      "date-time": "2023-09-03T01:40:34Z",
+      "timestamp": 1693705234000
+    },
+    "score": 30.356094,
+    "resource": {
+      "primary": {
+        "URL": "https://onlinelibrary.wiley.com/doi/10.1002/sta4.173"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          1
+        ]
+      ]
+    },
+    "references-count": 7,
+    "journal-issue": {
+      "issue": "1",
+      "published-print": {
+        "date-parts": [
+          [
+            2018,
+            1
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "10.1002/sta4.173"
+    ],
+    "URL": "https://doi.org/10.1002/sta4.173",
+    "archive": [
+      "Portico"
+    ],
+    "ISSN": [
+      "2049-1573",
+      "2049-1573"
+    ],
+    "issn-type": [
+      {
+        "value": "2049-1573",
+        "type": "print"
+      },
+      {
+        "value": "2049-1573",
+        "type": "electronic"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2018,
+          1
+        ]
+      ]
+    },
+    "article-number": "e173"
+  },
+  "accepted": false
+}

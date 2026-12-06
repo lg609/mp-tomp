@@ -1,0 +1,655 @@
+{
+  "id": "L09",
+  "checked_at": "2026-12-06",
+  "source_title": "Robust MPC with recursive model update",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S0005109819300731",
+  "endpoint": "https://api.crossref.org/works?query.title=Robust+MPC+with+recursive+model+update&rows=3",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          23
+        ]
+      ],
+      "date-time": "2026-11-23T23:26:36Z",
+      "timestamp": 1795476396898,
+      "version": "4.11.0"
+    },
+    "reference-count": 38,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2019,
+              5,
+              1
+            ]
+          ],
+          "date-time": "2019-05-01T00:00:00Z",
+          "timestamp": 1556668800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2019,
+              5,
+              1
+            ]
+          ],
+          "date-time": "2019-05-01T00:00:00Z",
+          "timestamp": 1556668800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100009534",
+        "name": "Universität Stuttgart",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/501100009534",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100001659",
+        "name": "Deutsche Forschungsgemeinschaft",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "EXC 310/2"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "EXC 310/2"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100001659",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100001659",
+        "name": "Deutsche Forschungsgemeinschaft",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/501100001659",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Automatica"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2019,
+          5
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.automatica.2019.02.023",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2019,
+          3,
+          5
+        ]
+      ],
+      "date-time": "2019-03-05T06:32:31Z",
+      "timestamp": 1551767551000
+    },
+    "page": "461-471",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 203,
+    "special_numbering": "C",
+    "title": [
+      "Robust MPC with recursive model update"
+    ],
+    "prefix": "10.1016",
+    "volume": "103",
+    "author": [
+      {
+        "given": "Matthias",
+        "family": "Lorenzen",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mark",
+        "family": "Cannon",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Frank",
+        "family": "Allgöwer",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "issue": "2",
+        "key": "10.1016/j.automatica.2019.02.023_b1",
+        "doi-asserted-by": "crossref",
+        "first-page": "155",
+        "DOI": "10.1002/acs.1193",
+        "article-title": "Robust adaptive MPC for constrained uncertain nonlinear systems",
+        "volume": "25",
+        "author": "Adetola",
+        "year": "2011",
+        "journal-title": "International Journal of Adaptive Control and Signal Processing"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.automatica.2019.02.023_b2",
+        "doi-asserted-by": "crossref",
+        "first-page": "185",
+        "DOI": "10.1016/0005-1098(73)90073-3",
+        "article-title": "On self tuning regulators",
+        "volume": "9",
+        "author": "Åström",
+        "year": "1973",
+        "journal-title": "Automatica"
+      },
+      {
+        "key": "10.1016/j.automatica.2019.02.023_b3",
+        "series-title": "Adaptive control",
+        "author": "Åström",
+        "year": "2008"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.automatica.2019.02.023_b4",
+        "doi-asserted-by": "crossref",
+        "first-page": "1216",
+        "DOI": "10.1016/j.automatica.2013.02.003",
+        "article-title": "Provably safe and robust learning-based model predictive control",
+        "volume": "49",
+        "author": "Aswani",
+        "year": "2013",
+        "journal-title": "Automatica"
+      },
+      {
+        "issue": "10",
+        "key": "10.1016/j.automatica.2019.02.023_b5",
+        "doi-asserted-by": "crossref",
+        "first-page": "1245",
+        "DOI": "10.1016/S0005-1098(98)00065-X",
+        "article-title": "Convergence properties of the membership set",
+        "volume": "34",
+        "author": "Bai",
+        "year": "1998",
+        "journal-title": "Automatica"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.automatica.2019.02.023_b6",
+        "doi-asserted-by": "crossref",
+        "first-page": "155",
+        "DOI": "10.1002/acs.1094",
+        "article-title": "Implicit dual control based on particle filtering and forward dynamic programming",
+        "volume": "24",
+        "author": "Bayard",
+        "year": "2010",
+        "journal-title": "International Journal of Adaptive Control and Signal Processing"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.automatica.2019.02.023_b7",
+        "doi-asserted-by": "crossref",
+        "first-page": "3",
+        "DOI": "10.1016/S0005-1098(01)00174-1",
+        "article-title": "The explicit linear quadratic regulator for constrained systems",
+        "volume": "38",
+        "author": "Bemporad",
+        "year": "2002",
+        "journal-title": "Automatica"
+      },
+      {
+        "key": "10.1016/j.automatica.2019.02.023_b8",
+        "series-title": "Robust optimization",
+        "author": "Ben-Tal",
+        "year": "2009"
+      },
+      {
+        "key": "10.1016/j.automatica.2019.02.023_b9",
+        "series-title": "Adaptive optimal control, the thinking Man’s GPC",
+        "author": "Bitmead",
+        "year": "1990"
+      },
+      {
+        "key": "10.1016/j.automatica.2019.02.023_b10",
+        "series-title": "Set-theoretic methods in control",
+        "author": "Blanchini",
+        "year": "2015"
+      },
+      {
+        "key": "10.1016/j.automatica.2019.02.023_b11",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Bujarbaruah, M., Zhang, X., & Borrelli, F. (2018). Adaptive MPC with chance constraints for FIR systems. ArXiv e-prints, abs/1804.09790.",
+        "DOI": "10.23919/ACC.2018.8431586"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.automatica.2019.02.023_b12",
+        "doi-asserted-by": "crossref",
+        "first-page": "15",
+        "DOI": "10.1016/S0005-1098(97)00160-X",
+        "article-title": "Block recursive parallelotopic bounding in set membership identification",
+        "volume": "34",
+        "author": "Chisci",
+        "year": "1998",
+        "journal-title": "Automatica"
+      },
+      {
+        "key": "10.1016/j.automatica.2019.02.023_b13",
+        "series-title": "Proceedings of the American control conference",
+        "first-page": "3570",
+        "article-title": "Indirect adaptive model predictive control for linear systems with polytopic uncertainty",
+        "author": "Di Cairano",
+        "year": "2016"
+      },
+      {
+        "key": "10.1016/j.automatica.2019.02.023_b14",
+        "first-page": "874",
+        "article-title": "Dual-control theory I",
+        "volume": "21",
+        "author": "Feldbaum",
+        "year": "1961",
+        "journal-title": "Automation and Remote Control"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.automatica.2019.02.023_b15",
+        "doi-asserted-by": "crossref",
+        "first-page": "229",
+        "DOI": "10.1016/0005-1098(82)90110-8",
+        "article-title": "On the value of information in system identification – Bounded noise case",
+        "volume": "18",
+        "author": "Fogel",
+        "year": "1982",
+        "journal-title": "Automatica"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.automatica.2019.02.023_b16",
+        "doi-asserted-by": "crossref",
+        "first-page": "351",
+        "DOI": "10.1016/0167-6911(86)90052-6",
+        "article-title": "Persistence of excitation in linear systems",
+        "volume": "7",
+        "author": "Green",
+        "year": "1986",
+        "journal-title": "Systems & Control Letters"
+      },
+      {
+        "key": "10.1016/j.automatica.2019.02.023_b17",
+        "series-title": "Robust and adaptive model predictive control of nonlinear systems",
+        "author": "Guay",
+        "year": "2015"
+      },
+      {
+        "key": "10.1016/j.automatica.2019.02.023_b18",
+        "series-title": "Proceedings of the conference on decision and control, Vol. 1",
+        "first-page": "74",
+        "article-title": "LMS is H∞ optimal",
+        "author": "Hassibi",
+        "year": "1993"
+      },
+      {
+        "key": "10.1016/j.automatica.2019.02.023_b19",
+        "doi-asserted-by": "crossref",
+        "first-page": "64",
+        "DOI": "10.1016/j.jprocont.2015.04.012",
+        "article-title": "MPC-based dual control with online experiment design",
+        "volume": "32",
+        "author": "Heirung",
+        "year": "2015",
+        "journal-title": "Journal of Process Control"
+      },
+      {
+        "key": "10.1016/j.automatica.2019.02.023_b20",
+        "doi-asserted-by": "crossref",
+        "first-page": "340",
+        "DOI": "10.1016/j.automatica.2017.01.030",
+        "article-title": "Dual adaptive model predictive control",
+        "volume": "80",
+        "author": "Heirung",
+        "year": "2017",
+        "journal-title": "Automatica"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.automatica.2019.02.023_b21",
+        "doi-asserted-by": "crossref",
+        "first-page": "62",
+        "DOI": "10.1080/00207170701266779",
+        "article-title": "Adaptive receding horizon predictive control for constrained discrete-time linear systems with parameter uncertainties",
+        "volume": "81",
+        "author": "Kim",
+        "year": "2008",
+        "journal-title": "International Journal of Control"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.automatica.2019.02.023_b22",
+        "doi-asserted-by": "crossref",
+        "first-page": "110",
+        "DOI": "10.1109/TCST.2015.2420629",
+        "article-title": "Gaussian process-based predictive control for periodic error correction",
+        "volume": "24",
+        "author": "Klenske",
+        "year": "2016",
+        "journal-title": "IEEE Transactions on Control Systems Technology"
+      },
+      {
+        "key": "10.1016/j.automatica.2019.02.023_b23",
+        "series-title": "Model predictive control: Classical, robust and stochastic",
+        "author": "Kouvaritakis",
+        "year": "2016"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.automatica.2019.02.023_b24",
+        "doi-asserted-by": "crossref",
+        "first-page": "125",
+        "DOI": "10.1016/j.automatica.2003.08.009",
+        "article-title": "Robust model predictive control using tubes",
+        "volume": "40",
+        "author": "Langson",
+        "year": "2004",
+        "journal-title": "Automatica"
+      },
+      {
+        "key": "10.1016/j.automatica.2019.02.023_b25",
+        "series-title": "Proceedings of the IFAC world congress",
+        "first-page": "3368",
+        "article-title": "Adaptive model predictive control with robust constraint satisfaction",
+        "author": "Lorenzen",
+        "year": "2017"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.automatica.2019.02.023_b26",
+        "doi-asserted-by": "crossref",
+        "first-page": "536",
+        "DOI": "10.1002/acs.2414",
+        "article-title": "Persistently exciting model predictive control",
+        "volume": "28",
+        "author": "Marafioti",
+        "year": "2014",
+        "journal-title": "International Journal of Adaptive Control and Signal Processing"
+      },
+      {
+        "issue": "12",
+        "key": "10.1016/j.automatica.2019.02.023_b27",
+        "doi-asserted-by": "crossref",
+        "first-page": "2967",
+        "DOI": "10.1016/j.automatica.2014.10.128",
+        "article-title": "Model predictive control: Recent developments and future promise",
+        "volume": "50",
+        "author": "Mayne",
+        "year": "2014",
+        "journal-title": "Automatica"
+      },
+      {
+        "key": "10.1016/j.automatica.2019.02.023_b28",
+        "series-title": "Stable adaptive systems",
+        "author": "Narendra",
+        "year": "2005"
+      },
+      {
+        "key": "10.1016/j.automatica.2019.02.023_b29",
+        "series-title": "Proceedings of the IEEE international conference on robotics and automation",
+        "first-page": "421",
+        "article-title": "Conservative to confident: Treating uncertainty robustly within learning-based control",
+        "author": "Ostafew",
+        "year": "2015"
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.automatica.2019.02.023_b30",
+        "doi-asserted-by": "crossref",
+        "first-page": "733",
+        "DOI": "10.1016/S0967-0661(02)00186-7",
+        "article-title": "A survey of industrial model predictive control technology",
+        "volume": "11",
+        "author": "Qin",
+        "year": "2003",
+        "journal-title": "Control Engineering Practice"
+      },
+      {
+        "key": "10.1016/j.automatica.2019.02.023_b31",
+        "series-title": "Proceedings of the 25th Chinese control and decision conference",
+        "first-page": "754",
+        "article-title": "Homothetic tube MPC for constrained linear difference inclusions",
+        "author": "Raković",
+        "year": "2013"
+      },
+      {
+        "issue": "8",
+        "key": "10.1016/j.automatica.2019.02.023_b32",
+        "doi-asserted-by": "crossref",
+        "first-page": "1631",
+        "DOI": "10.1016/j.automatica.2012.05.003",
+        "article-title": "Homothetic tube model predictive control",
+        "volume": "48",
+        "author": "Raković",
+        "year": "2012",
+        "journal-title": "Automatica"
+      },
+      {
+        "key": "10.1016/j.automatica.2019.02.023_b33",
+        "series-title": "Model predictive control theory and design",
+        "author": "Rawlings",
+        "year": "2017"
+      },
+      {
+        "issue": "12",
+        "key": "10.1016/j.automatica.2019.02.023_b34",
+        "doi-asserted-by": "crossref",
+        "first-page": "3019",
+        "DOI": "10.1016/j.automatica.2014.10.036",
+        "article-title": "Adaptive receding horizon control for constrained MIMO systems",
+        "volume": "50",
+        "author": "Tanaskovic",
+        "year": "2014",
+        "journal-title": "Automatica"
+      },
+      {
+        "key": "10.1016/j.automatica.2019.02.023_b35",
+        "series-title": "Proceedings of the IFAC world congress",
+        "first-page": "1871",
+        "article-title": "Robust adaptive model predictive building climate control",
+        "author": "Tanaskovic",
+        "year": "2017"
+      },
+      {
+        "key": "10.1016/j.automatica.2019.02.023_b36",
+        "series-title": "5th IFAC symposium on adaptive systems in control and signal processing",
+        "first-page": "73",
+        "article-title": "Adaptive control by worst-case duality",
+        "author": "Veres",
+        "year": "1995"
+      },
+      {
+        "issue": "15",
+        "key": "10.1016/j.automatica.2019.02.023_b37",
+        "doi-asserted-by": "crossref",
+        "first-page": "1417",
+        "DOI": "10.1080/002071799220218",
+        "article-title": "Limited-complexity model-unfalsifying adaptive tracking-control",
+        "volume": "72",
+        "author": "Veres",
+        "year": "1999",
+        "journal-title": "International Journal of Control"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.automatica.2019.02.023_b38",
+        "doi-asserted-by": "crossref",
+        "first-page": "911",
+        "DOI": "10.1016/0005-1098(93)90096-C",
+        "article-title": "Predictive self-tuning control by parameter bounding and worst-case design",
+        "volume": "29",
+        "author": "Veres",
+        "year": "1993",
+        "journal-title": "Automatica"
+      }
+    ],
+    "container-title": [
+      "Automatica"
+    ],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0005109819300731?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0005109819300731?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          9,
+          13
+        ]
+      ],
+      "date-time": "2025-09-13T07:44:19Z",
+      "timestamp": 1757749459000
+    },
+    "score": 44.27573,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0005109819300731"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          5
+        ]
+      ]
+    },
+    "references-count": 38,
+    "alternative-id": [
+      "S0005109819300731"
+    ],
+    "URL": "https://doi.org/10.1016/j.automatica.2019.02.023",
+    "ISSN": [
+      "0005-1098"
+    ],
+    "issn-type": [
+      {
+        "value": "0005-1098",
+        "type": "print"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2019,
+          5
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "Robust MPC with recursive model update",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Automatica",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.automatica.2019.02.023",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "© 2019 Elsevier Ltd. All rights reserved.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ]
+  },
+  "accepted": true
+}

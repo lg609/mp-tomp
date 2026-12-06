@@ -1,0 +1,810 @@
+{
+  "id": "V06",
+  "checked_at": "2026-12-06",
+  "source_title": "Vibration control of industrial robot arms by multi-mode time-varying input shaping",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S0094114X20302925",
+  "endpoint": "https://api.crossref.org/works?query.title=Vibration+control+of+industrial+robot+arms+by+multi-mode+time-varying+input+shaping&rows=3",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ],
+      "date-time": "2026-12-04T18:42:04Z",
+      "timestamp": 1796409724544,
+      "version": "4.11.3"
+    },
+    "reference-count": 58,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2021,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2021-01-01T00:00:00Z",
+          "timestamp": 1609459200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2021,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2021-01-01T00:00:00Z",
+          "timestamp": 1609459200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/100012774",
+        "name": "Innovationsfonden",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/100012774",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Mechanism and Machine Theory"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2021,
+          1
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.mechmachtheory.2020.104072",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2020,
+          8,
+          30
+        ]
+      ],
+      "date-time": "2020-08-30T16:50:00Z",
+      "timestamp": 1598806200000
+    },
+    "page": "104072",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 99,
+    "special_numbering": "C",
+    "title": [
+      "Vibration control of industrial robot arms by multi-mode time-varying input shaping"
+    ],
+    "prefix": "10.1016",
+    "volume": "155",
+    "author": [
+      {
+        "given": "Dan Kielsholm",
+        "family": "Thomsen",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Rune",
+        "family": "Søe-Knudsen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ole",
+        "family": "Balling",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xuping",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0001",
+        "unstructured": "ISO 8373:2012(en) Robots and robotic devices – Vocabulary, 2012."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0002",
+        "series-title": "Technical Report",
+        "article-title": "The Industrial Robot Market - 2018",
+        "author": "Interact Analysis",
+        "year": "2018"
+      },
+      {
+        "issue": "2B",
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0003",
+        "doi-asserted-by": "crossref",
+        "first-page": "252",
+        "DOI": "10.1115/1.2899065",
+        "article-title": "Controlled motion in an elastic world",
+        "volume": "115",
+        "author": "Book",
+        "year": "1993",
+        "journal-title": "J. Dyn. Syst. Measur. Control Trans. ASME"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0004",
+        "article-title": "Residual vibration reduction using vector diagrams to generate shaped inputs",
+        "volume": "116",
+        "author": "Singhose",
+        "year": "1994",
+        "journal-title": "1994 J. Mech. Des."
+      },
+      {
+        "issue": "9",
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0005",
+        "doi-asserted-by": "crossref",
+        "first-page": "592",
+        "DOI": "10.5545/sv-jme.2014.1698",
+        "article-title": "An enhanced control technique for the elimination of residual vibrations in flexible-joint manipulators",
+        "volume": "60",
+        "author": "Conker",
+        "year": "2014",
+        "journal-title": "Strojniški vestnik-J. Mech. Eng."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0006",
+        "doi-asserted-by": "crossref",
+        "first-page": "169",
+        "DOI": "10.1016/j.conengprac.2017.06.015",
+        "article-title": "FIR Filter-based online jerk-constrained trajectory generation",
+        "volume": "66",
+        "author": "Besset",
+        "year": "2017",
+        "journal-title": "Control Eng. Pract."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0007",
+        "doi-asserted-by": "crossref",
+        "first-page": "76",
+        "DOI": "10.1115/1.2894142",
+        "article-title": "Preshaping command inputs to reduce system vibration",
+        "volume": "112",
+        "author": "Singer",
+        "year": "1990",
+        "journal-title": "J. Dyn. Syst. Meas. Control"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0008",
+        "series-title": "Proceedings., IEEE International Conference on Robotics and Automation",
+        "first-page": "922",
+        "article-title": "Shaping inputs to reduce vibration: a vector diagram approach",
+        "author": "Singhose",
+        "year": "1990"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0009",
+        "doi-asserted-by": "crossref",
+        "first-page": "1410",
+        "DOI": "10.1109/TCST.2010.2093135",
+        "article-title": "Reducing vibration by digital filtering and input shaping",
+        "volume": "19",
+        "author": "Singhose",
+        "year": "2011",
+        "journal-title": "IEEE Trans. Control Syst. Technol."
+      },
+      {
+        "issue": "9",
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0010",
+        "doi-asserted-by": "crossref",
+        "first-page": "1249",
+        "DOI": "10.1109/JRPROC.1957.278530",
+        "article-title": "Posicast control of damped oscillatory systems",
+        "volume": "45",
+        "author": "Smith",
+        "year": "1957",
+        "journal-title": "Proc. IRE"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0011",
+        "doi-asserted-by": "crossref",
+        "first-page": "686",
+        "DOI": "10.1016/j.mechmachtheory.2019.06.032",
+        "article-title": "Near-time-optimal motion control for flexible-link systems using absolute nodal coordinates formulation",
+        "volume": "140",
+        "author": "Ghorbani",
+        "year": "2019",
+        "journal-title": "Mech. Mach. Theory"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0012",
+        "doi-asserted-by": "crossref",
+        "first-page": "121",
+        "DOI": "10.1016/j.conengprac.2004.02.009",
+        "article-title": "Time-varying input shaping technique applied to vibration reduction of an industrial robot",
+        "volume": "13",
+        "author": "Chang",
+        "year": "2005",
+        "journal-title": "Control Eng. Pract."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0013",
+        "series-title": "2006 American Control Conference",
+        "article-title": "Command shaping applied to a flexible robot with configuration-dependent resonance",
+        "author": "Chatlatanagulchai",
+        "year": "2006"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0014",
+        "series-title": "Modeling, estimation and control for serial flexible robot arms",
+        "author": "Kivila",
+        "year": "2017"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0015",
+        "series-title": "Japan/USA Symposium on Flexible Automation",
+        "first-page": "519",
+        "article-title": "The application of input shaping to a system with varying parameters",
+        "volume": "1",
+        "author": "Magee",
+        "year": "1992"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0016",
+        "series-title": "Minimizing residual vibrations in flexible systems",
+        "author": "Rappole",
+        "year": "1992"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0017",
+        "doi-asserted-by": "crossref",
+        "first-page": "285",
+        "DOI": "10.1109/70.134281",
+        "article-title": "Digital shaping filters for reducing machine vibration",
+        "volume": "8",
+        "author": "Murphy",
+        "year": "1992",
+        "journal-title": "IEEE Trans. Robot. Autom."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0018",
+        "doi-asserted-by": "crossref",
+        "first-page": "21",
+        "DOI": "10.1016/j.conengprac.2019.04.003",
+        "article-title": "Smooth online time-varying input shaping with fractional delay FIR filtering",
+        "volume": "88",
+        "author": "Thomsen",
+        "year": "2019",
+        "journal-title": "Control Eng. Pract."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0019",
+        "series-title": "Proceedings of the 16th International Conference on Informatics in Control, Automation and Robotics (ICINCO 2019)",
+        "first-page": "488",
+        "article-title": "Experimental implementation of time-varying input shaping on UR robots",
+        "volume": "1",
+        "author": "Thomsen",
+        "year": "2019"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0020",
+        "doi-asserted-by": "crossref",
+        "first-page": "35",
+        "DOI": "10.1016/j.rcim.2018.05.009",
+        "article-title": "Preshaping input trajectories of industrial robots for vibration suppression",
+        "volume": "54",
+        "author": "Kim",
+        "year": "2018",
+        "journal-title": "Robot. Comput. Integr. Manuf."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0021",
+        "doi-asserted-by": "crossref",
+        "first-page": "533",
+        "DOI": "10.1017/S0263574703005642",
+        "article-title": "Control of flexible manipulators: a survey",
+        "volume": "22",
+        "author": "Benosman",
+        "year": "2004",
+        "journal-title": "Robotica"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0022",
+        "doi-asserted-by": "crossref",
+        "first-page": "63",
+        "DOI": "10.1080/01691864.2013.839079",
+        "article-title": "Dynamic analysis and intelligent control techniques for flexible manipulators: a review",
+        "volume": "28",
+        "author": "Rahimi",
+        "year": "2014",
+        "journal-title": "Adv. Rob."
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0023",
+        "doi-asserted-by": "crossref",
+        "first-page": "749",
+        "DOI": "10.1016/j.mechmachtheory.2006.01.014",
+        "article-title": "Dynamic analysis of flexible manipulators, a literature review",
+        "volume": "41",
+        "author": "Dwivedy",
+        "year": "2006",
+        "journal-title": "Mech. Mach. Theory"
+      },
+      {
+        "issue": "8",
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0024",
+        "doi-asserted-by": "crossref",
+        "first-page": "3747",
+        "DOI": "10.1007/s12206-017-0717-9",
+        "article-title": "Dynamic optimization of robot arm based on flexible multi-body model",
+        "volume": "31",
+        "author": "Liang",
+        "year": "2017",
+        "journal-title": "J. Mech. Sci. Technol."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0025",
+        "doi-asserted-by": "crossref",
+        "first-page": "173",
+        "DOI": "10.1007/1-4020-4161-6_15",
+        "article-title": "Modelling and identification of robots with joint and drive flexibilities",
+        "volume": "130",
+        "author": "Hardeman",
+        "year": "2005",
+        "journal-title": "Solid Mech. Applica."
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.mechmachtheory.2020.104072_sbref0025",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1115/1.4026300",
+        "article-title": "Modeling and Parameter Estimation of Robot Manipulators Using Extended Flexible Joint Models",
+        "volume": "136",
+        "author": "Moberg",
+        "year": "2014",
+        "journal-title": "Journal of Dynamic Systems, Measurement, and Control"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0027",
+        "doi-asserted-by": "crossref",
+        "first-page": "361",
+        "DOI": "10.1137/17M1124188",
+        "article-title": "Multivariate polynomial interpolation in newton forms",
+        "volume": "61",
+        "author": "Neidinger",
+        "year": "2019",
+        "journal-title": "SIAM Rev."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0028",
+        "doi-asserted-by": "crossref",
+        "first-page": "103775",
+        "DOI": "10.1016/j.mechmachtheory.2019.103775",
+        "article-title": "Jacobian-based natural frequency analysis of parallel manipulators",
+        "volume": "148",
+        "author": "Hoevenaars",
+        "year": "2020",
+        "journal-title": "Mech. Mach. Theory"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0029",
+        "doi-asserted-by": "crossref",
+        "first-page": "153",
+        "DOI": "10.1007/s12541-009-0084-2",
+        "article-title": "Command shaping for flexible systems: a review of the first 50 years",
+        "volume": "10",
+        "author": "Singhose",
+        "year": "2009",
+        "journal-title": "Int. J. Precis. Eng. Manuf."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0030",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.21595/jve.2016.16725",
+        "article-title": "A review of command shaping techniques for elimination of residual vibrations in flexible-joint manipulators",
+        "author": "Conker",
+        "year": "2016",
+        "journal-title": "J. Vibroeng."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0031",
+        "series-title": "The Scientist & Engineer’s Guide to Digital Signal Processing",
+        "author": "Smith",
+        "year": "1997"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0032",
+        "series-title": "Proceedings. 1991 IEEE International Conference on Robotics and Automation",
+        "first-page": "2604",
+        "article-title": "Using input command pre-shaping to suppress multiple mode vibration",
+        "author": "Hyde",
+        "year": "1991"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0033",
+        "series-title": "[1993] Proceedings IEEE International Conference on Robotics and Automation",
+        "first-page": "474",
+        "article-title": "Eliminating multiple modes of vibration in a flexible manipulator",
+        "author": "Magee",
+        "year": "1993"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0034",
+        "doi-asserted-by": "crossref",
+        "first-page": "132",
+        "DOI": "10.1177/1077546311403179",
+        "article-title": "Hybrid input shaping to suppress residual vibration of flexible systems",
+        "volume": "18",
+        "author": "Yavuz",
+        "year": "2012",
+        "journal-title": "J. Vib. Control"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0035",
+        "doi-asserted-by": "crossref",
+        "first-page": "305",
+        "DOI": "10.1017/S0263574700017835",
+        "article-title": "Vibration reduction in flexible systems using a time-varying impulse sequence",
+        "volume": "13",
+        "author": "Cho",
+        "year": "1995",
+        "journal-title": "Robotica"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0036",
+        "series-title": "Modern control systems",
+        "author": "Dorf",
+        "year": "2010"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.mechmachtheory.2020.104072_sbref0036",
+        "first-page": "8391",
+        "article-title": "Dynamic identification of the Kuka LWR robot using motor torques and joint torque sensors data",
+        "volume": "47",
+        "author": "Jubien",
+        "year": "2014",
+        "journal-title": "IFAC Proceedings"
+      },
+      {
+        "issue": "1–4",
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0038",
+        "doi-asserted-by": "crossref",
+        "first-page": "351",
+        "DOI": "10.1007/s00170-015-7336-3",
+        "article-title": "Dynamic characterization of machining robot and stability analysis",
+        "volume": "82",
+        "author": "Mejri",
+        "year": "2016",
+        "journal-title": "Int. J. Adv. Manuf. Technol."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0039",
+        "series-title": "2007 46th IEEE Conference on Decision and Control",
+        "first-page": "4881",
+        "article-title": "Analysis of methods for multivariable frequency response function estimation in closed loop",
+        "author": "Wernholt",
+        "year": "2007"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0040",
+        "unstructured": "R.J. Schilling, Fundamentals of Robotics - analysis and control, Prentice Hall, 1990."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0041",
+        "series-title": "Robotics and Automation Handbook",
+        "author": "Kurfess",
+        "year": "2004"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0042",
+        "series-title": "Introduction to Robotics - Mechanics and Control",
+        "author": "Craig",
+        "year": "2005"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0043",
+        "series-title": "Springer Handbook of Robotics",
+        "author": "Siciliano",
+        "year": "2008"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0044",
+        "series-title": "Engineering mechanics: Dynamics",
+        "author": "Meriam",
+        "year": "2006"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0045",
+        "series-title": "Technical Report",
+        "article-title": "Understanding and modeling the behavior of a harmonic drive gear transmission",
+        "author": "Tuttle",
+        "year": "1992"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0046",
+        "doi-asserted-by": "crossref",
+        "first-page": "178",
+        "DOI": "10.1109/TMECH.2014.2311382",
+        "article-title": "Modeling of torsional compliance and hysteresis behaviors in harmonic drives",
+        "volume": "20",
+        "author": "Zhang",
+        "year": "2015",
+        "journal-title": "IEEE/ASME Trans. Mechatron."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0047",
+        "series-title": "2019 International Conference on Robotics and Automation (ICRA)",
+        "first-page": "8408",
+        "article-title": "Model-based on-line estimation of time-varying nonlinear joint stiffness on an e-series universal robots manipulator",
+        "author": "Madsen",
+        "year": "2019"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0048",
+        "doi-asserted-by": "crossref",
+        "first-page": "265",
+        "DOI": "10.1002/(SICI)1097-0207(19990120)44:2<265::AID-NME505>3.0.CO;2-K",
+        "article-title": "A two-noded locking-free shear flexible curved beam element",
+        "volume": "44",
+        "author": "Raveendranath",
+        "year": "1999",
+        "journal-title": "Int. J. Numer. Method. Eng."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0049",
+        "doi-asserted-by": "crossref",
+        "first-page": "19",
+        "DOI": "10.1016/j.ymssp.2016.03.008",
+        "article-title": "Periodic responses of a structure with 3:1 internal resonance",
+        "volume": "81",
+        "author": "Shaw",
+        "year": "2016",
+        "journal-title": "Mech. Syst. Signal Process."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0050",
+        "series-title": "2018 IEEE International Conference on Robotics and Automation (ICRA)",
+        "first-page": "783",
+        "article-title": "Extending a dynamic friction model with nonlinear viscous and thermal dependency for a motor and harmonic drive gear",
+        "author": "Wolf",
+        "year": "2018"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.mechmachtheory.2020.104072_sbref0049",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1115/1.4006589",
+        "article-title": "Static Friction in a Robot Joint - Modeling and Identification of Load and Temperature Effects",
+        "volume": "134",
+        "author": "Bittencourt",
+        "year": "2012",
+        "journal-title": "Journal of Dynamic Systems, Measurement, and Control"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0052",
+        "series-title": "2010 IEEE/RSJ International Conference on Intelligent Robots and Systems",
+        "first-page": "6187",
+        "article-title": "Dynamic identification of robots with a dry friction model depending on load and velocity",
+        "author": "Hamon",
+        "year": "2010"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0053",
+        "series-title": "System Identification - Theory for the User",
+        "author": "Ljung",
+        "year": "1999"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0054",
+        "series-title": "Trajectory Planning for Automatic Machines and Robots",
+        "author": "Biagiotti",
+        "year": "2008"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0055",
+        "doi-asserted-by": "crossref",
+        "first-page": "210",
+        "DOI": "10.1115/1.1650385",
+        "article-title": "Reference command shaping using specified-negative-amplitude input shapers for vibration reduction",
+        "volume": "126",
+        "author": "Singhose",
+        "year": "2004",
+        "journal-title": "J. Dyn. Syst. Measur. Control Trans. ASME"
+      },
+      {
+        "issue": "4–5",
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0056",
+        "doi-asserted-by": "crossref",
+        "first-page": "797",
+        "DOI": "10.1016/j.jsv.2008.02.032",
+        "article-title": "Comparison of robust input shapers",
+        "volume": "315",
+        "author": "Vaughan",
+        "year": "2008",
+        "journal-title": "J. Sound Vib."
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0057",
+        "series-title": "2010 IEEE International Conference on Mechatronics and Automation",
+        "first-page": "741",
+        "article-title": "Vibration suppression for wafer transfer robot during trajectory tracking",
+        "author": "Liu",
+        "year": "2010"
+      },
+      {
+        "key": "10.1016/j.mechmachtheory.2020.104072_bib0058",
+        "series-title": "2016 IEEE International Conference on Automation Science and Engineering (CASE)",
+        "first-page": "620",
+        "article-title": "Zero time delay input shaping for smooth settling of industrial robots",
+        "author": "Zhao",
+        "year": "2016"
+      }
+    ],
+    "container-title": [
+      "Mechanism and Machine Theory"
+    ],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0094114X20302925?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0094114X20302925?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          9,
+          25
+        ]
+      ],
+      "date-time": "2025-09-25T14:05:28Z",
+      "timestamp": 1758809128000
+    },
+    "score": 66.502106,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0094114X20302925"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          1
+        ]
+      ]
+    },
+    "references-count": 58,
+    "alternative-id": [
+      "S0094114X20302925"
+    ],
+    "URL": "https://doi.org/10.1016/j.mechmachtheory.2020.104072",
+    "ISSN": [
+      "0094-114X"
+    ],
+    "issn-type": [
+      {
+        "value": "0094-114X",
+        "type": "print"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2021,
+          1
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "Vibration control of industrial robot arms by multi-mode time-varying input shaping",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Mechanism and Machine Theory",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.mechmachtheory.2020.104072",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "© 2020 Elsevier Ltd. All rights reserved.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ],
+    "article-number": "104072"
+  },
+  "accepted": true
+}

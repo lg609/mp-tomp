@@ -1,0 +1,438 @@
+{
+  "id": "L26",
+  "checked_at": "2026-12-06",
+  "source_title": "Robust adaptive MPC with performance and parameter estimation（题名待核）",
+  "source_url": "https://doi.org/10.1002/rnc.5175",
+  "endpoint": "https://api.crossref.org/works/10.1002%2Frnc.5175",
+  "score": 0.8455284552845529,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          29
+        ]
+      ],
+      "date-time": "2026-10-29T15:55:38Z",
+      "timestamp": 1793289338898,
+      "version": "4.5.0"
+    },
+    "reference-count": 32,
+    "publisher": "Wiley",
+    "issue": "18",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2020,
+              8,
+              20
+            ]
+          ],
+          "date-time": "2020-08-20T00:00:00Z",
+          "timestamp": 1597881600000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "onlinelibrary.wiley.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Intl J Robust &amp; Nonlinear"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2021,
+          12
+        ]
+      ]
+    },
+    "abstract": "<jats:title>Summary</jats:title><jats:p>For systems with uncertain linear models, bounded additive disturbances and state and control constraints, a robust model predictive control (MPC) algorithm incorporating online model adaptation is proposed. Sets of model parameters are identified online and employed in a robust tube MPC strategy with a nominal cost. The algorithm is shown to be recursively feasible and input‐to‐state stable. Computational tractability is ensured by using polytopic sets of fixed complexity to bound parameter sets and predicted states. Convex conditions for persistence of excitation are derived and are related to probabilistic rates of convergence and asymptotic bounds on parameter set estimates. We discuss how to balance conflicting requirements on control signals for achieving good tracking performance and parameter set estimate accuracy. Conditions for convergence of the estimated parameter set are discussed for the case of fixed complexity parameter set estimates, inexact disturbance bounds, and noisy measurements.</jats:p>",
+    "DOI": "10.1002/rnc.5175",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2020,
+          8,
+          21
+        ]
+      ],
+      "date-time": "2020-08-21T00:55:05Z",
+      "timestamp": 1597971305000
+    },
+    "page": "8703-8724",
+    "update-policy": "https://doi.org/10.1002/crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 42,
+    "title": [
+      "Robust adaptive model predictive control: Performance and parameter estimation"
+    ],
+    "prefix": "10.1002",
+    "volume": "31",
+    "author": [
+      {
+        "given": "Xiaonan",
+        "family": "Lu",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Engineering Science University of Oxford  Oxford UK"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-2189-7876",
+        "authenticated-orcid": false,
+        "given": "Mark",
+        "family": "Cannon",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Engineering Science University of Oxford  Oxford UK"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Denis",
+        "family": "Koksal‐Rivet",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Mathematics University of Chicago  Chicago Illinois USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "311",
+    "published-online": {
+      "date-parts": [
+        [
+          2020,
+          8,
+          20
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "e_1_2_8_2_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0005-1098(99)00214-9"
+      },
+      {
+        "key": "e_1_2_8_3_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jprocont.2009.04.007"
+      },
+      {
+        "key": "e_1_2_8_4_1",
+        "volume-title": "Model Predictive Control: Classical, Robust and Stochastic",
+        "author": "Kouvaritakis B",
+        "year": "2015"
+      },
+      {
+        "key": "e_1_2_8_5_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/00207178708933715"
+      },
+      {
+        "key": "e_1_2_8_6_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.automatica.2014.10.128"
+      },
+      {
+        "key": "e_1_2_8_7_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0967-0661(02)00186-7"
+      },
+      {
+        "key": "e_1_2_8_8_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.automatica.2017.01.030"
+      },
+      {
+        "key": "e_1_2_8_9_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.automatica.2013.02.003"
+      },
+      {
+        "key": "e_1_2_8_10_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.automatica.2014.10.036"
+      },
+      {
+        "key": "e_1_2_8_11_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.automatica.2019.02.023"
+      },
+      {
+        "key": "e_1_2_8_12_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.isatra.2010.12.007"
+      },
+      {
+        "key": "e_1_2_8_13_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.engappai.2016.07.001"
+      },
+      {
+        "key": "e_1_2_8_14_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3182/20131218-3-IN-2045.00151"
+      },
+      {
+        "key": "e_1_2_8_15_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.automatica.2012.05.003"
+      },
+      {
+        "key": "e_1_2_8_16_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "LuX CannonM. Robust adaptive tube model predictive control. Paper presented at: Proceedings of the American Control Conference (ACC);2019:3695‐3701; Philadelphia PA.",
+        "DOI": "10.23919/ACC.2019.8814456"
+      },
+      {
+        "key": "e_1_2_8_17_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/LCSYS.2019.2921512"
+      },
+      {
+        "key": "e_1_2_8_18_1",
+        "unstructured": "IannelliA KhosraviM SmithRS. Structured exploration in the finite horizon linear quadratic dual control problem;2019. arXiv:1910.14492."
+      },
+      {
+        "key": "e_1_2_8_19_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0005-1098(98)00065-X"
+      },
+      {
+        "key": "e_1_2_8_20_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.sysconle.2008.12.002"
+      },
+      {
+        "key": "e_1_2_8_21_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0005-1098(97)00160-X"
+      },
+      {
+        "key": "e_1_2_8_22_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/002071799220218"
+      },
+      {
+        "key": "e_1_2_8_23_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-0-8176-4606-6"
+      },
+      {
+        "key": "e_1_2_8_24_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/acs.2414"
+      },
+      {
+        "key": "e_1_2_8_25_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1137/1.9781611970777"
+      },
+      {
+        "key": "e_1_2_8_26_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "LimonD et al. Input‐to‐State Stability: A Unifying Framework for Robust Model Predictive Control. In: Magni L Raimondo DM Allgöwer F eds.Nonlinear Model Predictive Control. Lecture Notes in Control and Information Sciences. Springer Berlin Heidelberg;2009. vol 384:1‐26.https://doi.org/10.1007/978‐3‐642‐01094‐1_1.",
+        "DOI": "10.1007/978-3-642-01094-1_1"
+      },
+      {
+        "key": "e_1_2_8_27_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0005-1098(01)00174-1"
+      },
+      {
+        "key": "e_1_2_8_28_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/9.28018"
+      },
+      {
+        "key": "e_1_2_8_29_1",
+        "volume-title": "Nonlinear Systems",
+        "author": "Khalil HK",
+        "year": "2002"
+      },
+      {
+        "key": "e_1_2_8_30_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/81.386160"
+      },
+      {
+        "key": "e_1_2_8_31_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.ifacol.2017.08.512"
+      },
+      {
+        "key": "e_1_2_8_32_1",
+        "unstructured": "MosekAPS. The MOSEK optimization toolbox for MATLAB manual. Version 9.0.2019.http://docs.mosek.com/9.0/toolbox/index.html."
+      },
+      {
+        "key": "e_1_2_8_33_1",
+        "unstructured": "Gurobi Optimization LLCGurobi Optimizer Reference Manual;2020.http://www.gurobi.com."
+      }
+    ],
+    "container-title": [
+      "International Journal of Robust and Nonlinear Control"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/rnc.5175",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://onlinelibrary.wiley.com/doi/full-xml/10.1002/rnc.5175",
+        "content-type": "application/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/rnc.5175",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2023,
+          8,
+          23
+        ]
+      ],
+      "date-time": "2023-08-23T20:28:37Z",
+      "timestamp": 1692822517000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://onlinelibrary.wiley.com/doi/10.1002/rnc.5175"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          8,
+          20
+        ]
+      ]
+    },
+    "references-count": 32,
+    "journal-issue": {
+      "issue": "18",
+      "published-print": {
+        "date-parts": [
+          [
+            2021,
+            12
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "10.1002/rnc.5175"
+    ],
+    "URL": "https://doi.org/10.1002/rnc.5175",
+    "archive": [
+      "Portico"
+    ],
+    "relation": {},
+    "ISSN": [
+      "1049-8923",
+      "1099-1239"
+    ],
+    "issn-type": [
+      {
+        "value": "1049-8923",
+        "type": "print"
+      },
+      {
+        "value": "1099-1239",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          8,
+          20
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "2019-10-12",
+        "order": 0,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2020-07-14",
+        "order": 1,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2020-08-20",
+        "order": 2,
+        "name": "published",
+        "label": "Published",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      }
+    ]
+  },
+  "accepted": false
+}

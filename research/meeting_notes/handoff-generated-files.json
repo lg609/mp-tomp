@@ -1,0 +1,13 @@
+[
+  "01-thesis/revisions/handoff-v1.1.diff",
+  "01-thesis/chapters/ch03_dynamics/handoff-v1.1.md",
+  "01-thesis/chapters/ch04_vibration/handoff-v1.1.md",
+  "01-thesis/chapters/ch05_electromechanical/handoff-v1.1.md",
+  "01-thesis/chapters/ch06_learning_robust/handoff-v1.1.md",
+  "01-thesis/chapters/ch02_theoretical_foundation/handoff-v1.1.md",
+  "01-thesis/chapters/ch07_system_integration/handoff-v1.1.md",
+  "03-literature/reading_notes/handoff-v1.1-literature.md",
+  "config/thesis_config.yaml",
+  "figures/figure_index.csv",
+  "research/meeting_notes/handoff-moves.json"
+]

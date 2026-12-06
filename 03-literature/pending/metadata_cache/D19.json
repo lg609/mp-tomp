@@ -1,0 +1,568 @@
+{
+  "id": "D19",
+  "checked_at": "2026-12-06",
+  "source_title": "Time-Jerk Optimal Robotic Trajectory Planning Under Jerk and Continuity Constraints via Convex Optimization",
+  "source_url": "https://doi.org/10.3390/act14060272",
+  "endpoint": "https://api.crossref.org/works/10.3390%2Fact14060272",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          10
+        ]
+      ],
+      "date-time": "2026-11-10T17:37:51Z",
+      "timestamp": 1794332271731,
+      "version": "4.9.0"
+    },
+    "reference-count": 37,
+    "publisher": "MDPI AG",
+    "issue": "6",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              5,
+              29
+            ]
+          ],
+          "date-time": "2025-05-29T00:00:00Z",
+          "timestamp": 1748476800000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "funder": [
+      {
+        "name": "Ningbo Science and Technology Bureau",
+        "award": [
+          "2024Z266"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "2024Z266"
+            ]
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Actuators"
+    ],
+    "abstract": "<jats:p>This paper proposes a robot trajectory planning method focused on time and jerk optimization under compound constraints. First, the robot path-tracking task is parameterized by incorporating both kinematic and dynamic constraints in joint and Cartesian spaces, establishing a time-optimal trajectory optimization model. To achieve C3 continuity in joint motion, joint-motion continuity conditions are analyzed, and optimization variables are reconstructed using piecewise cubic splines with corresponding continuity constraints. Considering the nonlinear and nonconvex characteristics of jerk constraints, the time-optimal planning model is decomposed into two second-order cone programming (SOCP) subproblems, achieving linear convexification of the original problem. Additionally, the objective function is improved to optimize both time and joint jerk simultaneously. Experimental results confirm that the proposed method effectively improves robot efficiency and trajectory smoothness.</jats:p>",
+    "DOI": "10.3390/act14060272",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2025,
+          5,
+          30
+        ]
+      ],
+      "date-time": "2025-05-30T04:27:58Z",
+      "timestamp": 1748579278000
+    },
+    "page": "272",
+    "update-policy": "https://doi.org/10.3390/mdpi_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 11,
+    "title": [
+      "Time-Jerk Optimal Robotic Trajectory Planning Under Jerk and Continuity Constraints via Convex Optimization"
+    ],
+    "prefix": "10.3390",
+    "volume": "14",
+    "author": [
+      {
+        "given": "Chen",
+        "family": "Qian",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "College of Mechanical and Electrical Engineering, Harbin Engineering University, Harbin 150001, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jianjun",
+        "family": "Yao",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "College of Mechanical and Electrical Engineering, Harbin Engineering University, Harbin 150001, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yikun",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "College of Mechanical and Electrical Engineering, Harbin Engineering University, Harbin 150001, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "1968",
+    "published-online": {
+      "date-parts": [
+        [
+          2025,
+          5,
+          29
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "ref_1",
+        "doi-asserted-by": "crossref",
+        "first-page": "2585",
+        "DOI": "10.1007/s00170-022-09411-w",
+        "article-title": "A high-precision non-uniform rational B-spline interpolator based on S-shaped feedrate scheduling",
+        "volume": "121",
+        "author": "Fang",
+        "year": "2022",
+        "journal-title": "Int. J. Adv. Manuf. Technol."
+      },
+      {
+        "key": "ref_2",
+        "doi-asserted-by": "crossref",
+        "first-page": "127",
+        "DOI": "10.1016/j.mechmachtheory.2019.03.019",
+        "article-title": "Smooth and time-optimal S-curve trajectory planning for automated robots and machines",
+        "volume": "137",
+        "author": "Fang",
+        "year": "2019",
+        "journal-title": "Mech. Mach. Theory"
+      },
+      {
+        "key": "ref_3",
+        "doi-asserted-by": "crossref",
+        "first-page": "36",
+        "DOI": "10.1108/IR-04-2024-0151",
+        "article-title": "An effective trajectory scheduling method for a 5-DOF hybrid machining robot",
+        "volume": "52",
+        "author": "Liu",
+        "year": "2025",
+        "journal-title": "Ind. Robot Int. J. Robot. Res. Appl."
+      },
+      {
+        "key": "ref_4",
+        "doi-asserted-by": "crossref",
+        "first-page": "66403",
+        "DOI": "10.1109/ACCESS.2018.2813334",
+        "article-title": "Feedrate Scheduling of NURBS Interpolation Based on a Novel Jerk-Continuous ACC/DEC Algorithm",
+        "volume": "6",
+        "author": "Ni",
+        "year": "2018",
+        "journal-title": "IEEE Access"
+      },
+      {
+        "key": "ref_5",
+        "doi-asserted-by": "crossref",
+        "first-page": "7033",
+        "DOI": "10.1109/TASE.2024.3458984",
+        "article-title": "Segmented Dynamic Adaptive Look-Ahead Smoothing Feedrate Scheduling With Joint Jerk Constraints of 6R Robot Manipulators",
+        "volume": "22",
+        "author": "Xu",
+        "year": "2025",
+        "journal-title": "IEEE Trans. Autom. Sci. Eng."
+      },
+      {
+        "key": "ref_6",
+        "doi-asserted-by": "crossref",
+        "first-page": "3117",
+        "DOI": "10.1007/s00170-020-06559-1",
+        "article-title": "Feedrate scheduling of a five-axis hybrid robot for milling considering drive constraints",
+        "volume": "112",
+        "author": "Li",
+        "year": "2021",
+        "journal-title": "Int. J. Adv. Manuf. Technol."
+      },
+      {
+        "key": "ref_7",
+        "doi-asserted-by": "crossref",
+        "first-page": "521",
+        "DOI": "10.1109/TRO.2018.2880120",
+        "article-title": "Nearly Optimal Path Following With Jerk and Torque Rate Limits Using Dynamic Programming",
+        "volume": "35",
+        "author": "Kaserer",
+        "year": "2019",
+        "journal-title": "IEEE Trans. Robot."
+      },
+      {
+        "key": "ref_8",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Wu, Z.Y., Gao, C.H., and Tang, T. (2021). An Optimal Train Speed Profile Planning Method for Induction Motor Traction System. Energies, 14.",
+        "DOI": "10.3390/en14165153"
+      },
+      {
+        "key": "ref_9",
+        "doi-asserted-by": "crossref",
+        "first-page": "466",
+        "DOI": "10.1139/tcsme-2020-0162",
+        "article-title": "Smooth and proximate time-optimal trajectory planning of robotic manipulators",
+        "volume": "46",
+        "author": "Ding",
+        "year": "2022",
+        "journal-title": "Trans. Can. Soc. Mech. Eng."
+      },
+      {
+        "key": "ref_10",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Kunz, T., and Stilman, M. (2012, January 9–13). Time-Optimal Trajectory Generation for Path Following with Bounded Acceleration and Velocity. Proceedings of the 2012 Robotics: Science and Systems Conference VIII (RSS), Sydney, Australia.",
+        "DOI": "10.15607/RSS.2012.VIII.027"
+      },
+      {
+        "key": "ref_11",
+        "doi-asserted-by": "crossref",
+        "first-page": "1533",
+        "DOI": "10.1109/TRO.2014.2351113",
+        "article-title": "A General, Fast, and Robust Implementation of the Time-Optimal Path Parameterization Algorithm",
+        "volume": "30",
+        "author": "Pham",
+        "year": "2014",
+        "journal-title": "IEEE Trans. Robot."
+      },
+      {
+        "key": "ref_12",
+        "doi-asserted-by": "crossref",
+        "first-page": "645",
+        "DOI": "10.1109/TRO.2018.2819195",
+        "article-title": "A New Approach to Time-Optimal Path Parameterization Based on Reachability Analysis",
+        "volume": "34",
+        "author": "Pham",
+        "year": "2018",
+        "journal-title": "IEEE Trans. Robot."
+      },
+      {
+        "key": "ref_13",
+        "doi-asserted-by": "crossref",
+        "first-page": "735",
+        "DOI": "10.1109/TMECH.2018.2810828",
+        "article-title": "Complete and Time-Optimal Path-Constrained Trajectory Planning With Torque and Velocity Constraints: Theory and Applications",
+        "volume": "23",
+        "author": "Shen",
+        "year": "2018",
+        "journal-title": "IEEE-ASME Trans. Mechatron."
+      },
+      {
+        "key": "ref_14",
+        "doi-asserted-by": "crossref",
+        "first-page": "101969",
+        "DOI": "10.1016/j.rcim.2020.101969",
+        "article-title": "Time-Optimal tool motion planning with tool-tip kinematic constraints for robotic machining of sculptured surfaces",
+        "volume": "65",
+        "author": "Lu",
+        "year": "2020",
+        "journal-title": "Robot. Comput. Integr. Manuf."
+      },
+      {
+        "key": "ref_15",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Paes, K., Dewulf, W., Vander Elst, K., Kellens, K., and Slaets, P. (2014, January 18–20). Energy efficient trajectories for an industrial ABB robot. Proceedings of the 21st CIRP Conference on Life Cycle Engineering (CIRP LCE), Trondheim, Norway.",
+        "DOI": "10.1016/j.procir.2014.06.043"
+      },
+      {
+        "key": "ref_16",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Wang, P., Yang, H., and Xue, K. (2015, January 2–5). Jerk-Optimal Trajectory Planning for Stewart Platform in Joint Space. Proceedings of the IEEE International Conference on Mechatronics & Automation, Beijing, China.",
+        "DOI": "10.1109/ICMA.2015.7237781"
+      },
+      {
+        "key": "ref_17",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Jiang, L., Lu, S.T., Gu, Y.K., and Zhao, J.D. (2017, January 16–18). Time-Jerk Optimal Trajectory Planning for a 7-DOF Redundant Robot Using the Sequential Quadratic Programming Method. Proceedings of the 10th International Conference on Intelligent Robotics and Applications, ICIRA, Huazhong Univ Sci & Technol, Wuhan, China.",
+        "DOI": "10.1007/978-3-319-65298-6_32"
+      },
+      {
+        "key": "ref_18",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Wang, F., Wu, Z.J., and Bao, T.T. (2022). Time-Jerk optimal Trajectory Planning of Industrial Robots Based on a Hybrid WOA-GA Algorithm. Processes, 10.",
+        "DOI": "10.3390/pr10051014"
+      },
+      {
+        "key": "ref_19",
+        "doi-asserted-by": "crossref",
+        "first-page": "1485",
+        "DOI": "10.1109/TRO.2013.2277565",
+        "article-title": "Time-Optimal Path Following for Robots With Convex-Concave Constraints Using Sequential Convex Programming",
+        "volume": "29",
+        "author": "Debrouwere",
+        "year": "2013",
+        "journal-title": "IEEE Trans. Robot."
+      },
+      {
+        "key": "ref_20",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Lin, S.Z., Wang, Z., Hu, C.X., and Zhu, Y. (2021, January 27–31). Time-Optimal Trajectory Planning for Robots with Identified Dynamics. Proceedings of the IEEE International Conference on Robotics and Biomimetics (IEEE ROBIO), Sanya, China.",
+        "DOI": "10.1109/ROBIO54168.2021.9739316"
+      },
+      {
+        "key": "ref_21",
+        "doi-asserted-by": "crossref",
+        "first-page": "103744",
+        "DOI": "10.1016/j.robot.2021.103744",
+        "article-title": "A new approach to time-optimal trajectory planning with torque and jerk limits for robot",
+        "volume": "140",
+        "author": "Ma",
+        "year": "2021",
+        "journal-title": "Robot. Auton. Syst."
+      },
+      {
+        "key": "ref_22",
+        "unstructured": "Zhang, Q., Li, S., and Gao, X.S. (2013, January 17–19). Practical smooth minimum time trajectory planning for path following robotic manipulators. Proceedings of the American Control Conference, Washington, DC, USA."
+      },
+      {
+        "key": "ref_23",
+        "doi-asserted-by": "crossref",
+        "first-page": "2742",
+        "DOI": "10.1109/LRA.2024.3359547",
+        "article-title": "An Efficient Linear Programming-Based Time-Optimal Feedrate Planning Considering Kinematic and Dynamics Constraints of Robots",
+        "volume": "9",
+        "author": "Liu",
+        "year": "2024",
+        "journal-title": "IEEE Robot. Autom. Lett."
+      },
+      {
+        "key": "ref_24",
+        "doi-asserted-by": "crossref",
+        "first-page": "582",
+        "DOI": "10.1080/00207179.2017.1286535",
+        "article-title": "LP-Based velocity profile generation for robotic manipulators",
+        "volume": "91",
+        "author": "Nagy",
+        "year": "2018",
+        "journal-title": "Int. J. Control"
+      },
+      {
+        "key": "ref_25",
+        "doi-asserted-by": "crossref",
+        "first-page": "102597",
+        "DOI": "10.1016/j.rcim.2023.102597",
+        "article-title": "Multi-objective adaptive trajectory optimization for industrial robot based on acceleration continuity constraint",
+        "volume": "84",
+        "author": "Wu",
+        "year": "2023",
+        "journal-title": "Robot. Comput. Integr. Manuf."
+      },
+      {
+        "key": "ref_26",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Shen, J., Kong, M., and Zhu, Y. (2019, January 11–13). Trajectory Optimization Algorithm based on Robot Dynamics and Convex Optimization. Proceedings of the 2019 IEEE 3rd Advanced Information Management, Communicates, Electronic and Automation Control Conference (IMCEC), Chongqing, China.",
+        "DOI": "10.1109/IMCEC46724.2019.8983817"
+      },
+      {
+        "key": "ref_27",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Zeng, X., and Wang, Y. (2025). Analysis and Simulation of Polishing Robot Operation Trajectory Planning. Algorithms, 18.",
+        "DOI": "10.3390/a18010053"
+      },
+      {
+        "key": "ref_28",
+        "doi-asserted-by": "crossref",
+        "first-page": "3005",
+        "DOI": "10.1109/TMECH.2023.3234584",
+        "article-title": "Path-Constrained Time-Optimal Motion Planning for Robot Manipulators with Third-Order Constraints",
+        "volume": "28",
+        "author": "Wang",
+        "year": "2023",
+        "journal-title": "IEEE-ASME Trans. Mechatron."
+      },
+      {
+        "key": "ref_29",
+        "doi-asserted-by": "crossref",
+        "first-page": "2318",
+        "DOI": "10.1109/TAC.2009.2028959",
+        "article-title": "Time-Optimal Path Tracking for Robots: A Convex Optimization Approach",
+        "volume": "54",
+        "author": "Verscheure",
+        "year": "2009",
+        "journal-title": "IEEE Trans. Autom. Control"
+      },
+      {
+        "key": "ref_30",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Lee, J.E., Bylard, A., Sun, R., and Sentis, L. (2024, January 13–17). On the Performance of Jerk-Constrained Time-Optimal Trajectory Planning for Industrial Manipulators. Proceedings of the IEEE International Conference on Robotics and Automation (ICRA), Yokohama, Japan.",
+        "DOI": "10.1109/ICRA57147.2024.10610437"
+      },
+      {
+        "key": "ref_31",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Xu, Y., Liu, Y.Q., Liu, X., Zhao, Y.Y., Li, P.B., and Xu, P.J. (2024). Trajectory Generation Method for Serial Robots in Hybrid Space Operations. Actuators, 13.",
+        "DOI": "10.3390/act13030108"
+      },
+      {
+        "key": "ref_32",
+        "doi-asserted-by": "crossref",
+        "first-page": "2295",
+        "DOI": "10.1109/TRO.2021.3132799",
+        "article-title": "A Third-Order Constrained Approximate Time-Optimal Feedrate Planning Algorithm",
+        "volume": "38",
+        "author": "Wang",
+        "year": "2022",
+        "journal-title": "IEEE Trans. Robot."
+      },
+      {
+        "key": "ref_33",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Kong, M.X., Ji, C., Chen, Z.S., and Li, R.F. (2013, January 12–14). Smooth and near time-optimal trajectory planning of robotic manipulator with smooth constraint based on cubic B-spline. Proceedings of the 2013 IEEE International Conference on Robotics and Biomimetics (ROBIO), Shenzhen, China.",
+        "DOI": "10.1109/ROBIO.2013.6739817"
+      },
+      {
+        "key": "ref_34",
+        "doi-asserted-by": "crossref",
+        "first-page": "960",
+        "DOI": "10.1109/TSMC.2023.3323005",
+        "article-title": "Real-Time Local Greedy Search for Multiaxis Globally Time-Optimal Trajectory",
+        "volume": "54",
+        "author": "Lin",
+        "year": "2024",
+        "journal-title": "IEEE Trans. Syst. Man Cybern. Syst."
+      },
+      {
+        "key": "ref_35",
+        "doi-asserted-by": "crossref",
+        "first-page": "1911",
+        "DOI": "10.1109/TASE.2020.2980423",
+        "article-title": "Real-Time Acceleration-Continuous Path-Constrained Trajectory Planning With Built-In Tradeoff Between Cruise and Time-Optimal Motions",
+        "volume": "17",
+        "author": "Shen",
+        "year": "2020",
+        "journal-title": "IEEE Trans. Autom. Sci. Eng."
+      },
+      {
+        "key": "ref_36",
+        "doi-asserted-by": "crossref",
+        "first-page": "74",
+        "DOI": "10.1016/j.ijmachtools.2013.11.002",
+        "article-title": "A novel adaptive-feedrate interpolation method for NURBS tool path with drive constraints",
+        "volume": "77",
+        "author": "Sun",
+        "year": "2014",
+        "journal-title": "Int. J. Mach. Tools Manuf."
+      },
+      {
+        "key": "ref_37",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1016/j.ijmachtools.2016.12.007",
+        "article-title": "A NURBS interpolator with constant speed at feedrate-sensitive regions under drive and contour-error constraints",
+        "volume": "116",
+        "author": "Jia",
+        "year": "2017",
+        "journal-title": "Int. J. Mach. Tools Manuf."
+      }
+    ],
+    "container-title": [
+      "Actuators"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://www.mdpi.com/2076-0825/14/6/272/pdf",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          9
+        ]
+      ],
+      "date-time": "2025-10-09T17:43:32Z",
+      "timestamp": 1760031812000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://www.mdpi.com/2076-0825/14/6/272"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          5,
+          29
+        ]
+      ]
+    },
+    "references-count": 37,
+    "journal-issue": {
+      "issue": "6",
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            6
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "act14060272"
+    ],
+    "URL": "https://doi.org/10.3390/act14060272",
+    "relation": {},
+    "ISSN": [
+      "2076-0825"
+    ],
+    "issn-type": [
+      {
+        "value": "2076-0825",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          5,
+          29
+        ]
+      ]
+    }
+  },
+  "accepted": true
+}

@@ -1,0 +1,651 @@
+{
+  "id": "V18",
+  "checked_at": "2026-12-06",
+  "source_title": "Design of an adaptive multi-frequency input shaping controller with a wide band for industrial robotic arms",
+  "source_url": "https://doi.org/10.1007/s12206-026-0251-8",
+  "endpoint": "https://api.crossref.org/works/10.1007%2Fs12206-026-0251-8",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          1
+        ]
+      ],
+      "date-time": "2026-09-01T03:08:44Z",
+      "timestamp": 1788232124051,
+      "version": "build-2803163510"
+    },
+    "reference-count": 34,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "3",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              1
+            ]
+          ],
+          "date-time": "2026-03-01T00:00:00Z",
+          "timestamp": 1772323200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              1
+            ]
+          ],
+          "date-time": "2026-03-01T00:00:00Z",
+          "timestamp": 1772323200000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "link.springer.com"
+      ],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "J Mech Sci Technol"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          3
+        ]
+      ]
+    },
+    "DOI": "10.1007/s12206-026-0251-8",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          11
+        ]
+      ],
+      "date-time": "2026-03-11T04:00:07Z",
+      "timestamp": 1773201607000
+    },
+    "page": "2127-2137",
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 1,
+    "title": [
+      "Design of an adaptive multi-frequency input shaping controller with a wide band for industrial robotic arms"
+    ],
+    "prefix": "10.1007",
+    "volume": "40",
+    "author": [
+      {
+        "given": "Cong-Hung",
+        "family": "Nguyen",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kyoung-Su",
+        "family": "Park",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "297",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          10
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "251_CR1",
+        "doi-asserted-by": "publisher",
+        "first-page": "108010",
+        "DOI": "10.1016/j.rineng.2025.108010",
+        "volume": "28",
+        "author": "Y Li",
+        "year": "2025",
+        "unstructured": "Y. Li, X. Zhang and H. Wang, Residual vibration suppression of a flexible heavy-duty multi-joint robotic manipulator using linear quadratic regulator and optimal input shaper, Results in Engineering, 28 (2025) 108010.",
+        "journal-title": "Results in Engineering"
+      },
+      {
+        "issue": "4",
+        "key": "251_CR2",
+        "doi-asserted-by": "publisher",
+        "first-page": "416",
+        "DOI": "10.1016/j.ifacol.2018.06.130",
+        "volume": "51",
+        "author": "J Oliveira",
+        "year": "2018",
+        "unstructured": "J. Oliveira, P. M. Oliveira, T. M. Pinho and J. B. Cunha, PID posicast control for uncertain oscillatory systems: A practical experiment, IFAC-PapersOnLine, 51 (4) (2018) 416–421.",
+        "journal-title": "IFAC-PapersOnLine"
+      },
+      {
+        "key": "251_CR3",
+        "doi-asserted-by": "publisher",
+        "first-page": "39436",
+        "DOI": "10.1109/ACCESS.2022.3165053",
+        "volume": "10",
+        "author": "J Gong",
+        "year": "2022",
+        "unstructured": "J. Gong, G. Cai, W. Wei, K. Zhang and S. Peng, Research on the residual vibration suppression of a controllable mechanism robot, IEEE Access, 10 (2022) 39436–39455.",
+        "journal-title": "IEEE Access"
+      },
+      {
+        "key": "251_CR4",
+        "doi-asserted-by": "publisher",
+        "first-page": "1",
+        "DOI": "10.1016/j.ijmachtools.2020.103541",
+        "volume": "152",
+        "author": "V Nguyen",
+        "year": "2020",
+        "unstructured": "V. Nguyen, J. Johnson and S. Melkote, Active vibration suppression in robotic milling using optimal control, International Journal of Machine Tools and Manufacture, 152 (2020) 1–10.",
+        "journal-title": "International Journal of Machine Tools and Manufacture"
+      },
+      {
+        "issue": "8",
+        "key": "251_CR5",
+        "doi-asserted-by": "publisher",
+        "first-page": "118",
+        "DOI": "10.3390/pr6080118",
+        "volume": "6",
+        "author": "M Abdullah",
+        "year": "2018",
+        "unstructured": "M. Abdullah and J. A. Rossiter, Input shaping predictive functional control for different types of challenging dynamics processes, Processes, 6 (8) (2018) 118–126.",
+        "journal-title": "Processes"
+      },
+      {
+        "key": "251_CR6",
+        "first-page": "968",
+        "volume-title": "Proceedings of the 18th International Conference on Control, Automation and Systems (ICCAS)",
+        "author": "Q Cui",
+        "year": "2018",
+        "unstructured": "Q. Cui, Y. Xue, D. Li and L. Sun, A robust control methodology based on active disturbance rejection control and input shaping, Proceedings of the 18th International Conference on Control, Automation and Systems (ICCAS), PyeongChang, Korea (2018) 968–973."
+      },
+      {
+        "key": "251_CR7",
+        "doi-asserted-by": "publisher",
+        "first-page": "1",
+        "DOI": "10.1201/9781003175230",
+        "volume-title": "Vibration Control Engineering: Passive and Feedback Systems",
+        "author": "E Novillo",
+        "year": "2021",
+        "unstructured": "E. Novillo, Vibration Control Engineering: Passive and Feedback Systems, 1st ed., CRC Press (2021) 1–300.",
+        "edition": "1st ed."
+      },
+      {
+        "issue": "4",
+        "key": "251_CR8",
+        "doi-asserted-by": "publisher",
+        "first-page": "153",
+        "DOI": "10.1007/s12541-009-0084-2",
+        "volume": "10",
+        "author": "W Singhose",
+        "year": "2009",
+        "unstructured": "W. Singhose, Command shaping for flexible systems: A review of the first 50 years, International Journal of Precision Engineering and Manufacturing, 10 (4) (2009) 153–168.",
+        "journal-title": "International Journal of Precision Engineering and Manufacturing"
+      },
+      {
+        "key": "251_CR9",
+        "doi-asserted-by": "publisher",
+        "first-page": "1",
+        "DOI": "10.1016/j.ymssp.2022.109106",
+        "volume": "175",
+        "author": "S M Fasih ur Rehman",
+        "year": "2022",
+        "unstructured": "S. M. Fasih ur Rehman, Z. Mohamed, A. R. Husain, H. I. Jaafar, M. H. Shaheed and M. A. Abbasi, Input shaping with an adaptive scheme for swing control of an underactuated tower crane under payload hoisting and mass variations, Mechanical Systems and Signal Processing, 175 (2022) 1–15.",
+        "journal-title": "Mechanical Systems and Signal Processing"
+      },
+      {
+        "issue": "17",
+        "key": "251_CR10",
+        "doi-asserted-by": "publisher",
+        "first-page": "1",
+        "DOI": "10.3390/app13179637",
+        "volume": "13",
+        "author": "W Tang",
+        "year": "2023",
+        "unstructured": "W. Tang, R. Ma, W. Wang and H. Gao, Optimization-based input-shaping swing control of overhead cranes, Applied Sciences, 13 (17) (2023) 1–15.",
+        "journal-title": "Applied Sciences"
+      },
+      {
+        "issue": "6",
+        "key": "251_CR11",
+        "doi-asserted-by": "publisher",
+        "first-page": "1",
+        "DOI": "10.3390/s22062186",
+        "volume": "22",
+        "author": "M Kasprowiak",
+        "year": "2022",
+        "unstructured": "M. Kasprowiak, A. Parus and M. Hoffmann, Vibration suppression with use of input shaping control in machining, Sensors (Basel), 22 (6) (2022) 1–10.",
+        "journal-title": "Sensors (Basel)"
+      },
+      {
+        "key": "251_CR12",
+        "doi-asserted-by": "publisher",
+        "first-page": "35",
+        "DOI": "10.1016/j.rcim.2018.05.009",
+        "volume": "54",
+        "author": "J Kim",
+        "year": "2018",
+        "unstructured": "J. Kim and E. A. Croft, Preshaping input trajectories of industrial robots for vibration suppression, Robotics and Computer-Integrated Manufacturing, 54 (2018) 35–44.",
+        "journal-title": "Robotics and Computer-Integrated Manufacturing"
+      },
+      {
+        "issue": "1",
+        "key": "251_CR13",
+        "doi-asserted-by": "publisher",
+        "first-page": "1",
+        "DOI": "10.1186/s10033-022-00679-3",
+        "volume": "35",
+        "author": "X Shan",
+        "year": "2022",
+        "unstructured": "X. Shan, Y. Li, H. Liu and T. Huang, Residual vibration reduction of high-speed pick-and-place parallel robot using input shaping, Chinese Journal of Mechanical Engineering, 35 (1) (2022) 1–12.",
+        "journal-title": "Chinese Journal of Mechanical Engineering"
+      },
+      {
+        "key": "251_CR14",
+        "doi-asserted-by": "publisher",
+        "first-page": "1",
+        "DOI": "10.1016/j.conengprac.2018.06.021",
+        "volume": "79",
+        "author": "R Piedrafita",
+        "year": "2018",
+        "unstructured": "R. Piedrafita, D. Comín and J. R. Beltrán, Simulink® implementation and industrial test of input shaping techniques, Control Engineering Practice, 79 (2018) 1–21.",
+        "journal-title": "Control Engineering Practice"
+      },
+      {
+        "key": "251_CR15",
+        "doi-asserted-by": "publisher",
+        "first-page": "584",
+        "DOI": "10.1016/j.ymssp.2018.09.003",
+        "volume": "118",
+        "author": "H Ghorbani",
+        "year": "2019",
+        "unstructured": "H. Ghorbani, K. Alipour, B. Tarvirdizadeh and A. Hadi, Comparison of various input shaping methods in rest-to-rest motion of the end-effecter of a rigid-flexible robotic system with large deformations capability, Mechanical Systems and Signal Processing, 118 (2019) 584–602.",
+        "journal-title": "Mechanical Systems and Signal Processing"
+      },
+      {
+        "issue": "6",
+        "key": "251_CR16",
+        "first-page": "795",
+        "volume": "235",
+        "author": "H H Bilgic",
+        "year": "2020",
+        "unstructured": "H. H. Bilgic, C. Conker and H. Yavuz, Fuzzy logic–based decision support system for selection of optimum input shaping techniques in point-to-point motion systems, Proceedings of the Institution of Mechanical Engineers, Part I: Journal of Systems and Control Engineering, 235 (6) (2020) 795–808.",
+        "journal-title": "Proceedings of the Institution of Mechanical Engineers, Part I: Journal of Systems and Control Engineering"
+      },
+      {
+        "issue": "7",
+        "key": "251_CR17",
+        "doi-asserted-by": "publisher",
+        "first-page": "3075",
+        "DOI": "10.1109/TMTT.2023.3238543",
+        "volume": "71",
+        "author": "R Rehammar",
+        "year": "2023",
+        "unstructured": "R. Rehammar and S. Gasparinetti, Low-pass filter with ultrawide stopband for quantum computing applications, IEEE Transactions on Microwave Theory and Techniques, 71 (7) (2023) 3075–3080.",
+        "journal-title": "IEEE Transactions on Microwave Theory and Techniques"
+      },
+      {
+        "issue": "11",
+        "key": "251_CR18",
+        "doi-asserted-by": "publisher",
+        "first-page": "13845",
+        "DOI": "10.1109/TIE.2024.3368157",
+        "volume": "71",
+        "author": "Y Yao",
+        "year": "2024",
+        "unstructured": "Y. Yao, D. Xu, Y. Chen, F. Peng and Y. Huang, Robust notch filter-based active damping design for LCL-equipped high-speed PMSMs considering dual resonance problem, IEEE Transactions on Industrial Electronics, 71 (11) (2024) 13845–13854.",
+        "journal-title": "IEEE Transactions on Industrial Electronics"
+      },
+      {
+        "key": "251_CR19",
+        "doi-asserted-by": "publisher",
+        "first-page": "247",
+        "DOI": "10.1007/s42791-024-00084-y",
+        "volume": "6",
+        "author": "C-G Kang",
+        "year": "2024",
+        "unstructured": "C.-G. Kang and B. B. Kang, Multi-mode input shapers for eliminating residual vibrations, JMST Advances, 6 (2024) 247–256.",
+        "journal-title": "JMST Advances"
+      },
+      {
+        "issue": "6",
+        "key": "251_CR20",
+        "doi-asserted-by": "publisher",
+        "first-page": "1012",
+        "DOI": "10.2514/2.4343",
+        "volume": "21",
+        "author": "A K Banerjee",
+        "year": "1998",
+        "unstructured": "A. K. Banerjee and W. E. Singhose, Command shaping in tracking control of a two-link flexible robot, Journal of Guidance, Control, and Dynamics, 21 (6) (1998) 1012–1015.",
+        "journal-title": "Journal of Guidance, Control, and Dynamics"
+      },
+      {
+        "issue": "6",
+        "key": "251_CR21",
+        "doi-asserted-by": "publisher",
+        "first-page": "722",
+        "DOI": "10.1049/iet-cta.2007.0328",
+        "volume": "3",
+        "author": "Y G Sung",
+        "year": "2009",
+        "unstructured": "Y. G. Sung and W. E. Singhose, Robustness analysis of input shaping commands for two-mode flexible systems, IET Control Theory & Applications, 3 (6) (2009) 722–730.",
+        "journal-title": "IET Control Theory & Applications"
+      },
+      {
+        "key": "251_CR22",
+        "doi-asserted-by": "publisher",
+        "first-page": "677",
+        "DOI": "10.1016/j.ymssp.2018.06.005",
+        "volume": "115",
+        "author": "H I Jaafar",
+        "year": "2019",
+        "unstructured": "H. I. Jaafar, Z. Mohamed, M. A. Shamsudin, N. A. Mohd Subha, L. Ramli and A. M. Abdullahi, Model reference command shaping for vibration control of multimode flexible systems with application to a double-pendulum overhead crane, Mechanical Systems and Signal Processing, 115 (2019) 677–695.",
+        "journal-title": "Mechanical Systems and Signal Processing"
+      },
+      {
+        "issue": "6",
+        "key": "251_CR23",
+        "doi-asserted-by": "publisher",
+        "first-page": "1817",
+        "DOI": "10.3390/s18061817",
+        "volume": "18",
+        "author": "G Peláez",
+        "year": "2018",
+        "unstructured": "G. Peláez, J. Vaugan, P. Izquierdo, H. Rubio and J. C. García-Prada, Dynamics and embedded internet of things input shaping control for overhead cranes transporting multibody payloads, Sensors, 18 (6) (2018) 1817–1825.",
+        "journal-title": "Sensors"
+      },
+      {
+        "key": "251_CR24",
+        "doi-asserted-by": "publisher",
+        "first-page": "6270",
+        "DOI": "10.1109/ACC.2012.6315260",
+        "volume-title": "Proceedings of the 2012 American Control Conference (ACC)",
+        "author": "K C C Peng",
+        "year": "2012",
+        "unstructured": "K. C. C. Peng, W. Singhose and S. S. Gürleyük, Initial investigations of hand-motion crane control with double-pendulum pay-loads, Proceedings of the 2012 American Control Conference (ACC), Montreal, Canada, (2012) 6270–6275."
+      },
+      {
+        "key": "251_CR25",
+        "doi-asserted-by": "publisher",
+        "first-page": "1",
+        "DOI": "10.1016/j.mechmachtheory.2020.104072",
+        "volume": "155",
+        "author": "D K Thomsen",
+        "year": "2021",
+        "unstructured": "D. K. Thomsen, R. Søe-Knudsen, O. Balling and X. Zhang, Vibration control of industrial robot arms by multi-mode time-varying input shaping, Mechanism and Machine Theory, 155 (2021) 1–15.",
+        "journal-title": "Mechanism and Machine Theory"
+      },
+      {
+        "key": "251_CR26",
+        "doi-asserted-by": "publisher",
+        "first-page": "109202",
+        "DOI": "10.1016/j.automatica.2020.109202",
+        "volume": "121",
+        "author": "M Goubej",
+        "year": "2020",
+        "unstructured": "M. Goubej, T. Vyhlídal and M. Schlegel, Frequency weighted H2 optimization of multi-mode input shaper, Automatica, 121 (2020) 109202.",
+        "journal-title": "Automatica"
+      },
+      {
+        "issue": "5",
+        "key": "251_CR27",
+        "doi-asserted-by": "publisher",
+        "first-page": "1466",
+        "DOI": "10.1007/s40435-023-01280-9",
+        "volume": "12",
+        "author": "A M Abdullahi",
+        "year": "2024",
+        "unstructured": "A. M. Abdullahi, M. F. Hamza, Z. Mohammed, M. M. Bello, M. Attahir and F. A. Darma, Distributed delay adaptive output-based command shaping for different cable lengths of double-pendulum overhead cranes, International Journal of Dynamics and Control, 12 (5) (2024) 1466–1476.",
+        "journal-title": "International Journal of Dynamics and Control"
+      },
+      {
+        "key": "251_CR28",
+        "first-page": "705",
+        "volume-title": "Proceedings of the IEEE 12th Data Driven Control and Learning Systems Conference (DDCLS)",
+        "author": "M Sun",
+        "year": "2023",
+        "unstructured": "M. Sun and D. Liu, Adaptive input shaping control based on RLS for harvesting mechanical arm, Proceedings of the IEEE 12th Data Driven Control and Learning Systems Conference (DDCLS), Xiangtan, China (2023) 705–710."
+      },
+      {
+        "key": "251_CR29",
+        "first-page": "1",
+        "volume": "154",
+        "author": "S M Fasih ur Rehman",
+        "year": "2023",
+        "unstructured": "S. M. Fasih ur Rehman, H. Chen, A. R. Al-Ali, M. A. Khan and Z. Qamar, Adaptive input shaper for payload swing control of a 5-DOF tower crane with parameter uncertainties and obstacle avoidance, Automation in Construction, 154 (2023) 1–12.",
+        "journal-title": "Automation in Construction"
+      },
+      {
+        "key": "251_CR30",
+        "doi-asserted-by": "publisher",
+        "first-page": "277",
+        "DOI": "10.1016/j.jsv.2018.10.038",
+        "volume": "440",
+        "author": "Y Du",
+        "year": "2019",
+        "unstructured": "Y. Du, C. Wang, J. Lu and Y. Zhou, Vibration suppression using multi-impulse robust shaping method of zero vibration and derivative, Journal of Sound and Vibration, 440 (2019) 277–290.",
+        "journal-title": "Journal of Sound and Vibration"
+      },
+      {
+        "issue": "1",
+        "key": "251_CR31",
+        "doi-asserted-by": "publisher",
+        "first-page": "76",
+        "DOI": "10.1115/1.2894142",
+        "volume": "112",
+        "author": "N C Singer",
+        "year": "1990",
+        "unstructured": "N. C. Singer and W. P. Seering, Preshaping command inputs to reduce system vibration, Journal of Dynamic Systems, Measurement, and Control, 112 (1) (1990) 76–82.",
+        "journal-title": "Journal of Dynamic Systems, Measurement, and Control"
+      },
+      {
+        "issue": "4–5",
+        "key": "251_CR32",
+        "doi-asserted-by": "publisher",
+        "first-page": "797",
+        "DOI": "10.1016/j.jsv.2008.02.032",
+        "volume": "315",
+        "author": "J Vaughan",
+        "year": "2008",
+        "unstructured": "J. Vaughan, A. Yano and W. Singhose, Comparison of robust input shapers, Journal of Sound and Vibration, 315 (4–5) (2008) 797–815.",
+        "journal-title": "Journal of Sound and Vibration"
+      },
+      {
+        "issue": "2",
+        "key": "251_CR33",
+        "doi-asserted-by": "publisher",
+        "first-page": "654",
+        "DOI": "10.1115/1.2919428",
+        "volume": "116",
+        "author": "W Singhose",
+        "year": "1994",
+        "unstructured": "W. Singhose, W. Seering and N. Singer, Residual vibration reduction using vector diagrams to generate shaped inputs, Journal of Mechanical Design, 116 (2) (1994) 654–659.",
+        "journal-title": "Journal of Mechanical Design"
+      },
+      {
+        "issue": "5",
+        "key": "251_CR34",
+        "doi-asserted-by": "publisher",
+        "first-page": "2947",
+        "DOI": "10.21595/jve.2016.16725",
+        "volume": "18",
+        "author": "C Conker",
+        "year": "2016",
+        "unstructured": "C. Conker, H. Yavuz and H. H. Bilgic, A review of command shaping techniques for elimination of residual vibrations in flexible-joint manipulators, Journal of Vibroengineering, 18 (5) (2016) 2947–2958.",
+        "journal-title": "Journal of Vibroengineering"
+      }
+    ],
+    "container-title": [
+      "Journal of Mechanical Science and Technology"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://link.springer.com/content/pdf/10.1007/s12206-026-0251-8.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://link.springer.com/article/10.1007/s12206-026-0251-8",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://link.springer.com/content/pdf/10.1007/s12206-026-0251-8.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          16
+        ]
+      ],
+      "date-time": "2026-03-16T12:16:25Z",
+      "timestamp": 1773663385000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://link.springer.com/10.1007/s12206-026-0251-8"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          3
+        ]
+      ]
+    },
+    "references-count": 34,
+    "journal-issue": {
+      "issue": "3",
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            3
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "251"
+    ],
+    "URL": "https://doi.org/10.1007/s12206-026-0251-8",
+    "relation": {},
+    "ISSN": [
+      "1738-494X",
+      "1976-3824"
+    ],
+    "issn-type": [
+      {
+        "value": "1738-494X",
+        "type": "print"
+      },
+      {
+        "value": "1976-3824",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          3
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "9 June 2025",
+        "order": 1,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "24 October 2025",
+        "order": 2,
+        "name": "revised",
+        "label": "Revised",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "5 November 2025",
+        "order": 3,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "10 March 2026",
+        "order": 4,
+        "name": "first_online",
+        "label": "First Online",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      }
+    ]
+  },
+  "accepted": true
+}

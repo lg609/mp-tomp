@@ -1,0 +1,1069 @@
+{
+  "id": "E07",
+  "checked_at": "2026-12-06",
+  "source_title": "A Scoping Review of Energy Consumption in Industrial Robotics",
+  "source_url": "https://www.mdpi.com/2075-1702/13/7/542",
+  "endpoint": "https://api.crossref.org/works?query.title=A+Scoping+Review+of+Energy+Consumption+in+Industrial+Robotics&rows=3",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ],
+      "date-time": "2026-11-28T17:08:47Z",
+      "timestamp": 1795885727876,
+      "version": "4.11.3"
+    },
+    "reference-count": 112,
+    "publisher": "MDPI AG",
+    "issue": "7",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              6,
+              23
+            ]
+          ],
+          "date-time": "2025-06-23T00:00:00Z",
+          "timestamp": 1750636800000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Machines"
+    ],
+    "abstract": "<jats:p>The increasing adoption of industrial robots has significantly advanced manufacturing efficiency and flexibility. However, this expansion introduces new energy consumption challenges, especially as electricity has become the dominant energy source in automated systems. As the industrial sector faces rising energy costs and ambitious sustainability goals, understanding and minimizing the energy consumption of robotic systems is imperative. This review presents a structured analysis of energy consumption in industrial robots, linking mechanical design, actuation systems, and control strategies to their energetic effects. We first discuss different industrial robot types and their kinematic configurations, identifying how structural characteristics influence energy use. The article then categorizes energy consumption optimization strategies into software-based and hardware-based approaches. A comparative SWOT analysis highlights the strengths and limitations of each approach. The review also explores emerging trends such as DC microgrid integration. The future directions underline the need for standardized energy assessment frameworks and the development of hybrid optimization strategies that combine the reviewed approaches, suitable for being applied in real-world industrial robot applications. This work provides a comprehensive foundation for establishing best practices in energy consumption optimization for industrial robots.</jats:p>",
+    "DOI": "10.3390/machines13070542",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2025,
+          6,
+          23
+        ]
+      ],
+      "date-time": "2025-06-23T09:08:44Z",
+      "timestamp": 1750669724000
+    },
+    "page": "542",
+    "update-policy": "https://doi.org/10.3390/mdpi_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 23,
+    "title": [
+      "A Scoping Review of Energy Consumption in Industrial Robotics"
+    ],
+    "prefix": "10.3390",
+    "volume": "13",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0002-0990-7509",
+        "authenticated-orcid": false,
+        "given": "Johannes",
+        "family": "Muru",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Electrical Power Engineering and Mechatronics, Tallinn University of Technology, 19086 Tallinn, Estonia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8035-3970",
+        "authenticated-orcid": false,
+        "given": "Anton",
+        "family": "Rassõlkin",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Electrical Power Engineering and Mechatronics, Tallinn University of Technology, 19086 Tallinn, Estonia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "1968",
+    "published-online": {
+      "date-parts": [
+        [
+          2025,
+          6,
+          23
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "ref_1",
+        "unstructured": "IFR (2024, November 01). Record of 4 Million Robots in Factories Worldwide. Available online: https://ifr.org/ifr-press-releases/news/record-of-4-million-robots-working-in-factories-worldwide."
+      },
+      {
+        "key": "ref_2",
+        "unstructured": "(2021). Robotics—Vocabulary (Standard No. ISO 8373)."
+      },
+      {
+        "key": "ref_3",
+        "unstructured": "Parliament, E. (2024, November 15). Parliament Adopts New Rules to Boost Energy Savings|News|European Parliament. Available online: https://www.europarl.europa.eu/news/en/press-room/20230707IPR02421/parliament-adopts-new-rules-to-boost-energy-savings."
+      },
+      {
+        "key": "ref_4",
+        "unstructured": "Eurostat (2024, November 15). Final Energy Consumption in Industry—Detailed Statistics. Available online: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Final_energy_consumption_in_industry_-_detailed_statistics."
+      },
+      {
+        "key": "ref_5",
+        "unstructured": "IFR (2025, April 29). TOP 5 Global Robotics Trends 2025. Available online: https://ifr.org/ifr-press-releases/news/top-5-global-robotics-trends-2025."
+      },
+      {
+        "key": "ref_6",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Barosz, P., Gołda, G., and Kampa, A. (2020). Efficiency Analysis of Manufacturing Line with Industrial Robots and Human Operators. Appl. Sci., 10.",
+        "DOI": "10.3390/app10082862"
+      },
+      {
+        "key": "ref_7",
+        "doi-asserted-by": "crossref",
+        "first-page": "105837",
+        "DOI": "10.1016/j.eneco.2022.105837",
+        "article-title": "Robot adoption and energy performance: Evidence from Chinese industrial firms",
+        "volume": "107",
+        "author": "Huang",
+        "year": "2022",
+        "journal-title": "Energy Econ."
+      },
+      {
+        "key": "ref_8",
+        "doi-asserted-by": "crossref",
+        "first-page": "105748",
+        "DOI": "10.1016/j.eneco.2021.105748",
+        "article-title": "Assessing the impact of industrial robots on manufacturing energy intensity in 38 countries",
+        "volume": "105",
+        "author": "Wang",
+        "year": "2022",
+        "journal-title": "Energy Econ."
+      },
+      {
+        "key": "ref_9",
+        "unstructured": "Barnett, N., Costenaro, D., and Rohmund, I. (2017, January 15–18). Direct and Indirect Impacts of Robots on Future Electricity Load. Proceedings of the ACEEE Summer Study on Energy Efficiency in Industry, Denver, CO, USA."
+      },
+      {
+        "key": "ref_10",
+        "doi-asserted-by": "crossref",
+        "first-page": "122751",
+        "DOI": "10.1016/j.renene.2025.122751",
+        "article-title": "Pathways to stable economic policy: The role of industrial robotics and energy transition",
+        "volume": "244",
+        "author": "Liu",
+        "year": "2025",
+        "journal-title": "Renew. Energy"
+      },
+      {
+        "key": "ref_11",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Carabin, G., Wehrle, E., and Vidoni, R. (2017). A Review on Energy-Saving Optimization Methods for Robotic and Automatic Systems. Robotics, 6.",
+        "DOI": "10.3390/robotics6040039"
+      },
+      {
+        "key": "ref_12",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Sękala, A., Blaszczyk, T., Foit, K., and Kost, G. (2024). Selected Issues, Methods, and Trends in the Energy Consumption of Industrial Robots. Energies, 17.",
+        "DOI": "10.3390/en17030641"
+      },
+      {
+        "key": "ref_13",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Vásárhelyi, J., Salih, O.M., Rostum, H.M., and Benotsname, R. (2023). An Overview of Energies Problems in Robotic Systems. Energies, 16.",
+        "DOI": "10.3390/en16248060"
+      },
+      {
+        "key": "ref_14",
+        "unstructured": "Liu, X.J., Nie, Z., Yu, J., Xie, F., and Song, R. (2021, January 22–25). Review on Energy Consumption Optimization Methods of Typical Discrete Manufacturing Equipment. Proceedings of the Intelligent Robotics and Applications, Yantai, China."
+      },
+      {
+        "key": "ref_15",
+        "doi-asserted-by": "crossref",
+        "first-page": "92",
+        "DOI": "10.1109/TII.2016.2626472",
+        "article-title": "Energy Optimization of Robotic Cells",
+        "volume": "13",
+        "author": "Bukata",
+        "year": "2017",
+        "journal-title": "IEEE Trans. Ind. Inform."
+      },
+      {
+        "key": "ref_16",
+        "doi-asserted-by": "crossref",
+        "first-page": "n71",
+        "DOI": "10.1136/bmj.n71",
+        "article-title": "The PRISMA 2020 Statement: An Updated Guideline for Reporting Systematic Reviews",
+        "volume": "372",
+        "author": "Page",
+        "year": "2021",
+        "journal-title": "BMJ"
+      },
+      {
+        "key": "ref_17",
+        "doi-asserted-by": "crossref",
+        "first-page": "467",
+        "DOI": "10.7326/M18-0850",
+        "article-title": "PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation",
+        "volume": "169",
+        "author": "Tricco",
+        "year": "2018",
+        "journal-title": "Ann. Intern. Med."
+      },
+      {
+        "key": "ref_18",
+        "unstructured": "IFR (2025, April 10). Industrial Robots. Available online: https://ifr.org/industrial-robots."
+      },
+      {
+        "key": "ref_19",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Amiri, P., Müller, M., Southgate, M., Theodoridis, T., Wei, G., Richards-Brown, M., and Holderbaum, W. (2024). A Statistical Analysis of Commercial Articulated Industrial Robots and Cobots. J. Manuf. Mater. Process., 8.",
+        "DOI": "10.21203/rs.3.rs-3946319/v1"
+      },
+      {
+        "key": "ref_20",
+        "unstructured": "ABB (2025, May 20). IRB 160. Available online: https://new.abb.com/products/robotics/robots/articulated-robots/irb-1600."
+      },
+      {
+        "key": "ref_21",
+        "unstructured": "my.KUKA (2025, May 20). KR 6 R500 Z200-2. Available online: https://my.kuka.com/s/product/kr-6-r500-z2002/01t1i0000025DCIAA2."
+      },
+      {
+        "key": "ref_22",
+        "unstructured": "FESTO (2025, May 20). Three-Dimensional Gantry YXCR. Available online: https://www.festo.com/ee/en/p/three-dimensional-gantry-id_YXCR/."
+      },
+      {
+        "key": "ref_23",
+        "unstructured": "Bouri, M., and Clavel, R. (2010, January 7–9). The Linear Delta: Developments and Applications. Proceedings of the ISR 2010 (41st International Symposium on Robotics) and ROBOTIK 2010 (6th German Conference on Robotics), Munich, Germany."
+      },
+      {
+        "key": "ref_24",
+        "doi-asserted-by": "crossref",
+        "first-page": "595",
+        "DOI": "10.1115/1.2717228",
+        "article-title": "Type Synthesis of Parallel Mechanisms With Multiple Operation Modes",
+        "volume": "129",
+        "author": "Kong",
+        "year": "2006",
+        "journal-title": "J. Mech. Des."
+      },
+      {
+        "key": "ref_25",
+        "doi-asserted-by": "crossref",
+        "first-page": "104330",
+        "DOI": "10.1016/j.mechmachtheory.2021.104330",
+        "article-title": "Type Synthesis of Plane-Symmetric Deployable Grasping Parallel Mechanisms Using Constraint Force Parallelogram Law",
+        "volume": "161",
+        "author": "Jia",
+        "year": "2021",
+        "journal-title": "Mech. Mach. Theory"
+      },
+      {
+        "key": "ref_26",
+        "unstructured": "Igus (2025, May 20). 3-Axis Delta Robot. Available online: https://www.igus.com/product/22609?artNr=LCA-DR1000-03."
+      },
+      {
+        "key": "ref_27",
+        "unstructured": "FESTO (2025, May 20). Parallel Kinematic System, Delta Robot EXPT. Available online: https://www.festo.com/us/en/p/parallel-kinematic-system-delta-robot-id_EXPT/."
+      },
+      {
+        "key": "ref_28",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Liu, Y., Liang, L., Han, H., and Zhang, S. (2017). A Method of Energy-Optimal Trajectory Planning for Palletizing Robot. Math. Probl. Eng., 5862457.",
+        "DOI": "10.1155/2017/5862457"
+      },
+      {
+        "key": "ref_29",
+        "doi-asserted-by": "crossref",
+        "first-page": "464",
+        "DOI": "10.1007/s40430-018-1376-1",
+        "article-title": "Relevant factors for the energy consumption of industrial robots",
+        "volume": "40",
+        "author": "Garcia",
+        "year": "2018",
+        "journal-title": "J. Braz. Soc. Mech. Sci. Eng."
+      },
+      {
+        "key": "ref_30",
+        "doi-asserted-by": "crossref",
+        "first-page": "2065",
+        "DOI": "10.1007/s00170-020-06234-5",
+        "article-title": "Torque-based methodology and experimental implementation for industrial robot standby pose optimization",
+        "volume": "111",
+        "author": "Izagirre",
+        "year": "2020",
+        "journal-title": "Int. J. Adv. Manuf. Technol."
+      },
+      {
+        "key": "ref_31",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Boscariol, P., Caracciolo, R., Richiedei, D., and Trevisani, A. (2020). Energy Optimization of Functionally Redundant Robots through Motion Design. Appl. Sci., 10.",
+        "DOI": "10.3390/app10093022"
+      },
+      {
+        "key": "ref_32",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Boscariol, P., and Richiedei, D. (2019). Trajectory Design for Energy Savings in Redundant Robotic Cells. Robotics, 8.",
+        "DOI": "10.3390/robotics8010015"
+      },
+      {
+        "key": "ref_33",
+        "doi-asserted-by": "crossref",
+        "first-page": "102474",
+        "DOI": "10.1016/j.rcim.2022.102474",
+        "article-title": "Optimal design of a parallel assembling robot with large payload-to-mass ratio",
+        "volume": "80",
+        "author": "Ma",
+        "year": "2023",
+        "journal-title": "Robot. Comput.-Integr. Manuf."
+      },
+      {
+        "key": "ref_34",
+        "unstructured": "Khalil, W., and Dombre, E. (2004). Introduction to geometric and kinematic modeling of parallel robots. Modeling, Identification and Control of Robots, Elsevier Science & Technology. [1st ed.]."
+      },
+      {
+        "key": "ref_35",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Vodovozov, V., Lehtla, M., Raud, Z., Semjonova, N., and Petlenkov, E. (2024). Managing Energy Consumption of Linear Delta Robots Using Neural Network Models. Energies, 17.",
+        "DOI": "10.3390/en17164081"
+      },
+      {
+        "key": "ref_36",
+        "doi-asserted-by": "crossref",
+        "first-page": "213",
+        "DOI": "10.1007/978-3-030-58380-4_26",
+        "article-title": "Minimizing the Energy Consumption of a Delta Robot by Exploiting the Natural Dynamics",
+        "volume": "Volume 601",
+        "author": "Venture",
+        "year": "2021",
+        "journal-title": "ROMANSY 23—Robot Design, Dynamics and Control"
+      },
+      {
+        "key": "ref_37",
+        "unstructured": "Li, Y., and Bone, G. (August, January 29). Are Parallel Manipulators More Energy Efficient?. Proceedings of the the 2001 IEEE International Symposium on Computational Intelligence in Robotics and Automation, Banff, AB, Canada. Cat. No. 01EX515."
+      },
+      {
+        "key": "ref_38",
+        "doi-asserted-by": "crossref",
+        "first-page": "185",
+        "DOI": "10.1080/19397038.2017.1284280",
+        "article-title": "Industrial energy efficiency potentials: An assessment of three different robot concepts",
+        "volume": "10",
+        "author": "Permin",
+        "year": "2017",
+        "journal-title": "Int. J. Sustain. Eng."
+      },
+      {
+        "key": "ref_39",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Yigit, A., Breton, D., Zhou, Z., Laliberte, T., and Gosselin, C. (2023). Kinematic Analysis and Design of a Novel (6+3)-DoF Parallel Robot with Fixed Actuators. arXiv.",
+        "DOI": "10.1109/ICRA48891.2023.10160533"
+      },
+      {
+        "key": "ref_40",
+        "doi-asserted-by": "crossref",
+        "first-page": "2677",
+        "DOI": "10.1007/s00170-024-13496-w",
+        "article-title": "Dynamic Modelling and Energy-Efficiency Optimization in a 3-DOF Parallel Robot",
+        "volume": "132",
+        "author": "Fabris",
+        "year": "2024",
+        "journal-title": "Int. J. Adv. Manuf. Technol."
+      },
+      {
+        "key": "ref_41",
+        "doi-asserted-by": "crossref",
+        "first-page": "2122",
+        "DOI": "10.1109/TMECH.2024.3449754",
+        "article-title": "In-Link Actuators for Low-Inertia Robots",
+        "volume": "30",
+        "author": "Morikawa",
+        "year": "2024",
+        "journal-title": "IEEE/ASME Trans. Mechatron."
+      },
+      {
+        "key": "ref_42",
+        "doi-asserted-by": "crossref",
+        "first-page": "519",
+        "DOI": "10.1007/s40684-018-0058-x",
+        "article-title": "High Precision Reducers for Industrial Robots Driving 4th Industrial Revolution: State of Arts, Analysis, Design, Performance Evaluation and Perspective",
+        "volume": "5",
+        "author": "Pham",
+        "year": "2018",
+        "journal-title": "Int. J. Precis. Eng. Manuf.-Green Technol."
+      },
+      {
+        "key": "ref_43",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Peta, K., Suszyński, M., Wiśniewski, M., and Mitek, M. (2024). Analysis of Energy Consumption of Robotic Welding Stations. Sustainability, 16.",
+        "DOI": "10.3390/su16072837"
+      },
+      {
+        "key": "ref_44",
+        "first-page": "24349",
+        "article-title": "An energy-saving optimization method for robot laser welding systems based on multi-objective metaheuristic algorithms",
+        "volume": "13",
+        "author": "Zhou",
+        "year": "2025",
+        "journal-title": "J. Meas. Eng."
+      },
+      {
+        "key": "ref_45",
+        "doi-asserted-by": "crossref",
+        "first-page": "1198",
+        "DOI": "10.1109/TII.2023.3272692",
+        "article-title": "Online and Modular Energy Consumption Optimization of Industrial Robots",
+        "volume": "20",
+        "author": "Torayev",
+        "year": "2024",
+        "journal-title": "IEEE Trans. Ind. Inform."
+      },
+      {
+        "key": "ref_46",
+        "doi-asserted-by": "crossref",
+        "first-page": "206",
+        "DOI": "10.1016/j.procir.2016.03.241",
+        "article-title": "Energy Efficient Usage of Industrial Robots for Machining Processes",
+        "volume": "48",
+        "author": "Uhlmann",
+        "year": "2016",
+        "journal-title": "Procedia CIRP"
+      },
+      {
+        "key": "ref_47",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Almurib, H.A.F., Al-Qrimli, H.F., and Kumar, N. (2012, January 12–13). A review of application industrial robotic design. Proceedings of the 2011 Ninth International Conference on ICT and Knowledge Engineering, Bangkok, Thailand.",
+        "DOI": "10.1109/ICTKE.2012.6152387"
+      },
+      {
+        "key": "ref_48",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Šitum, Z. (2017, January 14–15). Fluid power drives in robotic systems. Proceedings of the International Conference Fluid Power 2017, Maribor, Slovenia.",
+        "DOI": "10.18690/978-961-286-086-8.2"
+      },
+      {
+        "key": "ref_49",
+        "unstructured": "Habibi, S., Richards, R., and Goldenberg, A. (July, January 29). Hydraulic actuator analysis for industrial robot multivariable control. Proceedings of the 1994 American Control Conference—ACC ’94, Baltimore, MD, USA."
+      },
+      {
+        "key": "ref_50",
+        "doi-asserted-by": "crossref",
+        "first-page": "25",
+        "DOI": "10.1109/37.745763",
+        "article-title": "Friction compensation for an industrial hydraulic robot",
+        "volume": "19",
+        "author": "Lischinsk",
+        "year": "1999",
+        "journal-title": "IEEE Control Syst."
+      },
+      {
+        "key": "ref_51",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Pustavrh, J., Hočevar, M., Podržaj, P., Trajkovski, A., and Majdič, F. (2023). Comparison of hydraulic, pneumatic and electric linear actuation systems. Sci. Rep., 13.",
+        "DOI": "10.1038/s41598-023-47602-x"
+      },
+      {
+        "key": "ref_52",
+        "doi-asserted-by": "crossref",
+        "first-page": "201",
+        "DOI": "10.3846/transport.2022.17110",
+        "article-title": "A systematic review on pneumatic gripping devices for industrial robots",
+        "volume": "37",
+        "author": "Mykhailyshyn",
+        "year": "2022",
+        "journal-title": "Transport"
+      },
+      {
+        "key": "ref_53",
+        "doi-asserted-by": "crossref",
+        "first-page": "59",
+        "DOI": "10.5772/50538",
+        "article-title": "Development and Control of a Pneumatic Robot Arm for Industrial Fields",
+        "volume": "9",
+        "author": "Maeda",
+        "year": "2012",
+        "journal-title": "Int. J. Adv. Robot. Syst."
+      },
+      {
+        "key": "ref_54",
+        "doi-asserted-by": "crossref",
+        "first-page": "42",
+        "DOI": "10.1186/s10033-019-0354-6",
+        "article-title": "Methods to Evaluate and Measure Power of Pneumatic System and Their Applications",
+        "volume": "32",
+        "author": "Shi",
+        "year": "2019",
+        "journal-title": "Chin. J. Mech. Eng."
+      },
+      {
+        "key": "ref_55",
+        "doi-asserted-by": "crossref",
+        "first-page": "396",
+        "DOI": "10.1016/j.egypro.2017.12.702",
+        "article-title": "Monitoring compressed air systems energy performance in industrial production: Lesson learned from an explorative study in large and energy-intensive industrial firms",
+        "volume": "143",
+        "author": "Salvatori",
+        "year": "2017",
+        "journal-title": "Energy Procedia"
+      },
+      {
+        "key": "ref_56",
+        "doi-asserted-by": "crossref",
+        "first-page": "798",
+        "DOI": "10.1109/TASE.2013.2285813",
+        "article-title": "Energy Efficient Use of Multirobot Production Lines in the Automotive Industry: Detailed System Modeling and Optimization",
+        "volume": "11",
+        "author": "Meike",
+        "year": "2014",
+        "journal-title": "IEEE Trans. Autom. Sci. Eng."
+      },
+      {
+        "key": "ref_57",
+        "doi-asserted-by": "crossref",
+        "first-page": "311",
+        "DOI": "10.1016/j.promfg.2017.07.111",
+        "article-title": "Analysis of the Energy Consumption of a Novel DC Power Supplied Industrial Robot",
+        "volume": "11",
+        "author": "Grebers",
+        "year": "2017",
+        "journal-title": "Procedia Manuf."
+      },
+      {
+        "key": "ref_58",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Gutwald, B., Liu, H., Barth, M., Reichenstein, T., Römer, P., and Franke, J. (2024, January 8–10). Conversion of Industrial Robots to DC Power Supply: Efficiency, Protection Concepts and Recuperation Potential. Proceedings of the 2024 IEEE 3rd Industrial Electronics Society Annual On-Line Conference (ONCON), Virtual Event.",
+        "DOI": "10.1109/ONCON62778.2024.10931447"
+      },
+      {
+        "key": "ref_59",
+        "first-page": "194",
+        "article-title": "DC Microgrid for Robotic Manufacturing—Field demonstration and laboratory experience",
+        "volume": "17",
+        "author": "Senfelds",
+        "year": "2024",
+        "journal-title": "RE&PQJ"
+      },
+      {
+        "key": "ref_60",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Meike, D., and Ribickis, L. (2011, January 10–12). Recuperated energy savings potential and approaches in industrial robotics. Proceedings of the 2011 IEEE International Conference on Automation Science and Engineering, Shanghai, China.",
+        "DOI": "10.1109/CASE.2011.6042435"
+      },
+      {
+        "key": "ref_61",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Meike, D., Senfelds, A., and Ribickis, L. (2013, January 10–13). Power converter for DC bus sharing to increase the energy efficiency in drive systems. Proceedings of the IECON 2013—39th Annual Conference of the IEEE Industrial Electronics Society, Vienna, Austria.",
+        "DOI": "10.1109/IECON.2013.6700329"
+      },
+      {
+        "key": "ref_62",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Siciliano, B., and Khatib, O. (2016). Dynamics. Springer Handbook of Robotics, Springer. [2nd ed.]. Springer Handbooks.",
+        "DOI": "10.1007/978-3-319-32552-1"
+      },
+      {
+        "key": "ref_63",
+        "unstructured": "Park, S.B., Kim, H.S., Song, C., and Kim, K.J. (2013, January 24–26). Dynamics Modeling of a Delta-Type Parallel Robot. Proceedings of the IEEE ISR 2013, Seoul, Republic of Korea."
+      },
+      {
+        "key": "ref_64",
+        "unstructured": "Thanh, T.D., Kotlarski, J., Heimann, B., and Ortmaier, T. (2009, January 14–17). On the Inverse Dynamics Problem of General Parallel Robots. Proceedings of the 2009 IEEE International Conference on Mechatronics, Malaga, Spain."
+      },
+      {
+        "key": "ref_65",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Lynch, K.M., and Park, F.C. (2017). Modern Robotics, Cambridge University Press.",
+        "DOI": "10.1017/9781316661239"
+      },
+      {
+        "key": "ref_66",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Mekuria, F., Nigussie, E., Dargie, W., Edward, M., and Tegegne, T. (2017, January 25–27). Mathematical Modeling and Dynamic Simulation of Gantry Robot Using Bond Graph. Proceedings of the Information and Communication Technology for Development for Africa, Bahir Dar, Ethiopia.",
+        "DOI": "10.1007/978-3-319-95153-9"
+      },
+      {
+        "key": "ref_67",
+        "unstructured": "(1998). Manipulating Industrial Robots—Performance Criteria and Related Test Methods (Standard No. ISO 9283)."
+      },
+      {
+        "key": "ref_68",
+        "unstructured": "(2025, April 11). IRB 1660ID|ABB. Available online: https://new.abb.com/products/robotics/robots/articulated-robots/irb-1660id."
+      },
+      {
+        "key": "ref_69",
+        "unstructured": "(2013). Energy performance for industrial robots (Standard No. VDMA 24608). Available online: https://www.dinmedia.de/en/technical-rule/vdma-24608/197844344."
+      },
+      {
+        "key": "ref_70",
+        "doi-asserted-by": "crossref",
+        "first-page": "102046",
+        "DOI": "10.1016/j.rcim.2020.102046",
+        "article-title": "Extensive experimental investigation for the optimization of the energy consumption of a high payload industrial robot with open research dataset",
+        "volume": "68",
+        "author": "Gadaleta",
+        "year": "2021",
+        "journal-title": "Robot. Comput.-Integr. Manuf."
+      },
+      {
+        "key": "ref_71",
+        "doi-asserted-by": "crossref",
+        "first-page": "251",
+        "DOI": "10.1016/j.promfg.2018.02.118",
+        "article-title": "A method for energetic comparison of 6-axis industrial robots and its further scope for resource-efficient plant design",
+        "volume": "21",
+        "author": "Findeisen",
+        "year": "2018",
+        "journal-title": "Procedia Manuf."
+      },
+      {
+        "key": "ref_72",
+        "doi-asserted-by": "crossref",
+        "first-page": "122",
+        "DOI": "10.1016/j.procir.2014.10.085",
+        "article-title": "Methodology for Creation a Reference Trajectory for Energetic Comparability of Industrial Robots in Body Shop",
+        "volume": "23",
+        "author": "Todtermuschke",
+        "year": "2014",
+        "journal-title": "Procedia CIRP"
+      },
+      {
+        "key": "ref_73",
+        "doi-asserted-by": "crossref",
+        "first-page": "996",
+        "DOI": "10.1080/19397038.2020.1805040",
+        "article-title": "Energy consumption parameter analysis of industrial robots using design of experiment methodology",
+        "volume": "14",
+        "author": "Luong",
+        "year": "2021",
+        "journal-title": "Int. J. Sustain. Eng."
+      },
+      {
+        "key": "ref_74",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Carabin, G., and Scalera, L. (2020). On the Trajectory Planning for Energy Efficiency in Industrial Robotic Systems †. Robotics, 9.",
+        "DOI": "10.3390/robotics9040089"
+      },
+      {
+        "key": "ref_75",
+        "doi-asserted-by": "crossref",
+        "first-page": "326",
+        "DOI": "10.1016/j.mechatronics.2013.01.013",
+        "article-title": "A method for reducing the energy consumption of pick-and-place industrial robots",
+        "volume": "23",
+        "author": "Pellicciari",
+        "year": "2013",
+        "journal-title": "Mechatronics"
+      },
+      {
+        "key": "ref_76",
+        "doi-asserted-by": "crossref",
+        "first-page": "67",
+        "DOI": "10.1016/j.rcim.2004.04.003",
+        "article-title": "Optimal robot task scheduling based on genetic algorithms",
+        "volume": "21",
+        "author": "Zacharia",
+        "year": "2005",
+        "journal-title": "Robot. Comput.-Integr. Manuf."
+      },
+      {
+        "key": "ref_77",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Pupa, A., Van Dijk, W., Brekelmans, C., and Secchi, C. (2022). A Resilient and Effective Task Scheduling Approach for Industrial Human-Robot Collaboration. Sensors, 22.",
+        "DOI": "10.3390/s22134901"
+      },
+      {
+        "key": "ref_78",
+        "doi-asserted-by": "crossref",
+        "first-page": "107300",
+        "DOI": "10.1016/j.engappai.2023.107300",
+        "article-title": "Robust and efficient task scheduling for robotics applications with reinforcement learning",
+        "volume": "127",
+        "author": "Tejer",
+        "year": "2024",
+        "journal-title": "Eng. Appl. Artif. Intell."
+      },
+      {
+        "key": "ref_79",
+        "doi-asserted-by": "crossref",
+        "first-page": "423",
+        "DOI": "10.1109/TASE.2011.2182509",
+        "article-title": "Modeling and Optimization of Energy Consumption in Cooperative Multi-Robot Systems",
+        "volume": "9",
+        "author": "Vergnano",
+        "year": "2012",
+        "journal-title": "IEEE Trans. Autom. Sci. Eng."
+      },
+      {
+        "key": "ref_80",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Meike, D., Pellicciari, M., Berselli, G., Vergnano, A., and Ribickis, L. (2012, January 20–24). Increasing the energy efficiency of multi-robot production lines in the automotive industry. Proceedings of the 2012 IEEE International Conference on Automation Science and Engineering (CASE), Seoul, Republic of Korea.",
+        "DOI": "10.1109/CoASE.2012.6386391"
+      },
+      {
+        "key": "ref_81",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Hansen, C., Oltjen, J., Meike, D., and Ortmaier, T. (2012, January 20–24). Enhanced approach for energy-efficient trajectory generation of industrial robots. Proceedings of the 2012 IEEE International Conference on Automation Science and Engineering (CASE), Seoul, Republic of Korea.",
+        "DOI": "10.1109/CoASE.2012.6386343"
+      },
+      {
+        "key": "ref_82",
+        "doi-asserted-by": "crossref",
+        "first-page": "107441",
+        "DOI": "10.1109/ACCESS.2023.3320143",
+        "article-title": "Energy Efficient Path and Trajectory Optimization of Manipulators With Task Deadline Constraints",
+        "volume": "11",
+        "author": "Otani",
+        "year": "2023",
+        "journal-title": "IEEE Access"
+      },
+      {
+        "key": "ref_83",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Garriz, C., and Domingo, R. (2022). Trajectory Optimization in Terms of Energy and Performance of an Industrial Robot in the Manufacturing Industry. Sensors, 22.",
+        "DOI": "10.3390/s22197538"
+      },
+      {
+        "key": "ref_84",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Knöchelmann, E., Steinke, D., Greenyer, J., Spindeldreier, S., and Ortmaier, T. (2020). Trajectory Optimization Methods for Robotic Cells Considering Energy Efficiency and Collisions. Annals of Scientific Society for Assembly, Handling and Industrial Robotics, Springer.",
+        "DOI": "10.1007/978-3-662-61755-7_21"
+      },
+      {
+        "key": "ref_85",
+        "doi-asserted-by": "crossref",
+        "first-page": "11436",
+        "DOI": "10.1109/TIE.2021.3118367",
+        "article-title": "An Efficient Computation for Energy Optimization of Robot Trajectory",
+        "volume": "69",
+        "author": "Li",
+        "year": "2022",
+        "journal-title": "IEEE Trans. Ind. Electron."
+      },
+      {
+        "key": "ref_86",
+        "doi-asserted-by": "crossref",
+        "first-page": "5969512",
+        "DOI": "10.1155/2024/5969512",
+        "article-title": "Review on Motion Planning of Robotic Manipulator in Dynamic Environments",
+        "volume": "2024",
+        "author": "Liu",
+        "year": "2024",
+        "journal-title": "J. Sens."
+      },
+      {
+        "key": "ref_87",
+        "doi-asserted-by": "crossref",
+        "first-page": "103664",
+        "DOI": "10.1016/j.mechmachtheory.2019.103664",
+        "article-title": "Real-Time Trajectory Planning Based on Joint-Decoupled Optimization in Human-Robot Interaction",
+        "volume": "144",
+        "author": "Zhang",
+        "year": "2020",
+        "journal-title": "Mech. Mach. Theory"
+      },
+      {
+        "key": "ref_88",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Aziz, M.A.S., Zhanibek, M., Elsayed, A.S.A., AbdulRazic, M.O.M., Yahya, S., Almurib, H.A., and Moghavvemi, M. (2016, January 2–6). Design and analysis of a proposed light weight three DOF planar industrial manipulator. Proceedings of the 2016 IEEE Industry Applications Society Annual Meeting, Portland, OR, USA.",
+        "DOI": "10.1109/IAS.2016.7731858"
+      },
+      {
+        "key": "ref_89",
+        "doi-asserted-by": "crossref",
+        "first-page": "1358",
+        "DOI": "10.1109/TRO.2017.2732354",
+        "article-title": "Anthropomorphic Low-Inertia High-Stiffness Manipulator for High-Speed Safe Interaction",
+        "volume": "33",
+        "author": "Kim",
+        "year": "2017",
+        "journal-title": "IEEE Trans. Robot."
+      },
+      {
+        "key": "ref_90",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Nguyen, V.P., Chow, W.T., Dhyan, S.B., Zhang, B., Han, B.S., and Wong, H.Y.A. (2024). Low-Cost Cable-Driven Robot Arm with Low-Inertia Movement and Long-Term Cable Durability. Robotics, 13.",
+        "DOI": "10.3390/robotics13090128"
+      },
+      {
+        "key": "ref_91",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Jia, J., and Sun, X. (2023). Structural Optimization Design of a Six-Degrees-of-Freedom Serial Robot with Integrated Topology and Dimensional Parameters. Sensors, 23.",
+        "DOI": "10.3390/s23167183"
+      },
+      {
+        "key": "ref_92",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Yin, H., Huang, S., He, M., and Li, J. (2016, January 5–7). An overall structure optimization for a light-weight robotic arm. Proceedings of the 2016 IEEE 11th Conference on Industrial Electronics and Applications (ICIEA), Hefei, China.",
+        "DOI": "10.1109/ICIEA.2016.7603872"
+      },
+      {
+        "key": "ref_93",
+        "doi-asserted-by": "crossref",
+        "first-page": "104072",
+        "DOI": "10.1016/j.mechmachtheory.2020.104072",
+        "article-title": "Vibration Control of Industrial Robot Arms by Multi-Mode Time-Varying Input Shaping",
+        "volume": "155",
+        "author": "Thomsen",
+        "year": "2021",
+        "journal-title": "Mech. Mach. Theory"
+      },
+      {
+        "key": "ref_94",
+        "first-page": "95",
+        "article-title": "Utilization of Regeneration Energy in Industrial Robots System",
+        "volume": "31",
+        "author": "Rankis",
+        "year": "2013",
+        "journal-title": "Enerģētika Un Elektrotehnika"
+      },
+      {
+        "key": "ref_95",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Palomba, I., Wehrle, E., Carabin, G., and Vidoni, R. (2020). Minimization of the Energy Consumption in Industrial Robots through Regenerative Drives and Optimally Designed Compliant Elements. Appl. Sci., 10.",
+        "DOI": "10.3390/app10217475"
+      },
+      {
+        "key": "ref_96",
+        "first-page": "49",
+        "article-title": "Energy efficiency in a 4-DOF parallel robot featuring compliant elements",
+        "volume": "20",
+        "author": "Scalera",
+        "year": "2019",
+        "journal-title": "Int. J. Mech. Control"
+      },
+      {
+        "key": "ref_97",
+        "unstructured": "Khalaf, P., and Richter, H. (2018). Trajectory Optimization of Robots with Regenerative Drive Systems: Numerical and Experimental Results. arXiv."
+      },
+      {
+        "key": "ref_98",
+        "doi-asserted-by": "crossref",
+        "first-page": "451",
+        "DOI": "10.1016/j.cirp.2016.04.024",
+        "article-title": "Optimized joint motion planning for redundant industrial robots",
+        "volume": "65",
+        "year": "2016",
+        "journal-title": "CIRP Ann."
+      },
+      {
+        "key": "ref_99",
+        "doi-asserted-by": "crossref",
+        "first-page": "345",
+        "DOI": "10.1007/s40684-015-0042-7",
+        "article-title": "Energy-saving method of parallel mechanism by redundant actuation",
+        "volume": "2",
+        "author": "Lee",
+        "year": "2015",
+        "journal-title": "Int. J. Precis. Eng. Manuf.-Green Technol."
+      },
+      {
+        "key": "ref_100",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Di Martino, A., Miraftabzadeh, S.M., and Longo, M. (2022). Strategies for the Modelisation of Electric Vehicle Energy Consumption: A Review. Energies, 15.",
+        "DOI": "10.3390/en15218115"
+      },
+      {
+        "key": "ref_101",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Weiss, M., Winbush, T., Newman, A., and Helmers, E. (2024). Energy Consumption of Electric Vehicles in Europe. Sustainability, 16.",
+        "DOI": "10.20944/preprints202406.1974.v1"
+      },
+      {
+        "key": "ref_102",
+        "unstructured": "Björkman, M., and NORRLÖF, M. (2011). A Method for Reducing the Energy Consumption of an Industrial Robot and an Industrial Robot System. (WO WO2011042293A1)."
+      },
+      {
+        "key": "ref_103",
+        "doi-asserted-by": "crossref",
+        "first-page": "116",
+        "DOI": "10.1007/s44163-024-00211-7",
+        "article-title": "AI-driven approaches for optimizing power consumption: A comprehensive survey",
+        "volume": "4",
+        "author": "Biswas",
+        "year": "2024",
+        "journal-title": "Discov. Artif. Intell."
+      },
+      {
+        "key": "ref_104",
+        "doi-asserted-by": "crossref",
+        "first-page": "253",
+        "DOI": "10.1007/s41315-023-00274-2",
+        "article-title": "A review of recent trend in motion planning of industrial robots",
+        "volume": "7",
+        "author": "Tamizi",
+        "year": "2023",
+        "journal-title": "Int. J. Intell. Robot. Appl."
+      },
+      {
+        "key": "ref_105",
+        "doi-asserted-by": "crossref",
+        "first-page": "107",
+        "DOI": "10.1016/j.procir.2017.03.095",
+        "article-title": "Motion Planning for Industrial Robots using Reinforcement Learning",
+        "volume": "63",
+        "author": "Meyes",
+        "year": "2017",
+        "journal-title": "Procedia CIRP"
+      },
+      {
+        "key": "ref_106",
+        "doi-asserted-by": "crossref",
+        "first-page": "8491",
+        "DOI": "10.1007/s11071-024-10510-4",
+        "article-title": "Energy-efficient trajectory planning for a class of industrial robots using parallel deep reinforcement learning",
+        "volume": "113",
+        "author": "Wang",
+        "year": "2025",
+        "journal-title": "Nonlinear Dyn."
+      },
+      {
+        "key": "ref_107",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Yao, M., Su, Y., Shao, Z., and Huo, Y. (2023, January 13–15). Data-driven Energy Evaluation and Optimization Method for Industrial Robots. Proceedings of the 2023 8th International Conference on Automation, Control and Robotics Engineering (CACRE), Hong Kong, China.",
+        "DOI": "10.1109/CACRE58689.2023.10208587"
+      },
+      {
+        "key": "ref_108",
+        "doi-asserted-by": "crossref",
+        "first-page": "124862",
+        "DOI": "10.1016/j.jclepro.2020.124862",
+        "article-title": "A data-driven method for optimizing the energy consumption of industrial robots",
+        "volume": "285",
+        "author": "Zhang",
+        "year": "2021",
+        "journal-title": "J. Clean. Prod."
+      },
+      {
+        "key": "ref_109",
+        "doi-asserted-by": "crossref",
+        "first-page": "137",
+        "DOI": "10.1016/j.jmsy.2023.07.009",
+        "article-title": "Energy consumption prediction and optimization of industrial robots based on LSTM",
+        "volume": "70",
+        "author": "Jiang",
+        "year": "2023",
+        "journal-title": "J. Manuf. Syst."
+      },
+      {
+        "key": "ref_110",
+        "doi-asserted-by": "crossref",
+        "first-page": "125604",
+        "DOI": "10.1016/j.eswa.2024.125604",
+        "article-title": "Industrial Robot Energy Consumption Model Identification: A Coupling Model-Driven and Data-Driven Paradigm",
+        "volume": "262",
+        "author": "Jiang",
+        "year": "2025",
+        "journal-title": "Expert Syst. Appl."
+      },
+      {
+        "key": "ref_111",
+        "unstructured": "Dona’, D., Franzese, G., Della Santina, C., Boscariol, P., and Lenzo, B. (2025). Real-Time Generation of Near-Minimum-Energy Trajectories via Constraint-Informed Residual Learning. arXiv."
+      },
+      {
+        "key": "ref_112",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Chang, Q., Yuan, T., Li, H., Chen, Y., Wang, X., Gao, S., Ren, H., Zhao, X., and Wang, L. (2024). A Data-Driven Method for Predicting and Optimizing Industrial Robot Energy Consumption Under Unknown Load Conditions. Actuators, 13.",
+        "DOI": "10.3390/act13120516"
+      }
+    ],
+    "container-title": [
+      "Machines"
+    ],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://www.mdpi.com/2075-1702/13/7/542/pdf",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          9
+        ]
+      ],
+      "date-time": "2025-10-09T17:56:52Z",
+      "timestamp": 1760032612000
+    },
+    "score": 40.389862,
+    "resource": {
+      "primary": {
+        "URL": "https://www.mdpi.com/2075-1702/13/7/542"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          6,
+          23
+        ]
+      ]
+    },
+    "references-count": 112,
+    "journal-issue": {
+      "issue": "7",
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            7
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "machines13070542"
+    ],
+    "URL": "https://doi.org/10.3390/machines13070542",
+    "ISSN": [
+      "2075-1702"
+    ],
+    "issn-type": [
+      {
+        "value": "2075-1702",
+        "type": "electronic"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          6,
+          23
+        ]
+      ]
+    }
+  },
+  "accepted": true
+}

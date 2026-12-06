@@ -1,0 +1,129 @@
+{
+  "id": "D20",
+  "checked_at": "2026-12-06",
+  "source_title": "Jerk-limited Real-time Trajectory Generation with Arbitrary Target States",
+  "source_url": "https://arxiv.org/abs/2105.04830",
+  "endpoint": "https://api.crossref.org/works?query.title=Jerk-limited+Real-time+Trajectory+Generation+with+Arbitrary+Target+States&rows=3",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          3
+        ]
+      ],
+      "date-time": "2026-12-03T16:27:31Z",
+      "timestamp": 1796315251992,
+      "version": "4.11.3"
+    },
+    "reference-count": 0,
+    "publisher": "Robotics: Science and Systems Foundation",
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "DOI": "10.15607/rss.2021.xvii.015",
+    "type": "proceedings-article",
+    "created": {
+      "date-parts": [
+        [
+          2021,
+          6,
+          27
+        ]
+      ],
+      "date-time": "2021-06-27T09:30:56Z",
+      "timestamp": 1624786256000
+    },
+    "source": "Crossref",
+    "is-referenced-by-count": 101,
+    "title": [
+      "Jerk-limited Real-time Trajectory Generation with Arbitrary Target States"
+    ],
+    "prefix": "10.15607",
+    "author": [
+      {
+        "given": "Lars",
+        "family": "Berscheid",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Torsten",
+        "family": "Kroeger",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "6920",
+    "published-online": {
+      "date-parts": [
+        [
+          2021,
+          7,
+          12
+        ]
+      ]
+    },
+    "event": {
+      "name": "Robotics: Science and Systems 2021",
+      "acronym": "RSS2021"
+    },
+    "container-title": [
+      "Robotics: Science and Systems XVII"
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2021,
+          6,
+          27
+        ]
+      ],
+      "date-time": "2021-06-27T09:31:10Z",
+      "timestamp": 1624786270000
+    },
+    "score": 64.743385,
+    "resource": {
+      "primary": {
+        "URL": "http://www.roboticsproceedings.org/rss17/p015.pdf"
+      }
+    },
+    "proceedings-subject": "Robotics",
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          7,
+          12
+        ]
+      ]
+    },
+    "references-count": 0,
+    "URL": "https://doi.org/10.15607/rss.2021.xvii.015",
+    "published": {
+      "date-parts": [
+        [
+          2021,
+          7,
+          12
+        ]
+      ]
+    }
+  },
+  "accepted": true
+}

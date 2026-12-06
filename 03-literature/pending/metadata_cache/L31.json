@@ -1,0 +1,389 @@
+{
+  "id": "L31",
+  "checked_at": "2026-12-06",
+  "source_title": "Learning MPC for iterative tasks: computationally efficient linear-system formulation（题名待核）",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S2405896317306523",
+  "endpoint": "https://api.crossref.org/works?query.title=Learning+MPC+for+iterative+tasks%3A+computationally+efficient+linear-system+formulation%EF%BC%88%E9%A2%98%E5%90%8D%E5%BE%85%E6%A0%B8%EF%BC%89&rows=3",
+  "score": 0.7529411764705882,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          6
+        ]
+      ],
+      "date-time": "2026-09-06T20:44:34Z",
+      "timestamp": 1788727474924,
+      "version": "build-2803163510"
+    },
+    "reference-count": 15,
+    "publisher": "Elsevier BV",
+    "issue": "1",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2017,
+              7,
+              1
+            ]
+          ],
+          "date-time": "2017-07-01T00:00:00Z",
+          "timestamp": 1498867200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2017,
+              7,
+              1
+            ]
+          ],
+          "date-time": "2017-07-01T00:00:00Z",
+          "timestamp": 1498867200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "IFAC-PapersOnLine"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2017,
+          7
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.ifacol.2017.08.324",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2017,
+          10,
+          19
+        ]
+      ],
+      "date-time": "2017-10-19T09:36:44Z",
+      "timestamp": 1508405804000
+    },
+    "page": "3142-3147",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 54,
+    "title": [
+      "Learning Model Predictive Control for Iterative Tasks: A Computationally Efficient Approach for Linear System"
+    ],
+    "prefix": "10.1016",
+    "volume": "50",
+    "author": [
+      {
+        "given": "Ugo",
+        "family": "Rosolia",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Francesco",
+        "family": "Borrelli",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "key": "10.1016/j.ifacol.2017.08.324_bib0001",
+        "series-title": "Constrained optimal control of linear and hybrid systems, volume 290",
+        "author": "Borrelli",
+        "year": "2003"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.ifacol.2017.08.324_bib0002",
+        "doi-asserted-by": "crossref",
+        "first-page": "96",
+        "DOI": "10.1109/MCS.2006.1636313",
+        "article-title": "A survey of iterative learning control",
+        "volume": "26",
+        "author": "Bristow",
+        "year": "2006",
+        "journal-title": "IEEE Control Systems"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.ifacol.2017.08.324_bib0003",
+        "first-page": "335",
+        "article-title": "Model predictive control: theory and practice-a survey",
+        "volume": "25",
+        "author": "Garcia",
+        "year": "1989",
+        "journal-title": "Auto-matica"
+      },
+      {
+        "issue": "11",
+        "key": "10.1016/j.ifacol.2017.08.324_bib0004",
+        "doi-asserted-by": "crossref",
+        "first-page": "2542",
+        "DOI": "10.1109/TAC.2010.2047437",
+        "article-title": "Polytopic approximation of explicit model predictive controllers",
+        "volume": "55",
+        "author": "Jones",
+        "year": "2010",
+        "journal-title": "IEEE Transactions on Automatic Control"
+      },
+      {
+        "issue": "10",
+        "key": "10.1016/j.ifacol.2017.08.324_bib0005",
+        "doi-asserted-by": "crossref",
+        "first-page": "1306",
+        "DOI": "10.1016/j.conengprac.2006.11.013",
+        "article-title": "Iterative learning control applied to batch processes: An overview",
+        "volume": "15",
+        "author": "Lee",
+        "year": "2007",
+        "journal-title": "Control Engineering Practice"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.ifacol.2017.08.324_bib0006",
+        "doi-asserted-by": "crossref",
+        "first-page": "641",
+        "DOI": "10.1016/S0005-1098(99)00194-6",
+        "article-title": "Model-based iterative learning control with a quadratic criterion for time-varying linear systems",
+        "volume": "36",
+        "author": "Lee",
+        "year": "2000",
+        "journal-title": "Automatica"
+      },
+      {
+        "issue": "10",
+        "key": "10.1016/j.ifacol.2017.08.324_bib0007",
+        "doi-asserted-by": "crossref",
+        "first-page": "1928",
+        "DOI": "10.1109/TAC.2000.881002",
+        "article-title": "Convergence of constrained model-based predictive control for batch processes",
+        "volume": "45",
+        "author": "Lee",
+        "year": "2000",
+        "journal-title": "IEEE Transactions on Automatic Control"
+      },
+      {
+        "key": "10.1016/j.ifacol.2017.08.324_bib0008",
+        "series-title": "Yalmip: A toolbox for modeling and optimization in matlab. In Computer Aided Control Systems Design, 2004 IEEE International Symposium on, 284–289",
+        "author": "Lofberg",
+        "year": "2004"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.ifacol.2017.08.324_bib0009",
+        "doi-asserted-by": "crossref",
+        "first-page": "789",
+        "DOI": "10.1016/S0005-1098(99)00214-9",
+        "article-title": "Constrained model predictive control: Stability and optimality",
+        "volume": "36",
+        "author": "Mayne",
+        "year": "2000",
+        "journal-title": "Automatica"
+      },
+      {
+        "key": "10.1016/j.ifacol.2017.08.324_bib0010",
+        "unstructured": "Rosolia, U. and Borrelli, F. (2016). Learning model predictive control for iterative tasks. Submitted, available at https://arxiv.org/abs/1609.01387."
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.ifacol.2017.08.324_bib0011",
+        "doi-asserted-by": "crossref",
+        "first-page": "1505",
+        "DOI": "10.1109/TCST.2014.2377777",
+        "article-title": "An efficient minimum-time trajectory generation strategy for two-track car vehicles",
+        "volume": "23",
+        "author": "Rucco",
+        "year": "2015",
+        "journal-title": "IEEE Transactions on Control Systems Technology"
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.ifacol.2017.08.324_bib0012",
+        "doi-asserted-by": "crossref",
+        "first-page": "1073",
+        "DOI": "10.1080/00423114.2011.586707",
+        "article-title": "Vehicle dynamics applications of optimal control theory",
+        "volume": "49",
+        "author": "Sharp",
+        "year": "2011",
+        "journal-title": "Vehicle System Dynamics"
+      },
+      {
+        "issue": "13",
+        "key": "10.1016/j.ifacol.2017.08.324_bib0013",
+        "doi-asserted-by": "crossref",
+        "first-page": "193",
+        "DOI": "10.1016/j.ifacol.2016.07.950",
+        "article-title": "Extremum seeking-based iterative learning model predictive control (esilc-mpc)",
+        "volume": "49",
+        "author": "Subbaraman",
+        "year": "2016",
+        "journal-title": "IFAC-PapersOnLine"
+      },
+      {
+        "key": "10.1016/j.ifacol.2017.08.324_bib0014",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Tamar, A., Thomas, G., Zhang, T., Levine, S., and Abbeel, P. (2016). Learning from the hindsight plan–episodic mpc improvement. arXiv preprint arXiv:1609.09001.",
+        "DOI": "10.1109/ICRA.2017.7989043"
+      },
+      {
+        "issue": "10",
+        "key": "10.1016/j.ifacol.2017.08.324_bib0015",
+        "doi-asserted-by": "crossref",
+        "first-page": "1589",
+        "DOI": "10.1016/j.jprocont.2009.09.006",
+        "article-title": "Survey on iterative learning control, repetitive control, and run-to-run control",
+        "volume": "19",
+        "author": "Wang",
+        "year": "2009",
+        "journal-title": "Journal of Process Control"
+      }
+    ],
+    "container-title": [
+      "IFAC-PapersOnLine"
+    ],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S2405896317306523?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S2405896317306523?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          2,
+          16
+        ]
+      ],
+      "date-time": "2025-02-16T09:16:37Z",
+      "timestamp": 1739697397000
+    },
+    "score": 40.809288,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2405896317306523"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          7
+        ]
+      ]
+    },
+    "references-count": 15,
+    "journal-issue": {
+      "issue": "1",
+      "published-print": {
+        "date-parts": [
+          [
+            2017,
+            7
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "S2405896317306523"
+    ],
+    "URL": "https://doi.org/10.1016/j.ifacol.2017.08.324",
+    "ISSN": [
+      "2405-8963"
+    ],
+    "issn-type": [
+      {
+        "value": "2405-8963",
+        "type": "print"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2017,
+          7
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "Learning Model Predictive Control for Iterative Tasks: A Computationally Efficient Approach for Linear System",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "IFAC-PapersOnLine",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.ifacol.2017.08.324",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "© 2016, IFAC (International Federation of Automatic Control) Hosting by Elsevier Ltd.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ]
+  },
+  "accepted": false
+}

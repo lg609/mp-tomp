@@ -1,0 +1,307 @@
+{
+  "id": "V17",
+  "checked_at": "2026-12-06",
+  "source_title": "Modeling of Configuration-Dependent Flexible Joints for a Parallel Robot",
+  "source_url": "https://doi.org/10.1155/2010/143961",
+  "endpoint": "https://api.crossref.org/works/10.1155%2F2010%2F143961",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          5,
+          12
+        ]
+      ],
+      "date-time": "2026-05-12T12:13:01Z",
+      "timestamp": 1778587981337,
+      "version": "3.51.4"
+    },
+    "reference-count": 13,
+    "publisher": "SAGE Publications",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2010,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2010-01-01T00:00:00Z",
+          "timestamp": 1262304000000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://journals.sagepub.com/page/policies/text-and-data-mining-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2010,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2010-01-01T00:00:00Z",
+          "timestamp": 1262304000000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "http://journals.sagepub.com/page/policies/text-and-data-mining-license"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "journals.sagepub.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Advances in Mechanical Engineering"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2010,
+          1
+        ]
+      ]
+    },
+    "abstract": "<jats:p>This paper provides a method to determine the variable flexible joint parameters which are dependent on configurations for a PRS Parallel Robot. Based on the continuous force approach, virtual springs were used between the joint components to simulate the joint flexibility. The stiffness matrix of the joint virtual springs was derived. The method uses system dynamic characteristics in different configurations to set the virtual spring stiffness for all the joints in the system. Modal testing was conducted on a set of selected robot configurations to determine the system natural frequencies and mode shapes along with their variation. To obtain the virtual spring stiffness, the system was condensed at the joint nodal coordinates. Then eigen-sensitivity analysis was conducted on the condensed system matrices with respect to the stiffness parameters of the joint virtual springs. Thus, the virtual spring parameters in the model can be set to match the variation of the system dynamic responses with the robot configuration changes. The virtual spring parameters between the selected robot configurations were obtained by interpolation. The research indicates that the method is effective and relatively easy to conduct, compared to other methods. The variable flexible joint model is applicable to flexible multibody systems with variable configurations.</jats:p>",
+    "DOI": "10.1155/2010/143961",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2009,
+          10,
+          15
+        ]
+      ],
+      "date-time": "2009-10-15T10:30:14Z",
+      "timestamp": 1255602614000
+    },
+    "update-policy": "https://doi.org/10.1177/sage-journals-update-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 3,
+    "title": [
+      "Modeling of Configuration-Dependent Flexible Joints for a Parallel Robot"
+    ],
+    "prefix": "10.1177",
+    "volume": "2",
+    "author": [
+      {
+        "given": "Zili",
+        "family": "Zhou",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Mechanical and Materials Engineering, Queen's University, Kingston, ON, Canada, K7L 3N6"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Chris K.",
+        "family": "Mechefske",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Mechanical and Materials Engineering, Queen's University, Kingston, ON, Canada, K7L 3N6"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Fengfeng",
+        "family": "Xi",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Aerospace Engineering, Ryerson University, Toronto, ON, Canada, M5B 2K3"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "member": "179",
+    "published-online": {
+      "date-parts": [
+        [
+          2010,
+          1,
+          1
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "bibr1-2010-143961",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/0010-4485(89)90129-2"
+      },
+      {
+        "key": "bibr2-2010-143961",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2514/3.10454"
+      },
+      {
+        "key": "bibr3-2010-143961",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2514/3.25139"
+      },
+      {
+        "key": "bibr4-2010-143961",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2514/3.10548"
+      },
+      {
+        "key": "bibr5-2010-143961",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1115/1.2919277"
+      },
+      {
+        "key": "bibr6-2010-143961",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1243/PIME_PROC_1996_210_191_02"
+      },
+      {
+        "key": "bibr7-2010-143961",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1115/1.1314867"
+      },
+      {
+        "key": "bibr8-2010-143961",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0094-114X(02)00033-2"
+      },
+      {
+        "key": "bibr9-2010-143961",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0094-114X(99)00019-1"
+      },
+      {
+        "key": "bibr10-2010-143961",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0094-114X(99)00076-2"
+      },
+      {
+        "key": "bibr11-2010-143961",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1023/A:1014491204982"
+      },
+      {
+        "key": "bibr12-2010-143961",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2514/3.2874"
+      },
+      {
+        "key": "bibr13-2010-143961",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2514/3.5008"
+      }
+    ],
+    "container-title": [
+      "Advances in Mechanical Engineering"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://journals.sagepub.com/doi/pdf/10.1155/2010/143961",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://journals.sagepub.com/doi/full-xml/10.1155/2010/143961",
+        "content-type": "application/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://journals.sagepub.com/doi/pdf/10.1155/2010/143961",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          4,
+          28
+        ]
+      ],
+      "date-time": "2026-04-28T16:55:01Z",
+      "timestamp": 1777395301000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://journals.sagepub.com/doi/10.1155/2010/143961"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2010,
+          1
+        ]
+      ]
+    },
+    "references-count": 13,
+    "alternative-id": [
+      "10.1155/2010/143961"
+    ],
+    "URL": "https://doi.org/10.1155/2010/143961",
+    "relation": {},
+    "ISSN": [
+      "1687-8132",
+      "1687-8140"
+    ],
+    "issn-type": [
+      {
+        "value": "1687-8132",
+        "type": "print"
+      },
+      {
+        "value": "1687-8140",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2010,
+          1
+        ]
+      ]
+    },
+    "article-number": "143961"
+  },
+  "accepted": true
+}

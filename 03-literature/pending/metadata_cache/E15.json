@@ -1,0 +1,1132 @@
+{
+  "id": "E15",
+  "checked_at": "2026-12-06",
+  "source_title": "Constant power load issue in DC/DC multi-converter systems: past studies and recent trends",
+  "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S0378779624007375",
+  "endpoint": "https://api.crossref.org/works?query.title=Constant+power+load+issue+in+DC%2FDC+multi-converter+systems%3A+past+studies+and+recent+trends&rows=3",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          5
+        ]
+      ],
+      "date-time": "2026-11-05T03:44:39Z",
+      "timestamp": 1793850279119,
+      "version": "4.6.1"
+    },
+    "reference-count": 89,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              10,
+              1
+            ]
+          ],
+          "date-time": "2024-10-01T00:00:00Z",
+          "timestamp": 1727740800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              10,
+              1
+            ]
+          ],
+          "date-time": "2024-10-01T00:00:00Z",
+          "timestamp": 1727740800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              10,
+              1
+            ]
+          ],
+          "date-time": "2024-10-01T00:00:00Z",
+          "timestamp": 1727740800000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-017"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              10,
+              1
+            ]
+          ],
+          "date-time": "2024-10-01T00:00:00Z",
+          "timestamp": 1727740800000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-037"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              10,
+              1
+            ]
+          ],
+          "date-time": "2024-10-01T00:00:00Z",
+          "timestamp": 1727740800000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-012"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              10,
+              1
+            ]
+          ],
+          "date-time": "2024-10-01T00:00:00Z",
+          "timestamp": 1727740800000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-029"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              10,
+              1
+            ]
+          ],
+          "date-time": "2024-10-01T00:00:00Z",
+          "timestamp": 1727740800000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-004"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Electric Power Systems Research"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2024,
+          10
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.epsr.2024.110851",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2024,
+          7,
+          2
+        ]
+      ],
+      "date-time": "2024-07-02T10:17:22Z",
+      "timestamp": 1719915442000
+    },
+    "page": "110851",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 9,
+    "special_numbering": "C",
+    "title": [
+      "Constant power load issue in DC/DC multi-converter systems: past studies and recent trends"
+    ],
+    "prefix": "10.1016",
+    "volume": "235",
+    "author": [
+      {
+        "given": "Mohammad Mohsen",
+        "family": "Rahimian",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6970-7253",
+        "authenticated-orcid": false,
+        "given": "Hamid Reza",
+        "family": "Mohammadi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Josep M.",
+        "family": "Guerrero",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0001",
+        "series-title": "Entrepreneurship in Power Semiconductor Devices, Power Electronics, and Electric Machines and Drive Systems",
+        "author": "Krishnan",
+        "year": "2020"
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0002",
+        "series-title": "DC Distribution Systems and Microgrids",
+        "author": "Dragicevic",
+        "year": "2018"
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0003",
+        "series-title": "Input Filter Compensation For Switching Regulators",
+        "author": "Kelkar",
+        "year": "1982"
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0004",
+        "series-title": "IEEE Industry Applications Society Annual Meeting",
+        "article-title": "Input filter considerations in design and application of switching regulators",
+        "author": "Middlebrook",
+        "year": "1976"
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0005",
+        "series-title": "Conference Proceedings (Cat. No.02CH37309)",
+        "first-page": "305",
+        "article-title": "MicroGrids,” in 2002 IEEE power engineering society winter meeting",
+        "volume": "vol.1",
+        "author": "Lasseter",
+        "year": "2002"
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0006",
+        "series-title": "Dynamic Analysis of Switching-Mode DC/DC Converters",
+        "author": "André",
+        "year": "1991"
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0007",
+        "first-page": "1318",
+        "article-title": "Transient analysis of a voltage-regulated aircraft d-C system",
+        "volume": "69",
+        "author": "Scorgie",
+        "year": "1950",
+        "journal-title": "AIEE Trans."
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.epsr.2024.110851_bib0008",
+        "first-page": "183",
+        "article-title": "The stability of aircraft D-C power systems with inverter loads",
+        "volume": "76",
+        "author": "Thomas",
+        "year": "1957",
+        "journal-title": "Trans. Am. Inst. Electr. Eng., Part II: Appl. Ind."
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0009",
+        "series-title": "1971 IEEE Power Electronics Specialists Conference",
+        "first-page": "66",
+        "article-title": "Some design aspects concerning input filters for DC-DC converters",
+        "author": "Yu",
+        "year": "1971"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.epsr.2024.110851_bib0010",
+        "doi-asserted-by": "crossref",
+        "first-page": "584",
+        "DOI": "10.1109/TMAG.1971.1067139",
+        "article-title": "Two-stage filter with nondissipatively controlled damping",
+        "volume": "7",
+        "author": "Biess",
+        "year": "1971",
+        "journal-title": "IEEE Trans. Magn."
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0011",
+        "series-title": "1973 IEEE Power Electronics Specialists Conference",
+        "first-page": "138",
+        "article-title": "System oscillations from negative input resistance at power input port of switching-mode regulator, amplifier, DC/DC converter, or DC/DC inverter",
+        "author": "Sokal",
+        "year": "1973"
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0012",
+        "first-page": "A3",
+        "article-title": "Design techniques for preventing input-filter oscillations in switched-mode regulators",
+        "author": "Middlebrook",
+        "year": "1978",
+        "journal-title": "PowerCon"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.epsr.2024.110851_bib0013",
+        "doi-asserted-by": "crossref",
+        "first-page": "627",
+        "DOI": "10.1109/TAES.1979.308851",
+        "article-title": "Input-filter design for switching regulators",
+        "volume": "AES-15",
+        "author": "Lee",
+        "year": "1979",
+        "journal-title": "IEEE Trans. Aerosp. Electron. Syst."
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0014",
+        "series-title": "Proceedings of the Sixth National Solid-State Power Conversion Conference, (PowerCon 6)",
+        "article-title": "Optimizing passive input filter design",
+        "author": "Phelps",
+        "year": "1979"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.epsr.2024.110851_bib0015",
+        "doi-asserted-by": "crossref",
+        "first-page": "57",
+        "DOI": "10.1109/TAES.1984.310493",
+        "article-title": "Adaptive input filter compensation for switching regulators",
+        "volume": "AES-20",
+        "author": "Kelkar",
+        "year": "1984",
+        "journal-title": "IEEE Trans. Aerosp. Electron. Syst."
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0016",
+        "series-title": "1983 IEEE Power Electronics Specialists Conference",
+        "first-page": "38",
+        "article-title": "Stability analysis of a buck regulator employing input filter compensation",
+        "author": "Kelkar",
+        "year": "1983"
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0017",
+        "series-title": "1982 IEEE Power Electronics Specialists conference",
+        "first-page": "260",
+        "article-title": "A novel input filter compensation scheme for switching regulators",
+        "author": "Kelkar",
+        "year": "1982"
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0018",
+        "doi-asserted-by": "crossref",
+        "unstructured": "S.S. Kelkar and F.C. Lee, “Input filter compensation for switching regulators,” No. NAS 1.26: 173247, 1983.",
+        "DOI": "10.1109/TAES.1984.310493"
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0019",
+        "series-title": "Modeling and Analysis of Spacecraft Power Systems,” Ph.D. Dissertation",
+        "author": "Cho",
+        "year": "1985"
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0020",
+        "series-title": "Small-Signal Analysis and Design of A Distributed Power System",
+        "author": "Lewis",
+        "year": "1990"
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0021",
+        "series-title": "20th Annual IEEE Power Electronics Specialists Conference",
+        "first-page": "152",
+        "article-title": "Modeling, analysis and design of distributed power systems",
+        "author": "Lewis",
+        "year": "1989"
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0022",
+        "unstructured": "S.E. Schulz, “System interactions and design considerations for distributed power system,” Master of Science Thesis, Virginia Polytechnic Institute and State University, Blacksburg, Virginia, 1991."
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0023",
+        "series-title": "21st Annual IEEE Conference on Power Electronics Specialists",
+        "first-page": "611",
+        "article-title": "Design considerations for a distributed power system",
+        "author": "Schulz",
+        "year": "1990"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.epsr.2024.110851_bib0024",
+        "doi-asserted-by": "crossref",
+        "first-page": "143",
+        "DOI": "10.1109/63.124587",
+        "article-title": "Input filter design criteria for current-programmed regulators",
+        "volume": "7",
+        "author": "Erich",
+        "year": "1992",
+        "journal-title": "IEEE Trans. Power Electron."
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.epsr.2024.110851_bib0025",
+        "doi-asserted-by": "crossref",
+        "first-page": "469",
+        "DOI": "10.1109/63.145134",
+        "article-title": "Input filter design criteria for switching regulators using current-mode programming",
+        "volume": "7",
+        "author": "Kohut",
+        "year": "1992",
+        "journal-title": "IEEE Trans. Power Electron."
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0026",
+        "series-title": "Pulsewidth Modulated DC-to-DC Power Conversion: Circuits, Dynamics, Control, and DC Power Distribution Systems",
+        "author": "Choi",
+        "year": "2021"
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0027",
+        "series-title": "Dynamic and Control of Switchmode Power Conversions in Distributed Power Systems",
+        "author": "Choi",
+        "year": "1992"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.epsr.2024.110851_bib0028",
+        "doi-asserted-by": "crossref",
+        "first-page": "725",
+        "DOI": "10.1109/63.163651",
+        "article-title": "Physical origins of input filter oscillations in current programmed converters",
+        "volume": "7",
+        "author": "Jang",
+        "year": "1992",
+        "journal-title": "IEEE Trans. Power Electron."
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0029",
+        "series-title": "Stability of Distributed Power Supply Systems",
+        "author": "Wildrick",
+        "year": "1993"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.epsr.2024.110851_bib0030",
+        "doi-asserted-by": "crossref",
+        "first-page": "280",
+        "DOI": "10.1109/63.387992",
+        "article-title": "A method of defining the load impedance specification for a stable distributed power system",
+        "volume": "10",
+        "author": "Wildrick",
+        "year": "1995",
+        "journal-title": "IEEE Trans. Power Electron."
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.epsr.2024.110851_bib0031",
+        "doi-asserted-by": "crossref",
+        "first-page": "472",
+        "DOI": "10.1109/63.491641",
+        "article-title": "Input filter design for multiple-module DC power systems",
+        "volume": "11",
+        "author": "Florez-Lizarraga",
+        "year": "1996",
+        "journal-title": "IEEE Trans. Power Electron."
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0032",
+        "series-title": "PESC Record - IEEE Annual Power Electronics Specialists Conference",
+        "first-page": "108",
+        "article-title": "Input filter design for multiple-module DC power systems",
+        "author": "Lizarraga",
+        "year": "1993"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.epsr.2024.110851_bib0033",
+        "doi-asserted-by": "crossref",
+        "first-page": "157",
+        "DOI": "10.1109/63.988825",
+        "article-title": "Impedance specifications for stable DC distributed power systems",
+        "volume": "17",
+        "author": "Feng",
+        "year": "2002",
+        "journal-title": "IEEE Trans. Power Electron."
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0034",
+        "series-title": "30th Annual IEEE Power Electronics Specialists Conference. Record. (Cat. No.99CH36321)",
+        "first-page": "889",
+        "article-title": "Impedance specification and impedance improvement for DC distributed power system",
+        "volume": "vol.2",
+        "author": "Feng",
+        "year": "1999"
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0035",
+        "series-title": "APEC ’99. Fourteenth Annual Applied Power Electronics Conference and Exposition. 1999 Conference Proceedings (Cat. No.99CH36285)",
+        "first-page": "923",
+        "article-title": "Individual load impedance specification for a stable DC distributed power system",
+        "volume": "vol.2",
+        "author": "Feng",
+        "year": "1999"
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0036",
+        "series-title": "2015 IEEE Electric Ship Technologies Symposium (ESTS)",
+        "first-page": "80",
+        "article-title": "Refinements in generalized immittance based stability analysis of DC power electronics based distribution systems",
+        "author": "Suryanarayana",
+        "year": "2015"
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0037",
+        "series-title": "2011 IEEE Electric Ship Technologies Symposium",
+        "first-page": "207",
+        "article-title": "Advancements in generalized immittance based stability analysis of DC power electronics based distribution systems",
+        "author": "Sudhoff",
+        "year": "2011"
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0038",
+        "series-title": "2000 IEEE 31st Annual Power Electronics Specialists Conference. Conference Proceedings (Cat. No.00CH37018)",
+        "first-page": "101",
+        "article-title": "Three-dimensional stability analysis of DC power electronics based systems",
+        "volume": "vol.1",
+        "author": "Sudhoff",
+        "year": "2000"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.epsr.2024.110851_bib0039",
+        "doi-asserted-by": "crossref",
+        "first-page": "27",
+        "DOI": "10.1109/60.658200",
+        "article-title": "DC link stabilized field oriented control of electric propulsion systems",
+        "volume": "13",
+        "author": "Sudhoff",
+        "year": "1998",
+        "journal-title": "IEEE Trans. Energy Convers."
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.epsr.2024.110851_bib0040",
+        "doi-asserted-by": "crossref",
+        "first-page": "965",
+        "DOI": "10.1109/7.869516",
+        "article-title": "Admittance space stability analysis of power electronic systems",
+        "volume": "36",
+        "author": "Sudhoff",
+        "year": "2000",
+        "journal-title": "IEEE Trans. Aerosp. Electron. Syst."
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.epsr.2024.110851_bib0041",
+        "doi-asserted-by": "crossref",
+        "first-page": "1112",
+        "DOI": "10.1109/TVT.2006.877483",
+        "article-title": "Constant power loads and negative impedance instability in automotive systems: definition, modeling, stability, and control of power electronic converters and motor drives",
+        "volume": "55",
+        "author": "Emadi",
+        "year": "2006",
+        "journal-title": "IEEE Trans. Veh. Technol."
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0042",
+        "series-title": "Vehicular Electric Power systems: land, sea, air, and Space Vehicles",
+        "author": "Emadi",
+        "year": "2003"
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0043",
+        "series-title": "Modeling, Analysis, And Stability Assessment of Multi-Converter Power Electronic System",
+        "author": "Emadi",
+        "year": "2000"
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0044",
+        "series-title": "Dynamic Profile of Switched-Mode Converter-Fact or Fiction?",
+        "author": "Hankaniemi",
+        "year": "2007"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.epsr.2024.110851_bib0045",
+        "doi-asserted-by": "crossref",
+        "first-page": "822",
+        "DOI": "10.1109/TPEL.2010.2091285",
+        "article-title": "Dynamic behavior and stabilization of DC microgrids with instantaneous constant-power loads",
+        "volume": "26",
+        "author": "Kwasinski",
+        "year": "2011",
+        "journal-title": "IEEE Trans. Power Electron."
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0046",
+        "series-title": "2007 IEEE Power Electronics Specialists Conference",
+        "first-page": "259",
+        "article-title": "Passivity-based control of buck converters with constant-power loads",
+        "author": "Kwasinski",
+        "year": "2007"
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0047",
+        "series-title": "Issues in Dynamic Analysis and Design of Interconnected DC-DC Power Supply Systems",
+        "author": "Karppanen",
+        "year": "2008"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.epsr.2024.110851_bib0048",
+        "doi-asserted-by": "crossref",
+        "first-page": "2099",
+        "DOI": "10.1109/TPEL.2012.2220157",
+        "article-title": "Impedance-based stability and transient-performance assessment applying maximum peak criteria",
+        "volume": "28",
+        "author": "Vesti",
+        "year": "2013",
+        "journal-title": "IEEE Trans. Power Electron."
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.epsr.2024.110851_bib0049",
+        "doi-asserted-by": "crossref",
+        "first-page": "1832",
+        "DOI": "10.1109/TPEL.2011.2151880",
+        "article-title": "Constant-power load system stabilization by passive damping",
+        "volume": "26",
+        "author": "Cespedes",
+        "year": "2011",
+        "journal-title": "IEEE Trans. Power Electron."
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0050",
+        "series-title": "Nonlinear Dynamic Behavior of Static converters: Current regulator and Stability of DC Networks",
+        "author": "Gavagsaz Ghoachani",
+        "year": "2012"
+      },
+      {
+        "issue": "12",
+        "key": "10.1016/j.epsr.2024.110851_bib0051",
+        "doi-asserted-by": "crossref",
+        "first-page": "5865",
+        "DOI": "10.1109/TPEL.2013.2248024",
+        "article-title": "DC power networks with very low capacitances for transportation systems: dynamic behavior analysis",
+        "volume": "28",
+        "author": "Gavagsaz-Ghoachani",
+        "year": "2013",
+        "journal-title": "IEEE Trans. Power Electron."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.epsr.2024.110851_bib0052",
+        "doi-asserted-by": "crossref",
+        "first-page": "86",
+        "DOI": "10.1109/TTE.2016.2519351",
+        "article-title": "Bifurcation analysis and stabilization of DC power systems for electrified transportation systems",
+        "volume": "2",
+        "author": "Saublet",
+        "year": "2016",
+        "journal-title": "IEEE Trans. Transp. Electrif."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.epsr.2024.110851_bib0053",
+        "doi-asserted-by": "crossref",
+        "first-page": "3",
+        "DOI": "10.1109/TTE.2016.2616872",
+        "article-title": "Stability analysis and active stabilization of DC power systems for electrified transportation systems, taking into account the load dynamics",
+        "volume": "3",
+        "author": "Gavagsaz-Ghoachani",
+        "year": "2016",
+        "journal-title": "IEEE Trans. Transp. Electrif."
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0054",
+        "series-title": "Dynamic Modeling, Stability Analysis, and Controller Design For DC Distribution Systems",
+        "author": "Ahmadi",
+        "year": "2013"
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0055",
+        "series-title": "IECON 2010 - 36th Annual Conference on IEEE Industrial Electronics Society",
+        "first-page": "2311",
+        "article-title": "Closed-loop input and output impedances of DC-DC switching converters operating in voltage and current mode control",
+        "author": "Ahmadi",
+        "year": "2010"
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0056",
+        "first-page": "5511",
+        "article-title": "Improving performance of a DC-DC cascaded converter system using an extra feedback loop",
+        "author": "Ahmadi",
+        "year": "2013",
+        "journal-title": "IEEE Energy Convers. Congr. Expo."
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.epsr.2024.110851_bib0057",
+        "doi-asserted-by": "crossref",
+        "first-page": "3525",
+        "DOI": "10.1109/TIA.2014.2309800",
+        "article-title": "Comprehensive review of stability criteria for DC power distribution systems",
+        "volume": "50",
+        "author": "Riccobono",
+        "year": "2014",
+        "journal-title": "IEEE Trans. Ind. Appl."
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0058",
+        "series-title": "Stabilizing Controller Design For a DC Power Distribution System Using A Passivity-Based Stability Criterion,” Ph.D. Dissertation",
+        "author": "Riccobono",
+        "year": "2013"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.epsr.2024.110851_bib0059",
+        "doi-asserted-by": "crossref",
+        "first-page": "2596",
+        "DOI": "10.1109/TSG.2014.2361630",
+        "article-title": "Why ideal constant power loads are not the worst case condition from a control standpoint",
+        "volume": "6",
+        "author": "Cupelli",
+        "year": "2015",
+        "journal-title": "IEEE Trans. Smart. Grid."
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0060",
+        "series-title": "Impedance Control and Stability of DC/DC Converter Systems,”",
+        "author": "Zhang",
+        "year": "2016"
+      },
+      {
+        "issue": "12",
+        "key": "10.1016/j.epsr.2024.110851_bib0061",
+        "first-page": "8088",
+        "article-title": "Improved adaptive-series-virtual-impedance control incorporating minimum ripple point tracking for load converters in DC systems",
+        "volume": "31",
+        "author": "Zhang",
+        "year": "2016",
+        "journal-title": "IEEE Trans. Power. Electron."
+      },
+      {
+        "issue": "12",
+        "key": "10.1016/j.epsr.2024.110851_bib0062",
+        "first-page": "8017",
+        "article-title": "A virtual RLC damper to stabilize DC/DC converters having an LC input filter while improving the filter performance",
+        "volume": "31",
+        "author": "Zhang",
+        "year": "2016",
+        "journal-title": "IEEE Trans. Power Electron."
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.epsr.2024.110851_bib0063",
+        "doi-asserted-by": "crossref",
+        "first-page": "1826",
+        "DOI": "10.1109/TPEL.2015.2469720",
+        "article-title": "Stabilization of a cascaded DC converter system via adding a virtual adaptive parallel impedance to the input of the load converter",
+        "volume": "31",
+        "author": "Zhang",
+        "year": "2016",
+        "journal-title": "IEEE Trans. Power Electron."
+      },
+      {
+        "issue": "12",
+        "key": "10.1016/j.epsr.2024.110851_bib0064",
+        "doi-asserted-by": "crossref",
+        "first-page": "7499",
+        "DOI": "10.1109/TIE.2015.2459040",
+        "article-title": "Improving the stability of cascaded DC/DC converter systems via shaping the input impedance of the load converter with a parallel or series virtual impedance",
+        "volume": "62",
+        "author": "Zhang",
+        "year": "2015",
+        "journal-title": "IEEE Trans. Ind. Electron."
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.epsr.2024.110851_bib0065",
+        "doi-asserted-by": "crossref",
+        "first-page": "1807",
+        "DOI": "10.1109/TPEL.2012.2213268",
+        "article-title": "Adaptive active capacitor converter for improving stability of cascaded DC power supply system",
+        "volume": "28",
+        "author": "Zhang",
+        "year": "2013",
+        "journal-title": "IEEE Trans. Power Electron."
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0066",
+        "series-title": "Stability Analysis Methods and Tools for Power Electronics-Based DC Distribution Systems, Applicable to On-Board Electric Power Systems and Smart Microgrids,” Ph.D. Dissertation",
+        "author": "Zadeh",
+        "year": "2016"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.epsr.2024.110851_bib0067",
+        "doi-asserted-by": "crossref",
+        "first-page": "652",
+        "DOI": "10.1109/TPEL.2016.2526740",
+        "article-title": "Discrete-time tool for stability analysis of DC power electronics-based cascaded systems",
+        "volume": "32",
+        "author": "Zadeh",
+        "year": "2016",
+        "journal-title": "IEEE Trans. Power Electron."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.epsr.2024.110851_bib0068",
+        "doi-asserted-by": "crossref",
+        "first-page": "93",
+        "DOI": "10.1109/JESTPE.2015.2484218",
+        "article-title": "Stability analysis and dynamic performance evaluation of a power electronics-based DC distribution system with active stabilizer",
+        "volume": "4",
+        "author": "Zadeh",
+        "year": "2015",
+        "journal-title": "IEEE J. Emerg. Sel. Top. Power Electron."
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0069",
+        "series-title": "Applications of Impedance Identification to Electric Ship System Control and Power Hardware-In-The-Loop Simulation,” Ph.D. Dissertation",
+        "author": "Siegers",
+        "year": "2016"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.epsr.2024.110851_bib0070",
+        "doi-asserted-by": "crossref",
+        "first-page": "14",
+        "DOI": "10.1109/JESTPE.2016.2618382",
+        "article-title": "Stabilizing controller design for multibus MVdc distribution systems using a passivity-based stability criterion and positive feedforward control",
+        "volume": "5",
+        "author": "Siegers",
+        "year": "2016",
+        "journal-title": "IEEE J. Emerg. Sel. Top. Power Electron."
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0071",
+        "series-title": "Stabilization and Dynamic Performance Enhancement of DC Distributed Power Systems,” Ph.D. Dissertation",
+        "author": "Aldhaheri",
+        "year": "2018"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.epsr.2024.110851_bib0072",
+        "doi-asserted-by": "crossref",
+        "first-page": "440",
+        "DOI": "10.3390/en11020440",
+        "article-title": "Adaptive stabilization and dynamic performance preservation of cascaded DC-DC systems by incorporating low pass filters",
+        "volume": "11",
+        "author": "Aldhaheri",
+        "year": "2018",
+        "journal-title": "Energies. (Basel)"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.epsr.2024.110851_bib0073",
+        "doi-asserted-by": "crossref",
+        "first-page": "1481",
+        "DOI": "10.1109/TIA.2017.2766045",
+        "article-title": "Stabilization and performance preservation of DC–DC cascaded systems by diminishing output impedance magnitude",
+        "volume": "54",
+        "author": "Aldhaheri",
+        "year": "2017",
+        "journal-title": "IEEE Trans. Ind. Appl."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.epsr.2024.110851_bib0074",
+        "doi-asserted-by": "crossref",
+        "first-page": "29",
+        "DOI": "10.17775/CSEEJPES.2016.01390",
+        "article-title": "Passivity-based active stabilization for DC microgrid applications",
+        "volume": "4",
+        "author": "Yu",
+        "year": "2018",
+        "journal-title": "CSEE J. Power Energy Syst."
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0075",
+        "doi-asserted-by": "crossref",
+        "first-page": "92393",
+        "DOI": "10.1109/ACCESS.2020.2992780",
+        "article-title": "Constant power load stabilization in DC microgrid systems using passivity-based control with nonlinear disturbance observer",
+        "volume": "8",
+        "author": "Hassan",
+        "year": "2020",
+        "journal-title": "IEEE Access."
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.epsr.2024.110851_bib0076",
+        "doi-asserted-by": "crossref",
+        "first-page": "2029",
+        "DOI": "10.1109/JESTPE.2018.2874449",
+        "article-title": "Adaptive passivity-based control of dc–dc buck power converter with constant power load in DC microgrid systems",
+        "volume": "7",
+        "author": "Hassan",
+        "year": "2019",
+        "journal-title": "IEEE J. Emerg. Sel. Top. Power Electron."
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.epsr.2024.110851_bib0077",
+        "doi-asserted-by": "crossref",
+        "first-page": "6204",
+        "DOI": "10.1109/TIE.2021.3086723",
+        "article-title": "adaptive passivity-based control of a DC–DC boost power converter supplying constant power and constant voltage loads",
+        "volume": "69",
+        "author": "Hassan",
+        "year": "2022",
+        "journal-title": "IEEE Trans. Ind. Electron."
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.epsr.2024.110851_bib0078",
+        "doi-asserted-by": "crossref",
+        "first-page": "3422",
+        "DOI": "10.1109/TSG.2022.3168267",
+        "article-title": "DC shipboard microgrids with constant power loads: a review of advanced nonlinear control strategies and stabilization techniques",
+        "volume": "13",
+        "author": "Hassan",
+        "year": "2022",
+        "journal-title": "IEEE Trans. Smart. Grid."
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0079",
+        "series-title": "DC Bus Stabilization and Dynamic Performance Improvement of a Multi-Converter System,”",
+        "author": "Arrua",
+        "year": "2019"
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0080",
+        "series-title": "Stability Monitoring and Controller Autotuning of Power Converters in DC Microgrid,”",
+        "author": "Khodamoradi",
+        "year": "2019"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.epsr.2024.110851_bib0081",
+        "doi-asserted-by": "crossref",
+        "first-page": "1407",
+        "DOI": "10.1109/TPEL.2018.2829535",
+        "article-title": "A load impedance specification of DC power systems for desired DC-link dynamics and reduced conservativeness",
+        "volume": "34",
+        "author": "Pidaparthy",
+        "year": "2019",
+        "journal-title": "IEEE Trans. Power Electron."
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0082",
+        "series-title": "Methods For Dynamic Stabilization, Performance Improvement, and Load Power Sharing In DC Power Distribution Systems,”",
+        "author": "Abdollahi",
+        "year": "2020"
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.epsr.2024.110851_bib0083",
+        "doi-asserted-by": "crossref",
+        "first-page": "5653",
+        "DOI": "10.1109/TIE.2018.2881946",
+        "article-title": "A novel dc power distribution system stabilization method based on adaptive resonance-enhanced voltage controller",
+        "volume": "66",
+        "author": "Abdollahi",
+        "year": "2018",
+        "journal-title": "IEEE Trans. Ind. Electron."
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0084",
+        "series-title": "Stabilizing Design and Assessment Criteria For Integrated Dynamic DC Power Systems",
+        "author": "Plesnick",
+        "year": "2020"
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0085",
+        "article-title": "A generalized passivity-based stability criterion for assessing large signal stability of interconnected DC power systems",
+        "author": "Plesnick",
+        "year": "2022",
+        "journal-title": "IEEE Trans. Aerosp. Electron. Syst."
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0086",
+        "series-title": "Active Stabilization Techniques For Cascaded Systems in DC Microgrids",
+        "author": "Lorzadeh",
+        "year": "2021"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.epsr.2024.110851_bib0087",
+        "doi-asserted-by": "crossref",
+        "first-page": "1883",
+        "DOI": "10.1109/TEC.2021.3055897",
+        "article-title": "Source-side virtual RC damper-based stabilization technique for cascaded systems in DC microgrids",
+        "volume": "36",
+        "author": "Lorzadeh",
+        "year": "2021",
+        "journal-title": "IEEE Trans. Energy Convers."
+      },
+      {
+        "key": "10.1016/j.epsr.2024.110851_bib0088",
+        "first-page": "1",
+        "article-title": "Active load stabilization of cascaded systems in DC microgrids using adaptive parallel-virtual-resistance control scheme",
+        "author": "Lorzadeh",
+        "year": "2021",
+        "journal-title": "IEEE J. Emerg. Sel. Top. Power Electron."
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.epsr.2024.110851_bib0089",
+        "doi-asserted-by": "crossref",
+        "first-page": "4016",
+        "DOI": "10.1109/TPEL.2020.3024716",
+        "article-title": "Design of passivity-based damping controller for suppressing power oscillations in DC microgrids",
+        "volume": "36",
+        "author": "Jeung",
+        "year": "2021",
+        "journal-title": "IEEE Trans. Power Electron."
+      }
+    ],
+    "container-title": [
+      "Electric Power Systems Research"
+    ],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0378779624007375?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0378779624007375?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2024,
+          8,
+          6
+        ]
+      ],
+      "date-time": "2024-08-06T02:37:21Z",
+      "timestamp": 1722911841000
+    },
+    "score": 75.54968,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0378779624007375"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          10
+        ]
+      ]
+    },
+    "references-count": 89,
+    "alternative-id": [
+      "S0378779624007375"
+    ],
+    "URL": "https://doi.org/10.1016/j.epsr.2024.110851",
+    "ISSN": [
+      "0378-7796"
+    ],
+    "issn-type": [
+      {
+        "value": "0378-7796",
+        "type": "print"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          10
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "Constant power load issue in DC/DC multi-converter systems: past studies and recent trends",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Electric Power Systems Research",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.epsr.2024.110851",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "© 2024 Elsevier B.V. All rights are reserved, including those for text and data mining, AI training, and similar technologies.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ],
+    "article-number": "110851"
+  },
+  "accepted": true
+}

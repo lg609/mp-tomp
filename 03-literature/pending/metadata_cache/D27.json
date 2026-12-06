@@ -1,0 +1,810 @@
+{
+  "id": "D27",
+  "checked_at": "2026-12-06",
+  "source_title": "Sequential semidefinite optimization for physically and statistically consistent robot identification",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S0967066120302690",
+  "endpoint": "https://api.crossref.org/works?query.title=Sequential+semidefinite+optimization+for+physically+and+statistically+consistent+robot+identification&rows=3",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          27
+        ]
+      ],
+      "date-time": "2026-09-27T10:32:52Z",
+      "timestamp": 1790505172019,
+      "version": "4.1.0"
+    },
+    "reference-count": 54,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2021,
+              2,
+              1
+            ]
+          ],
+          "date-time": "2021-02-01T00:00:00Z",
+          "timestamp": 1612137600000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2021,
+              2,
+              1
+            ]
+          ],
+          "date-time": "2021-02-01T00:00:00Z",
+          "timestamp": 1612137600000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2021,
+              12,
+              3
+            ]
+          ],
+          "date-time": "2021-12-03T00:00:00Z",
+          "timestamp": 1638489600000
+        },
+        "content-version": "am",
+        "delay-in-days": 305,
+        "URL": "http://www.elsevier.com/open-access/userlicense/1.0/"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Control Engineering Practice"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2021,
+          2
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.conengprac.2020.104699",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2020,
+          12,
+          3
+        ]
+      ],
+      "date-time": "2020-12-03T14:05:14Z",
+      "timestamp": 1607004314000
+    },
+    "page": "104699",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 17,
+    "special_numbering": "C",
+    "title": [
+      "Sequential semidefinite optimization for physically and statistically consistent robot identification"
+    ],
+    "prefix": "10.1016",
+    "volume": "107",
+    "author": [
+      {
+        "given": "Alexandre",
+        "family": "Janot",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-9041-5175",
+        "authenticated-orcid": false,
+        "given": "Patrick M.",
+        "family": "Wensing",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "issue": "3",
+        "key": "10.1016/j.conengprac.2020.104699_b1",
+        "doi-asserted-by": "crossref",
+        "first-page": "101",
+        "DOI": "10.1177/027836498600500306",
+        "article-title": "Estimation of inertial parameters of manipulator loads and links",
+        "volume": "5",
+        "author": "Atkeson",
+        "year": "1986",
+        "journal-title": "International Journal of Robotics Research"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.conengprac.2020.104699_b2",
+        "doi-asserted-by": "crossref",
+        "first-page": "446",
+        "DOI": "10.1177/0278364913495932",
+        "article-title": "Identifiability and identification of inertial parameters using the underactuated base-link dynamics for legged multibody systems",
+        "volume": "33",
+        "author": "Ayusawa",
+        "year": "2014",
+        "journal-title": "International Journal of Robotics Research"
+      },
+      {
+        "issue": "1–2",
+        "key": "10.1016/j.conengprac.2020.104699_b3",
+        "doi-asserted-by": "crossref",
+        "first-page": "146",
+        "DOI": "10.1007/s13538-011-0052-z",
+        "article-title": "The moore–penrose pseudoinverse: A tutorial review of the theory",
+        "volume": "42",
+        "author": "Barata",
+        "year": "2012",
+        "journal-title": "Brazilian Journal of Physics"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.conengprac.2020.104699_b4",
+        "doi-asserted-by": "crossref",
+        "first-page": "279",
+        "DOI": "10.1007/s10107-002-0350-x",
+        "article-title": "Solving problems with semidefinite and related constraints using interior-point methods for nonlinear programming",
+        "volume": "95",
+        "author": "Benson",
+        "year": "2003",
+        "journal-title": "Mathematical Programming"
+      },
+      {
+        "key": "10.1016/j.conengprac.2020.104699_b5",
+        "series-title": "2017 IEEE International Conference on Advanced Intelligent Mechatronics (AIM)",
+        "first-page": "571",
+        "article-title": "Comparison between the IDIM-IV method and the DIDIM method for industrial robots identification",
+        "author": "Brunot",
+        "year": "2017"
+      },
+      {
+        "key": "10.1016/j.conengprac.2020.104699_b6",
+        "doi-asserted-by": "crossref",
+        "first-page": "107",
+        "DOI": "10.1016/j.conengprac.2018.02.010",
+        "article-title": "An improved instrumental variable method for industrial robot model identification",
+        "volume": "74",
+        "author": "Brunot",
+        "year": "2018",
+        "journal-title": "Control Engineering Practice"
+      },
+      {
+        "key": "10.1016/j.conengprac.2020.104699_b7",
+        "article-title": "Estimation and inference in econometrics",
+        "author": "Davidson",
+        "year": "1993"
+      },
+      {
+        "issue": "99",
+        "key": "10.1016/j.conengprac.2020.104699_b8",
+        "first-page": "1",
+        "article-title": "Application of the method of maximum likelihood to identification of bipedal walking robots",
+        "volume": "PP",
+        "author": "Dolinský",
+        "year": "2017",
+        "journal-title": "IEEE Transactions on Control Systems Technology"
+      },
+      {
+        "key": "10.1016/j.conengprac.2020.104699_b9",
+        "series-title": "Springer handbook of robotics",
+        "article-title": "Chapter 2: Dynamics",
+        "author": "Featherstone",
+        "year": "2008"
+      },
+      {
+        "key": "10.1016/j.conengprac.2020.104699_b10",
+        "doi-asserted-by": "crossref",
+        "first-page": "485",
+        "DOI": "10.1002/rob.4620080405",
+        "article-title": "Numerical calculation of the base inertial parameters",
+        "volume": "8",
+        "author": "Gautier",
+        "year": "1991",
+        "journal-title": "Journal of Robotics Systems"
+      },
+      {
+        "key": "10.1016/j.conengprac.2020.104699_b11",
+        "series-title": "2013 IEEE/ASME International Conference on Advanced Intelligent Mechatronics",
+        "first-page": "1429",
+        "article-title": "Identification of consistent standard dynamic parameters of industrial robots",
+        "author": "Gautier",
+        "year": "2013"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.conengprac.2020.104699_b12",
+        "doi-asserted-by": "crossref",
+        "first-page": "428",
+        "DOI": "10.1109/TCST.2012.2185697",
+        "article-title": "A new closed-loop output error method for parameter identification of robot dynamics",
+        "volume": "21",
+        "author": "Gautier",
+        "year": "2013",
+        "journal-title": "IEEE Transactions on Control Systems Technology"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.conengprac.2020.104699_b13",
+        "doi-asserted-by": "crossref",
+        "first-page": "368",
+        "DOI": "10.1109/70.56655",
+        "article-title": "Direct calculation of minimum set of inertial parameters of serial robots",
+        "volume": "6",
+        "author": "Gautier",
+        "year": "1990",
+        "journal-title": "IEEE Transactions on Robotics and Automation"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.conengprac.2020.104699_b14",
+        "doi-asserted-by": "crossref",
+        "first-page": "362",
+        "DOI": "10.1177/027836499201100408",
+        "article-title": "Exciting trajectories for the identification of base inertial parameters of robots",
+        "volume": "11",
+        "author": "Gautier",
+        "year": "1992",
+        "journal-title": "International Journal of Robotics Research"
+      },
+      {
+        "key": "10.1016/j.conengprac.2020.104699_b15",
+        "series-title": "2011 IEEE International Conference on Robotics and Automation",
+        "first-page": "234",
+        "article-title": "Dynamic identification of a 6 dof robot without joint position data",
+        "author": "Gautier",
+        "year": "2011"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.conengprac.2020.104699_b16",
+        "doi-asserted-by": "crossref",
+        "first-page": "4147",
+        "DOI": "10.1109/LRA.2019.2931248",
+        "article-title": "Dynamic identification of the franka emika panda robot with retrieval of feasible parameters using penalty-based optimization",
+        "volume": "4",
+        "author": "Gaz",
+        "year": "2019",
+        "journal-title": "IEEE Robotics and Automation Letters"
+      },
+      {
+        "key": "10.1016/j.conengprac.2020.104699_b17",
+        "series-title": "CVX: Matlab software for disciplined convex programming, version 2.1",
+        "author": "Grant",
+        "year": "2014"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.conengprac.2020.104699_b18",
+        "doi-asserted-by": "crossref",
+        "first-page": "1251",
+        "DOI": "10.2307/1913827",
+        "article-title": "Specification tests in econometrics",
+        "volume": "46",
+        "author": "Hausman",
+        "year": "1978",
+        "journal-title": "Econometrica"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.conengprac.2020.104699_b19",
+        "doi-asserted-by": "crossref",
+        "first-page": "132",
+        "DOI": "10.1109/TCST.2013.2246163",
+        "article-title": "A generic instrumental variable approach for industrial robot identification",
+        "volume": "22",
+        "author": "Janot",
+        "year": "2014",
+        "journal-title": "IEEE Transactions on Control Systems Technology"
+      },
+      {
+        "key": "10.1016/j.conengprac.2020.104699_b20",
+        "doi-asserted-by": "crossref",
+        "first-page": "52",
+        "DOI": "10.1016/j.conengprac.2015.12.017",
+        "article-title": "A revised Durbin-Wu-Hausman test for industrial robot identification",
+        "volume": "48",
+        "author": "Janot",
+        "year": "2016",
+        "journal-title": "Control Engineering Practice"
+      },
+      {
+        "key": "10.1016/j.conengprac.2020.104699_b21",
+        "doi-asserted-by": "crossref",
+        "first-page": "21",
+        "DOI": "10.1016/j.rcim.2014.06.004",
+        "article-title": "Parameter identification for industrial robots with a fast and robust trajectory design approach",
+        "volume": "31",
+        "author": "Jin",
+        "year": "2015",
+        "journal-title": "Robotics and Computer-Integrated Manufacturing"
+      },
+      {
+        "key": "10.1016/j.conengprac.2020.104699_b22",
+        "series-title": "Springer handbook of robotics",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1007/978-3-319-32552-1_6",
+        "article-title": "Chapter 6: Model identification",
+        "author": "John Hollerbach",
+        "year": "2016"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.conengprac.2020.104699_b23",
+        "doi-asserted-by": "crossref",
+        "first-page": "726",
+        "DOI": "10.1109/TRO.2016.2558190",
+        "article-title": "Humanoid and human inertia parameter identification using hierarchical optimization",
+        "volume": "32",
+        "author": "Jovic",
+        "year": "2016",
+        "journal-title": "IEEE Transactions on Robotics"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.conengprac.2020.104699_b24",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1177/1729881418758578",
+        "article-title": "Backward sequential approach for dynamic parameter identification of robot manipulators",
+        "volume": "15",
+        "author": "Jung",
+        "year": "2018",
+        "journal-title": "International Journal of Advanced Robotic Systems"
+      },
+      {
+        "issue": "99",
+        "key": "10.1016/j.conengprac.2020.104699_b25",
+        "first-page": "1",
+        "article-title": "A geometric algorithm for robust multibody inertial parameter identification",
+        "volume": "PP",
+        "author": "Lee",
+        "year": "2018",
+        "journal-title": "IEEE Robotics and Automation Letters"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.conengprac.2020.104699_b26",
+        "doi-asserted-by": "crossref",
+        "first-page": "348",
+        "DOI": "10.1109/TRO.2019.2926491",
+        "article-title": "Geometric robot dynamic identification: A convex programming approach",
+        "volume": "36",
+        "author": "Lee",
+        "year": "2019",
+        "journal-title": "IEEE Transactions on Robotics"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.conengprac.2020.104699_b27",
+        "doi-asserted-by": "crossref",
+        "first-page": "259",
+        "DOI": "10.1016/0167-6911(89)90058-3",
+        "article-title": "An indirect adaptive robot controller",
+        "volume": "12",
+        "author": "Li",
+        "year": "1989",
+        "journal-title": "Systems & Control Letters"
+      },
+      {
+        "key": "10.1016/j.conengprac.2020.104699_b28",
+        "series-title": "System identification: Theory for the user",
+        "author": "Ljung",
+        "year": "1999"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.conengprac.2020.104699_b29",
+        "doi-asserted-by": "crossref",
+        "first-page": "2127",
+        "DOI": "10.1002/asjc.1511",
+        "article-title": "An efficient on-line parameter identification algorithm for nonlinear servomechanisms with an algebraic technique for state estimation",
+        "volume": "19",
+        "author": "Miranda-Colorado",
+        "year": "2017",
+        "journal-title": "Asian Journal of Control"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.conengprac.2020.104699_b30",
+        "doi-asserted-by": "crossref",
+        "first-page": "313",
+        "DOI": "10.1017/S0263574717000224",
+        "article-title": "Experimental parameter identification of flexible joint robot manipulators",
+        "volume": "36",
+        "author": "Miranda-Colorado",
+        "year": "2018",
+        "journal-title": "Robotica"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.conengprac.2020.104699_b31",
+        "doi-asserted-by": "crossref",
+        "first-page": "735",
+        "DOI": "10.1137/S0895479803436937",
+        "article-title": "A differential geometric approach to the geometric mean of symmetric positive-definite matrices",
+        "volume": "26",
+        "author": "Moakher",
+        "year": "2005",
+        "journal-title": "SIAM Journal on Matrix Analysis and Applications"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.conengprac.2020.104699_b32",
+        "doi-asserted-by": "crossref",
+        "first-page": "661",
+        "DOI": "10.1080/00207179.2016.1230231",
+        "article-title": "Dynamic modelling and parameter estimation of a hydraulic robot manipulator using a multi-objective genetic algorithm",
+        "volume": "90",
+        "author": "Montazeri",
+        "year": "2017",
+        "journal-title": "International Journal of Control"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.conengprac.2020.104699_b33",
+        "doi-asserted-by": "crossref",
+        "first-page": "89",
+        "DOI": "10.1177/027836402760475379",
+        "article-title": "Maximum likelihood identification of a dynamic robot model: Implementation issues",
+        "volume": "21",
+        "author": "Olsen",
+        "year": "2002",
+        "journal-title": "International Journal of Robotics Research"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.conengprac.2020.104699_b34",
+        "doi-asserted-by": "crossref",
+        "first-page": "224",
+        "DOI": "10.1109/TIE.1986.350226",
+        "article-title": "Identification of continuous-time systems using instrumental variables with application to an industrial robot",
+        "volume": "IE-33",
+        "author": "Puthenpura",
+        "year": "1986",
+        "journal-title": "IEEE Transactions on Industrial Electronics"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.conengprac.2020.104699_b35",
+        "doi-asserted-by": "crossref",
+        "first-page": "253",
+        "DOI": "10.1109/TMECH.2005.844703",
+        "article-title": "Robust dynamic experimental identification of robots with set membership uncertainty",
+        "volume": "10",
+        "author": "Ramdani",
+        "year": "2005",
+        "journal-title": "IEEE/ASME Transactions on Mechatronics"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.conengprac.2020.104699_b36",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.2307/1907171",
+        "article-title": "Confluence analysis by means of lag moments and other methods of confluence analysis",
+        "volume": "9",
+        "author": "Reiersøl",
+        "year": "1941",
+        "journal-title": "Econometrica"
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.conengprac.2020.104699_b37",
+        "doi-asserted-by": "crossref",
+        "first-page": "1003",
+        "DOI": "10.1177/0278364915578839",
+        "article-title": "Towards versatile legged robots through active impedance control",
+        "volume": "34",
+        "author": "Semini",
+        "year": "2015",
+        "journal-title": "International Journal of Robotics Research"
+      },
+      {
+        "key": "10.1016/j.conengprac.2020.104699_b38",
+        "first-page": "1",
+        "article-title": "Modelling the temperature in joint friction of industrial manipulators",
+        "author": "Simoni",
+        "year": "2017",
+        "journal-title": "Robotica"
+      },
+      {
+        "key": "10.1016/j.conengprac.2020.104699_b39",
+        "article-title": "System identification",
+        "author": "Soderstrom",
+        "year": "1989"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.conengprac.2020.104699_b40",
+        "doi-asserted-by": "crossref",
+        "first-page": "931",
+        "DOI": "10.1177/0278364913514870",
+        "article-title": "Physical feasibility of robot base inertial parameter identification: A linear matrix inequality approach",
+        "volume": "33",
+        "author": "Sousa",
+        "year": "2014",
+        "journal-title": "International Journal of Robotics Research"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.conengprac.2020.104699_b41",
+        "doi-asserted-by": "crossref",
+        "first-page": "406",
+        "DOI": "10.1109/TMECH.2019.2891177",
+        "article-title": "Inertia tensor properties in robot dynamics identification: A linear matrix inequality approach",
+        "volume": "24",
+        "author": "Sousa",
+        "year": "2019",
+        "journal-title": "IEEE/ASME Transactions on Mechatronics"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.conengprac.2020.104699_b42",
+        "doi-asserted-by": "crossref",
+        "first-page": "730",
+        "DOI": "10.1109/70.631234",
+        "article-title": "Optimal robot excitation and identification",
+        "volume": "13",
+        "author": "Swevers",
+        "year": "1997",
+        "journal-title": "IEEE Transactions on Robotics"
+      },
+      {
+        "key": "10.1016/j.conengprac.2020.104699_b43",
+        "series-title": "IEEE/RSJ Int. Conf. on Intelligent Rob. and Sys.",
+        "first-page": "5446",
+        "article-title": "Identification of fully physical consistent inertial parameters using optimization on manifolds",
+        "author": "Traversaro",
+        "year": "2016"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.conengprac.2020.104699_b44",
+        "doi-asserted-by": "crossref",
+        "first-page": "189",
+        "DOI": "10.1007/s10107-002-0347-5",
+        "article-title": "Solving semidefinite-quadratic-linear programs using SDPT3",
+        "volume": "95",
+        "author": "Tütüncü",
+        "year": "2003",
+        "journal-title": "Mathematical Programming"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.conengprac.2020.104699_b45",
+        "doi-asserted-by": "crossref",
+        "first-page": "702",
+        "DOI": "10.1080/00207179.2016.1215529",
+        "article-title": "Controller–observer design and dynamic parameter identification for model-based control of an electromechanical lower-limb rehabilitation system",
+        "volume": "90",
+        "author": "Valera",
+        "year": "2017",
+        "journal-title": "International Journal of Control"
+      },
+      {
+        "key": "10.1016/j.conengprac.2020.104699_b46",
+        "article-title": "The CVXOPT linear and quadratic cone program solvers",
+        "author": "Vandenberghe",
+        "year": "2010",
+        "journal-title": "Documentation"
+      },
+      {
+        "key": "10.1016/j.conengprac.2020.104699_b47",
+        "doi-asserted-by": "crossref",
+        "first-page": "78",
+        "DOI": "10.1016/j.mechatronics.2018.01.016",
+        "article-title": "A virtual force sensor for interaction tasks with conventional industrial robots",
+        "volume": "50",
+        "author": "Villagrossi",
+        "year": "2018",
+        "journal-title": "Mechatronics"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.conengprac.2020.104699_b48",
+        "doi-asserted-by": "crossref",
+        "first-page": "60",
+        "DOI": "10.1109/LRA.2017.2729659",
+        "article-title": "Linear matrix inequalities for physically consistent inertial parameter identification: A statistical perspective on the mass distribution",
+        "volume": "3",
+        "author": "Wensing",
+        "year": "2018",
+        "journal-title": "IEEE Robotics and Automation Letters"
+      },
+      {
+        "key": "10.1016/j.conengprac.2020.104699_b49",
+        "series-title": "Observability in inertial parameter identification",
+        "author": "Wensing",
+        "year": "2017"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.conengprac.2020.104699_b50",
+        "doi-asserted-by": "crossref",
+        "first-page": "509",
+        "DOI": "10.1109/TRO.2016.2640183",
+        "article-title": "Proprioceptive actuator design in the MIT cheetah: Impact mitigation and high-bandwidth physical interaction for dynamic legged robots",
+        "volume": "33",
+        "author": "Wensing",
+        "year": "2017",
+        "journal-title": "IEEE Transactions on Robotics"
+      },
+      {
+        "key": "10.1016/j.conengprac.2020.104699_b51",
+        "doi-asserted-by": "crossref",
+        "first-page": "207",
+        "DOI": "10.1016/0024-3795(85)90197-1",
+        "article-title": "More on BLU estimation in regression models with possibly singular covariances",
+        "volume": "67",
+        "author": "Werner",
+        "year": "1985",
+        "journal-title": "Linear Algebra and its Applications"
+      },
+      {
+        "key": "10.1016/j.conengprac.2020.104699_b52",
+        "series-title": "Proceedings of the IEEE/RSJ International Conference on Intelligent Robots and Systems, Vol. 1",
+        "first-page": "263",
+        "article-title": "Experimental study of the identification methods for an industrial robot manipulator",
+        "author": "Yoshida",
+        "year": "1992"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.conengprac.2020.104699_b53",
+        "doi-asserted-by": "crossref",
+        "first-page": "498",
+        "DOI": "10.1177/02783640022066996",
+        "article-title": "Verification of the positive definiteness of the inertial matrix of manipulators using base inertial parameters",
+        "volume": "19",
+        "author": "Yoshida",
+        "year": "2000",
+        "journal-title": "International Journal of Robotics Research"
+      },
+      {
+        "key": "10.1016/j.conengprac.2020.104699_b54",
+        "series-title": "Recursive estimation and time-series analysis: An introduction for the student and practitioner",
+        "author": "Young",
+        "year": "2011"
+      }
+    ],
+    "container-title": [
+      "Control Engineering Practice"
+    ],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0967066120302690?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0967066120302690?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          18
+        ]
+      ],
+      "date-time": "2025-10-18T20:48:10Z",
+      "timestamp": 1760820490000
+    },
+    "score": 65.82948,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0967066120302690"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          2
+        ]
+      ]
+    },
+    "references-count": 54,
+    "alternative-id": [
+      "S0967066120302690"
+    ],
+    "URL": "https://doi.org/10.1016/j.conengprac.2020.104699",
+    "ISSN": [
+      "0967-0661"
+    ],
+    "issn-type": [
+      {
+        "value": "0967-0661",
+        "type": "print"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2021,
+          2
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "Sequential semidefinite optimization for physically and statistically consistent robot identification",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Control Engineering Practice",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.conengprac.2020.104699",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "© 2020 Elsevier Ltd. All rights reserved.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ],
+    "article-number": "104699"
+  },
+  "accepted": true
+}

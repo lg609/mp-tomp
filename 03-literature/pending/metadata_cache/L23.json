@@ -1,0 +1,1198 @@
+{
+  "id": "L23",
+  "checked_at": "2026-12-06",
+  "source_title": "Safety Filters for Learning-Based Control: A Unified View",
+  "source_url": "https://doi.org/10.1146/annurev-control-071723-102940",
+  "endpoint": "https://api.crossref.org/works/10.1146%2Fannurev-control-071723-102940",
+  "score": 0.41025641025641024,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "date-time": "2026-12-05T18:10:41Z",
+      "timestamp": 1796494241297,
+      "version": "4.11.3"
+    },
+    "reference-count": 122,
+    "publisher": "Annual Reviews",
+    "issue": "1",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              7,
+              10
+            ]
+          ],
+          "date-time": "2024-07-10T00:00:00Z",
+          "timestamp": 1720569600000
+        },
+        "content-version": "unspecified",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [],
+    "published-print": {
+      "date-parts": [
+        [
+          2024,
+          7,
+          10
+        ]
+      ]
+    },
+    "abstract": "<jats:p>Recent years have seen significant progress in the realm of robot autonomy, accompanied by the expanding reach of robotic technologies. However, the emergence of new deployment domains brings unprecedented challenges in ensuring safe operation of these systems, which remains as crucial as ever. While traditional model-based safe control methods struggle with generalizability and scalability, emerging data-driven approaches tend to lack well-understood guarantees, which can result in unpredictable catastrophic failures. Successful deployment of the next generation of autonomous robots will require integrating the strengths of both paradigms. This article provides a review of safety filter approaches, highlighting important connections between existing techniques and proposing a unified technical framework to understand, compare, and combine them. The new unified view exposes a shared modular structure across a range of seemingly disparate safety filter classes and naturally suggests directions for future progress toward more scalable synthesis, robust monitoring, and efficient intervention.</jats:p>",
+    "DOI": "10.1146/annurev-control-071723-102940",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2024,
+          2,
+          12
+        ]
+      ],
+      "date-time": "2024-02-12T15:36:37Z",
+      "timestamp": 1707752197000
+    },
+    "page": "47-72",
+    "source": "Crossref",
+    "is-referenced-by-count": 137,
+    "title": [
+      "The Safety Filter: A Unified View of Safety-Critical Control in Autonomous Systems"
+    ],
+    "prefix": "10.1146",
+    "volume": "7",
+    "author": [
+      {
+        "given": "Kai-Chieh",
+        "family": "Hsu",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Electrical and Computer Engineering, Princeton University, Princeton, New Jersey, USA; email: kaichieh@princeton.edu, haiminh@princeton.edu, jfisac@princeton.edu"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Haimin",
+        "family": "Hu",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Electrical and Computer Engineering, Princeton University, Princeton, New Jersey, USA; email: kaichieh@princeton.edu, haiminh@princeton.edu, jfisac@princeton.edu"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jaime F.",
+        "family": "Fisac",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Electrical and Computer Engineering, Princeton University, Princeton, New Jersey, USA; email: kaichieh@princeton.edu, haiminh@princeton.edu, jfisac@princeton.edu"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "22",
+    "reference": [
+      {
+        "key": "B1",
+        "doi-asserted-by": "crossref",
+        "first-page": "6271",
+        "DOI": "10.1109/CDC.2014.7040372",
+        "article-title": "Control barrier function based quadratic programs with application to adaptive cruise control",
+        "volume-title": "53rd IEEE Conference on Decision and Control",
+        "year": "2014"
+      },
+      {
+        "key": "B2",
+        "doi-asserted-by": "crossref",
+        "first-page": "109597",
+        "DOI": "10.1016/j.automatica.2021.109597",
+        "article-title": "A predictive safety filter for learning-based control of constrained nonlinear dynamical systems",
+        "volume": "129",
+        "year": "2021",
+        "journal-title": "Automatica"
+      },
+      {
+        "key": "B3",
+        "first-page": "2242",
+        "article-title": "Hamilton-Jacobi reachability: a brief overview and recent advances",
+        "volume-title": "2017 IEEE 56th Annual Conference on Decision and Control",
+        "year": "2017"
+      },
+      {
+        "key": "B4",
+        "first-page": "3717",
+        "article-title": "Learning control barrier functions from expert demonstrations",
+        "volume-title": "2020 59th IEEE Conference on Decision and Control",
+        "year": "2020"
+      },
+      {
+        "key": "B5",
+        "first-page": "90",
+        "article-title": "ISAACS: iterative soft adversarial actor-critic for safety",
+        "volume-title": "Proceedings of the 5th Annual Learning for Dynamics and Control Conference",
+        "year": "2023"
+      },
+      {
+        "key": "B6",
+        "first-page": "1817",
+        "article-title": "DeepReach: a deep learning approach to high-dimensional reachability",
+        "volume-title": "2021 IEEE International Conference on Robotics and Automation",
+        "year": "2021"
+      },
+      {
+        "key": "B7",
+        "doi-asserted-by": "crossref",
+        "first-page": "333",
+        "DOI": "10.1146/annurev-control-060117-104941",
+        "article-title": "Hamilton–Jacobi reachability: some recent theoretical advances and applications in unmanned airspace management",
+        "volume": "1",
+        "year": "2018",
+        "journal-title": "Annu. Rev. Control Robot. Auton. Syst."
+      },
+      {
+        "key": "B8",
+        "first-page": "3420",
+        "article-title": "Control barrier functions: theory and applications",
+        "volume-title": "2019 18th European Control Conference",
+        "year": "2019"
+      },
+      {
+        "key": "B9",
+        "doi-asserted-by": "crossref",
+        "first-page": "269",
+        "DOI": "10.1146/annurev-control-090419-075625",
+        "article-title": "Learning-based model predictive control: toward safe learning in control",
+        "volume": "3",
+        "year": "2020",
+        "journal-title": "Annu. Rev. Control Robot. Auton. Syst."
+      },
+      {
+        "key": "B10",
+        "doi-asserted-by": "crossref",
+        "first-page": "259",
+        "DOI": "10.1146/annurev-control-060117-105215",
+        "article-title": "Data-driven predictive control for autonomous systems",
+        "volume": "1",
+        "year": "2018",
+        "journal-title": "Annu. Rev. Control Robot. Auton. Syst."
+      },
+      {
+        "issue": "6",
+        "key": "B11",
+        "doi-asserted-by": "crossref",
+        "first-page": "30",
+        "DOI": "10.1109/MCS.2016.2602087",
+        "article-title": "Stochastic model predictive control: an overview and perspectives for future research",
+        "volume": "36",
+        "year": "2016",
+        "journal-title": "IEEE Control Syst. Mag."
+      },
+      {
+        "key": "B12",
+        "doi-asserted-by": "crossref",
+        "first-page": "107",
+        "DOI": "10.1016/j.arcontrol.2017.11.001",
+        "article-title": "Stochastic model predictive control with active uncertainty learning: a survey on dual control",
+        "volume": "45",
+        "year": "2018",
+        "journal-title": "Annu. Rev. Control"
+      },
+      {
+        "key": "B13",
+        "first-page": "6341",
+        "article-title": "An introduction to neural network analysis via semidefinite programming",
+        "volume-title": "2021 60th IEEE Conference on Decision and Control",
+        "year": "2021"
+      },
+      {
+        "issue": "3",
+        "key": "B14",
+        "doi-asserted-by": "crossref",
+        "first-page": "1749",
+        "DOI": "10.1109/TRO.2022.3232542",
+        "article-title": "Safe control with learned certificates: a survey of neural Lyapunov, barrier, and contraction methods for robotics and control",
+        "volume": "39",
+        "year": "2023",
+        "journal-title": "IEEE Trans. Robot."
+      },
+      {
+        "key": "B15",
+        "doi-asserted-by": "crossref",
+        "first-page": "411",
+        "DOI": "10.1146/annurev-control-042920-020211",
+        "article-title": "Safe learning in robotics: from learning-based control to safe reinforcement learning",
+        "volume": "5",
+        "year": "2022",
+        "journal-title": "Annu. Rev. Control Robot. Auton. Syst."
+      },
+      {
+        "key": "B16",
+        "doi-asserted-by": "crossref",
+        "first-page": "63",
+        "DOI": "10.1016/j.nahs.2013.04.003",
+        "article-title": "Safety preserving control synthesis for sampled data systems",
+        "volume": "10",
+        "year": "2013",
+        "journal-title": "Nonlinear Anal. Hybrid Syst."
+      },
+      {
+        "issue": "11",
+        "key": "B17",
+        "doi-asserted-by": "crossref",
+        "first-page": "20073",
+        "DOI": "10.1109/TITS.2022.3182687",
+        "article-title": "Improving automated driving through POMDP planning with human internal states",
+        "volume": "23",
+        "year": "2022",
+        "journal-title": "IEEE Trans. Intell. Transp. Syst."
+      },
+      {
+        "key": "B18",
+        "article-title": "Active uncertainty reduction for safe and efficient interaction planning: a shielding-aware dual control approach",
+        "year": "2023",
+        "journal-title": "Int. J. Robot. Res."
+      },
+      {
+        "key": "B19",
+        "doi-asserted-by": "crossref",
+        "first-page": "797",
+        "DOI": "10.1109/IROS.2010.5654369",
+        "article-title": "Unfreezing the robot: navigation in dense, interacting crowds",
+        "volume-title": "2010 IEEE/RSJ International Conference on Intelligent Robots and Systems",
+        "year": "2010"
+      },
+      {
+        "key": "B20",
+        "article-title": "Waymo's self driving minivans struggles to merge in left lane",
+        "year": "2018",
+        "journal-title": "Daily Mail."
+      },
+      {
+        "key": "B21",
+        "volume-title": "Collision between a sport utility vehicle operating with partial driving automation and a crash attenuator: Mountain View, California, March 23, 2018",
+        "year": "2020"
+      },
+      {
+        "key": "B22",
+        "article-title": "Elon Musk's crash course",
+        "year": "2022",
+        "journal-title": "New York Times"
+      },
+      {
+        "key": "B23",
+        "first-page": "13127",
+        "article-title": "On exposing the challenging long tail in future prediction of traffic actors",
+        "volume-title": "2021 IEEE/CVF International Conference on Computer Vision",
+        "year": "2021"
+      },
+      {
+        "key": "B24",
+        "volume-title": "Taxonomy and definitions for terms related to driving automation systems for on-road motor vehicles",
+        "year": "2021"
+      },
+      {
+        "key": "B25",
+        "volume-title": "Measuring automated vehicle safety: forging a framework",
+        "year": "2018"
+      },
+      {
+        "key": "B26",
+        "volume-title": "Viability Theory: New Directions",
+        "year": "2011"
+      },
+      {
+        "key": "B27",
+        "volume-title": "Differential games I: introduction",
+        "year": "1954"
+      },
+      {
+        "issue": "3",
+        "key": "B28",
+        "doi-asserted-by": "crossref",
+        "first-page": "349",
+        "DOI": "10.1016/S0005-1098(98)00193-9",
+        "article-title": "Controllers for reachability specifications for hybrid systems",
+        "volume": "35",
+        "year": "1999",
+        "journal-title": "Automatica"
+      },
+      {
+        "issue": "1",
+        "key": "B29",
+        "doi-asserted-by": "crossref",
+        "first-page": "67",
+        "DOI": "10.1142/S021919890100035X",
+        "article-title": "Level sets of the value function in differential games with the homicidal chauffeur dynamics",
+        "volume": "3",
+        "year": "2001",
+        "journal-title": "Int. Game Theory Rev."
+      },
+      {
+        "issue": "5",
+        "key": "B30",
+        "doi-asserted-by": "crossref",
+        "first-page": "773",
+        "DOI": "10.1512/iumj.1984.33.33040",
+        "article-title": "Differential games and representation formulas for solutions of Hamilton-Jacobi-Isaacs equations",
+        "volume": "33",
+        "year": "1984",
+        "journal-title": "Indiana Univ. Math. J."
+      },
+      {
+        "issue": "7",
+        "key": "B31",
+        "doi-asserted-by": "crossref",
+        "first-page": "947",
+        "DOI": "10.1109/TAC.2005.851439",
+        "article-title": "A time-dependent Hamilton-Jacobi formulation of reachable sets for continuous dynamic games",
+        "volume": "50",
+        "year": "2005",
+        "journal-title": "IEEE Trans. Autom. Control"
+      },
+      {
+        "key": "B32",
+        "first-page": "11",
+        "article-title": "Reach-avoid problems with time-varying dynamics, targets and constraints",
+        "volume-title": "HSCC '15: 18th International Conference on Hybrid Systems: Computation and Control",
+        "year": "2015"
+      },
+      {
+        "issue": "1",
+        "key": "B33",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1090/S0002-9947-1983-0690039-8",
+        "article-title": "Viscosity solutions of Hamilton-Jacobi equations",
+        "volume": "277",
+        "year": "1983",
+        "journal-title": "Trans. Am. Math. Soc."
+      },
+      {
+        "key": "B34",
+        "first-page": "581",
+        "article-title": "Signal temporal logic meets reachability: connections and applications",
+        "volume-title": "Algorithmic Foundations of Robotics XIII",
+        "year": "2018"
+      },
+      {
+        "issue": "11",
+        "key": "B35",
+        "doi-asserted-by": "crossref",
+        "first-page": "3675",
+        "DOI": "10.1109/TAC.2018.2797194",
+        "article-title": "Decomposition of reachable sets and tubes for a class of nonlinear systems",
+        "volume": "63",
+        "year": "2018",
+        "journal-title": "IEEE Trans. Autom. Control"
+      },
+      {
+        "key": "B36",
+        "first-page": "4810",
+        "article-title": "Reachability-based safety guarantees using efficient initializations",
+        "volume-title": "2019 IEEE 58th Conference on Decision and Control",
+        "year": "2019"
+      },
+      {
+        "key": "B37",
+        "article-title": "Real-time formal verification of autonomous systems with an FPGA",
+        "year": "2020"
+      },
+      {
+        "key": "B38",
+        "first-page": "8550",
+        "article-title": "Bridging Hamilton-Jacobi safety analysis and reinforcement learning",
+        "volume-title": "2019 International Conference on Robotics and Automation",
+        "year": "2019"
+      },
+      {
+        "key": "B39",
+        "article-title": "Safety and liveness guarantees through reach-avoid reinforcement learning",
+        "volume-title": "Robotics: Science and Systems XVII",
+        "year": "2021"
+      },
+      {
+        "key": "B40",
+        "first-page": "7697",
+        "article-title": "A classification-based approach for approximate reachability",
+        "volume-title": "2019 International Conference on Robotics and Automation",
+        "year": "2019"
+      },
+      {
+        "key": "B41",
+        "first-page": "12610",
+        "article-title": "Approximate solutions to a class of reachability games",
+        "volume-title": "2021 IEEE International Conference on Robotics and Automation",
+        "year": "2021"
+      },
+      {
+        "key": "B42",
+        "first-page": "6830",
+        "article-title": "Back to the future: efficient, time-consistent solutions in reach-avoid games",
+        "volume-title": "2022 International Conference on Robotics and Automation",
+        "year": "2022"
+      },
+      {
+        "key": "B43",
+        "first-page": "545",
+        "article-title": "Robust tracking with model mismatch for fast and safe planning: an SOS optimization approach",
+        "volume-title": "Algorithmic Foundations of Robotics XIII",
+        "year": "2020"
+      },
+      {
+        "issue": "7",
+        "key": "B44",
+        "first-page": "1883",
+        "article-title": "Learning model predictive control for iterative tasks. a data-driven control framework",
+        "volume": "63",
+        "year": "2017",
+        "journal-title": "IEEE Trans. Autom. Control"
+      },
+      {
+        "key": "B45",
+        "first-page": "7470",
+        "article-title": "Safely probabilistically complete real-time planning and exploration in unknown environments",
+        "volume-title": "2019 International Conference on Robotics and Automation, Montreal",
+        "year": "2019"
+      },
+      {
+        "issue": "12",
+        "key": "B46",
+        "doi-asserted-by": "crossref",
+        "first-page": "462",
+        "DOI": "10.3182/20070822-3-ZA-2920.00076",
+        "article-title": "Constructive safety using control barrier functions",
+        "volume": "40",
+        "year": "2007",
+        "journal-title": "IFAC Proc. Vol."
+      },
+      {
+        "issue": "8",
+        "key": "B47",
+        "doi-asserted-by": "crossref",
+        "first-page": "3861",
+        "DOI": "10.1109/TAC.2016.2638961",
+        "article-title": "Control barrier function based quadratic programs for safety critical systems",
+        "volume": "62",
+        "year": "2017",
+        "journal-title": "IEEE Trans. Autom. Control"
+      },
+      {
+        "issue": "3",
+        "key": "B48",
+        "doi-asserted-by": "crossref",
+        "first-page": "462",
+        "DOI": "10.1137/0321028",
+        "article-title": "A Lyapunov-like characterization of asymptotic controllability",
+        "volume": "21",
+        "year": "1983",
+        "journal-title": "SIAM J. Control Optim."
+      },
+      {
+        "issue": "2",
+        "key": "B49",
+        "doi-asserted-by": "crossref",
+        "first-page": "117",
+        "DOI": "10.1016/0167-6911(89)90028-5",
+        "article-title": "A `universal' construction of Artstein's theorem on nonlinear stabilization",
+        "volume": "13",
+        "year": "1989",
+        "journal-title": "Syst. Control Lett."
+      },
+      {
+        "issue": "11",
+        "key": "B50",
+        "doi-asserted-by": "crossref",
+        "first-page": "1163",
+        "DOI": "10.1016/0362-546X(83)90049-4",
+        "article-title": "Stabilization with relaxed controls",
+        "volume": "7",
+        "year": "1983",
+        "journal-title": "Nonlinear Anal. Theory Methods Appl."
+      },
+      {
+        "key": "B51",
+        "article-title": "Discrete control barrier functions for safety-critical control of discrete systems with application to bipedal robot navigation",
+        "volume-title": "Robotics: Science and Systems XIII",
+        "year": "2017"
+      },
+      {
+        "key": "B52",
+        "first-page": "654",
+        "article-title": "Guaranteeing safety of learned perception modules via measurement-robust control barrier functions",
+        "volume-title": "Proceedings of the 2020 Conference on Robot Learning",
+        "year": "2020"
+      },
+      {
+        "key": "B53",
+        "first-page": "11487",
+        "article-title": "Self-supervised online learning for safety-critical control using stereo vision",
+        "volume-title": "2022 International Conference on Robotics and Automation",
+        "year": "2022"
+      },
+      {
+        "key": "B54",
+        "first-page": "10764",
+        "article-title": "Probabilistic safety-assured adaptive merging control for autonomous vehicles",
+        "volume-title": "2021 IEEE International Conference on Robotics and Automation",
+        "year": "2021"
+      },
+      {
+        "key": "B55",
+        "doi-asserted-by": "crossref",
+        "first-page": "908",
+        "DOI": "10.1109/LCSYS.2021.3087443",
+        "article-title": "Safe controller synthesis with tunable input-to-state safe control barrier functions",
+        "volume": "6",
+        "year": "2022",
+        "journal-title": "IEEE Control Syst. Lett."
+      },
+      {
+        "issue": "3",
+        "key": "B56",
+        "first-page": "1216",
+        "article-title": "Correctness guarantees for the composition of lane keeping and adaptive cruise control",
+        "volume": "15",
+        "year": "2017",
+        "journal-title": "IEEE Trans. Autom. Sci. Eng."
+      },
+      {
+        "key": "B57",
+        "first-page": "585",
+        "article-title": "Permissive barrier certificates for safe stabilization using sum-of-squares",
+        "volume-title": "2018 Annual American Control Conference",
+        "year": "2018"
+      },
+      {
+        "key": "B58",
+        "first-page": "1351",
+        "article-title": "Learning hybrid control barrier functions from data",
+        "volume-title": "Proceedings of the 2020 Conference on Robot Learning",
+        "year": "2021"
+      },
+      {
+        "issue": "5",
+        "key": "B59",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1016/j.ifacol.2021.08.465",
+        "article-title": "Learning robust hybrid control barrier functions for uncertain systems",
+        "volume": "54",
+        "year": "2021",
+        "journal-title": "IFAC-PapersOnLine"
+      },
+      {
+        "key": "B60",
+        "first-page": "3488",
+        "article-title": "Safe reinforcement learning with nonlinear dynamics via model predictive shielding",
+        "volume-title": "2021 American Control Conference",
+        "year": "2021"
+      },
+      {
+        "key": "B61",
+        "article-title": "Safe trajectory synthesis for autonomous driving in unforeseen environments",
+        "volume-title": "Proceedings of the ASME 2017 Dynamic Systems and Control Conference",
+        "volume": "1",
+        "year": "2017"
+      },
+      {
+        "key": "B62",
+        "article-title": "Towards provably not-at-fault control of autonomous robots in arbitrary dynamic environments",
+        "volume-title": "Robotics: Science and Systems XV",
+        "year": "2019"
+      },
+      {
+        "issue": "12",
+        "key": "B63",
+        "doi-asserted-by": "crossref",
+        "first-page": "1419",
+        "DOI": "10.1177/0278364920943266",
+        "article-title": "Bridging the gap between safety and real-time performance in receding-horizon trajectory design for mobile robots",
+        "volume": "39",
+        "year": "2020",
+        "journal-title": "Int. J. Robot. Res."
+      },
+      {
+        "key": "B64",
+        "first-page": "1",
+        "article-title": "Reachability analysis for hybrid systems with nonlinear guard sets",
+        "volume-title": "HSCC '20: Proceedings of the 23rd International Conference on Hybrid Systems: Computation and Control",
+        "year": "2020"
+      },
+      {
+        "issue": "4",
+        "key": "B65",
+        "doi-asserted-by": "crossref",
+        "first-page": "903",
+        "DOI": "10.1109/TRO.2014.2312453",
+        "article-title": "Online verification of automated road vehicles using reachability analysis",
+        "volume": "30",
+        "year": "2014",
+        "journal-title": "IEEE Trans. Robot."
+      },
+      {
+        "key": "B66",
+        "doi-asserted-by": "crossref",
+        "first-page": "369",
+        "DOI": "10.1146/annurev-control-071420-081941",
+        "article-title": "Set propagation techniques for reachability analysis",
+        "volume": "4",
+        "year": "2021",
+        "journal-title": "Annu. Rev. Control Robot. Auton. Syst."
+      },
+      {
+        "key": "B67",
+        "first-page": "4939",
+        "article-title": "Efficient neural network robustness certification with general activation functions",
+        "volume-title": "Advances in Neural Information Processing Systems 31",
+        "year": "2018"
+      },
+      {
+        "key": "B68",
+        "first-page": "157",
+        "article-title": "Reachability analysis for neural feedback systems using regressive polynomial rule inference",
+        "volume-title": "HSCC '19: Proceedings of the 22nd ACM International Conference on Hybrid Systems: Computation and Control",
+        "year": "2019"
+      },
+      {
+        "key": "B69",
+        "first-page": "5929",
+        "article-title": "Reach-SDP: reachability analysis of closed-loop systems with neural network controllers via semidefinite programming",
+        "volume-title": "2020 59th IEEE Conference on Decision and Control",
+        "year": "2020"
+      },
+      {
+        "key": "B70",
+        "doi-asserted-by": "crossref",
+        "first-page": "163938",
+        "DOI": "10.1109/ACCESS.2021.3133370",
+        "article-title": "Reachability analysis of neural feedback loops",
+        "volume": "9",
+        "year": "2021",
+        "journal-title": "IEEE Access"
+      },
+      {
+        "issue": "11",
+        "key": "B71",
+        "doi-asserted-by": "crossref",
+        "first-page": "1747",
+        "DOI": "10.1016/S0005-1098(99)00113-2",
+        "article-title": "Set invariance in control",
+        "volume": "35",
+        "year": "1999",
+        "journal-title": "Automatica"
+      },
+      {
+        "issue": "6",
+        "key": "B72",
+        "doi-asserted-by": "crossref",
+        "first-page": "789",
+        "DOI": "10.1016/S0005-1098(99)00214-9",
+        "article-title": "Constrained model predictive control: stability and optimality",
+        "volume": "36",
+        "year": "2000",
+        "journal-title": "Automatica"
+      },
+      {
+        "issue": "2",
+        "key": "B73",
+        "doi-asserted-by": "crossref",
+        "first-page": "219",
+        "DOI": "10.1016/j.automatica.2004.08.019",
+        "article-title": "Robust model predictive control of constrained linear systems with bounded disturbances",
+        "volume": "41",
+        "year": "2005",
+        "journal-title": "Automatica"
+      },
+      {
+        "key": "B74",
+        "first-page": "5883",
+        "article-title": "Robust online motion planning via contraction theory and convex optimization",
+        "volume-title": "2017 IEEE International Conference on Robotics and Automation",
+        "year": "2017"
+      },
+      {
+        "key": "B75",
+        "doi-asserted-by": "crossref",
+        "first-page": "311",
+        "DOI": "10.1016/j.automatica.2016.11.022",
+        "article-title": "Robust MPC via min–max differential inequalities",
+        "volume": "77",
+        "year": "2017",
+        "journal-title": "Automatica"
+      },
+      {
+        "key": "B76",
+        "first-page": "3135",
+        "article-title": "Real-time tube MPC applied to a 10-state quadrotor model",
+        "volume-title": "2018 Annual American Control Conference",
+        "year": "2018"
+      },
+      {
+        "issue": "12",
+        "key": "B77",
+        "doi-asserted-by": "crossref",
+        "first-page": "5861",
+        "DOI": "10.1109/TAC.2021.3059838",
+        "article-title": "FaSTrack: a modular framework for real-time motion planning and guaranteed safe tracking",
+        "volume": "66",
+        "year": "2021",
+        "journal-title": "IEEE Trans. Autom. Control"
+      },
+      {
+        "key": "B78",
+        "first-page": "7130",
+        "article-title": "Linear model predictive safety certification for learning-based control",
+        "volume-title": "2018 IEEE Conference on Decision and Control",
+        "year": "2018"
+      },
+      {
+        "key": "B79",
+        "first-page": "7166",
+        "article-title": "Robust model predictive shielding for safe reinforcement learning with stochastic dynamics",
+        "volume-title": "2020 IEEE International Conference on Robotics and Automation",
+        "year": "2020"
+      },
+      {
+        "key": "B80",
+        "article-title": "Safe reinforcement learning via statistical model predictive shielding",
+        "volume-title": "Robotics: Science and Systems XVII",
+        "year": "2021"
+      },
+      {
+        "issue": "1",
+        "key": "B81",
+        "doi-asserted-by": "crossref",
+        "first-page": "176",
+        "DOI": "10.1109/TAC.2021.3049335",
+        "article-title": "Probabilistic model predictive safety certification for learning-based control",
+        "volume": "67",
+        "year": "2022",
+        "journal-title": "IEEE Trans. Autom. Control"
+      },
+      {
+        "key": "B82",
+        "article-title": "Learning to be safe: deep RL with a safety critic",
+        "year": "2020"
+      },
+      {
+        "issue": "3",
+        "key": "B83",
+        "doi-asserted-by": "crossref",
+        "first-page": "4915",
+        "DOI": "10.1109/LRA.2021.3070252",
+        "article-title": "Recovery RL: safe reinforcement learning with learned recovery zones",
+        "volume": "6",
+        "year": "2021",
+        "journal-title": "IEEE Robot. Autom. Lett."
+      },
+      {
+        "key": "B84",
+        "doi-asserted-by": "crossref",
+        "first-page": "103811",
+        "DOI": "10.1016/j.artint.2022.103811",
+        "article-title": "Sim-to-lab-to-real: safe reinforcement learning with shielding and generalization guarantees",
+        "volume": "314",
+        "year": "2023",
+        "journal-title": "Artif. Intell."
+      },
+      {
+        "key": "B85",
+        "article-title": "Conservative safety critics for exploration",
+        "volume-title": "Proceedings of the 2021 International Conference on Learning Representations",
+        "year": "2021"
+      },
+      {
+        "key": "B86",
+        "first-page": "10553",
+        "article-title": "Parameter-conditioned reachable sets for updating safety assurances online",
+        "volume-title": "2023 IEEE International Conference on Robotics and Automation",
+        "year": "2023"
+      },
+      {
+        "key": "B87",
+        "first-page": "10525",
+        "article-title": "Generating formal safety assurances for high-dimensional reachability",
+        "volume-title": "2023 IEEE International Conference on Robotics and Automation",
+        "year": "2023"
+      },
+      {
+        "key": "B88",
+        "article-title": "Infinite-horizon reach-avoid zero-sum games via deep reinforcement learning",
+        "year": "2022"
+      },
+      {
+        "key": "B89",
+        "doi-asserted-by": "crossref",
+        "first-page": "1424",
+        "DOI": "10.1109/CDC.2014.7039601",
+        "article-title": "Reachability-based safe learning with Gaussian processes",
+        "volume-title": "53rd IEEE Conference on Decision and Control",
+        "year": "2014"
+      },
+      {
+        "issue": "7",
+        "key": "B90",
+        "doi-asserted-by": "crossref",
+        "first-page": "2737",
+        "DOI": "10.1109/TAC.2018.2876389",
+        "article-title": "A general safety framework for learning-based control in uncertain robotic systems",
+        "volume": "64",
+        "year": "2019",
+        "journal-title": "IEEE Trans. Autom. Control"
+      },
+      {
+        "key": "B91",
+        "article-title": "Volvo Cars' new XC60 SUV will automatically steer you out of trouble",
+        "year": "2023",
+        "journal-title": "Volvo."
+      },
+      {
+        "key": "B92",
+        "article-title": "Driver assistance systems",
+        "year": "2017",
+        "journal-title": "Audi."
+      },
+      {
+        "key": "B93",
+        "first-page": "1724",
+        "article-title": "Safe nonlinear control using robust neural Lyapunov-barrier functions",
+        "volume-title": "Proceedings of the 5th Conference on Robot Learning",
+        "year": "2022"
+      },
+      {
+        "key": "B94",
+        "first-page": "909",
+        "article-title": "Safe model-based reinforcement learning with stability guarantees",
+        "volume-title": "Advances in Neural Information Processing Systems 30",
+        "year": "2017"
+      },
+      {
+        "key": "B95",
+        "article-title": "Solving stabilize-avoid optimal control via epigraph form and deep reinforcement learning",
+        "year": "2023"
+      },
+      {
+        "issue": "10–11",
+        "key": "B96",
+        "first-page": "1326",
+        "article-title": "On infusing reachability-based safety assurance within planning frameworks for human-robot vehicle interactions",
+        "volume": "39",
+        "year": "2020",
+        "journal-title": "Int. J. Robot. Res."
+      },
+      {
+        "key": "B97",
+        "first-page": "12765",
+        "article-title": "Online update of safety assurances using confidence-based predictions",
+        "volume-title": "2023 IEEE International Conference on Robotics and Automation",
+        "year": "2023"
+      },
+      {
+        "issue": "1",
+        "key": "B98",
+        "first-page": "24",
+        "article-title": "A robust control framework for human motion prediction",
+        "volume": "6",
+        "year": "2020",
+        "journal-title": "IEEE Robot. Autom. Lett."
+      },
+      {
+        "key": "B99",
+        "article-title": "Probabilistically safe robot planning with confidence-based human predictions",
+        "volume-title": "Robotics: Science and Systems XIV",
+        "year": "2018"
+      },
+      {
+        "issue": "2–3",
+        "key": "B100",
+        "first-page": "250",
+        "article-title": "Confidence-aware motion prediction for real-time collision avoidance",
+        "volume": "39",
+        "year": "2020",
+        "journal-title": "Int. J. Robot. Res."
+      },
+      {
+        "key": "B101",
+        "first-page": "11229",
+        "article-title": "Safety assurances for human-robot interaction via confidence-aware game-theoretic human models",
+        "volume-title": "2022 International Conference on Robotics and Automation",
+        "year": "2022"
+      },
+      {
+        "key": "B102",
+        "first-page": "709",
+        "article-title": "Dynamic programming for partially observable stochastic games",
+        "volume-title": "Proceedings of the AAAI Conference on Artificial Intelligence",
+        "volume": "4",
+        "year": "2004"
+      },
+      {
+        "issue": "9",
+        "key": "B103",
+        "first-page": "1240",
+        "article-title": "Dual control theory. I",
+        "volume": "21",
+        "year": "1960",
+        "journal-title": "Avtom. Telemekh."
+      },
+      {
+        "key": "B104",
+        "first-page": "4509",
+        "article-title": "Anytime game-theoretic planning with active reasoning about humans' latent states for human-centered robots",
+        "volume-title": "2021 IEEE International Conference on Robotics and Automation",
+        "year": "2021"
+      },
+      {
+        "key": "B105",
+        "first-page": "2448",
+        "article-title": "Safe learning-based model predictive control under state-and input-dependent uncertainty using scenario trees",
+        "volume-title": "2020 59th IEEE Conference on Decision and Control",
+        "year": "2020"
+      },
+      {
+        "key": "B106",
+        "article-title": "Safe occlusion-aware autonomous driving via game-theoretic active perception",
+        "volume-title": "Robotics: Science and Systems XVII",
+        "year": "2021"
+      },
+      {
+        "key": "B107",
+        "article-title": "Learning-aware safety for interactive autonomy",
+        "volume-title": "Proceedings of the 7th Conference on Robot Learning. Forthcoming",
+        "year": "2023"
+      },
+      {
+        "key": "B108",
+        "first-page": "611",
+        "article-title": "Scenario model predictive control for lane change assistance on highways",
+        "volume-title": "2015 IEEE Intelligent Vehicles Symposium",
+        "year": "2015"
+      },
+      {
+        "issue": "6",
+        "key": "B109",
+        "first-page": "1468",
+        "article-title": "Stabilizing model predictive control of stochastic constrained linear systems",
+        "volume": "57",
+        "year": "2011",
+        "journal-title": "IEEE Trans. Autom. Control"
+      },
+      {
+        "key": "B110",
+        "doi-asserted-by": "crossref",
+        "first-page": "53",
+        "DOI": "10.1016/j.jprocont.2016.03.005",
+        "article-title": "Stochastic linear model predictive control with chance constraints—a review",
+        "volume": "44",
+        "year": "2016",
+        "journal-title": "J. Process Control"
+      },
+      {
+        "issue": "2",
+        "key": "B111",
+        "doi-asserted-by": "crossref",
+        "first-page": "5591",
+        "DOI": "10.1109/LRA.2022.3155229",
+        "article-title": "SHARP: shielding-aware robust planning for safe and efficient human-robot interaction",
+        "volume": "7",
+        "year": "2022",
+        "journal-title": "IEEE Robot. Autom. Lett."
+      },
+      {
+        "key": "B112",
+        "first-page": "392",
+        "article-title": "Probabilistic decision-making under uncertainty for autonomous driving using continuous POMDPs",
+        "volume-title": "17th International IEEE Conference on Intelligent Transportation Systems",
+        "year": "2014"
+      },
+      {
+        "key": "B113",
+        "first-page": "2076",
+        "article-title": "Scalable decision making with sensor occlusions for autonomous driving",
+        "volume-title": "2018 IEEE International Conference on Robotics and Automation",
+        "year": "2018"
+      },
+      {
+        "key": "B114",
+        "first-page": "2172",
+        "article-title": "A POMDP maneuver planner for occlusions in urban scenarios",
+        "volume-title": "2019 IEEE Intelligent Vehicles Symposium",
+        "year": "2019"
+      },
+      {
+        "issue": "2",
+        "key": "B115",
+        "first-page": "249",
+        "article-title": "Set-based prediction of traffic participants considering occlusions and traffic rules",
+        "volume": "6",
+        "year": "2020",
+        "journal-title": "IEEE Trans. Intell. Vehicles"
+      },
+      {
+        "key": "B116",
+        "article-title": "Eyes-closed safety kernels: safety of autonomous systems under loss of observability",
+        "volume-title": "Robotics: Science and Systems XVI",
+        "year": "2020"
+      },
+      {
+        "key": "B117",
+        "first-page": "1607",
+        "article-title": "Is anyone there? Learning a planner contingent on perceptual uncertainty",
+        "volume-title": "Proceedings of the 6th Conference on Robot Learning",
+        "year": "2023"
+      },
+      {
+        "key": "B118",
+        "first-page": "6814",
+        "article-title": "Robust control barrier–value functions for safety-critical control",
+        "volume-title": "2021 60th IEEE Conference on Decision and Control",
+        "year": "2021"
+      },
+      {
+        "key": "B119",
+        "first-page": "13355",
+        "article-title": "Refining control barrier functions through Hamilton-Jacobi reachability",
+        "volume-title": "2022 IEEE/RSJ International Conference on Intelligent Robots and Systems",
+        "year": "2022"
+      },
+      {
+        "key": "B120",
+        "doi-asserted-by": "crossref",
+        "first-page": "2994",
+        "DOI": "10.1109/LCSYS.2023.3292132",
+        "article-title": "Fast, smooth, and safe: implicit control barrier functions through reach-avoid differential dynamic programming",
+        "volume": "7",
+        "year": "2023",
+        "journal-title": "IEEE Control Syst. Lett."
+      },
+      {
+        "key": "B121",
+        "first-page": "6835",
+        "article-title": "Backup control barrier functions: formulation and comparative study",
+        "volume-title": "2021 60th IEEE Conference on Decision and Control",
+        "year": "2021"
+      },
+      {
+        "key": "B122",
+        "doi-asserted-by": "crossref",
+        "first-page": "2897",
+        "DOI": "10.1109/LRA.2022.3144777",
+        "article-title": "Onboard safety guarantees for racing drones: high-speed geofencing with control barrier functions",
+        "volume": "7",
+        "year": "2022",
+        "journal-title": "IEEE Robot. Autom. Lett."
+      }
+    ],
+    "container-title": [
+      "Annual Review of Control, Robotics, and Autonomous Systems"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://www.annualreviews.org/content/journals/10.1146/annurev-control-071723-102940?crawler=true&mimetype=application/pdf",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          3
+        ]
+      ],
+      "date-time": "2025-10-03T04:10:23Z",
+      "timestamp": 1759464623000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://www.annualreviews.org/content/journals/10.1146/annurev-control-071723-102940"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          7,
+          10
+        ]
+      ]
+    },
+    "references-count": 122,
+    "journal-issue": {
+      "issue": "1",
+      "published-print": {
+        "date-parts": [
+          [
+            2024,
+            7,
+            10
+          ]
+        ]
+      }
+    },
+    "URL": "https://doi.org/10.1146/annurev-control-071723-102940",
+    "relation": {},
+    "ISSN": [
+      "2573-5144"
+    ],
+    "issn-type": [
+      {
+        "value": "2573-5144",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          7,
+          10
+        ]
+      ]
+    }
+  },
+  "accepted": false
+}

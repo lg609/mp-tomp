@@ -1,0 +1,499 @@
+{
+  "id": "L18",
+  "checked_at": "2026-12-06",
+  "source_title": "Learning safety in model-based reinforcement learning using model predictive control and Gaussian processes",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S2405896323009308",
+  "endpoint": "https://api.crossref.org/works?query.title=Learning+safety+in+model-based+reinforcement+learning+using+model+predictive+control+and+Gaussian+processes&rows=3",
+  "score": 0.8875739644970414,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          19
+        ]
+      ],
+      "date-time": "2026-10-19T16:44:34Z",
+      "timestamp": 1792428274976,
+      "version": "4.5.0"
+    },
+    "reference-count": 22,
+    "publisher": "Elsevier BV",
+    "issue": "2",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2023-01-01T00:00:00Z",
+          "timestamp": 1672531200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2023-01-01T00:00:00Z",
+          "timestamp": 1672531200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100000781",
+        "name": "European Research Council",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/501100000781",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100007601",
+        "name": "Horizon 2020",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "101018826"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "101018826"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100007601",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100010661",
+        "name": "Horizon 2020 Framework Programme",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/100010661",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "IFAC-PapersOnLine"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.ifacol.2023.10.563",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2023,
+          11,
+          22
+        ]
+      ],
+      "date-time": "2023-11-22T06:28:48Z",
+      "timestamp": 1700634528000
+    },
+    "page": "5759-5764",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 12,
+    "title": [
+      "Learning safety in model-based Reinforcement Learning using MPC and Gaussian Processes"
+    ],
+    "prefix": "10.1016",
+    "volume": "56",
+    "author": [
+      {
+        "given": "Filippo",
+        "family": "Airaldi",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Bart De",
+        "family": "Schutter",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Azita",
+        "family": "Dabiri",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "key": "10.1016/j.ifacol.2023.10.563_bib0001",
+        "article-title": "Learning safety in model-based reinforcement learning using mpc and gaussian processes",
+        "author": "Airaldi",
+        "year": "2022",
+        "journal-title": "arXiv preprint"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.ifacol.2023.10.563_bib0002",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1007/s12532-018-0139-4",
+        "article-title": "CasADi: a software framework for nonlinear optimization and optimal control",
+        "volume": "11",
+        "author": "Andersson",
+        "year": "2019",
+        "journal-title": "Mathematical Programming Computation"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.ifacol.2023.10.563_bib0003",
+        "first-page": "411",
+        "article-title": "Safe learning in robotics: from learning-based control to safe reinforcement learning",
+        "volume": "5",
+        "author": "Brunke",
+        "year": "2022",
+        "journal-title": "Robotics, and Autonomous Systems"
+      },
+      {
+        "key": "10.1016/j.ifacol.2023.10.563_bib0004",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Büskens, C. and Maurer, H. (2001). Sensitivity analysis and real-time optimization of parametric nonlinear programming problems. In M. Grötschel, S.O. Krumke, and J. Rambau (eds.), Online Optimization of Large Scale Systems, 3–16. Springer, Berlin, Heidelberg.",
+        "DOI": "10.1007/978-3-662-04331-8_1"
+      },
+      {
+        "key": "10.1016/j.ifacol.2023.10.563_bib0005",
+        "series-title": "2021 European Control Conference (ECC)",
+        "first-page": "132",
+        "article-title": "Approximate robust NMPC using reinforcement learning",
+        "author": "Esfahani",
+        "year": "2021"
+      },
+      {
+        "key": "10.1016/j.ifacol.2023.10.563_bib0006",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.automatica.2022.110598",
+        "article-title": "Learning for MPC with stability & safety guarantees",
+        "volume": "146",
+        "author": "Gros",
+        "year": "2022",
+        "journal-title": "Automatica"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.ifacol.2023.10.563_bib0007",
+        "doi-asserted-by": "crossref",
+        "first-page": "636",
+        "DOI": "10.1109/TAC.2019.2913768",
+        "article-title": "Data-driven economic NMPC using reinforcement learning",
+        "volume": "65",
+        "author": "Gros",
+        "year": "2020",
+        "journal-title": "IEEE Transactions on Automatic Control"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.ifacol.2023.10.563_bib0008",
+        "doi-asserted-by": "crossref",
+        "first-page": "2736",
+        "DOI": "10.1109/TCST.2019.2949757",
+        "article-title": "Cautious model predictive control using gaussian process regression",
+        "volume": "28",
+        "author": "Hewing",
+        "year": "2020",
+        "journal-title": "IEEE Transactions on Control Systems Technology"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.ifacol.2023.10.563_bib0009",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1146/annurev-control-090419-075625",
+        "article-title": "Learning-based model predictive control: toward safe learning in control",
+        "volume": "3",
+        "author": "Hewing",
+        "year": "2020",
+        "journal-title": "Annual Review of Control, Robotics, and Autonomous Systems"
+      },
+      {
+        "key": "10.1016/j.ifacol.2023.10.563_bib0010",
+        "series-title": "2018 IEEE Conference on Decision and Control (CDC)",
+        "first-page": "6059",
+        "article-title": "Learning-based model predictive control for safe exploration",
+        "author": "Koller",
+        "year": "2018"
+      },
+      {
+        "key": "10.1016/j.ifacol.2023.10.563_bib0011",
+        "doi-asserted-by": "crossref",
+        "first-page": "2834",
+        "DOI": "10.1109/LCSYS.2022.3179330",
+        "article-title": "Safe bayesian optimization using interior-point methods—applied to personalized insulin dose guidance",
+        "volume": "6",
+        "author": "Krishnamoorthy",
+        "year": "2022",
+        "journal-title": "IEEE Control Systems Letters"
+      },
+      {
+        "key": "10.1016/j.ifacol.2023.10.563_bib0012",
+        "series-title": "Methods and Applications of Artificial Intelligence",
+        "first-page": "249",
+        "article-title": "Least-squares methods in reinforcement learning for control",
+        "author": "Lagoudakis",
+        "year": "2002"
+      },
+      {
+        "key": "10.1016/j.ifacol.2023.10.563_bib0013",
+        "series-title": "2022 American Control Conference (ACC)",
+        "first-page": "342",
+        "article-title": "Fusion of machine learning and MPC under uncertainty: What advances are on the horizon?",
+        "author": "Mesbah",
+        "year": "2022"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.ifacol.2023.10.563_bib0014",
+        "doi-asserted-by": "crossref",
+        "first-page": "577",
+        "DOI": "10.1109/LCSYS.2019.2913347",
+        "article-title": "Performance-oriented model learning for data-driven MPC design",
+        "volume": "3",
+        "author": "Piga",
+        "year": "2019",
+        "journal-title": "IEEE Control Systems Letters"
+      },
+      {
+        "key": "10.1016/j.ifacol.2023.10.563_bib0015",
+        "series-title": "Gaussian Processes for Machine Learning",
+        "author": "Rasmussen",
+        "year": "2005"
+      },
+      {
+        "key": "10.1016/j.ifacol.2023.10.563_bib0016",
+        "series-title": "Machine Learning and Knowledge Discovery in Databases",
+        "first-page": "133",
+        "article-title": "Safe exploration for active learning with gaussian processes",
+        "author": "Schreiter",
+        "year": "2015"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.ifacol.2023.10.563_bib0017",
+        "doi-asserted-by": "crossref",
+        "first-page": "243",
+        "DOI": "10.1016/j.ifacol.2021.08.249",
+        "article-title": "A data-driven automatic tuning method for MPC under uncertainty using constrained bayesian optimization",
+        "volume": "54",
+        "author": "Sorourifar",
+        "year": "2021",
+        "journal-title": "IFAC-PapersOnLine,"
+      },
+      {
+        "key": "10.1016/j.ifacol.2023.10.563_bib0018",
+        "series-title": "Reinforcement Learning: An Introduction",
+        "author": "Sutton",
+        "year": "2018"
+      },
+      {
+        "key": "10.1016/j.ifacol.2023.10.563_bib0019",
+        "article-title": "Safe exploration for interactive machine learning",
+        "volume": "32",
+        "author": "Turchetta",
+        "year": "2019"
+      },
+      {
+        "key": "10.1016/j.ifacol.2023.10.563_bib0020",
+        "first-page": "1",
+        "article-title": "Cautious bayesian MPC: regret analysis and bounds on the number of unsafe learning episodes",
+        "author": "Wabersich",
+        "year": "2022",
+        "journal-title": "IEEE Transactions on Automatic Control"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.ifacol.2023.10.563_bib0021",
+        "doi-asserted-by": "crossref",
+        "first-page": "25",
+        "DOI": "10.1007/s10107-004-0559-y",
+        "article-title": "On the implementation of an interior-point filter line-search algorithm for large-scale nonlinear programming",
+        "volume": "106",
+        "author": "Wächter",
+        "year": "2006",
+        "journal-title": "Mathematical Programming"
+      },
+      {
+        "issue": "8",
+        "key": "10.1016/j.ifacol.2023.10.563_bib0022",
+        "doi-asserted-by": "crossref",
+        "first-page": "3638",
+        "DOI": "10.1109/TAC.2020.3024161",
+        "article-title": "Safe reinforcement learning using robust MPC",
+        "volume": "66",
+        "author": "Zanon",
+        "year": "2021",
+        "journal-title": "IEEE Transactions on Automatic Control"
+      }
+    ],
+    "container-title": [
+      "IFAC-PapersOnLine"
+    ],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S2405896323009308?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S2405896323009308?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2024,
+          10,
+          21
+        ]
+      ],
+      "date-time": "2024-10-21T10:22:48Z",
+      "timestamp": 1729506168000
+    },
+    "score": 51.679768,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2405896323009308"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "references-count": 22,
+    "journal-issue": {
+      "issue": "2",
+      "published-print": {
+        "date-parts": [
+          [
+            2023
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "S2405896323009308"
+    ],
+    "URL": "https://doi.org/10.1016/j.ifacol.2023.10.563",
+    "ISSN": [
+      "2405-8963"
+    ],
+    "issn-type": [
+      {
+        "value": "2405-8963",
+        "type": "print"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "Learning safety in model-based Reinforcement Learning using MPC and Gaussian Processes",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "IFAC-PapersOnLine",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.ifacol.2023.10.563",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "Copyright © 2023. The Authors. Peer review under responsibility of International Federation of Automatic Control.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ]
+  },
+  "accepted": false
+}

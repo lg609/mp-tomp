@@ -1,0 +1,202 @@
+[
+  {
+    "from": "专业实践的实践计划与内容.md",
+    "to": "research/research_plan/专业实践的实践计划与内容.md"
+  },
+  {
+    "from": "博士学位论文_多物理约束时间最优运动规划_V0.1.docx",
+    "to": "01-thesis/drafts/博士学位论文_多物理约束时间最优运动规划_V0.1.docx"
+  },
+  {
+    "from": "博士论文研究框架与核心思路_V0.1.pptx",
+    "to": "presentations/research_framework/博士论文研究框架与核心思路_V0.1.pptx"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/pdf/01_总体研究框架.pdf",
+    "to": "figures/pdf/01_总体研究框架.pdf"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/pdf/02_运动时间与有效作业时间.pdf",
+    "to": "figures/pdf/02_运动时间与有效作业时间.pdf"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/pdf/03_过程振动与残余振动对比.pdf",
+    "to": "figures/pdf/03_过程振动与残余振动对比.pdf"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/pdf/04_串行输入整形与联合规划.pdf",
+    "to": "figures/pdf/04_串行输入整形与联合规划.pdf"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/pdf/05_机电耦合预测与约束反馈.pdf",
+    "to": "figures/pdf/05_机电耦合预测与约束反馈.pdf"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/pdf/06_机理与数据融合鲁棒规划.pdf",
+    "to": "figures/pdf/06_机理与数据融合鲁棒规划.pdf"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/pdf/07_不确定性与动态鲁棒约束.pdf",
+    "to": "figures/pdf/07_不确定性与动态鲁棒约束.pdf"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/pdf/08_强化学习辅助规划.pdf",
+    "to": "figures/pdf/08_强化学习辅助规划.pdf"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/pdf/09_多物理联合与鲁棒可行域.pdf",
+    "to": "figures/pdf/09_多物理联合与鲁棒可行域.pdf"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/pdf/10_重复作业迭代学习.pdf",
+    "to": "figures/pdf/10_重复作业迭代学习.pdf"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/pdf/11_技术演进路线.pdf",
+    "to": "figures/pdf/11_技术演进路线.pdf"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/pdf/12_多物理约束耦合与联合规划.pdf",
+    "to": "figures/pdf/12_多物理约束耦合与联合规划.pdf"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/pdf/13_拟解决的关键科学问题.pdf",
+    "to": "figures/pdf/13_拟解决的关键科学问题.pdf"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/pdf/14_拟形成的主要创新点.pdf",
+    "to": "figures/pdf/14_拟形成的主要创新点.pdf"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/pdf/15_论文预期成果.pdf",
+    "to": "figures/pdf/15_论文预期成果.pdf"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/png_600dpi/01_总体研究框架.png",
+    "to": "figures/png_600dpi/01_总体研究框架.png"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/png_600dpi/02_运动时间与有效作业时间.png",
+    "to": "figures/png_600dpi/02_运动时间与有效作业时间.png"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/png_600dpi/03_过程振动与残余振动对比.png",
+    "to": "figures/png_600dpi/03_过程振动与残余振动对比.png"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/png_600dpi/04_串行输入整形与联合规划.png",
+    "to": "figures/png_600dpi/04_串行输入整形与联合规划.png"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/png_600dpi/05_机电耦合预测与约束反馈.png",
+    "to": "figures/png_600dpi/05_机电耦合预测与约束反馈.png"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/png_600dpi/06_机理与数据融合鲁棒规划.png",
+    "to": "figures/png_600dpi/06_机理与数据融合鲁棒规划.png"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/png_600dpi/07_不确定性与动态鲁棒约束.png",
+    "to": "figures/png_600dpi/07_不确定性与动态鲁棒约束.png"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/png_600dpi/08_强化学习辅助规划.png",
+    "to": "figures/png_600dpi/08_强化学习辅助规划.png"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/png_600dpi/09_多物理联合与鲁棒可行域.png",
+    "to": "figures/png_600dpi/09_多物理联合与鲁棒可行域.png"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/png_600dpi/10_重复作业迭代学习.png",
+    "to": "figures/png_600dpi/10_重复作业迭代学习.png"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/png_600dpi/11_技术演进路线.png",
+    "to": "figures/png_600dpi/11_技术演进路线.png"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/png_600dpi/12_多物理约束耦合与联合规划.png",
+    "to": "figures/png_600dpi/12_多物理约束耦合与联合规划.png"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/png_600dpi/13_拟解决的关键科学问题.png",
+    "to": "figures/png_600dpi/13_拟解决的关键科学问题.png"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/png_600dpi/14_拟形成的主要创新点.png",
+    "to": "figures/png_600dpi/14_拟形成的主要创新点.png"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/png_600dpi/15_论文预期成果.png",
+    "to": "figures/png_600dpi/15_论文预期成果.png"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/svg/01_总体研究框架.svg",
+    "to": "figures/svg/01_总体研究框架.svg"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/svg/02_运动时间与有效作业时间.svg",
+    "to": "figures/svg/02_运动时间与有效作业时间.svg"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/svg/03_过程振动与残余振动对比.svg",
+    "to": "figures/svg/03_过程振动与残余振动对比.svg"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/svg/04_串行输入整形与联合规划.svg",
+    "to": "figures/svg/04_串行输入整形与联合规划.svg"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/svg/05_机电耦合预测与约束反馈.svg",
+    "to": "figures/svg/05_机电耦合预测与约束反馈.svg"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/svg/06_机理与数据融合鲁棒规划.svg",
+    "to": "figures/svg/06_机理与数据融合鲁棒规划.svg"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/svg/07_不确定性与动态鲁棒约束.svg",
+    "to": "figures/svg/07_不确定性与动态鲁棒约束.svg"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/svg/08_强化学习辅助规划.svg",
+    "to": "figures/svg/08_强化学习辅助规划.svg"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/svg/09_多物理联合与鲁棒可行域.svg",
+    "to": "figures/svg/09_多物理联合与鲁棒可行域.svg"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/svg/10_重复作业迭代学习.svg",
+    "to": "figures/svg/10_重复作业迭代学习.svg"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/svg/11_技术演进路线.svg",
+    "to": "figures/svg/11_技术演进路线.svg"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/svg/12_多物理约束耦合与联合规划.svg",
+    "to": "figures/svg/12_多物理约束耦合与联合规划.svg"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/svg/13_拟解决的关键科学问题.svg",
+    "to": "figures/svg/13_拟解决的关键科学问题.svg"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/svg/14_拟形成的主要创新点.svg",
+    "to": "figures/svg/14_拟形成的主要创新点.svg"
+  },
+  {
+    "from": "01-thesis/论文思路/figures/svg/15_论文预期成果.svg",
+    "to": "figures/svg/15_论文预期成果.svg"
+  },
+  {
+    "from": "90-sources/博士论文插图合集_矢量版.pdf",
+    "to": "figures/pdf/atlas/博士论文插图合集_矢量版.pdf"
+  },
+  {
+    "from": "90-sources/论文插图_可编辑源图.pptx",
+    "to": "figures/source/pptx/论文插图_可编辑源图.pptx"
+  }
+]

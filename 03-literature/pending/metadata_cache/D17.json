@@ -1,0 +1,335 @@
+{
+  "id": "D17",
+  "checked_at": "2026-12-06",
+  "source_title": "Optimal time trajectories for industrial robots with torque, power, jerk and energy consumed constraints",
+  "source_url": "https://www.emerald.com/ir/article-abstract/39/1/92/181401/Optimal-time-trajectories-for-industrial-robots",
+  "endpoint": "https://api.crossref.org/works?query.title=Optimal+time+trajectories+for+industrial+robots+with+torque%2C+power%2C+jerk+and+energy+consumed+constraints&rows=3",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          14
+        ]
+      ],
+      "date-time": "2026-11-14T01:00:11Z",
+      "timestamp": 1794618011844,
+      "version": "4.9.1"
+    },
+    "reference-count": 22,
+    "publisher": "Emerald",
+    "issue": "1",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2012,
+              1,
+              6
+            ]
+          ],
+          "date-time": "2012-01-06T00:00:00Z",
+          "timestamp": 1325808000000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.emerald.com/insight/site-policies"
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2012,
+          1,
+          6
+        ]
+      ]
+    },
+    "abstract": "<jats:sec><jats:title content-type=\"abstract-heading\">Purpose</jats:title><jats:p>The purpose of this paper is to analyze the impact of the torque, power, jerk and energy consumed constraints on the generation of minimum time collision‐free trajectories for industrial robots in a complex environment.</jats:p></jats:sec><jats:sec><jats:title content-type=\"abstract-heading\">Design/methodology/approach</jats:title><jats:p>An algorithm is presented in which the trajectory is generated under real working constraints (specifically torque, power, jerk and energy consumed). It also takes into account the presence of obstacles (to avoid collisions) and the dynamics of the robotic system. The method solves an optimization problem to find the minimum time trajectory to perform the tasks the robot should do.</jats:p></jats:sec><jats:sec><jats:title content-type=\"abstract-heading\">Findings</jats:title><jats:p>Important conclusions have been reached when solving the trajectory planning problem related to the value of the torque, power, jerk and energy consumed and the relationship between them, therefore enabling the user to choose the most efficient way of working depending on which parameter he is most interested in optimizing. From the examples solved the authors have found the relationship between the maximum and minimum values of the parameters studied.</jats:p></jats:sec><jats:sec><jats:title content-type=\"abstract-heading\">Research limitations/implications</jats:title><jats:p>This new approach tries to model the real behaviour of the actuators in order to be able to upgrade the trajectory quality, so a lot of work has to be done in this field.</jats:p></jats:sec><jats:sec><jats:title content-type=\"abstract-heading\">Practical implications</jats:title><jats:p>The algorithm solves the trajectory planning problem for any industrial robot and the real characteristics of the actuators are taken into account, which is essential to improve the performance of it.</jats:p></jats:sec><jats:sec><jats:title content-type=\"abstract-heading\">Originality/value</jats:title><jats:p>This new tool enables the performance of the robot to be improved by combining adequately the values of the mentioned parameters (torque, power, jerk and consumed energy).</jats:p></jats:sec>",
+    "DOI": "10.1108/01439911211192538",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2012,
+          1,
+          14
+        ]
+      ],
+      "date-time": "2012-01-14T07:14:27Z",
+      "timestamp": 1326525267000
+    },
+    "page": "92-100",
+    "source": "Crossref",
+    "is-referenced-by-count": 29,
+    "title": [
+      "Optimal time trajectories for industrial robots with torque, power, jerk and energy consumed constraints"
+    ],
+    "prefix": "10.1108",
+    "volume": "39",
+    "author": [
+      {
+        "given": "Francisco",
+        "family": "Rubio",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Francisco",
+        "family": "Valero",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Joseph",
+        "family": "Sunyer",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Juan",
+        "family": "Cuadrado",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "140",
+    "reference": [
+      {
+        "key": "key2022021220413302000_b1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Bobrow, J.E., Dubowsky, S. and Gibson, J.S. (1985), “Time‐optimal control of robotic manipulators along specified paths”, International Journal of Robotics Research, Vol. 4 No. 3, pp. 3‐17.",
+        "DOI": "10.1177/027836498500400301"
+      },
+      {
+        "key": "key2022021220413302000_b2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Chen, Y. and Desrochers, A.A. (1989), “Structure of minimum time control law for robotic manipulators with constrained paths”, Proceedings of the IEEE International Conference on Robotics and Automation, Scottsdale, AZ, USA, pp. 971‐6.",
+        "DOI": "10.1109/ROBOT.1989.100107"
+      },
+      {
+        "key": "key2022021220413302000_b3",
+        "unstructured": "Chettibi, T., Lehtihet, H.E., Haddad, M. and Hanchi, S. (2002), “Minimum cost trajectory planning for industrial robots”, Mechanism and Machine Theory, Vol. 37 No. 10, pp. 1063‐86."
+      },
+      {
+        "key": "key2022021220413302000_b4",
+        "unstructured": "Cho, B.H., Choi, B.S. and Lee, J.M. (2006), “Time‐optimal trajectory planning for a robot system under torque and impulse constraints”, International Journal of Control, Automation, and Systems, Vol. 4 No. 1, pp. 10‐16."
+      },
+      {
+        "key": "key2022021220413302000_b23",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Constantinescu, D. and Croft, E.A. (2000), “Smooth and time‐optimal trajectory planning for industrial manipulators along specified paths”, Journal of Robotic Systems, Vol. 17 No. 5, pp. 233‐49.",
+        "DOI": "10.1002/(SICI)1097-4563(200005)17:5<233::AID-ROB1>3.0.CO;2-Y"
+      },
+      {
+        "key": "key2022021220413302000_b6",
+        "unstructured": "Field, G. and Stepanenko, Y. (1996), “Iterative dynamic programming: an approach to minimum energy trajectory plnning for robotic manipulators”, Proceedings of the IEEE International Conference on Robotics and Automation, Minneapolis, MN, USA, pp. 2755‐60."
+      },
+      {
+        "key": "key2022021220413302000_b7",
+        "unstructured": "Garg, D. and Ruengcharungpong, C. (1992), “Force balance and energy optimization in cooperating manipulators”, Proceedings of the 23rd Annual Pittsburgh Modeling and Simulation Conference, Pittsburgh, PA, USA, pp. 2017‐24."
+      },
+      {
+        "key": "key2022021220413302000_b8",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Gasparetto, A. and Zanotto, V. (2007), “A new method for smooth trajectory planning of robot manipulators”, Mechanism and Machine Theory, Vol. 42 No. 4, pp. 455‐71.",
+        "DOI": "10.1016/j.mechmachtheory.2006.04.002"
+      },
+      {
+        "key": "key2022021220413302000_b9",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Gasparetto, A. and Zanotto, V. (2008), “A technique for time‐jerk optimal planning of robot trajectories”, Robotics & Computer‐Integrated Manufacturing, Vol. 24 No. 3, pp. 415‐26.",
+        "DOI": "10.1016/j.rcim.2007.04.001"
+      },
+      {
+        "key": "key2022021220413302000_b10",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Gasparetto, A. and Zanotto, V. (2010), “Optimal trajectory planning for industrial robots”, Advances in Engineering Software, Vol. 41 No. 4, pp. 548‐56.",
+        "DOI": "10.1016/j.advengsoft.2009.11.001"
+      },
+      {
+        "key": "key2022021220413302000_b11",
+        "unstructured": "Hirakawa, A. and Kawamura, A. (1996), “Proposal of trajectory generation for redundant manipulators using variational approach applied to minimization of consumed electrical energy”, Proceedings of the Fourth International Workshop on Advanced Motion Control, Mie, Japan, pp. 687‐92."
+      },
+      {
+        "key": "key2022021220413302000_b12",
+        "unstructured": "Huang, P., Xu, Y. and Liang, B. (2006), “Global minimum‐jerk trajectory planning of space manipulator”, International Journal of Control, Automation and Systems, Vol. 4, pp. 405‐13."
+      },
+      {
+        "key": "key2022021220413302000_b13",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Kyriakopoulos, K.J. and Saridis, G.N. (1988), “Minimum jerk path generation”, paper presented at IEEE International Conference on Robotics and Automation, Philadelphia, PA, pp. 364‐9.",
+        "DOI": "10.1109/ROBOT.1988.12075"
+      },
+      {
+        "key": "key2022021220413302000_b14",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Piazzi, A. and Visioli, A. (1997), “An interval algorithm for minimum‐jerk trajectory planning of robot manipulators”, Proceedings of the 36th Conference on Decision and Control, San Diego, CA, USA, pp. 1924‐7.",
+        "DOI": "10.1109/CDC.1997.657874"
+      },
+      {
+        "key": "key2022021220413302000_b15",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Piazzi, A. and Visioli, A. (1998), “Global minimum‐time trajectory planning of mechanical manipulators using interval analysis”, International Journal of Control, Vol. 71 No. 4, pp. 631‐52.",
+        "DOI": "10.1080/002071798221713"
+      },
+      {
+        "key": "key2022021220413302000_b16",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Piazzi, A. and Visioli, A. (2000), “Minimum‐jerk trajectory planning of robot manipulators”, IEEE Transactions on Industrial Electronics, Vol. 47 No. 1, pp. 140‐9.",
+        "DOI": "10.1109/41.824136"
+      },
+      {
+        "key": "key2022021220413302000_b17",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Rubio, F.J., Valero, F.J., Suñer, J.L. and Mata, V. (2009), “Direct step‐by‐step method for industrial robot path planning”, Industrial Robot: An International Journal, Vol. 36 No. 6, pp. 594‐607.",
+        "DOI": "10.1108/01439910910994669"
+      },
+      {
+        "key": "key2022021220413302000_b18",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Saramago, S.F.P. and Steffen, V. Jr (1998), “Optimization of the trajectory planning of robot manipulators tacking into account the dynamics of the system”, Mechanism and Machine Theory, Vol. 33 No. 7, pp. 883‐94.",
+        "DOI": "10.1016/S0094-114X(97)00110-9"
+      },
+      {
+        "key": "key2022021220413302000_b19",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Saramago, S.F.P. and Steffen, V. Jr (2000), “Optimal trajectory planning of robot manipulators in the presence of moving obstacles”, Mechanism and Machine Theory, Vol. 35, pp. 1079‐94.",
+        "DOI": "10.1016/S0094-114X(99)00062-2"
+      },
+      {
+        "key": "key2022021220413302000_b20",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Shin, K.G. and McKay, N.D. (1985), “Minimum‐time control of robotic manipulators with geometric path constraints”, IEEE Transactions on Automatic Control, pp. 531‐41.",
+        "DOI": "10.1109/TAC.1985.1104009"
+      },
+      {
+        "key": "key2022021220413302000_b21",
+        "unstructured": "Suñer, J.L., Valero, F.J., Ródenas, J.J. and Besa, A. (2007), “Comparación entre procedimientos de solución de la interpolación por funciones splines para la planificación de trayectorias de robots industriales”, paper presented at VIII Congreso Iberoamericano de Ingeniería Mecánica Cusco."
+      },
+      {
+        "key": "key2022021220413302000_b22",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Valero, F., Mata, V. and Besa, A. (2006), “Trajectory planning in workspaces with obstacles taking into account the dynamic robot behavior”, Mechanism and Machine Theory, Vol. 41, pp. 525‐36.",
+        "DOI": "10.1016/j.mechmachtheory.2005.08.002"
+      }
+    ],
+    "container-title": [
+      "Industrial Robot: An International Journal"
+    ],
+    "language": "en",
+    "link": [
+      {
+        "URL": "http://www.emeraldinsight.com/doi/full-xml/10.1108/01439911211192538",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://www.emerald.com/insight/content/doi/10.1108/01439911211192538/full/xml",
+        "content-type": "application/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://www.emerald.com/insight/content/doi/10.1108/01439911211192538/full/html",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          7,
+          24
+        ]
+      ],
+      "date-time": "2025-07-24T23:50:52Z",
+      "timestamp": 1753401052000
+    },
+    "score": 71.34782,
+    "resource": {
+      "primary": {
+        "URL": "http://www.emerald.com/ir/article/39/1/92-100/181401"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2012,
+          1,
+          6
+        ]
+      ]
+    },
+    "references-count": 22,
+    "journal-issue": {
+      "issue": "1",
+      "published-print": {
+        "date-parts": [
+          [
+            2012,
+            1,
+            6
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "10.1108/01439911211192538"
+    ],
+    "URL": "https://doi.org/10.1108/01439911211192538",
+    "ISSN": [
+      "0143-991X"
+    ],
+    "issn-type": [
+      {
+        "value": "0143-991X",
+        "type": "print"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2012,
+          1,
+          6
+        ]
+      ]
+    }
+  },
+  "accepted": true
+}

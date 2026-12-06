@@ -1,0 +1,535 @@
+{
+  "id": "L05",
+  "checked_at": "2026-12-06",
+  "source_title": "Self-Correcting Quadratic Programming-Based Robot Control",
+  "source_url": "https://infoscience.epfl.ch/entities/publication/3b7cdb84-cd8f-4767-a226-bef4c275fa22",
+  "endpoint": "https://api.crossref.org/works?query.title=Self-Correcting+Quadratic+Programming-Based+Robot+Control&rows=3",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          8
+        ]
+      ],
+      "date-time": "2026-10-08T17:00:37Z",
+      "timestamp": 1791478837095,
+      "version": "4.3.4"
+    },
+    "reference-count": 53,
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "issue": "8",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              8,
+              1
+            ]
+          ],
+          "date-time": "2023-08-01T00:00:00Z",
+          "timestamp": 1690848000000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              8,
+              1
+            ]
+          ],
+          "date-time": "2023-08-01T00:00:00Z",
+          "timestamp": 1690848000000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-029"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              8,
+              1
+            ]
+          ],
+          "date-time": "2023-08-01T00:00:00Z",
+          "timestamp": 1690848000000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-037"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100000781",
+        "name": "European Research Council through Skill Acquisition in Humans and Robots",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "741945"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "741945"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100000781",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "IEEE Trans. Syst. Man Cybern, Syst."
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2023,
+          8
+        ]
+      ]
+    },
+    "DOI": "10.1109/tsmc.2023.3262954",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2023,
+          4,
+          14
+        ]
+      ],
+      "date-time": "2023-04-14T17:30:21Z",
+      "timestamp": 1681493421000
+    },
+    "page": "5236-5247",
+    "source": "Crossref",
+    "is-referenced-by-count": 13,
+    "title": [
+      "Self-Correcting Quadratic Programming-Based Robot Control"
+    ],
+    "prefix": "10.1109",
+    "volume": "53",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0003-3519-3052",
+        "authenticated-orcid": false,
+        "given": "Farshad",
+        "family": "Khadivar",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Swiss Federal School of Technology in Lausanne, LASA, Lausanne, Switzerland"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-3585-1027",
+        "authenticated-orcid": false,
+        "given": "Konstantinos",
+        "family": "Chatzilygeroudis",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Computer Technology Institute and Press &#x201D;Diophantus,&#x201D;, Patras, Greece"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Aude",
+        "family": "Billard",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Swiss Federal School of Technology in Lausanne, LASA, Lausanne, Switzerland"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "263",
+    "reference": [
+      {
+        "key": "ref13",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICRA.2018.8461083"
+      },
+      {
+        "key": "ref12",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/HUMANOIDS.2016.7803348"
+      },
+      {
+        "key": "ref15",
+        "author": "ioannou",
+        "year": "2012",
+        "journal-title": "Robust Adaptive Control"
+      },
+      {
+        "key": "ref14",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TPAMI.2013.218"
+      },
+      {
+        "key": "ref53",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TNNLS.2014.2319052"
+      },
+      {
+        "key": "ref52",
+        "volume": "3",
+        "author": "khalil",
+        "year": "2002",
+        "journal-title": "Nonlinear Systems"
+      },
+      {
+        "key": "ref11",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/HUMANOIDS.2017.8246914"
+      },
+      {
+        "key": "ref10",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TRO.2019.2958211"
+      },
+      {
+        "key": "ref17",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/1778765.1781157"
+      },
+      {
+        "key": "ref16",
+        "first-page": "249",
+        "article-title": "Multiobjective control with frictional contacts",
+        "author": "abe",
+        "year": "2007",
+        "journal-title": "Proc ACM SIGGRAPH/Eurograph Symp Comput Animation"
+      },
+      {
+        "key": "ref19",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TSMC.2015.2465352"
+      },
+      {
+        "key": "ref18",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/1778765.1781156"
+      },
+      {
+        "key": "ref51",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICRA.2018.8461263"
+      },
+      {
+        "key": "ref50",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICRA.2015.7139638"
+      },
+      {
+        "key": "ref46",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/IROS.2017.8202137"
+      },
+      {
+        "key": "ref45",
+        "volume": "1",
+        "author": "rasmussen",
+        "year": "2006",
+        "journal-title": "Gaussian Processes for Machine Learning"
+      },
+      {
+        "key": "ref48",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.21105/joss.00545"
+      },
+      {
+        "key": "ref47",
+        "first-page": "1939",
+        "article-title": "A unifying view of sparse approximate gaussian process regression",
+        "volume": "6",
+        "author": "quinonero-candela",
+        "year": "2005",
+        "journal-title": "J Mach Learn Res"
+      },
+      {
+        "key": "ref42",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/LRA.2021.3105996"
+      },
+      {
+        "key": "ref41",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TSMC.2019.2896193"
+      },
+      {
+        "key": "ref44",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TAC.2006.875014"
+      },
+      {
+        "key": "ref43",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TRO.2021.3072021"
+      },
+      {
+        "key": "ref49",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.21105/joss.00500"
+      },
+      {
+        "key": "ref8",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s10339-011-0404-1"
+      },
+      {
+        "key": "ref7",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1177/0278364908091463"
+      },
+      {
+        "key": "ref9",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICRA.2016.7487137"
+      },
+      {
+        "key": "ref4",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TAC.2017.2752085"
+      },
+      {
+        "key": "ref3",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1177/0278364910396389"
+      },
+      {
+        "key": "ref6",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICHR.2007.4813852"
+      },
+      {
+        "key": "ref5",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TSMCB.2004.830347"
+      },
+      {
+        "key": "ref40",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/0471459100"
+      },
+      {
+        "key": "ref35",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ROBOT.2010.5509858"
+      },
+      {
+        "key": "ref34",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICRA48506.2021.9561587"
+      },
+      {
+        "key": "ref37",
+        "article-title": "Accelerating quadratic optimization with reinforcement learning",
+        "author": "ichnowski",
+        "year": "2021",
+        "journal-title": "arXiv 2107 10847"
+      },
+      {
+        "key": "ref36",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/HUMANOIDS.2016.7803261"
+      },
+      {
+        "key": "ref31",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/HUMANOIDS.2014.7041347"
+      },
+      {
+        "key": "ref30",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ROBOT.2010.5509646"
+      },
+      {
+        "key": "ref33",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TSMC.2016.2557227"
+      },
+      {
+        "key": "ref32",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-3-319-32552-1"
+      },
+      {
+        "key": "ref2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1177/0278364914521306"
+      },
+      {
+        "key": "ref1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TSMC.2016.2557219"
+      },
+      {
+        "key": "ref39",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TSMC.2019.2911975"
+      },
+      {
+        "key": "ref38",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TSMC.2016.2557223"
+      },
+      {
+        "key": "ref24",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-3-030-28619-4_67"
+      },
+      {
+        "key": "ref23",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/HUMANOIDS.2014.7041359"
+      },
+      {
+        "key": "ref26",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s10514-015-9476-6"
+      },
+      {
+        "key": "ref25",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICRA.2013.6630792"
+      },
+      {
+        "key": "ref20",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICRA.2011.5980202"
+      },
+      {
+        "key": "ref22",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s10514-015-9479-3"
+      },
+      {
+        "key": "ref21",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TSMC.2015.2504552"
+      },
+      {
+        "key": "ref28",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICRA.2014.6907230"
+      },
+      {
+        "key": "ref27",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TRO.2018.2876782"
+      },
+      {
+        "key": "ref29",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TVCG.2016.2542067"
+      }
+    ],
+    "container-title": [
+      "IEEE Transactions on Systems, Man, and Cybernetics: Systems"
+    ],
+    "link": [
+      {
+        "URL": "http://xplorestaging.ieee.org/ielx7/6221021/10186109/10102575.pdf?arnumber=10102575",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2023,
+          8,
+          7
+        ]
+      ],
+      "date-time": "2023-08-07T18:19:42Z",
+      "timestamp": 1691432382000
+    },
+    "score": 51.70041,
+    "resource": {
+      "primary": {
+        "URL": "https://ieeexplore.ieee.org/document/10102575/"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          8
+        ]
+      ]
+    },
+    "references-count": 53,
+    "journal-issue": {
+      "issue": "8"
+    },
+    "URL": "https://doi.org/10.1109/tsmc.2023.3262954",
+    "ISSN": [
+      "2168-2216",
+      "2168-2232"
+    ],
+    "issn-type": [
+      {
+        "value": "2168-2216",
+        "type": "print"
+      },
+      {
+        "value": "2168-2232",
+        "type": "electronic"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          8
+        ]
+      ]
+    }
+  },
+  "accepted": true
+}

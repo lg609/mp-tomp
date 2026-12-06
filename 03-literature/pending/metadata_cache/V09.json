@@ -1,0 +1,190 @@
+{
+  "id": "V09",
+  "checked_at": "2026-12-06",
+  "source_title": "Time-varying input shaping technique applied to vibration reduction of an industrial robot",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S0967066104000450",
+  "endpoint": "https://api.crossref.org/works?query.title=Time-varying+input+shaping+technique+applied+to+vibration+reduction+of+an+industrial+robot&rows=3",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2025,
+          3,
+          30
+        ]
+      ],
+      "date-time": "2025-03-30T06:47:25Z",
+      "timestamp": 1743317245845
+    },
+    "reference-count": 10,
+    "publisher": "IEEE",
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "DOI": "10.1109/iros.1999.813018",
+    "type": "proceedings-article",
+    "created": {
+      "date-parts": [
+        [
+          2003,
+          1,
+          20
+        ]
+      ],
+      "date-time": "2003-01-20T21:27:22Z",
+      "timestamp": 1043098042000
+    },
+    "page": "285-290",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+      "Time-varying input shaping technique applied to vibration reduction of an industrial robot"
+    ],
+    "prefix": "10.1109",
+    "volume": "1",
+    "author": [
+      {
+        "family": "Hyung-Soon Park",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "P.H.",
+        "family": "Chang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "family": "Jong-Sung Hur",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "member": "263",
+    "reference": [
+      {
+        "key": "ref4",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2514/3.20880"
+      },
+      {
+        "key": "ref3",
+        "first-page": "397",
+        "article-title": "Use of Input Shaping Technique with a Robust Feedback Control and Its Application to The Position Control of Surface Mount Machine",
+        "author": "chang",
+        "year": "1996",
+        "journal-title": "Proceedings of the IEEE International Conference on Control Applications"
+      },
+      {
+        "key": "ref10",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/CCA.1996.558823"
+      },
+      {
+        "journal-title": "Minimizing residual vibrations in flexible systems",
+        "year": "1992",
+        "author": "rappole",
+        "key": "ref6"
+      },
+      {
+        "key": "ref5",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ACC.1997.610623"
+      },
+      {
+        "key": "ref8",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1017/S0263574700017835"
+      },
+      {
+        "key": "ref7",
+        "doi-asserted-by": "crossref",
+        "first-page": "2700",
+        "DOI": "10.23919/ACC.1993.4793386",
+        "article-title": "Implementing Modified Command Filtering to Eliminate Multiple Modes of Vibration",
+        "author": "magee",
+        "year": "1993",
+        "journal-title": "Proceedings of the 1993 American Control Conference"
+      },
+      {
+        "key": "ref2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1115/1.2894142"
+      },
+      {
+        "key": "ref9",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/87.238404"
+      },
+      {
+        "journal-title": "Residual vibration reduction in computer controlled machines",
+        "year": "1988",
+        "author": "singer",
+        "key": "ref1"
+      }
+    ],
+    "event": {
+      "name": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS'99)",
+      "acronym": "IROS-99",
+      "location": "Kyongju, South Korea"
+    },
+    "container-title": [
+      "Proceedings 1999 IEEE/RSJ International Conference on Intelligent Robots and Systems. Human and Environment Friendly Robots with High Intelligence and Emotional Quotients (Cat. No.99CH36289)"
+    ],
+    "link": [
+      {
+        "URL": "http://xplorestaging.ieee.org/ielx5/6568/17600/00813018.pdf?arnumber=813018",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2020,
+          3,
+          12
+        ]
+      ],
+      "date-time": "2020-03-12T05:55:33Z",
+      "timestamp": 1583992533000
+    },
+    "score": 60.8948,
+    "resource": {
+      "primary": {
+        "URL": "http://ieeexplore.ieee.org/document/813018/"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          null
+        ]
+      ]
+    },
+    "references-count": 10,
+    "URL": "https://doi.org/10.1109/iros.1999.813018"
+  },
+  "accepted": true
+}

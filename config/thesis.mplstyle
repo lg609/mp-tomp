@@ -1,0 +1,23 @@
+font.family: Times New Roman, SimSun, DejaVu Serif
+font.size: 10.5
+axes.labelsize: 10.5
+xtick.labelsize: 10.5
+ytick.labelsize: 10.5
+legend.fontsize: 10.5
+mathtext.fontset: stix
+pdf.fonttype: 42
+svg.fonttype: path
+axes.prop_cycle: cycler('color', ['376FA7','38796F','B87532','7763A0','B64E4B']) + cycler('linestyle', ['-', '--', '-.', ':', '--']) + cycler('marker', ['o','s','^','D','x'])
+axes.spines.top: False
+axes.spines.right: False
+axes.grid: True
+axes.axisbelow: True
+grid.color: 94A3B8
+grid.alpha: 0.28
+lines.linewidth: 1.4
+lines.markersize: 4
+legend.frameon: False
+figure.facecolor: white
+savefig.dpi: 600
+
+grid.linewidth: 0.6

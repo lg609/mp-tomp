@@ -1,0 +1,596 @@
+{
+  "id": "E01",
+  "checked_at": "2026-12-06",
+  "source_title": "Trajectory Optimization of Robots With Regenerative Drive Systems: Numerical and Experimental Results",
+  "source_url": "https://arxiv.org/abs/1804.00311",
+  "endpoint": "https://api.crossref.org/works?query.title=Trajectory+Optimization+of+Robots+With+Regenerative+Drive+Systems%3A+Numerical+and+Experimental+Results&rows=3",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ],
+      "date-time": "2026-11-28T17:08:46Z",
+      "timestamp": 1795885726694,
+      "version": "4.11.3"
+    },
+    "reference-count": 61,
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "issue": "2",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2020,
+              4,
+              1
+            ]
+          ],
+          "date-time": "2020-04-01T00:00:00Z",
+          "timestamp": 1585699200000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2020,
+              4,
+              1
+            ]
+          ],
+          "date-time": "2020-04-01T00:00:00Z",
+          "timestamp": 1585699200000
+        },
+        "content-version": "am",
+        "delay-in-days": 0,
+        "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2020,
+              4,
+              1
+            ]
+          ],
+          "date-time": "2020-04-01T00:00:00Z",
+          "timestamp": 1585699200000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-029"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2020,
+              4,
+              1
+            ]
+          ],
+          "date-time": "2020-04-01T00:00:00Z",
+          "timestamp": 1585699200000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-037"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/100000001",
+        "name": "National Science Foundation",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "1344954"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "1344954"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/100000001",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100000001",
+        "name": "National Science Foundation",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "1536035"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "1536035"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/100000001",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "IEEE Trans. Robot."
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2020,
+          4
+        ]
+      ]
+    },
+    "DOI": "10.1109/tro.2019.2923920",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2019,
+          7,
+          12
+        ]
+      ],
+      "date-time": "2019-07-12T20:15:51Z",
+      "timestamp": 1562962551000
+    },
+    "page": "501-516",
+    "source": "Crossref",
+    "is-referenced-by-count": 38,
+    "title": [
+      "Trajectory Optimization of Robots With Regenerative Drive Systems: Numerical and Experimental Results"
+    ],
+    "prefix": "10.1109",
+    "volume": "36",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-7630-6271",
+        "authenticated-orcid": false,
+        "given": "Poya",
+        "family": "Khalaf",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6079-3186",
+        "authenticated-orcid": false,
+        "given": "Hanz",
+        "family": "Richter",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "263",
+    "reference": [
+      {
+        "key": "ref39",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1115/DSCC2017-5243"
+      },
+      {
+        "key": "ref38",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1115/DSCC2018-9054"
+      },
+      {
+        "key": "ref33",
+        "article-title": "Optimal design and control of a lower-limb prosthesis with energy regeneration",
+        "author": "warner",
+        "year": "2015"
+      },
+      {
+        "key": "ref32",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/AIM.2010.5695828"
+      },
+      {
+        "key": "ref31",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/IROS.2012.6385789"
+      },
+      {
+        "key": "ref30",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/BIOROB.2008.4762888"
+      },
+      {
+        "key": "ref37",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1115/DSCC2018-8972"
+      },
+      {
+        "key": "ref36",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1371/journal.pone.0188266"
+      },
+      {
+        "key": "ref35",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ACC.2014.6859051"
+      },
+      {
+        "key": "ref34",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/AIM.2016.7576971"
+      },
+      {
+        "key": "ref60",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1115/DETC2015-47703"
+      },
+      {
+        "key": "ref61",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ROBOT.1994.351360"
+      },
+      {
+        "key": "ref28",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1115/1.4001139"
+      },
+      {
+        "key": "ref27",
+        "article-title": "The real-time digital control of a regenerative above-knee prosthesis",
+        "author": "tabor",
+        "year": "1988"
+      },
+      {
+        "key": "ref29",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1115/DETC2007-34512"
+      },
+      {
+        "key": "ref2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1115/DSCC2018-9091"
+      },
+      {
+        "key": "ref1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/VPPC.2006.364357"
+      },
+      {
+        "key": "ref20",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/AMC.2004.1297905"
+      },
+      {
+        "key": "ref22",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.15607/RSS.2017.XIII.003"
+      },
+      {
+        "key": "ref21",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1177/0278364915612572"
+      },
+      {
+        "key": "ref24",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/CoASE.2012.6386343"
+      },
+      {
+        "key": "ref23",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/IROS.2017.8202228"
+      },
+      {
+        "key": "ref26",
+        "article-title": "Energy regeneration and its application to active above-knee prostheses",
+        "author": "seth",
+        "year": "1987"
+      },
+      {
+        "key": "ref25",
+        "article-title": "Design of a self-contained, active, regenerative computer controlled above-knee prosthesis",
+        "author": "hunter",
+        "year": "1981"
+      },
+      {
+        "key": "ref50",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.cnsns.2009.05.066"
+      },
+      {
+        "key": "ref51",
+        "article-title": "Design, control and optimization of robots with advanced energy-regenerative drive systems",
+        "author": "khalaf",
+        "year": "2019"
+      },
+      {
+        "key": "ref59",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/AIM.2005.1511048"
+      },
+      {
+        "key": "ref58",
+        "doi-asserted-by": "crossref",
+        "first-page": "39",
+        "DOI": "10.9746/jcmsi.10.39",
+        "article-title": "Economic and distributed model predictive control: Recent developments in optimization-based control",
+        "volume": "10",
+        "author": "müller",
+        "year": "2017",
+        "journal-title": "SICE J Control Meas Syst Integr"
+      },
+      {
+        "key": "ref57",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TIE.2012.2187412"
+      },
+      {
+        "key": "ref56",
+        "year": "2018",
+        "journal-title": "Video of Puma Robot Following Optimized Trajectories for Each Studied Case"
+      },
+      {
+        "key": "ref55",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s10107-004-0559-y"
+      },
+      {
+        "key": "ref54",
+        "year": "2018",
+        "journal-title": "Code for Energy Regeneration Optimization"
+      },
+      {
+        "key": "ref53",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.piutam.2011.04.027"
+      },
+      {
+        "key": "ref52",
+        "author": "kirk",
+        "year": "2012",
+        "journal-title": "Optimal Control Theory An Introduction"
+      },
+      {
+        "key": "ref10",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.apenergy.2014.08.035"
+      },
+      {
+        "key": "ref11",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TIA.2002.803021"
+      },
+      {
+        "key": "ref40",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/CCA.2016.7587867"
+      },
+      {
+        "key": "ref12",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.apenergy.2016.06.054"
+      },
+      {
+        "key": "ref13",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TIE.2010.2087290"
+      },
+      {
+        "key": "ref14",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TIE.2010.2048838"
+      },
+      {
+        "key": "ref15",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ACC.2016.7525190"
+      },
+      {
+        "key": "ref16",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ACC.2016.7524954"
+      },
+      {
+        "key": "ref17",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/robotics6040039"
+      },
+      {
+        "key": "ref18",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/IACET.1995.527636"
+      },
+      {
+        "key": "ref19",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/AMC.2000.862954"
+      },
+      {
+        "key": "ref4",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.actaastro.2012.12.005"
+      },
+      {
+        "key": "ref3",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1108/01439910910980169"
+      },
+      {
+        "key": "ref6",
+        "author": "conway",
+        "year": "2013",
+        "journal-title": "Electrochemical Supercapacitors Scientific Fundamentals and Technological Applications"
+      },
+      {
+        "key": "ref5",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1115/1.4030391"
+      },
+      {
+        "key": "ref8",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TMECH.2015.2392551"
+      },
+      {
+        "key": "ref7",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TVT.2010.2047877"
+      },
+      {
+        "key": "ref49",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICCA.2013.6564962"
+      },
+      {
+        "key": "ref9",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.enconman.2013.07.065"
+      },
+      {
+        "key": "ref46",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/9781118152812"
+      },
+      {
+        "key": "ref45",
+        "author": "spong",
+        "year": "2006",
+        "journal-title": "Robot Modeling and Control"
+      },
+      {
+        "key": "ref48",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/IAS.2001.955972"
+      },
+      {
+        "key": "ref47",
+        "author": "grbovic",
+        "year": "2013",
+        "journal-title": "Ultra-Capacitors in Power Conversion Systems Analysis Modeling and Design in Theory and Practice"
+      },
+      {
+        "key": "ref42",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/AIM.2016.7576970"
+      },
+      {
+        "key": "ref41",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1115/1.4037653"
+      },
+      {
+        "key": "ref44",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3182/20140824-6-ZA-1003.00332"
+      },
+      {
+        "key": "ref43",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-3-0348-7539-4_10"
+      }
+    ],
+    "container-title": [
+      "IEEE Transactions on Robotics"
+    ],
+    "link": [
+      {
+        "URL": "https://ieeexplore.ieee.org/ielam/8860/9056603/8760550-aam.pdf",
+        "content-type": "application/pdf",
+        "content-version": "am",
+        "intended-application": "syndication"
+      },
+      {
+        "URL": "http://xplorestaging.ieee.org/ielx7/8860/9056603/08760550.pdf?arnumber=8760550",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2022,
+          4,
+          27
+        ]
+      ],
+      "date-time": "2022-04-27T16:47:59Z",
+      "timestamp": 1651078079000
+    },
+    "score": 55.507683,
+    "resource": {
+      "primary": {
+        "URL": "https://ieeexplore.ieee.org/document/8760550/"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          4
+        ]
+      ]
+    },
+    "references-count": 61,
+    "journal-issue": {
+      "issue": "2"
+    },
+    "URL": "https://doi.org/10.1109/tro.2019.2923920",
+    "ISSN": [
+      "1552-3098",
+      "1941-0468"
+    ],
+    "issn-type": [
+      {
+        "value": "1552-3098",
+        "type": "print"
+      },
+      {
+        "value": "1941-0468",
+        "type": "electronic"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          4
+        ]
+      ]
+    }
+  },
+  "accepted": true
+}

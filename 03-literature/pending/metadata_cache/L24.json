@@ -1,0 +1,573 @@
+{
+  "id": "L24",
+  "checked_at": "2026-12-06",
+  "source_title": "Robust learning-based iterative model predictive control for unknown nonlinear systems",
+  "source_url": "https://doi.org/10.1049/cth2.12764",
+  "endpoint": "https://api.crossref.org/works/10.1049%2Fcth2.12764",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          6
+        ]
+      ],
+      "date-time": "2026-09-06T20:44:33Z",
+      "timestamp": 1788727473590,
+      "version": "build-2803163510"
+    },
+    "reference-count": 41,
+    "publisher": "Institution of Engineering and Technology (IET)",
+    "issue": "18",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              12,
+              3
+            ]
+          ],
+          "date-time": "2024-12-03T00:00:00Z",
+          "timestamp": 1733184000000
+        },
+        "content-version": "vor",
+        "delay-in-days": 2,
+        "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100001691",
+        "name": "Japan Society for the Promotion of Science",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "21K14184"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "21K14184"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100001691",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100001691",
+        "name": "Japan Society for the Promotion of Science",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "22KK0155"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "22KK0155"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100001691",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100001691",
+        "name": "Japan Society for the Promotion of Science",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "23KJ1451"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "23KJ1451"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100001691",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "ietresearch.onlinelibrary.wiley.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "IET Control Theory &amp; Appl"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2024,
+          12
+        ]
+      ]
+    },
+    "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>This study presents a learning‐based iterative model predictive control (MPC) scheme for unknown (Lipschitz continuous) nonlinear dynamical systems. The proposed method begins by learning the unknown part of the controlled system using a Gaussian process (GP), which helps derive multi‐step reachable sets that are guaranteed to encompass the actual system states. At each time step in each iteration, the MPC controller calculates a sequence of control inputs that robustly satisfy state and control constraints, as well as terminal constraints based on the GP‐based reachable sets. Then only the first control input is applied to the system. After the iteration, the initial state is reset, and the same procedure is executed with the MPC optimization problem defined by the updated terminal set and cost. As iteration goes on, improvement of the control performance is expected since more data is obtained and the environment is progressively explored. The proposed method provides properties such as recursive feasibility and input to state stability of the goal region under certain assumptions. Moreover, bound on the performance cost in each iteration associated with the implementation of the proposed MPC scheme is also analyzed. The results of the simulation study show that the proposed control scheme can iteratively improve the control performance.</jats:p>",
+    "DOI": "10.1049/cth2.12764",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2024,
+          12,
+          4
+        ]
+      ],
+      "date-time": "2024-12-04T01:36:01Z",
+      "timestamp": 1733276161000
+    },
+    "page": "2540-2554",
+    "update-policy": "https://doi.org/10.1002/crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 3,
+    "title": [
+      "Robust learning‐based iterative model predictive control for unknown non‐linear systems"
+    ],
+    "prefix": "10.1049",
+    "volume": "18",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-8473-0593",
+        "authenticated-orcid": false,
+        "given": "Wataru",
+        "family": "Hashimoto",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Graduate School of Engineering Osaka University Suita Japan"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kazumune",
+        "family": "Hashimoto",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Graduate School of Engineering Osaka University Suita Japan"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-7958-1001",
+        "authenticated-orcid": false,
+        "given": "Masako",
+        "family": "Kishida",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Principles of Informatics Research Division National Institute of Informatics Tokyo Japan"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Shigemasa",
+        "family": "Takai",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Graduate School of Engineering Osaka University Suita Japan"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "265",
+    "published-online": {
+      "date-parts": [
+        [
+          2024,
+          12,
+          3
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "e_1_2_12_2_1",
+        "volume-title": "Model Predictive Control",
+        "author": "Camacho E.F.",
+        "year": "2013"
+      },
+      {
+        "key": "e_1_2_12_3_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/MCS.2006.1636313"
+      },
+      {
+        "key": "e_1_2_12_4_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.conengprac.2006.11.013"
+      },
+      {
+        "key": "e_1_2_12_5_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TAC.2017.2753460"
+      },
+      {
+        "key": "e_1_2_12_6_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.ifacol.2017.08.324"
+      },
+      {
+        "key": "e_1_2_12_7_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1146/annurev-control-090419-075625"
+      },
+      {
+        "key": "e_1_2_12_8_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/rnc.5147"
+      },
+      {
+        "issue": "6",
+        "key": "e_1_2_12_9_1",
+        "first-page": "119",
+        "article-title": "A statistical approach to some basic mine valuation problems on the Witwatersrand",
+        "volume": "52",
+        "author": "Krige D. G.",
+        "year": "1951",
+        "journal-title": "J. South Afr. Inst. Min. Metall."
+      },
+      {
+        "key": "e_1_2_12_10_1",
+        "volume-title": "Gaussian Processes for Machine Learning",
+        "author": "Rasmussen C.E.",
+        "year": "2006"
+      },
+      {
+        "issue": "13",
+        "key": "e_1_2_12_11_1",
+        "first-page": "1547",
+        "article-title": "Robust constrained learning‐based NMPC enabling reliable mobile robot path tracking",
+        "volume": "35",
+        "author": "Ostafew C.J.",
+        "year": "2016",
+        "journal-title": "J. Intell. Robotic Syst."
+      },
+      {
+        "key": "e_1_2_12_12_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TCST.2019.2949757"
+      },
+      {
+        "key": "e_1_2_12_13_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/LRA.2019.2926677"
+      },
+      {
+        "key": "e_1_2_12_14_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Koller T. Berkenkamp F. Turchetta M. Krause A.:Learning‐based model predictive control for safe exploration. In:Proceedings of the 57th IEEE Conference on Decision and Control pp.6059–6066.IEEE Piscataway(2018)",
+        "DOI": "10.1109/CDC.2018.8619572"
+      },
+      {
+        "key": "e_1_2_12_15_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.ifacol.2018.11.052"
+      },
+      {
+        "key": "e_1_2_12_16_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/rnc.5361"
+      },
+      {
+        "key": "e_1_2_12_17_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TNNLS.2013.2275948"
+      },
+      {
+        "key": "e_1_2_12_18_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Hashimoto K. Saoud A. Kishida M. Ushio T. Dimarogonas D.:Learning‐based symbolic abstractions for nonlinear control systems. arXiv preprint arXiv:2004.01879 (2021)",
+        "DOI": "10.1016/j.automatica.2022.110646"
+      },
+      {
+        "key": "e_1_2_12_19_1",
+        "unstructured": "Maddalena E.T. Scharnhorst P. Jiang Y. Jones C.:KPC: Learning‐based model predictive control with deterministic guarantees. Preprint arXiv:2011.11303 (2020)"
+      },
+      {
+        "key": "e_1_2_12_20_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.automatica.2014.10.036"
+      },
+      {
+        "key": "e_1_2_12_21_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.automatica.2019.02.023"
+      },
+      {
+        "key": "e_1_2_12_22_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Marco A. Hennig P. Bohg J. Schaal S. Trimpe S.:Automatic LQR tuning based on Gaussian process global optimization. In:IEEE International Conference on Robotics and Automation pp.270–277.IEEE Piscataway(2016)",
+        "DOI": "10.1109/ICRA.2016.7487144"
+      },
+      {
+        "key": "e_1_2_12_23_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Menner M. Zeilinger M.N.:Convex formulations and algebraic solutions for linear quadratic inverse optimal control problems. In:European Control Conference (ECC) pp.2107–2112.IEEE Piscataway(2018)",
+        "DOI": "10.23919/ECC.2018.8550090"
+      },
+      {
+        "key": "e_1_2_12_24_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TAC.2020.3024161"
+      },
+      {
+        "key": "e_1_2_12_25_1",
+        "volume-title": "Model Predictive Control: Theory and Design",
+        "author": "Rawlings J.",
+        "year": "2017"
+      },
+      {
+        "key": "e_1_2_12_26_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.automatica.2013.02.003"
+      },
+      {
+        "key": "e_1_2_12_27_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TCST.2019.2948135"
+      },
+      {
+        "key": "e_1_2_12_28_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Rosolia U. Zhang X. Borrelli F.:Robust learning model predictive control for iterative tasks: Learning from experience. In:2017 IEEE 56th Annual Conference on Decision and Control (CDC) pp.1157–1162.IEEE Piscataway(2017)",
+        "DOI": "10.1109/CDC.2017.8263812"
+      },
+      {
+        "key": "e_1_2_12_29_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TAC.2021.3083559"
+      },
+      {
+        "key": "e_1_2_12_30_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Thananjeyan B. Balakrishna A. Rosolia U. Gonzalez J.E. Ames A. Goldberg K.:ABC‐LMPC: Safe sample‐based learning MPC for stochastic nonlinear dynamical systems with adjustable boundary conditions. In:Algorithmic Foundations of Robotics XIV WAFR 2020. Springer Proceedings in Advanced Robotics vol17 pp.1–17.Springer Cham(2020)",
+        "DOI": "10.1007/978-3-030-66723-8_1"
+      },
+      {
+        "key": "e_1_2_12_31_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/LRA.2020.2976272"
+      },
+      {
+        "key": "e_1_2_12_32_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Stürz Y.R. Zhu E.L. Rosolia U. Johansson K.H. Borrelli F.:Distributed learning model predictive control for linear systems. In:IEEE Conference on Decision and Control (CDC) pp.4366–4373.IEEE Piscataway(2020)",
+        "DOI": "10.1109/CDC42340.2020.9303820"
+      },
+      {
+        "key": "e_1_2_12_33_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Bujarbaruah M. Zhang X. Rosolia U. Borrelli F.:Adaptive MPC for iterative tasks. In:2018 IEEE Conference on Decision and Control (CDC) pp.6322–6327.IEEE Piscataway(2018)",
+        "DOI": "10.1109/CDC.2018.8618694"
+      },
+      {
+        "key": "e_1_2_12_34_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TCST.2019.2948135"
+      },
+      {
+        "key": "e_1_2_12_35_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.15607/RSS.2020.XVI.087"
+      },
+      {
+        "key": "e_1_2_12_36_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Berkenkamp F. Moriconi R. Schoellig A.P. Krause A.:Safe learning of regions of attraction for uncertain nonlinear systems with Gaussian processes. In:2016 IEEE 55th Conference on Decision and Control (CDC) pp.4661–4666.IEEE Piscataway(2016)",
+        "DOI": "10.1109/CDC.2016.7798979"
+      },
+      {
+        "key": "e_1_2_12_37_1",
+        "volume-title": "Information Science and Statistics",
+        "author": "Christmann A.",
+        "year": "2008"
+      },
+      {
+        "key": "e_1_2_12_38_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-1-4612-0277-6"
+      },
+      {
+        "key": "e_1_2_12_39_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TAC.2014.2321667"
+      },
+      {
+        "key": "e_1_2_12_40_1",
+        "unstructured": "CasADi.https://web.casadi.org/. Accessed 29 Nov 2024"
+      },
+      {
+        "key": "e_1_2_12_41_1",
+        "unstructured": "GPy ‐ A Gaussian Process (GP) framework in Python.https://gpy.readthedocs.io/en/deploy/index.html. Accessed 29 Nov 2024"
+      },
+      {
+        "key": "e_1_2_12_42_1",
+        "unstructured": "befelix/safe‐exploration.https://github.com/befelix/safe‐exploration. Accessed 29 Nov 2024"
+      }
+    ],
+    "container-title": [
+      "IET Control Theory &amp; Applications"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://ietresearch.onlinelibrary.wiley.com/doi/pdf/10.1049/cth2.12764",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          27
+        ]
+      ],
+      "date-time": "2025-10-27T12:27:00Z",
+      "timestamp": 1761568020000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://ietresearch.onlinelibrary.wiley.com/doi/10.1049/cth2.12764"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          12
+        ]
+      ]
+    },
+    "references-count": 41,
+    "journal-issue": {
+      "issue": "18",
+      "published-print": {
+        "date-parts": [
+          [
+            2024,
+            12
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "10.1049/cth2.12764"
+    ],
+    "URL": "https://doi.org/10.1049/cth2.12764",
+    "archive": [
+      "Portico"
+    ],
+    "relation": {},
+    "ISSN": [
+      "1751-8644",
+      "1751-8652"
+    ],
+    "issn-type": [
+      {
+        "value": "1751-8644",
+        "type": "print"
+      },
+      {
+        "value": "1751-8652",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          12
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "2024-07-19",
+        "order": 0,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2024-11-18",
+        "order": 2,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2024-12-03",
+        "order": 3,
+        "name": "published",
+        "label": "Published",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      }
+    ]
+  },
+  "accepted": true
+}

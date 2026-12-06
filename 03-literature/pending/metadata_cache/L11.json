@@ -1,0 +1,645 @@
+{
+  "id": "L11",
+  "checked_at": "2026-12-06",
+  "source_title": "Online learning-based model predictive control with Gaussian process models and stability guarantees",
+  "source_url": "https://doi.org/10.1002/rnc.5361",
+  "endpoint": "https://api.crossref.org/works/10.1002%2Frnc.5361",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          20
+        ]
+      ],
+      "date-time": "2026-11-20T17:35:10Z",
+      "timestamp": 1795196110320,
+      "version": "4.10.3"
+    },
+    "reference-count": 67,
+    "publisher": "Wiley",
+    "issue": "18",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2021,
+              1,
+              9
+            ]
+          ],
+          "date-time": "2021-01-09T00:00:00Z",
+          "timestamp": 1610150400000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "onlinelibrary.wiley.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Intl J Robust &amp; Nonlinear"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2021,
+          12
+        ]
+      ]
+    },
+    "abstract": "<jats:title>Abstract</jats:title><jats:p>Model predictive control allows to provide high performance and safety guarantees in the form of constraint satisfaction. These properties, however, can be satisfied only if the underlying model, used for prediction, of the controlled process is sufficiently accurate. One way to address this challenge is by data‐driven and machine learning approaches, such as Gaussian processes, that allow to refine the model online during operation. We present a combination of an output feedback model predictive control scheme and a Gaussian process‐based prediction model that is capable of efficient online learning. To this end, the concept of evolving Gaussian processes is combined with recursive posterior prediction updates. The presented approach guarantees recursive constraint satisfaction and input‐to‐state stability with respect to the model–plant mismatch. Simulation studies underline that the Gaussian process prediction model can be successfully and efficiently learned online. The resulting computational load is significantly reduced via the combination of the recursive update procedure and by limiting the number of training data points while maintaining good performance.</jats:p>",
+    "DOI": "10.1002/rnc.5361",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2021,
+          1,
+          15
+        ]
+      ],
+      "date-time": "2021-01-15T00:15:18Z",
+      "timestamp": 1610669718000
+    },
+    "page": "8785-8812",
+    "update-policy": "https://doi.org/10.1002/crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 119,
+    "title": [
+      "Online learning‐based model predictive control with Gaussian process models and stability guarantees"
+    ],
+    "prefix": "10.1002",
+    "volume": "31",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-8129-4132",
+        "authenticated-orcid": false,
+        "given": "Michael",
+        "family": "Maiworm",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Laboratory for Systems Theory and Automatic Control Otto‐von‐Guericke‐University  Magdeburg Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-9334-7289",
+        "authenticated-orcid": false,
+        "given": "Daniel",
+        "family": "Limon",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Systems Engineering and Automation Universidad de Sevilla  Seville Spain"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Rolf",
+        "family": "Findeisen",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Laboratory for Systems Theory and Automatic Control Otto‐von‐Guericke‐University  Magdeburg Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "311",
+    "published-online": {
+      "date-parts": [
+        [
+          2021,
+          1,
+          9
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "e_1_2_8_2_1",
+        "volume-title": "Model Predictive Control: Theory and Design",
+        "author": "Rawlings JB",
+        "year": "2009"
+      },
+      {
+        "key": "e_1_2_8_3_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.automatica.2014.10.128"
+      },
+      {
+        "key": "e_1_2_8_4_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.arcontrol.2016.04.002"
+      },
+      {
+        "key": "e_1_2_8_5_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/9.704989"
+      },
+      {
+        "key": "e_1_2_8_6_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.automatica.2006.03.005"
+      },
+      {
+        "key": "e_1_2_8_7_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jprocont.2013.08.008"
+      },
+      {
+        "key": "e_1_2_8_8_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "MaiwormM BäthgeT FindeisenR. Scenario‐based model predictive control: recursive feasibility and stability. Paper presented at: Proceedings of the 9th International Symposium on Advanced Control of Chemical Processes (ADCHEM). Whistler Canada: IFAC;2015:50‐56.",
+        "DOI": "10.1016/j.ifacol.2015.08.156"
+      },
+      {
+        "key": "e_1_2_8_9_1",
+        "first-page": "353",
+        "volume-title": "Computer Aided Chemical Engineering",
+        "author": "Paulson JA",
+        "year": "2018"
+      },
+      {
+        "key": "e_1_2_8_10_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/047134608X.W1046"
+      },
+      {
+        "key": "e_1_2_8_11_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1515/amcs-2015-0010"
+      },
+      {
+        "key": "e_1_2_8_12_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/rob.21587"
+      },
+      {
+        "key": "e_1_2_8_13_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "HewingL LinigerA ZeilingerMN. Cautious NMPC with Gaussian process dynamics for autonomous miniature race cars. Paper presented at: Proceedings of the European Control Conference (ECC). Limassol Cyprus;2018:1341‐1348.",
+        "DOI": "10.23919/ECC.2018.8550162"
+      },
+      {
+        "key": "e_1_2_8_14_1",
+        "volume-title": "Gaussian Processes for Machine Learning",
+        "author": "Rasmussen CE",
+        "year": "2006"
+      },
+      {
+        "key": "e_1_2_8_15_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-3-319-21021-6"
+      },
+      {
+        "key": "e_1_2_8_16_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/EURCON.2003.1248042"
+      },
+      {
+        "key": "e_1_2_8_17_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TCST.2015.2420629"
+      },
+      {
+        "key": "e_1_2_8_18_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s10846-017-0549-y"
+      },
+      {
+        "key": "e_1_2_8_19_1",
+        "unstructured": "MaiwormM LimónD ManzanoJM FindeisenR. Stability of Gaussian process learning based output feedback model predictive control. Paper presented at: Proceedings of the Conference on Nonlinear Model Predictive Control (NMPC) Madison Wis: IFAC;2018:551‐557."
+      },
+      {
+        "key": "e_1_2_8_20_1",
+        "volume-title": "Support Vector Machines",
+        "author": "Steinwart I",
+        "year": "2008"
+      },
+      {
+        "key": "e_1_2_8_21_1",
+        "first-page": "1257",
+        "volume-title": "Advances in Neural Information Processing Systems",
+        "author": "Snelson E",
+        "year": "2006"
+      },
+      {
+        "key": "e_1_2_8_22_1",
+        "first-page": "1865",
+        "article-title": "Sparse spectrum Gaussian process regression",
+        "volume": "11",
+        "author": "Lazáro‐Gredilla M",
+        "year": "2010",
+        "journal-title": "J Mach Learn Res"
+      },
+      {
+        "key": "e_1_2_8_23_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "OstafewCJ SchoelligAP BarfootTD. Learning‐based nonlinear model predictive control to improve vision‐based mobile robot path‐tracking in challenging outdoor environments. Paper presented at: Proceedings of the International Conference on Robotics and Automation (ICRA). Hong Kong China;2014:4029‐4036; IEEE.",
+        "DOI": "10.1109/ICRA.2014.6907444"
+      },
+      {
+        "key": "e_1_2_8_24_1",
+        "unstructured": "HewingL ZeilingerMN. Cautious model predictive control using Gaussian process regression;2017. arXiv preprint arXiv:1705.10702."
+      },
+      {
+        "key": "e_1_2_8_25_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "OrtmannL ShiD DassauE DoyleFJ LeonhardtS MisgeldBJE. Gaussian process‐based model predictive control of blood glucose for patients with type 1 diabetes mellitus. Paper presented at: Proceedings of the Asian Control Conference (ASCC). Gold Coast Australia;2017:1092‐1097; IEEE.",
+        "DOI": "10.1109/ASCC.2017.8287323"
+      },
+      {
+        "key": "e_1_2_8_26_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S1474-6670(17)34915-7"
+      },
+      {
+        "key": "e_1_2_8_27_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-3-540-30560-6_8"
+      },
+      {
+        "key": "e_1_2_8_28_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1177/0142331208095433"
+      },
+      {
+        "key": "e_1_2_8_29_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "BerkenkampF MoriconiR SchoelligAP KrauseA. Safe learning of regions of attraction for uncertain nonlinear systems with Gaussian processes. Paper presented at: Proceedings of the Conference on Decision and Control (CDC). Las Vegas NV;2016:4661‐4666; IEEE.",
+        "DOI": "10.1109/CDC.2016.7798979"
+      },
+      {
+        "key": "e_1_2_8_30_1",
+        "unstructured": "VinogradskaJ BischoffB Nguyen‐TuongD RomerA SchmidtH PetersJ. Stability of controllers for Gaussian process forward models. Paper presented at: Proceedings of the International Conference on Machine Learning PMLR. New York NY;2016:545‐554."
+      },
+      {
+        "key": "e_1_2_8_31_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "AkametaluAK KaynamaS FisacJF ZeilingerMN GillulaJH TomlinCJ. Reachability‐based safe learning with Gaussian processes. Paper presented at: Proceedings of the Conference on Decision and Control (CDC). Los Angeles CA;2014:1424‐1431; IEEE.",
+        "DOI": "10.1109/CDC.2014.7039601"
+      },
+      {
+        "key": "e_1_2_8_32_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "KollerT BerkenkampF TurchettaM KrauseA. Learning‐based model predictive control for safe exploration and reinforcement learning;2018. arXiv preprint arXiv:1803.08287.",
+        "DOI": "10.1109/CDC.2018.8619572"
+      },
+      {
+        "key": "e_1_2_8_33_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TAC.2018.2876389"
+      },
+      {
+        "key": "e_1_2_8_34_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "WabersichKP ZeilingerMN. Scalable synthesis of safety certificates from data with application to learning‐based control. Paper presented at: Proceedings of the European Control Conference (ECC). Limassol Cyprus;2018:1691‐1697; IEEE.",
+        "DOI": "10.23919/ECC.2018.8550288"
+      },
+      {
+        "key": "e_1_2_8_35_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.automatica.2013.02.003"
+      },
+      {
+        "key": "e_1_2_8_36_1",
+        "unstructured": "BethgeJ MorabitoB MatschekJ FindeisenR. Multi‐mode learning supported model predictive control with guarantees. Paper presented at: Proceedings of the Conference on Nonlinear Model Predictive Control (NMPC) Madison Wis: IFAC;2018:616‐621."
+      },
+      {
+        "key": "e_1_2_8_37_1",
+        "unstructured": "SolopertoR MüllerMA TrimpeS AllgöwerF. Learning‐based robust model predictive control with state‐dependent uncertainty. Paper presented at: Proceedings of the Conference on Nonlinear Model Predictive Control (NMPC) Madison Wis: IFAC;2018:538‐543."
+      },
+      {
+        "key": "e_1_2_8_38_1",
+        "unstructured": "BastaniO. Safe planning via model predictive shielding;2019. arXiv preprint arXiv:1905.10691."
+      },
+      {
+        "key": "e_1_2_8_39_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-3-642-01094-1_1"
+      },
+      {
+        "key": "e_1_2_8_40_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "PetelinD KocijanJ. Control system with evolving Gaussian process models. Paper presented at: Proceedings of the Workshop on Evolving and Adaptive Intelligent Systems (EAIS). Paris France;2011:178‐184.",
+        "DOI": "10.1109/EAIS.2011.5945910"
+      },
+      {
+        "key": "e_1_2_8_41_1",
+        "first-page": "129",
+        "volume-title": "Identification of Nonlinear Dynamical Systems Using Neural Networks",
+        "author": "Levin AU",
+        "year": "1997"
+      },
+      {
+        "key": "e_1_2_8_42_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "McKinnonCD SchoelligAP. Learning multimodal models for robot dynamics online with a mixture of Gaussian process experts. Paper presented at: Proceedings of the International Conference on Robotics and Automation (ICRA). Marina Bay Sands Singapore;2017:322‐328.",
+        "DOI": "10.1109/ICRA.2017.7989041"
+      },
+      {
+        "key": "e_1_2_8_43_1",
+        "unstructured": "BerkenkampF TurchettaM SchoelligA KrauseA. Safe model‐based reinforcement learning with stability guarantees. Paper presented at: Proceedings of the International Conference on Neural Information Processing Systems Curran Associates Inc. Long Beach CA;2017:908‐918."
+      },
+      {
+        "key": "e_1_2_8_44_1",
+        "first-page": "337",
+        "volume-title": "Advances in Neural Information Processing Systems",
+        "author": "Snelson E",
+        "year": "2004"
+      },
+      {
+        "key": "e_1_2_8_45_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "MaiwormM WagnerC TemirovR TautzFS FindeisenR. Two‐degree‐of‐freedom control combining machine learning and extremum seeking for fast scanning quantum dot microscopy. Paper presented at: Proceedings of the American Control Conference (ACC). Milwaukee Wis;2018:4360‐4366; IEEE.",
+        "DOI": "10.23919/ACC.2018.8431022"
+      },
+      {
+        "key": "e_1_2_8_46_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.engappai.2009.01.005"
+      },
+      {
+        "issue": "1984",
+        "key": "e_1_2_8_47_1",
+        "article-title": "Gaussian processes for time‐series modelling",
+        "volume": "371",
+        "author": "Roberts S",
+        "year": "2013",
+        "journal-title": "Philos Trans Royal Soc Lond A Math Phys Eng Sci"
+      },
+      {
+        "key": "e_1_2_8_48_1",
+        "first-page": "514",
+        "volume-title": "Advances in Neural Information Processing Systems",
+        "author": "Williams Christopher K.I.",
+        "year": "1996"
+      },
+      {
+        "key": "e_1_2_8_49_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/13873950500068567"
+      },
+      {
+        "key": "e_1_2_8_50_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1029/2010JA016375"
+      },
+      {
+        "key": "e_1_2_8_51_1",
+        "first-page": "619",
+        "volume-title": "Advances in Neural Information Processing Systems",
+        "author": "Smola AJ",
+        "year": "2001"
+      },
+      {
+        "key": "e_1_2_8_52_1",
+        "article-title": "Fast forward selection to speed up sparse Gaussian process regression",
+        "volume": "9",
+        "author": "Seeger M",
+        "year": "2003",
+        "journal-title": "Artif Intell Stat"
+      },
+      {
+        "key": "e_1_2_8_53_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "CarronA TodescatoM CarliR SchenatoL PillonettoG. Machine learning meets Kalman filtering. Paper presented at: Proceedings of the Conference on Decision and Control (CDC). Las Vegas NV;2016:4594‐4599; IEEE.",
+        "DOI": "10.1109/CDC.2016.7798968"
+      },
+      {
+        "key": "e_1_2_8_54_1",
+        "unstructured": "NealRM. Monte Carlo implementation of Gaussian process models for bayesian regression and classification;1997. arXiv preprint physics/9701026."
+      },
+      {
+        "key": "e_1_2_8_55_1",
+        "unstructured": "OsborneMA. Bayesian Gaussian processes for sequential prediction optimisation and quadrature [Ph. D thesis]. Oxford UK: Oxford University;2010."
+      },
+      {
+        "key": "e_1_2_8_56_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.patrec.2014.03.004"
+      },
+      {
+        "key": "e_1_2_8_57_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TNNLS.2012.2200500"
+      },
+      {
+        "key": "e_1_2_8_58_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/MSP.2013.2250352"
+      },
+      {
+        "key": "e_1_2_8_59_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0005-1098(99)00214-9"
+      },
+      {
+        "key": "e_1_2_8_60_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TAC.2006.875014"
+      },
+      {
+        "key": "e_1_2_8_61_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-3-319-77489-3"
+      },
+      {
+        "key": "e_1_2_8_62_1",
+        "volume-title": "A Review of Gaussian Random Fields and Correlation Functions",
+        "author": "Abrahamsen P",
+        "year": "1997"
+      },
+      {
+        "key": "e_1_2_8_63_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1162/neco.1991.3.2.246"
+      },
+      {
+        "key": "e_1_2_8_64_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "DeNicolaoG PillonettoG. A new kernel‐based approach for system identification. Paper presented at: Proceedings of the American Control Conference (ACC). Seattle WA;2008:4510‐4516.",
+        "DOI": "10.1109/ACC.2008.4587206"
+      },
+      {
+        "key": "e_1_2_8_65_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3182/20090706-3-FR-2004.00139"
+      },
+      {
+        "key": "e_1_2_8_66_1",
+        "unstructured": "EngelY. Algorithms and Representations for Reinforcement Learning [PhD thesis]. Jerusalem Israel: Hebrew University of Jerusalem;2005."
+      },
+      {
+        "key": "e_1_2_8_67_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TIT.2011.2182033"
+      },
+      {
+        "key": "e_1_2_8_68_1",
+        "volume-title": "Process Dynamics and Control",
+        "author": "Seborg DE",
+        "year": "1989"
+      }
+    ],
+    "container-title": [
+      "International Journal of Robust and Nonlinear Control"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/rnc.5361",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://onlinelibrary.wiley.com/doi/full-xml/10.1002/rnc.5361",
+        "content-type": "application/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/rnc.5361",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2023,
+          8,
+          23
+        ]
+      ],
+      "date-time": "2023-08-23T20:29:36Z",
+      "timestamp": 1692822576000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://onlinelibrary.wiley.com/doi/10.1002/rnc.5361"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          1,
+          9
+        ]
+      ]
+    },
+    "references-count": 67,
+    "journal-issue": {
+      "issue": "18",
+      "published-print": {
+        "date-parts": [
+          [
+            2021,
+            12
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "10.1002/rnc.5361"
+    ],
+    "URL": "https://doi.org/10.1002/rnc.5361",
+    "archive": [
+      "Portico"
+    ],
+    "relation": {},
+    "ISSN": [
+      "1049-8923",
+      "1099-1239"
+    ],
+    "issn-type": [
+      {
+        "value": "1049-8923",
+        "type": "print"
+      },
+      {
+        "value": "1099-1239",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2021,
+          1,
+          9
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "2019-11-01",
+        "order": 0,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2020-12-01",
+        "order": 1,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2021-01-09",
+        "order": 2,
+        "name": "published",
+        "label": "Published",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      }
+    ]
+  },
+  "accepted": true
+}

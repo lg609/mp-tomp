@@ -1,0 +1,1236 @@
+{
+  "id": "D23",
+  "checked_at": "2026-12-06",
+  "source_title": "Inertial Parameter Identification in Robotics: A Survey",
+  "source_url": "https://doi.org/10.3390/app11094303",
+  "endpoint": "https://api.crossref.org/works/10.3390%2Fapp11094303",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          2
+        ]
+      ],
+      "date-time": "2026-12-02T11:45:28Z",
+      "timestamp": 1796211928536,
+      "version": "4.11.3"
+    },
+    "reference-count": 117,
+    "publisher": "MDPI AG",
+    "issue": "9",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2021,
+              5,
+              10
+            ]
+          ],
+          "date-time": "2021-05-10T00:00:00Z",
+          "timestamp": 1620604800000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "funder": [
+      {
+        "name": "BayFrance",
+        "award": [
+          "FK20_2019"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "FK20_2019"
+            ]
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Applied Sciences"
+    ],
+    "abstract": "<jats:p>This work aims at reviewing, analyzing and comparing a range of state-of-the-art approaches to inertial parameter identification in the context of robotics. We introduce “BIRDy (Benchmark for Identification of Robot Dynamics)”, an open-source Matlab toolbox, allowing a systematic and formal performance assessment of the considered identification algorithms on either simulated or real serial robot manipulators. Seventeen of the most widely used approaches found in the scientific literature are implemented and compared to each other, namely: the Inverse Dynamic Identification Model with Ordinary, Weighted, Iteratively Reweighted and Total Least-Squares (IDIM-OLS, -WLS, -IRLS, -TLS); the Instrumental Variables method (IDIM-IV), the Maximum Likelihood (ML) method; the Direct and Inverse Dynamic Identification Model approach (DIDIM); the Closed-Loop Output Error (CLOE) method; the Closed-Loop Input Error (CLIE) method; the Direct Dynamic Identification Model with Nonlinear Kalman Filtering (DDIM-NKF), the Adaline Neural Network (AdaNN), the Hopfield-Tank Recurrent Neural Network (HTRNN) and eventually a set of Physically Consistent (PC-) methods allowing the enforcement of parameter physicality using Semi-Definite Programming, namely the PC-IDIM-OLS, -WLS, -IRLS, PC-IDIM-IV, and PC-DIDIM. BIRDy is robot-agnostic and features a complete inertial parameter identification pipeline, from the generation of symbolic kinematic and dynamic models to the identification process itself. This includes functionalities for excitation trajectory computation as well as the collection and pre-processing of experiment data. In this work, the proposed methods are first evaluated in simulation, following a Monte Carlo scheme on models of the 6-DoF TX40 and RV2SQ industrial manipulators, before being tested on the real robot platforms. The robustness, precision, computational efficiency and context of application the different methods are investigated and discussed.</jats:p>",
+    "DOI": "10.3390/app11094303",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2021,
+          5,
+          10
+        ]
+      ],
+      "date-time": "2021-05-10T10:49:51Z",
+      "timestamp": 1620643791000
+    },
+    "page": "4303",
+    "update-policy": "https://doi.org/10.3390/mdpi_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 113,
+    "title": [
+      "Inertial Parameter Identification in Robotics: A Survey"
+    ],
+    "prefix": "10.3390",
+    "volume": "11",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-8155-0965",
+        "authenticated-orcid": false,
+        "given": "Quentin",
+        "family": "Leboutet",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Institute for Cognitive Systems, Technical University of Munich, Arcistrasse 21, 80333 Munich, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0037-2616",
+        "authenticated-orcid": false,
+        "given": "Julien",
+        "family": "Roux",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "LIRMM, Université de Montpellier, 34095 Montpellier, France"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1851-6454",
+        "authenticated-orcid": false,
+        "given": "Alexandre",
+        "family": "Janot",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "ONERA the French Aerospacelab, 6, Chemin de la Vauve aux Granges, 91123 Palaiseau, France"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-8967-9472",
+        "authenticated-orcid": false,
+        "given": "Julio Rogelio",
+        "family": "Guadarrama-Olvera",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Institute for Cognitive Systems, Technical University of Munich, Arcistrasse 21, 80333 Munich, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0770-8717",
+        "authenticated-orcid": false,
+        "given": "Gordon",
+        "family": "Cheng",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Institute for Cognitive Systems, Technical University of Munich, Arcistrasse 21, 80333 Munich, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "1968",
+    "published-online": {
+      "date-parts": [
+        [
+          2021,
+          5,
+          10
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "ref_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Lee, T., Kwon, J., and Park, F.C. (2018, January 1–5). A natural adaptive control law for robot manipulators. Proceedings of the 2018 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Madrid, Spain.",
+        "DOI": "10.1109/IROS.2018.8593727"
+      },
+      {
+        "key": "ref_2",
+        "unstructured": "Gautier, M. (1997, January 20–25). Dynamic identification of robots with power model. Proceedings of the 1997 IEEE International Conference on Robotics and Automation, Albuquerque, NX, USA."
+      },
+      {
+        "key": "ref_3",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Siciliano, B., and Khatib, O. (2016). Springer Handbook of Robotics, Springer.",
+        "DOI": "10.1007/978-3-319-32552-1"
+      },
+      {
+        "key": "ref_4",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Van Huffel, S., and Vandewalle, J. (1991). The Total Least Squares Problem: Computational Aspects and Analysis, Siam; Society for Industrial and Applied Mathematics.",
+        "DOI": "10.1137/1.9781611971002"
+      },
+      {
+        "key": "ref_5",
+        "doi-asserted-by": "crossref",
+        "first-page": "1935",
+        "DOI": "10.1109/TCST.2014.2299544",
+        "article-title": "Comparison between the CLOE Method and the DIDIM Method for Robots Identification",
+        "volume": "22",
+        "author": "Janot",
+        "year": "2014",
+        "journal-title": "IEEE Trans. Control Syst. Technol."
+      },
+      {
+        "key": "ref_6",
+        "doi-asserted-by": "crossref",
+        "first-page": "132",
+        "DOI": "10.1109/TCST.2013.2246163",
+        "article-title": "A generic instrumental variable approach for industrial robot identification",
+        "volume": "22",
+        "author": "Janot",
+        "year": "2014",
+        "journal-title": "IEEE Trans. Control Syst. Technol."
+      },
+      {
+        "key": "ref_7",
+        "doi-asserted-by": "crossref",
+        "first-page": "1361",
+        "DOI": "10.1016/S0967-0661(01)00105-8",
+        "article-title": "Extended Kalman filtering and weighted least squares dynamic identification of robot",
+        "volume": "9",
+        "author": "Gautier",
+        "year": "2001",
+        "journal-title": "Control Eng. Pract."
+      },
+      {
+        "key": "ref_8",
+        "doi-asserted-by": "crossref",
+        "first-page": "253",
+        "DOI": "10.1109/TMECH.2005.844703",
+        "article-title": "Robust dynamic experimental identification of robots with set membership uncertainty",
+        "volume": "10",
+        "author": "Ramdani",
+        "year": "2005",
+        "journal-title": "IEEE/ASME Trans. Mechatron."
+      },
+      {
+        "key": "ref_9",
+        "doi-asserted-by": "crossref",
+        "first-page": "730",
+        "DOI": "10.1109/70.631234",
+        "article-title": "Optimal robot excitation and identification",
+        "volume": "13",
+        "author": "Swevers",
+        "year": "1997",
+        "journal-title": "IEEE Trans. Robot. Autom."
+      },
+      {
+        "key": "ref_10",
+        "doi-asserted-by": "crossref",
+        "first-page": "95",
+        "DOI": "10.1109/70.917088",
+        "article-title": "A new method for estimating parameters of a dynamic robot model",
+        "volume": "17",
+        "author": "Olsen",
+        "year": "2001",
+        "journal-title": "IEEE Trans. Robot. Autom."
+      },
+      {
+        "key": "ref_11",
+        "doi-asserted-by": "crossref",
+        "first-page": "89",
+        "DOI": "10.1177/027836402760475379",
+        "article-title": "Maximum Likelihood Identification of a Dynamic Robot Model: Implementation Issues",
+        "volume": "21",
+        "author": "Olsen",
+        "year": "2002",
+        "journal-title": "Int. J. Robot. Res."
+      },
+      {
+        "key": "ref_12",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Brunot, M., Janot, A., Carrillo, F., Cheong, J., and Jean-Philippe, N. (2019). Output error methods for robot identification. IEEE/ASME Trans. Mechatron.",
+        "DOI": "10.1115/1.4045430"
+      },
+      {
+        "key": "ref_13",
+        "doi-asserted-by": "crossref",
+        "first-page": "791",
+        "DOI": "10.1016/j.compeleceng.2016.09.004",
+        "article-title": "Design, simulation, comparison and evaluation of parameter identification methods for an industrial robot",
+        "volume": "67",
+        "author": "Urrea",
+        "year": "2016",
+        "journal-title": "Comput. Electr. Eng."
+      },
+      {
+        "key": "ref_14",
+        "doi-asserted-by": "crossref",
+        "first-page": "320",
+        "DOI": "10.1016/j.jart.2017.02.004",
+        "article-title": "Parameter identification methods for real redundant manipulators",
+        "volume": "15",
+        "author": "Urrea",
+        "year": "2017",
+        "journal-title": "J. Appl. Res. Technol."
+      },
+      {
+        "key": "ref_15",
+        "doi-asserted-by": "crossref",
+        "first-page": "498",
+        "DOI": "10.1177/02783640022066996",
+        "article-title": "Verification of the positive definiteness of the inertial matrix of manipulators using base inertial parameters",
+        "volume": "19",
+        "author": "Yoshida",
+        "year": "2000",
+        "journal-title": "Int. J. Robot. Res."
+      },
+      {
+        "key": "ref_16",
+        "doi-asserted-by": "crossref",
+        "first-page": "101",
+        "DOI": "10.1163/1568553053020269",
+        "article-title": "Dynamic parameter identification in industrial robots considering physical feasibility",
+        "volume": "19",
+        "author": "Mata",
+        "year": "2005",
+        "journal-title": "Adv. Robot."
+      },
+      {
+        "key": "ref_17",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Jovic, J., Philipp, F., Escande, A., Ayusawa, K., Yoshida, E., Kheddar, A., and Venture, G. (October, January 28). Identification of dynamics of humanoids: Systematic exciting motion generation. Proceedings of the 2015 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Hamburg, Germany.",
+        "DOI": "10.1109/IROS.2015.7353668"
+      },
+      {
+        "key": "ref_18",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Gaz, C., Flacco, F., and De Luca, A. (2016, January 16–21). Extracting feasible robot parameters from dynamic coefficients using nonlinear optimization methods. Proceedings of the 2016 IEEE International Conference on Robotics and Automation (ICRA), Stockholm, Sweden.",
+        "DOI": "10.1109/ICRA.2016.7487356"
+      },
+      {
+        "key": "ref_19",
+        "unstructured": "Sutanto, G., Wang, A., Lin, Y., Mukadam, M., Sukhatme, G., Rai, A., and Meier, F. (2020). Encoding physical constraints in differentiable newton-euler algorithm. arXiv."
+      },
+      {
+        "key": "ref_20",
+        "doi-asserted-by": "crossref",
+        "first-page": "931",
+        "DOI": "10.1177/0278364913514870",
+        "article-title": "Physical feasibility of robot base inertial parameter identification: A linear matrix inequality approach",
+        "volume": "33",
+        "author": "Sousa",
+        "year": "2014",
+        "journal-title": "Int. J. Robot. Res."
+      },
+      {
+        "key": "ref_21",
+        "doi-asserted-by": "crossref",
+        "first-page": "406",
+        "DOI": "10.1109/TMECH.2019.2891177",
+        "article-title": "Inertia Tensor Properties in Robot Dynamics Identification: A Linear Matrix Inequality Approach",
+        "volume": "24",
+        "author": "Sousa",
+        "year": "2019",
+        "journal-title": "IEEE/ASME Trans. Mechatronics"
+      },
+      {
+        "key": "ref_22",
+        "doi-asserted-by": "crossref",
+        "first-page": "60",
+        "DOI": "10.1109/LRA.2017.2729659",
+        "article-title": "Linear Matrix Inequalities for Physically Consistent Inertial Parameter Identification: A Statistical Perspective on the Mass Distribution",
+        "volume": "3",
+        "author": "Wensing",
+        "year": "2018",
+        "journal-title": "IEEE Robot. Autom. Lett."
+      },
+      {
+        "key": "ref_23",
+        "doi-asserted-by": "crossref",
+        "first-page": "1577",
+        "DOI": "10.1109/TRO.2020.2990368",
+        "article-title": "An Iterative Approach for Accurate Dynamic Model Identification of Industrial Robots",
+        "volume": "36",
+        "author": "Han",
+        "year": "2020",
+        "journal-title": "IEEE Trans. Robot."
+      },
+      {
+        "key": "ref_24",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Traversaro, S., Brossette, S., Escande, A., and Nori, F. (2016, January 9–14). Identification of fully physical consistent inertial parameters using optimization on manifolds. Proceedings of the 2016 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Daejeon, Korea.",
+        "DOI": "10.1109/IROS.2016.7759801"
+      },
+      {
+        "key": "ref_25",
+        "doi-asserted-by": "crossref",
+        "first-page": "2455",
+        "DOI": "10.1109/LRA.2018.2799426",
+        "article-title": "A geometric algorithm for robust multibody inertial parameter identification",
+        "volume": "3",
+        "author": "Lee",
+        "year": "2018",
+        "journal-title": "IEEE Robot. Autom. Lett."
+      },
+      {
+        "key": "ref_26",
+        "doi-asserted-by": "crossref",
+        "first-page": "348",
+        "DOI": "10.1109/TRO.2019.2926491",
+        "article-title": "Geometric robot dynamic identification: A convex programming approach",
+        "volume": "36",
+        "author": "Lee",
+        "year": "2019",
+        "journal-title": "IEEE Trans. Robot."
+      },
+      {
+        "key": "ref_27",
+        "unstructured": "Bargsten, V., de Gea Fernandez, J., and Kassahun, Y. (2016, January 21–26). Experimental robot inverse dynamics identification using classical and machine learning techniques. Proceedings of ISR 2016: 47st International Symposium on Robotics, VDE, Munich, Germany."
+      },
+      {
+        "key": "ref_28",
+        "unstructured": "Ledezma, F.D., and Haddadin, S. (2017, January 15–17). First-order-principles-based constructive network topologies: An application to robot inverse dynamics. Proceedings of the 2017 IEEE-RAS 17th International Conference on Humanoid Robotics (Humanoids), Birmingham, UK."
+      },
+      {
+        "key": "ref_29",
+        "doi-asserted-by": "crossref",
+        "first-page": "414",
+        "DOI": "10.1016/j.rcim.2010.03.013",
+        "article-title": "An overview of dynamic parameter identification of robots",
+        "volume": "26",
+        "author": "Wu",
+        "year": "2010",
+        "journal-title": "Robot. Comput. Integr. Manuf."
+      },
+      {
+        "key": "ref_30",
+        "doi-asserted-by": "crossref",
+        "first-page": "1095",
+        "DOI": "10.1016/j.conengprac.2012.08.009",
+        "article-title": "System identification: A Wiener-Hammerstein benchmark",
+        "volume": "20",
+        "author": "Hjalmarsson",
+        "year": "2012",
+        "journal-title": "Control Eng. Pract."
+      },
+      {
+        "key": "ref_31",
+        "doi-asserted-by": "crossref",
+        "first-page": "496",
+        "DOI": "10.1016/j.asoc.2014.08.034",
+        "article-title": "Benchmark problems for nonlinear system identification and control using soft computing methods: Need and overview",
+        "volume": "25",
+        "author": "Kroll",
+        "year": "2014",
+        "journal-title": "Appl. Soft Comput."
+      },
+      {
+        "key": "ref_32",
+        "unstructured": "Rojas, C.R., Valenzuela, P.E., and Rojas, R.A. (2015, January 19–21). A critical view on benchmarks based on randomly generated systems. Proceedings of the 17th IFAC Symposium on System Identification (IFAC, 2015), Beijing, China."
+      },
+      {
+        "key": "ref_33",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Bethge, S., Malzahn, J., Tsagarakis, N., and Caldwell, D. (2017, January 21–23). FloBaRoID—A software package for the identification of robot dynamics parameters. Proceedings of the International Conference on Robotics in Alpe-Adria Danube Region, Futuroscope-Poitiers, France.",
+        "DOI": "10.1007/978-3-319-61276-8_18"
+      },
+      {
+        "key": "ref_34",
+        "doi-asserted-by": "crossref",
+        "first-page": "3657",
+        "DOI": "10.1109/LRA.2019.2927947",
+        "article-title": "A convex optimization-based dynamic model identification package for the da Vinci Research Kit",
+        "volume": "4",
+        "author": "Wang",
+        "year": "2019",
+        "journal-title": "IEEE Robot. Autom. Lett."
+      },
+      {
+        "key": "ref_35",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Chaicherdkiat, P., Osterloh, T., Netramai, C., and Reßmann, J. (2020, January 3–5). Simulation-based Parameter Identification Framework for the Calibration of Rigid Body Simulation Models. Proceedings of the IEEE 2020 SICE International Symposium on Control Systems (SICE ISCS), Tokushima, Japan.",
+        "DOI": "10.23919/SICEISCS48470.2020.9083501"
+      },
+      {
+        "key": "ref_36",
+        "unstructured": "Spong, M.W., and Vidyasagar, M. (2008). Robot Dynamics And Control, John Wiley & Sons."
+      },
+      {
+        "key": "ref_37",
+        "unstructured": "Khalil, W., and Dombre, E. (2004). Modeling, Identification and Control of Robots, Butterworth-Heinemann."
+      },
+      {
+        "key": "ref_38",
+        "doi-asserted-by": "crossref",
+        "first-page": "362",
+        "DOI": "10.1177/027836499201100408",
+        "article-title": "Exciting trajectories for the identification of base inertial parameters of robots",
+        "volume": "11",
+        "author": "Gautier",
+        "year": "1992",
+        "journal-title": "Int. J. Robot. Res."
+      },
+      {
+        "key": "ref_39",
+        "doi-asserted-by": "crossref",
+        "first-page": "368",
+        "DOI": "10.1109/70.56655",
+        "article-title": "Direct calculation of minimum set of inertial parameters of serial robots",
+        "volume": "6",
+        "author": "Gautier",
+        "year": "1990",
+        "journal-title": "IEEE Trans. Robot. Autom."
+      },
+      {
+        "key": "ref_40",
+        "doi-asserted-by": "crossref",
+        "first-page": "312",
+        "DOI": "10.1109/70.56663",
+        "article-title": "Base parameters of manipulator dynamic models",
+        "volume": "6",
+        "author": "Mayeda",
+        "year": "1990",
+        "journal-title": "IEEE Trans. Robot. Autom."
+      },
+      {
+        "key": "ref_41",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Beschi, M., Villagrossi, E., Pedrocchi, N., and Tosatti, L.M. (October, January 28). A general analytical procedure for robot dynamic model reduction. Proceedings of the 2015 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Hamburg, Germany.",
+        "DOI": "10.1109/IROS.2015.7353960"
+      },
+      {
+        "key": "ref_42",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Gautier, M., Briot, S., and Venture, G. (2013, January 9–12). Identification of consistent standard dynamic parameters of industrial robots. Proceedings of the 2013 IEEE/ASME International Conference on Advanced Intelligent Mechatronics, Wollongong, Australia.",
+        "DOI": "10.1109/AIM.2013.6584295"
+      },
+      {
+        "key": "ref_43",
+        "doi-asserted-by": "crossref",
+        "first-page": "428",
+        "DOI": "10.1109/TCST.2012.2185697",
+        "article-title": "A new closed-loop output error method for parameter identification of robot dynamics",
+        "volume": "21",
+        "author": "Gautier",
+        "year": "2013",
+        "journal-title": "IEEE Trans. Control Syst. Technol."
+      },
+      {
+        "key": "ref_44",
+        "doi-asserted-by": "crossref",
+        "first-page": "8391",
+        "DOI": "10.3182/20140824-6-ZA-1003.01079",
+        "article-title": "Dynamic identification of the Kuka LWR robot using motor torques and joint torque sensors data",
+        "volume": "47",
+        "author": "Jubien",
+        "year": "2014",
+        "journal-title": "IFAC Proc. Vol."
+      },
+      {
+        "key": "ref_45",
+        "doi-asserted-by": "crossref",
+        "first-page": "349",
+        "DOI": "10.1109/TITS.2006.880620",
+        "article-title": "Modeling and Identification of Passenger Car Dynamics Using Robotics Formalism",
+        "volume": "7",
+        "author": "Venture",
+        "year": "2006",
+        "journal-title": "IEEE Trans. Intell. Transp. Syst."
+      },
+      {
+        "key": "ref_46",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Khatounian, F., Moreau, S., Monmasson, E., Janot, A., and Louveau, F. (2006, January 9–13). Parameters Estimation of the Actuator used in Haptic Interfaces: Comparison of two Identification Methods. Proceedings of the 2006 IEEE International Symposium on Industrial Electronics, Montreal, QC, Canada.",
+        "DOI": "10.1109/ISIE.2006.295594"
+      },
+      {
+        "key": "ref_47",
+        "unstructured": "Lemaire, C.E., Vandanjon, P.O., Gautier, M., and Lemaire, C. (2006, January 29–31). Dynamic Identification of a Vibratory Asphalt Compactor for Contact Efforts Estimation. Proceedings of the 14th IFAC Symposium on Identification and System Parameter Estimation, Newcastle, Australia."
+      },
+      {
+        "key": "ref_48",
+        "doi-asserted-by": "crossref",
+        "first-page": "1041",
+        "DOI": "10.1214/aoms/1177692459",
+        "article-title": "The 1972 wald lecture robust statistics: A review",
+        "volume": "43",
+        "author": "Huber",
+        "year": "1972",
+        "journal-title": "Ann. Math. Stat."
+      },
+      {
+        "key": "ref_49",
+        "first-page": "799",
+        "article-title": "Robust regression: Asymptotics, conjectures and Monte Carlo",
+        "volume": "1",
+        "author": "Huber",
+        "year": "1973",
+        "journal-title": "Ann. Math. Stat."
+      },
+      {
+        "key": "ref_50",
+        "doi-asserted-by": "crossref",
+        "first-page": "813",
+        "DOI": "10.1080/03610927708827533",
+        "article-title": "Robust regression using iteratively reweighted least-squares",
+        "volume": "6",
+        "author": "Holland",
+        "year": "1977",
+        "journal-title": "Commun. Stat. Theory Methods"
+      },
+      {
+        "key": "ref_51",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Janot, A., Vandanjon, P.O., and Gautier, M. (2009, January 11–15). Using robust regressions and residual analysis to verify the reliability of LS estimation: Application in robotics. Proceedings of the 2009 IEEE/RSJ International Conference on Intelligent Robots and Systems, St. Louis, MI, USA.",
+        "DOI": "10.1109/IROS.2009.5354469"
+      },
+      {
+        "key": "ref_52",
+        "doi-asserted-by": "crossref",
+        "first-page": "107",
+        "DOI": "10.1016/j.conengprac.2018.02.010",
+        "article-title": "An improved instrumental variable method for industrial robot model identification",
+        "volume": "74",
+        "author": "Brunot",
+        "year": "2018",
+        "journal-title": "Control Eng. Pract."
+      },
+      {
+        "key": "ref_53",
+        "doi-asserted-by": "crossref",
+        "first-page": "58",
+        "DOI": "10.1109/MCS.2007.904659",
+        "article-title": "Dynamic model identification for industrial robots",
+        "volume": "27",
+        "author": "Swevers",
+        "year": "2007",
+        "journal-title": "IEEE Control Syst."
+      },
+      {
+        "key": "ref_54",
+        "unstructured": "Xi, F. (1995, January 21–27). Effect of non-geometric errors on manipulator inertial calibration. Proceedings of 1995 IEEE International Conference on Robotics and Automation, Nagoya, Japan."
+      },
+      {
+        "key": "ref_55",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Bjorck, A. (1996). Numerical Methods for Least Squares Problems, Siam.",
+        "DOI": "10.1137/1.9781611971484"
+      },
+      {
+        "key": "ref_56",
+        "doi-asserted-by": "crossref",
+        "first-page": "5652",
+        "DOI": "10.1109/TSP.2014.2350959",
+        "article-title": "A recursive restricted total least-squares algorithm",
+        "volume": "62",
+        "author": "Rhode",
+        "year": "2014",
+        "journal-title": "IEEE Trans. Signal Process."
+      },
+      {
+        "key": "ref_57",
+        "doi-asserted-by": "crossref",
+        "first-page": "1039",
+        "DOI": "10.1080/00207178908953415",
+        "article-title": "Comparison of total least squares and instrumental variable methods for parameter estimation of transfer function models",
+        "volume": "50",
+        "author": "Vandewalle",
+        "year": "1989",
+        "journal-title": "Int. J. Control"
+      },
+      {
+        "key": "ref_58",
+        "doi-asserted-by": "crossref",
+        "first-page": "381",
+        "DOI": "10.1080/00207170110112278",
+        "article-title": "On instrumental variable and total least squares approaches for identification of noisy systems",
+        "volume": "75",
+        "author": "Mahata",
+        "year": "2002",
+        "journal-title": "Int. J. Control"
+      },
+      {
+        "key": "ref_59",
+        "unstructured": "Janot, A. (2017). On the Identification of Continuous-Time Inverse Dynamic Model of Electromechanical Systems Operating in Closed Loop with an Instrumental Variable Approach: Application to Industrial Robots. [Ph.D. Thesis, Centre Midi Pyrenees Toulouse]."
+      },
+      {
+        "key": "ref_60",
+        "doi-asserted-by": "crossref",
+        "first-page": "52",
+        "DOI": "10.1016/j.conengprac.2015.12.017",
+        "article-title": "A revised Durbin-Wu-Hausman test for industrial robot identification",
+        "volume": "48",
+        "author": "Janot",
+        "year": "2016",
+        "journal-title": "Control Eng. Pract."
+      },
+      {
+        "key": "ref_61",
+        "doi-asserted-by": "crossref",
+        "first-page": "294",
+        "DOI": "10.1137/0610023",
+        "article-title": "Analysis and properties of the generalized total least squares problem AX=B when some or all columns in A are subject to error",
+        "volume": "10",
+        "author": "Vandewalle",
+        "year": "1989",
+        "journal-title": "SIAM J. Matrix Anal. Appl."
+      },
+      {
+        "key": "ref_62",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1115/1.4027506",
+        "article-title": "Global Identification of Joint Drive Gains and Dynamic Parameters of Robots",
+        "volume": "136",
+        "author": "Gautier",
+        "year": "2014",
+        "journal-title": "J. Dyn. Syst. Meas. Control"
+      },
+      {
+        "key": "ref_63",
+        "doi-asserted-by": "crossref",
+        "first-page": "2283",
+        "DOI": "10.1016/j.sigpro.2007.04.004",
+        "article-title": "Overview of total least-squares methods",
+        "volume": "87",
+        "author": "Markovsky",
+        "year": "2007",
+        "journal-title": "Signal Process."
+      },
+      {
+        "key": "ref_64",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Reiersøl, O. (1941). Confluence analysis by means of lag moments and other methods of confluence analysis. Econ. J. Econ. Soc., 1–24.",
+        "DOI": "10.2307/1907171"
+      },
+      {
+        "key": "ref_65",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1007/BF01211647",
+        "article-title": "Instrumental variable methods for system identification",
+        "volume": "21",
+        "author": "Stoica",
+        "year": "2002",
+        "journal-title": "Circ. Syst. Signal Process."
+      },
+      {
+        "key": "ref_66",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Young, P. (2011). Recursive Estimation and Time-Series Analysis: An Introduction for the Student and Practitioner, Springer.",
+        "DOI": "10.1007/978-3-642-21981-8"
+      },
+      {
+        "key": "ref_67",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Puthenpura, S.C., and Sinha, N.K. (1986). Identification of continuous-time systems using instrumental variables with application to an industrial robot. IEEE Trans. Ind. Electr., 224–229.",
+        "DOI": "10.1109/TIE.1986.350226"
+      },
+      {
+        "key": "ref_68",
+        "unstructured": "Yoshida, K., Ikeda, N., and Mayeda, H. (1992, January 7–10). Experimental study of the identification methods for an industrial robot manipulator. Proceedings of the 1992 lEEE/RSJ International Conference on Intelligent Robots and Systems, Raleigh, NC, USA."
+      },
+      {
+        "key": "ref_69",
+        "unstructured": "Brunot, M. (2017). Identification of Rigid Industrial Robots—A System Identification Perspective. [Ph.D. Thesis, INPT]."
+      },
+      {
+        "key": "ref_70",
+        "doi-asserted-by": "crossref",
+        "first-page": "431",
+        "DOI": "10.1016/j.ifacol.2018.09.183",
+        "article-title": "An automated instrumental variable method for rigid industrial robot identification",
+        "volume": "51",
+        "author": "Brunot",
+        "year": "2018",
+        "journal-title": "IFAC-PapersOnLine"
+      },
+      {
+        "key": "ref_71",
+        "doi-asserted-by": "crossref",
+        "first-page": "35",
+        "DOI": "10.1016/j.automatica.2014.10.126",
+        "article-title": "Refined instrumental variable estimation: Maximum likelihood optimization of a unified Box–Jenkins model",
+        "volume": "52",
+        "author": "Young",
+        "year": "2014",
+        "journal-title": "Automatica"
+      },
+      {
+        "key": "ref_72",
+        "doi-asserted-by": "crossref",
+        "first-page": "933",
+        "DOI": "10.1016/S0005-1098(96)00223-3",
+        "article-title": "An output error recursive algorithm for unbiased identification in closed loop",
+        "volume": "33",
+        "author": "Landau",
+        "year": "1997",
+        "journal-title": "Automatica"
+      },
+      {
+        "key": "ref_73",
+        "unstructured": "Landau, I., Anderson, B., and De Bruyne, F. (1999, January 7–10). Closed-loop output error identification algorithms for nonlinear plants. Proceedings of the 1999 38th IEEE Conference on Decision and Control, Phoenix, AZ, USA."
+      },
+      {
+        "key": "ref_74",
+        "doi-asserted-by": "crossref",
+        "first-page": "254",
+        "DOI": "10.1016/j.procir.2021.01.083",
+        "article-title": "Identification of dynamic robot’s parameters using physics-based simulation models for improving accuracy",
+        "volume": "96",
+        "author": "Aivaliotis",
+        "year": "2021",
+        "journal-title": "Procedia CIRP"
+      },
+      {
+        "key": "ref_75",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Gautier, M., Vandanjon, P.O., and Janot, A. (2011, January 9–13). Dynamic identification of a 6 dof robot without joint position data. Proceedings of the 2011 IEEE International Conference on Robotics and Automation, Shanghai, China.",
+        "DOI": "10.1109/ICRA.2011.5980425"
+      },
+      {
+        "key": "ref_76",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Brunot, M., Janot, A., Carrillo, F., and Garnier, H. (2017, January 3–7). Comparison between the IDIM-IV method and the DIDIM method for industrial robots identification. Proceedings of the 2017 IEEE International Conference on Advanced Intelligent Mechatronics (AIM), Munich, Germany.",
+        "DOI": "10.1109/AIM.2017.8014078"
+      },
+      {
+        "key": "ref_77",
+        "unstructured": "Wan, E.A., Van Der Merwe, R., and Nelson, A.T. (2000). Dual estimation and the unscented transformation. Advances in Neural Information Processing Systems, MIT Press."
+      },
+      {
+        "key": "ref_78",
+        "unstructured": "Paul, A.S., and Wan, E.A. (August, January 31). Dual Kalman filters for autonomous terrain aided navigation in unknown environments. Proceedings of the 2005 IEEE International Joint Conference on Neural Networks, IJCNN’05, Montreal, QC, Canada."
+      },
+      {
+        "key": "ref_79",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Joukov, V., Bonnet, V., Venture, G., and Kulić, D. (October, January 28). Constrained dynamic parameter estimation using the extended Kalman filter. Proceedings of the 2015 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Hamburg, Germany.",
+        "DOI": "10.1109/IROS.2015.7353888"
+      },
+      {
+        "key": "ref_80",
+        "doi-asserted-by": "crossref",
+        "first-page": "481",
+        "DOI": "10.1109/TRO.2009.2017804",
+        "article-title": "Modeling and system identification of a life-size brake-actuated manipulator",
+        "volume": "25",
+        "author": "Dellon",
+        "year": "2009",
+        "journal-title": "IEEE Trans. Robot."
+      },
+      {
+        "key": "ref_81",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Riva, M.H., Wielitzka, M., and Ortmaier, T. (2018). Sensitivity-Based Adaptive SRUKF for State, Parameter, and Covariance Estimation on Mechatronic Systems. Kalman Filters: Theory for Advanced Applications, Intech Open.",
+        "DOI": "10.5772/intechopen.72470"
+      },
+      {
+        "key": "ref_82",
+        "unstructured": "Van Der Merwe, R. (2004). Sigma-Point Kalman Filters for Probabilistic Inference in Dynamic State-Space Models. [PhD Thesis, OGI School of Science & Engineering at Oregon Health & Science University]."
+      },
+      {
+        "key": "ref_83",
+        "unstructured": "Featherstone, R. (2014). Rigid Body Dynamics Algorithms, Springer."
+      },
+      {
+        "key": "ref_84",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Liu, J., and West, M. (2001). Combined parameter and state estimation in simulation-based filtering. Sequential Monte Carlo Methods in Practice, Springer.",
+        "DOI": "10.1007/978-1-4757-3437-9_10"
+      },
+      {
+        "key": "ref_85",
+        "doi-asserted-by": "crossref",
+        "first-page": "174",
+        "DOI": "10.1109/78.978374",
+        "article-title": "A tutorial on particle filters for online nonlinear/non-Gaussian Bayesian tracking",
+        "volume": "50",
+        "author": "Arulampalam",
+        "year": "2002",
+        "journal-title": "IEEE Trans. Signal Process."
+      },
+      {
+        "key": "ref_86",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Bottou, L. (2012). Stochastic gradient descent tricks. Neural Networks: Tricks of the Trade, Springer.",
+        "DOI": "10.1007/978-3-642-35289-8_25"
+      },
+      {
+        "key": "ref_87",
+        "doi-asserted-by": "crossref",
+        "first-page": "141",
+        "DOI": "10.1007/BF00339943",
+        "article-title": "“Neural” computation of decisions in optimization problems",
+        "volume": "52",
+        "author": "Hopfield",
+        "year": "1985",
+        "journal-title": "Biol. Cybern."
+      },
+      {
+        "key": "ref_88",
+        "doi-asserted-by": "crossref",
+        "first-page": "143",
+        "DOI": "10.1007/s11063-004-3424-3",
+        "article-title": "Hopfield neural networks for parametric identification of dynamical systems",
+        "volume": "21",
+        "author": "Atencia",
+        "year": "2005",
+        "journal-title": "Neural Process. Lett."
+      },
+      {
+        "key": "ref_89",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Abe, S. (1989, January 18–21). Theories on the Hopfield neural networks. Proceedings of the International 1989 Joint Conference on Neural Networks, Washington, DC, USA.",
+        "DOI": "10.1109/IJCNN.1989.118633"
+      },
+      {
+        "key": "ref_90",
+        "doi-asserted-by": "crossref",
+        "first-page": "1301",
+        "DOI": "10.1109/72.728380",
+        "article-title": "Neural techniques for combinatorial optimization with applications",
+        "volume": "9",
+        "author": "Smith",
+        "year": "1998",
+        "journal-title": "IEEE Trans. Neural Netw."
+      },
+      {
+        "key": "ref_91",
+        "doi-asserted-by": "crossref",
+        "first-page": "3088",
+        "DOI": "10.1073/pnas.81.10.3088",
+        "article-title": "Neurons with graded response have collective computational properties like those of two-state neurons",
+        "volume": "81",
+        "author": "Hopfield",
+        "year": "1984",
+        "journal-title": "Proc. Natl. Acad. Sci. USA"
+      },
+      {
+        "key": "ref_92",
+        "doi-asserted-by": "crossref",
+        "first-page": "104699",
+        "DOI": "10.1016/j.conengprac.2020.104699",
+        "article-title": "Sequential semidefinite optimization for physically and statistically consistent robot identification",
+        "volume": "107",
+        "author": "Janot",
+        "year": "2021",
+        "journal-title": "Control Eng. Pract."
+      },
+      {
+        "key": "ref_93",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Ayusawa, K., and Nakamura, Y. (2010, January 18–22). Identification of standard inertial parameters for large-dof robots considering physical consistency. Proceedings of the 2010 IEEE/RSJ International Conference on Intelligent Robots and Systems, Taipei, Taiwan.",
+        "DOI": "10.1109/IROS.2010.5649628"
+      },
+      {
+        "key": "ref_94",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Gautier, M., and Venture, G. (2013, January 3–7). Identification of standard dynamic parameters of robots with positive definite inertia matrix. Proceedings of the 2013 IEEE/RSJ International Conference on Intelligent Robots and Systems, Tokyo, Japan.",
+        "DOI": "10.1109/IROS.2013.6697198"
+      },
+      {
+        "key": "ref_95",
+        "doi-asserted-by": "crossref",
+        "first-page": "427",
+        "DOI": "10.1017/S026357479900140X",
+        "article-title": "A systematic procedure for the identification of dynamic parameters of robot manipulators",
+        "volume": "17",
+        "author": "Antonelli",
+        "year": "1999",
+        "journal-title": "Robotica"
+      },
+      {
+        "key": "ref_96",
+        "doi-asserted-by": "crossref",
+        "first-page": "24",
+        "DOI": "10.1109/100.486658",
+        "article-title": "A robotics toolbox for MATLAB",
+        "volume": "3",
+        "author": "Corke",
+        "year": "1996",
+        "journal-title": "IEEE Robot. Autom. Mag."
+      },
+      {
+        "key": "ref_97",
+        "doi-asserted-by": "crossref",
+        "first-page": "317",
+        "DOI": "10.1163/156855395X00427",
+        "article-title": "Lagrange and Newton-Euler dynamic modeling of a gear-driven robot manipulator with inclusion of motor inertia effects",
+        "volume": "10",
+        "author": "Sciavicco",
+        "year": "1995",
+        "journal-title": "Adv. Robot."
+      },
+      {
+        "key": "ref_98",
+        "doi-asserted-by": "crossref",
+        "first-page": "1729881418758578",
+        "DOI": "10.1177/1729881418758578",
+        "article-title": "Backward sequential approach for dynamic parameter identification of robot manipulators",
+        "volume": "15",
+        "author": "Jung",
+        "year": "2018",
+        "journal-title": "Int. J. Adv. Robot. Syst."
+      },
+      {
+        "key": "ref_99",
+        "doi-asserted-by": "crossref",
+        "first-page": "55",
+        "DOI": "10.1002/1097-4563(200102)18:2<55::AID-ROB1005>3.0.CO;2-O",
+        "article-title": "Robot dynamic calibration: Optimal excitation trajectories and experimental parameter estimation",
+        "volume": "18",
+        "author": "Calafiore",
+        "year": "2001",
+        "journal-title": "J. Robot. Syst."
+      },
+      {
+        "key": "ref_100",
+        "doi-asserted-by": "crossref",
+        "first-page": "21",
+        "DOI": "10.1016/j.rcim.2014.06.004",
+        "article-title": "Parameter identification for industrial robots with a fast and robust trajectory design approach",
+        "volume": "31",
+        "author": "Jin",
+        "year": "2015",
+        "journal-title": "Robot. Comput. Integr. Manuf."
+      },
+      {
+        "key": "ref_101",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Abu-Dakka, F.J., and Díaz-Rodríguez, M. (2017, January 24–28). Comparison of trajectory parametrization methods with statistical analysis for dynamic parameter identification of serial robot. Proceedings of the 2017 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Vancouver, BC, Canada.",
+        "DOI": "10.1109/IROS.2017.8206479"
+      },
+      {
+        "key": "ref_102",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Ayusawa, K., Rioux, A., Yoshida, E., Venture, G., and Gautier, M. (June, January 29). Generating persistently exciting trajectory based on condition number optimization. Proceedings of the 2017 IEEE International Conference on Robotics and Automation (ICRA), Singapore.",
+        "DOI": "10.1109/ICRA.2017.7989770"
+      },
+      {
+        "key": "ref_103",
+        "doi-asserted-by": "crossref",
+        "first-page": "419",
+        "DOI": "10.1109/9.376053",
+        "article-title": "A new model for control of systems with friction",
+        "volume": "40",
+        "author": "Olsson",
+        "year": "1995",
+        "journal-title": "IEEE Trans. Autom. Control"
+      },
+      {
+        "key": "ref_104",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Gautier, M., and Briot, S. (2011, January 25–30). New method for global identification of the joint drive gains of robots using a known payload mass. Proceedings of the 2011 IEEE/RSJ International Conference on Intelligent Robots and Systems, San Francisco, CA, USA.",
+        "DOI": "10.1109/IROS.2011.6048195"
+      },
+      {
+        "key": "ref_105",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Gautier, M., and Briot, S. (2012, January 14–18). Global identification of drive gains parameters of robots using a known payload. Proceedings of the 2012 IEEE International Conference on Robotics and Automation, Saint Paul, MN, USA.",
+        "DOI": "10.1109/ICRA.2012.6225099"
+      },
+      {
+        "key": "ref_106",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Hashemi, S.M., and Werner, H. (2009, January 23–26). Parameter identification of a robot arm using separable least squares technique. Proceedings of the 2009 European Control Conference (ECC), Budapest, Hungary.",
+        "DOI": "10.23919/ECC.2009.7074731"
+      },
+      {
+        "key": "ref_107",
+        "unstructured": "Bona, B., and Indri, M. (2005, January 12–15). Friction compensation in robotics: An overview. Proceedings of the 44th IEEE Conference on Decision and Control, Seville, Spain."
+      },
+      {
+        "key": "ref_108",
+        "doi-asserted-by": "crossref",
+        "first-page": "270",
+        "DOI": "10.1007/s00521-004-0421-4",
+        "article-title": "Parametric identification of robotic systems with stable time-varying Hopfield networks",
+        "volume": "13",
+        "author": "Atencia",
+        "year": "2004",
+        "journal-title": "Neural Comput. Appl."
+      },
+      {
+        "key": "ref_109",
+        "unstructured": "Grant, M., and Boyd, S. (2020, May 08). CVX: Matlab Software for Disciplined Convex Programming, version 2.1; 2014. Available online: http://cvxr.com/."
+      },
+      {
+        "key": "ref_110",
+        "unstructured": "(2020, May 08). MOSEK Optimization Suite. Available online: https://www.mosek.com/."
+      },
+      {
+        "key": "ref_111",
+        "unstructured": "Suter, B.W. (1997). Multirate and Wavelet Signal Processing, Elsevier."
+      },
+      {
+        "key": "ref_112",
+        "doi-asserted-by": "crossref",
+        "first-page": "153",
+        "DOI": "10.1017/S0263574797000180",
+        "article-title": "SYMORO+: A system for the symbolic modelling of robots",
+        "volume": "15",
+        "author": "Khalil",
+        "year": "1997",
+        "journal-title": "Robotica"
+      },
+      {
+        "key": "ref_113",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Khalil, W., Vijayalingam, A., Khomutenko, B., Mukhanov, I., Lemoine, P., and Ecorchard, G. (2014, January 8–11). OpenSYMORO: An open-source software package for Symbolic Modelling of Robots. Proceedings of the 2014 IEEE/ASME International Conference on Advanced Intelligent Mechatronics, Besancon, France.",
+        "DOI": "10.1109/AIM.2014.6878246"
+      },
+      {
+        "key": "ref_114",
+        "doi-asserted-by": "crossref",
+        "first-page": "495",
+        "DOI": "10.1007/s10514-016-9574-0",
+        "article-title": "RBDL: An efficient rigid-body dynamics library using recursive algorithms",
+        "volume": "41",
+        "author": "Felis",
+        "year": "2017",
+        "journal-title": "Auton. Robot."
+      },
+      {
+        "key": "ref_115",
+        "unstructured": "Smits, R., Bruyninckx, H., and Aertbeliën, E. (2020, May 08). KDL: Kinematics and Dynamics Library. Available online: https://github.com/rbdl/rbdl."
+      },
+      {
+        "key": "ref_116",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Iwasaki, T., Venture, G., and Yoshida, E. (December, January 29). Identification of the inertial parameters of a humanoid robot using grounded sole link. Proceedings of the 2012 12th IEEE-RAS International Conference on Humanoid Robots (Humanoids 2012), Osaka, Japan.",
+        "DOI": "10.1109/HUMANOIDS.2012.6651558"
+      },
+      {
+        "key": "ref_117",
+        "doi-asserted-by": "crossref",
+        "first-page": "726",
+        "DOI": "10.1109/TRO.2016.2558190",
+        "article-title": "Humanoid and human inertia parameter identification using hierarchical optimization",
+        "volume": "32",
+        "author": "Jovic",
+        "year": "2016",
+        "journal-title": "IEEE Trans. Robot."
+      }
+    ],
+    "container-title": [
+      "Applied Sciences"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://www.mdpi.com/2076-3417/11/9/4303/pdf",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          11
+        ]
+      ],
+      "date-time": "2025-10-11T05:58:44Z",
+      "timestamp": 1760162324000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://www.mdpi.com/2076-3417/11/9/4303"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          5,
+          10
+        ]
+      ]
+    },
+    "references-count": 117,
+    "journal-issue": {
+      "issue": "9",
+      "published-online": {
+        "date-parts": [
+          [
+            2021,
+            5
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "app11094303"
+    ],
+    "URL": "https://doi.org/10.3390/app11094303",
+    "relation": {},
+    "ISSN": [
+      "2076-3417"
+    ],
+    "issn-type": [
+      {
+        "value": "2076-3417",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2021,
+          5,
+          10
+        ]
+      ]
+    }
+  },
+  "accepted": true
+}

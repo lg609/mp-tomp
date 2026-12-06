@@ -1,0 +1,527 @@
+{
+  "id": "E05",
+  "checked_at": "2026-12-06",
+  "source_title": "Minimization of the Energy Consumption in Industrial Robots through Regenerative Drives and Optimally Designed Compliant Elements",
+  "source_url": "https://doi.org/10.3390/app10217475",
+  "endpoint": "https://api.crossref.org/works/10.3390%2Fapp10217475",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ],
+      "date-time": "2026-11-28T17:08:43Z",
+      "timestamp": 1795885723567,
+      "version": "4.11.3"
+    },
+    "reference-count": 37,
+    "publisher": "MDPI AG",
+    "issue": "21",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2020,
+              10,
+              24
+            ]
+          ],
+          "date-time": "2020-10-24T00:00:00Z",
+          "timestamp": 1603497600000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Applied Sciences"
+    ],
+    "abstract": "<jats:p>This paper describes a method for reducing the energy consumption of industrial robots and electrically actuated mechanisms performing cyclic tasks. The energy required by the system is reduced by outfitting it with additional devices able to store and recuperate energy, namely, compliant elements coupled in parallel with axles and regenerative motor drives. Starting from the electromechanical model of the modified system moving following a predefined periodic path, the relationship between the electrical energy and the stiffness and preload of the compliant elements is analyzed. The conditions for the compliant elements to be optimal are analytically derived. It is demonstrated that under these conditions the compliant elements are always beneficial for reducing the energy consumption. The effectiveness of the design method is verified by applying it to two test cases: a five-bar mechanism and a SCARA robot. The numerical validations show that the system energy consumption can be reduced up to the 77.8% while performing a high-speed, standard, not-optimized trajectory.</jats:p>",
+    "DOI": "10.3390/app10217475",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2020,
+          10,
+          26
+        ]
+      ],
+      "date-time": "2020-10-26T02:34:54Z",
+      "timestamp": 1603679694000
+    },
+    "page": "7475",
+    "update-policy": "https://doi.org/10.3390/mdpi_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 38,
+    "title": [
+      "Minimization of the Energy Consumption in Industrial Robots through Regenerative Drives and Optimally Designed Compliant Elements"
+    ],
+    "prefix": "10.3390",
+    "volume": "10",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-9621-9477",
+        "authenticated-orcid": false,
+        "given": "Ilaria",
+        "family": "Palomba",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Faculty of Science and Technology, Free University of Bozen-Bolzano, Piazza Università 5, 39100 Bolzano, Italy"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5760-4468",
+        "authenticated-orcid": false,
+        "given": "Erich",
+        "family": "Wehrle",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Faculty of Science and Technology, Free University of Bozen-Bolzano, Piazza Università 5, 39100 Bolzano, Italy"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-9226-5361",
+        "authenticated-orcid": false,
+        "given": "Giovanni",
+        "family": "Carabin",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Faculty of Science and Technology, Free University of Bozen-Bolzano, Piazza Università 5, 39100 Bolzano, Italy"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7429-0974",
+        "authenticated-orcid": false,
+        "given": "Renato",
+        "family": "Vidoni",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Faculty of Science and Technology, Free University of Bozen-Bolzano, Piazza Università 5, 39100 Bolzano, Italy"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "1968",
+    "published-online": {
+      "date-parts": [
+        [
+          2020,
+          10,
+          24
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "ref_1",
+        "doi-asserted-by": "crossref",
+        "first-page": "1315",
+        "DOI": "10.1007/s00170-014-6737-z",
+        "article-title": "Reducing the energy consumption of industrial robots in manufacturing systems",
+        "volume": "78",
+        "author": "Paryanto",
+        "year": "2015",
+        "journal-title": "Int. J. Adv. Manuf. Technol."
+      },
+      {
+        "key": "ref_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Carabin, G., Wehrle, E., and Vidoni, R. (2017). A review on energy-saving optimization methods for robotic and automatic systems. Robotics, 6.",
+        "DOI": "10.3390/robotics6040039"
+      },
+      {
+        "key": "ref_3",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Scalera, L., Boscariol, P., Carabin, G., Vidoni, R., and Gasparetto, A. (2020). Enhancing energy efficiency of a 4-DOF parallel robot through task-related analysis. Machines, 8.",
+        "DOI": "10.3390/machines8010010"
+      },
+      {
+        "key": "ref_4",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Ruiz, A., Fontes, J., and Da Silva, M. (2015, January 13–19). The influence of kinematic redundancies in the energy efficiency of planar parallel manipulators. Proceedings of the ASME International Mechanical Engineering Congress and Exposition (IMECE), Houston, TA, USA.",
+        "DOI": "10.1115/IMECE2015-50278"
+      },
+      {
+        "key": "ref_5",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Boscariol, P., and Richiedei, D. (2019). Trajectory design for energy savings in redundant robotic cells. Robotics, 8.",
+        "DOI": "10.3390/robotics8010015"
+      },
+      {
+        "key": "ref_6",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Boscariol, P., Caracciolo, R., Richiedei, D., and Trevisani, A. (2020). Energy optimization of functionally redundant robots through motion design. Appl. Sci., 10.",
+        "DOI": "10.3390/app10093022"
+      },
+      {
+        "key": "ref_7",
+        "doi-asserted-by": "crossref",
+        "first-page": "20",
+        "DOI": "10.1007/978-3-030-03320-0_3",
+        "article-title": "Energy saving in mechatronic systems through optimal point-to-point trajectory generation via standard primitives",
+        "volume": "68",
+        "author": "Carabin",
+        "year": "2019",
+        "journal-title": "Mech. Mach. Sci."
+      },
+      {
+        "key": "ref_8",
+        "doi-asserted-by": "crossref",
+        "first-page": "1853",
+        "DOI": "10.1007/s00170-018-03234-4",
+        "article-title": "Energy-efficient design of multipoint trajectories for Cartesian robots",
+        "volume": "102",
+        "author": "Boscariol",
+        "year": "2019",
+        "journal-title": "Int. J. Adv. Manuf. Technol."
+      },
+      {
+        "key": "ref_9",
+        "doi-asserted-by": "crossref",
+        "first-page": "147",
+        "DOI": "10.1504/IJMA.2014.064096",
+        "article-title": "Optimal motion planning for energy efficient multi-axis applications",
+        "volume": "4",
+        "author": "Hansen",
+        "year": "2014",
+        "journal-title": "Int. J. Mechatronics Autom."
+      },
+      {
+        "key": "ref_10",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Khalaf, P., and Richter, H. (2016, January 12–15). Parametric optimization of stored energy in robots with regenerative drive systems. Proceedings of the 2016 IEEE International Conference on Advanced Intelligent Mechatronics (AIM), Banff, AB, Canada.",
+        "DOI": "10.1109/AIM.2016.7576970"
+      },
+      {
+        "key": "ref_11",
+        "unstructured": "Kim, Y.J. (October, January 28). Design of low inertia manipulator with high stiffness and strength using tension amplifying mechanisms. Proceedings of the IEEE International Conference on Intelligent Robots and Systems, Hamburg, Germany."
+      },
+      {
+        "key": "ref_12",
+        "doi-asserted-by": "crossref",
+        "first-page": "64932",
+        "DOI": "10.1109/ACCESS.2019.2915363",
+        "article-title": "Hybrid Structure Design of Lightweight Robotic Arms Based on Carbon Fiber Reinforced Plastic and Aluminum Alloy",
+        "volume": "7",
+        "author": "Yin",
+        "year": "2019",
+        "journal-title": "IEEE Access"
+      },
+      {
+        "key": "ref_13",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Meike, D., and Ribickis, L. (2011, January 24–27). Recuperated energy savings potential and approaches in industrial robotics. Proceedings of the 2011 IEEE International Conference on Automation Science and Engineering, Trieste, Italy.",
+        "DOI": "10.1109/CASE.2011.6042435"
+      },
+      {
+        "key": "ref_14",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Sayed-Ahmed, A., Wei, L., and Seibel, B. (2012, January 5–9). Industrial regenerative motor-drive systems. Proceedings of the 2012 Twenty-Seventh Annual IEEE Applied Power Electronics Conference and Exposition (APEC), Orlando, FL, USA.",
+        "DOI": "10.1109/APEC.2012.6166027"
+      },
+      {
+        "key": "ref_15",
+        "unstructured": "Kapoor, R., and Parveen, C. (2013, January 3–5). Comparative study on various KERS. Proceedings of the Lecture Notes in Engineering and Computer Science, London, UK."
+      },
+      {
+        "key": "ref_16",
+        "unstructured": "Rankis, I., Meike, D., and Senfelds, A. (2013, January 21–22). Utilization of Regeneration Energy in Industrial Robots System. Proceedings of the International Conference on Renewable Energy and Environmental Technology (REET 2013), Jilin, China."
+      },
+      {
+        "key": "ref_17",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Gale, S., Eielsen, A., and Gravdahl, J. (2015, January 17–19). Modelling and simulation of a flywheel based energy storage system for an industrial manipulator. Proceedings of the IEEE International Conference on Industrial Technology, Seville, Spain.",
+        "DOI": "10.1109/ICIT.2015.7125120"
+      },
+      {
+        "key": "ref_18",
+        "doi-asserted-by": "crossref",
+        "first-page": "232",
+        "DOI": "10.1016/j.mechmachtheory.2016.04.004",
+        "article-title": "Series and parallel elastic actuation: Impact of natural dynamics on power and energy consumption",
+        "volume": "102",
+        "author": "Verstraten",
+        "year": "2016",
+        "journal-title": "Mech. Mach. Theory"
+      },
+      {
+        "key": "ref_19",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Scalera, L., Palomba, I., Wehrle, E., Gasparetto, A., and Vidoni, R. (2019). Natural motion for energy saving in robotic and mechatronic systems. Appl. Sci., 9.",
+        "DOI": "10.3390/app9173516"
+      },
+      {
+        "key": "ref_20",
+        "doi-asserted-by": "crossref",
+        "first-page": "108",
+        "DOI": "10.1016/j.mechmachtheory.2014.11.014",
+        "article-title": "Approximate spring balancing of linkages to reduce actuator requirements",
+        "volume": "86",
+        "author": "Veer",
+        "year": "2015",
+        "journal-title": "Mech. Mach. Theory"
+      },
+      {
+        "key": "ref_21",
+        "doi-asserted-by": "crossref",
+        "first-page": "336",
+        "DOI": "10.1016/j.mechmachtheory.2019.03.031",
+        "article-title": "Algorithm for the static balancing of serial and parallel mechanisms combining counterweights and springs: Generation, assessment and ranking of effective design variants",
+        "volume": "137",
+        "author": "Martini",
+        "year": "2019",
+        "journal-title": "Mech. Mach. Theory"
+      },
+      {
+        "key": "ref_22",
+        "doi-asserted-by": "crossref",
+        "first-page": "89",
+        "DOI": "10.1007/978-3-319-45450-4_9",
+        "article-title": "The concept of natural motion for pick and place operations",
+        "volume": "46",
+        "author": "Barreto",
+        "year": "2017",
+        "journal-title": "Mech. Mach. Sci."
+      },
+      {
+        "key": "ref_23",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Barreto, J.P., and Corves, B. (2018, January 20–24). Matching the Free-Vibration Response of a Delta Robot with Pick-and-Place Tasks Using Multi-Body Simulation. Proceedings of the 2018 IEEE 14th International Conference on Automation Science and Engineering (CASE), Munich, Germany.",
+        "DOI": "10.1109/COASE.2018.8560393"
+      },
+      {
+        "key": "ref_24",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Kashiri, N., Spyrakos-Papastavridis, E., Caldwell, D., and Tsagarakis, N. (2017, January 28–31). Exploiting the natural dynamics of compliant joint robots for cyclic motions. Proceedings of the 2017 22nd International Conference on Methods and Models in Automation and Robotics, (MMAR 2017), Miedzyzdroje, Poland.",
+        "DOI": "10.1109/MMAR.2017.8046909"
+      },
+      {
+        "key": "ref_25",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Schiehlen, W., and Iwamura, M. (September, January 30). Minimum energy control of multibody systems utilizing storage elements. Proceedings of the ASME 2009 International Design Engineering Technical Conferences and Computers and Information in Engineering Conference, San Diego, CA, USA.",
+        "DOI": "10.1115/DETC2009-86327"
+      },
+      {
+        "key": "ref_26",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Iwamura, M., Imafuku, S., Kawamoto, T., and Schiehlen, W. (2016). Design and Control of an Energy-Saving Robot Using Storage Elements and Reaction Wheels. Multibody Dynamics, Springer.",
+        "DOI": "10.1007/978-3-319-30614-8_13"
+      },
+      {
+        "key": "ref_27",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Schmit, N., and Okada, M. (2012, January 14–18). Simultaneous optimization of robot trajectory and nonlinear springs to minimize actuator torque. Proceedings of the 2012 IEEE International Conference on Robotics and Automation (ICRA), Saint Paul, MN, USA.",
+        "DOI": "10.1109/ICRA.2012.6224621"
+      },
+      {
+        "key": "ref_28",
+        "doi-asserted-by": "crossref",
+        "first-page": "1088",
+        "DOI": "10.1109/TRO.2017.2705052",
+        "article-title": "Benefiting From Kinematic Redundancy Alongside Mono-and Biarticular Parallel Compliances for Energy Efficiency in Cyclic Tasks",
+        "volume": "33",
+        "author": "Bidgoly",
+        "year": "2017",
+        "journal-title": "IEEE Trans. Robot."
+      },
+      {
+        "key": "ref_29",
+        "first-page": "132",
+        "article-title": "Minimum time path planning of robotic manipulator in drilling/spot welding tasks",
+        "volume": "3",
+        "author": "Zhang",
+        "year": "2016",
+        "journal-title": "J. Comput. Des. Eng."
+      },
+      {
+        "key": "ref_30",
+        "doi-asserted-by": "crossref",
+        "first-page": "823",
+        "DOI": "10.1109/LRA.2019.2893018",
+        "article-title": "A Variational Approach to Minimum-Jerk Trajectories for Psychological Safety in Collaborative Assembly Stations",
+        "volume": "4",
+        "author": "Rojas",
+        "year": "2019",
+        "journal-title": "IEEE Robot. Autom. Lett."
+      },
+      {
+        "key": "ref_31",
+        "doi-asserted-by": "crossref",
+        "first-page": "557",
+        "DOI": "10.1007/978-3-319-61276-8_58",
+        "article-title": "Spring design for motor torque reduction in articulated mechanisms",
+        "volume": "49",
+        "author": "Boscariol",
+        "year": "2018",
+        "journal-title": "Mech. Mach. Sci."
+      },
+      {
+        "key": "ref_32",
+        "first-page": "1",
+        "article-title": "Energy efficiency in a 4-dof parallel robot featuring compliant elements",
+        "volume": "20",
+        "author": "Scalera",
+        "year": "2019",
+        "journal-title": "Int. J. Mech. Control"
+      },
+      {
+        "key": "ref_33",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Richiedei, D., and Trevisani, A. (2019). Optimization of the Energy Consumption Through Spring Balancing of Servo-Actuated Mechanisms. J. Mech. Des., 142.",
+        "DOI": "10.1115/1.4043936"
+      },
+      {
+        "key": "ref_34",
+        "doi-asserted-by": "crossref",
+        "first-page": "383",
+        "DOI": "10.1007/978-3-030-23132-3_46",
+        "article-title": "Energy Expenditure Minimization for a Delta-2 Robot Through a Mixed Approach",
+        "volume": "53",
+        "author": "Carabin",
+        "year": "2020",
+        "journal-title": "Comput. Methods Appl. Sci."
+      },
+      {
+        "key": "ref_35",
+        "doi-asserted-by": "crossref",
+        "first-page": "147",
+        "DOI": "10.1016/j.mechatronics.2016.05.004",
+        "article-title": "Analytical computation of the energy-efficient optimal planning in rest-to-rest motion of constant inertia systems",
+        "volume": "39",
+        "author": "Richiedei",
+        "year": "2016",
+        "journal-title": "Mechatronics"
+      },
+      {
+        "key": "ref_36",
+        "unstructured": "Karush, W. (1939). Minima of Functions of Several Variables with Inequalities as Side Constraints. [Master’s Thesis, Department of Mathematics, University of Chicago]."
+      },
+      {
+        "key": "ref_37",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Kuhn, H.W., and Tucker, A.W. (1951). Nonlinear Programming, Proceedings of the Second Berkeley Symposium on Mathematical Statistics and Probability, Department of Mathematics, University of California, CA, USA, 31 July–12 August 1950, University of California Press.",
+        "DOI": "10.1525/9780520411586-036"
+      }
+    ],
+    "container-title": [
+      "Applied Sciences"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://www.mdpi.com/2076-3417/10/21/7475/pdf",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          11
+        ]
+      ],
+      "date-time": "2025-10-11T10:27:28Z",
+      "timestamp": 1760178448000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://www.mdpi.com/2076-3417/10/21/7475"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          10,
+          24
+        ]
+      ]
+    },
+    "references-count": 37,
+    "journal-issue": {
+      "issue": "21",
+      "published-online": {
+        "date-parts": [
+          [
+            2020,
+            11
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "app10217475"
+    ],
+    "URL": "https://doi.org/10.3390/app10217475",
+    "relation": {},
+    "ISSN": [
+      "2076-3417"
+    ],
+    "issn-type": [
+      {
+        "value": "2076-3417",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          10,
+          24
+        ]
+      ]
+    }
+  },
+  "accepted": true
+}

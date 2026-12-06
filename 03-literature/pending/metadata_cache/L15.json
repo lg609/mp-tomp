@@ -1,0 +1,779 @@
+{
+  "id": "L15",
+  "checked_at": "2026-12-06",
+  "source_title": "A predictive safety filter for learning-based control of constrained nonlinear dynamical systems",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S0005109821001175",
+  "endpoint": "https://api.crossref.org/works?query.title=A+predictive+safety+filter+for+learning-based+control+of+constrained+nonlinear+dynamical+systems&rows=3",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "date-time": "2026-12-05T22:12:41Z",
+      "timestamp": 1796508761505,
+      "version": "4.11.3"
+    },
+    "reference-count": 49,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2021,
+              7,
+              1
+            ]
+          ],
+          "date-time": "2021-07-01T00:00:00Z",
+          "timestamp": 1625097600000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2021,
+              7,
+              1
+            ]
+          ],
+          "date-time": "2021-07-01T00:00:00Z",
+          "timestamp": 1625097600000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2021,
+              7,
+              1
+            ]
+          ],
+          "date-time": "2021-07-01T00:00:00Z",
+          "timestamp": 1625097600000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-017"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2021,
+              7,
+              1
+            ]
+          ],
+          "date-time": "2021-07-01T00:00:00Z",
+          "timestamp": 1625097600000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-037"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2021,
+              7,
+              1
+            ]
+          ],
+          "date-time": "2021-07-01T00:00:00Z",
+          "timestamp": 1625097600000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-012"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2021,
+              7,
+              1
+            ]
+          ],
+          "date-time": "2021-07-01T00:00:00Z",
+          "timestamp": 1625097600000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-029"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2021,
+              7,
+              1
+            ]
+          ],
+          "date-time": "2021-07-01T00:00:00Z",
+          "timestamp": 1625097600000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-004"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100001711",
+        "name": "Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "PP00P2 157601 / 1"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "PP00P2 157601 / 1"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100001711",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Automatica"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2021,
+          7
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.automatica.2021.109597",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2021,
+          4,
+          5
+        ]
+      ],
+      "date-time": "2021-04-05T12:13:46Z",
+      "timestamp": 1617624826000
+    },
+    "page": "109597",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 314,
+    "special_numbering": "C",
+    "title": [
+      "A predictive safety filter for learning-based control of constrained nonlinear dynamical systems"
+    ],
+    "prefix": "10.1016",
+    "volume": "129",
+    "author": [
+      {
+        "given": "Kim Peter",
+        "family": "Wabersich",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Melanie N.",
+        "family": "Zeilinger",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "key": "10.1016/j.automatica.2021.109597_b1",
+        "series-title": "International conference on machine learning",
+        "first-page": "22",
+        "article-title": "Constrained policy optimization",
+        "author": "Achiam",
+        "year": "2017"
+      },
+      {
+        "key": "10.1016/j.automatica.2021.109597_b2",
+        "series-title": "Proceedings of the IEEE conference on decision and control",
+        "first-page": "1424",
+        "article-title": "Reachability-based safe learning with Gaussian processes",
+        "author": "Akametalu",
+        "year": "2014"
+      },
+      {
+        "key": "10.1016/j.automatica.2021.109597_b3",
+        "series-title": "2019 18th European control conference, ECC 2019",
+        "first-page": "3420",
+        "article-title": "Control barrier functions: Theory and applications",
+        "author": "Ames",
+        "year": "2019"
+      },
+      {
+        "issue": "8",
+        "key": "10.1016/j.automatica.2021.109597_b4",
+        "doi-asserted-by": "crossref",
+        "first-page": "3861",
+        "DOI": "10.1109/TAC.2016.2638961",
+        "article-title": "Control Barrier Function based quadratic programs for safety critical systems",
+        "volume": "62",
+        "author": "Ames",
+        "year": "2017",
+        "journal-title": "IEEE Transactions on Automatic Control"
+      },
+      {
+        "key": "10.1016/j.automatica.2021.109597_b5",
+        "series-title": "Concrete problems in AI safety",
+        "author": "Amodei",
+        "year": "2016"
+      },
+      {
+        "key": "10.1016/j.automatica.2021.109597_b6",
+        "article-title": "CasADi – a software framework for nonlinear optimization and optimal control",
+        "author": "Andersson",
+        "year": "2018",
+        "journal-title": "Mathematical Programming Computation"
+      },
+      {
+        "key": "10.1016/j.automatica.2021.109597_b7",
+        "series-title": "55th IEEE conference on decision and control (CDC)",
+        "first-page": "4661",
+        "article-title": "Safe learning of regions of attraction for uncertain, nonlinear systems with Gaussian processes",
+        "author": "Berkenkamp",
+        "year": "2016"
+      },
+      {
+        "key": "10.1016/j.automatica.2021.109597_b8",
+        "series-title": "2012 IEEE international conference on robotics and automation",
+        "first-page": "279",
+        "article-title": "Learning-based model predictive control on a quadrotor: Onboard implementation and experimental results",
+        "author": "Bouffard",
+        "year": "2012"
+      },
+      {
+        "issue": "10",
+        "key": "10.1016/j.automatica.2021.109597_b9",
+        "doi-asserted-by": "crossref",
+        "first-page": "1205",
+        "DOI": "10.1016/S0005-1098(98)00073-9",
+        "article-title": "A quasi-infinite horizon nonlinear model predictive control scheme with guaranteed stability",
+        "volume": "34",
+        "author": "Chen",
+        "year": "1998",
+        "journal-title": "Automatica"
+      },
+      {
+        "key": "10.1016/j.automatica.2021.109597_b10",
+        "series-title": "International conference on machine learning (ICML)",
+        "first-page": "844",
+        "article-title": "On kernelized multi-armed bandits",
+        "author": "Chowdhury",
+        "year": "2017"
+      },
+      {
+        "key": "10.1016/j.automatica.2021.109597_b11",
+        "series-title": "Pybullet, a Python module for physics simulation for games, robotics and machine learning",
+        "author": "Coumans",
+        "year": "2016"
+      },
+      {
+        "key": "10.1016/j.automatica.2021.109597_b12",
+        "series-title": "51st IEEE conference on decision and control (CDC)",
+        "first-page": "668",
+        "article-title": "Efficient interior point methods for multistage problems arising in receding horizon control",
+        "author": "Domahidi",
+        "year": "2012"
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.automatica.2021.109597_b13",
+        "doi-asserted-by": "crossref",
+        "first-page": "2737",
+        "DOI": "10.1109/TAC.2018.2876389",
+        "article-title": "A general safety framework for learning-based control in uncertain robotic systems",
+        "volume": "64",
+        "author": "Fisac",
+        "year": "2019",
+        "journal-title": "IEEE Transactions on Automatic Control"
+      },
+      {
+        "key": "10.1016/j.automatica.2021.109597_b14",
+        "first-page": "595",
+        "article-title": "RotorS-A modular gazebo MAV simulator framework",
+        "volume": "625",
+        "author": "Furrer",
+        "year": "2016",
+        "journal-title": "Studies in Computational Intelligence"
+      },
+      {
+        "key": "10.1016/j.automatica.2021.109597_b15",
+        "first-page": "1437",
+        "article-title": "A comprehensive survey on safe reinforcement learning",
+        "volume": "16",
+        "author": "Garcıa",
+        "year": "2015",
+        "journal-title": "Journal of Machine Learning Research"
+      },
+      {
+        "key": "10.1016/j.automatica.2021.109597_b16",
+        "series-title": "Intelligent robots and systems (IROS), 2011 IEEE/RSJ international conference on",
+        "first-page": "2979",
+        "article-title": "Guaranteed safe online learning of a bounded system",
+        "author": "Gillula",
+        "year": "2011"
+      },
+      {
+        "key": "10.1016/j.automatica.2021.109597_b17",
+        "unstructured": "Grune, L., & Palma, V. G. (2014). On the benefit of re-optimization in optimal control under perturbations. In Proceedings of the 21st international symposium on mathematical theory of networks and systems – MTNS 2014 (pp. 439–446)."
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.automatica.2021.109597_b18",
+        "doi-asserted-by": "crossref",
+        "first-page": "543",
+        "DOI": "10.1109/LCSYS.2018.2843682",
+        "article-title": "Learning an approximate Model Predictive Controller with Guarantees",
+        "volume": "2",
+        "author": "Hertneck",
+        "year": "2018",
+        "journal-title": "IEEE Control Systems Letters"
+      },
+      {
+        "key": "10.1016/j.automatica.2021.109597_b19",
+        "series-title": "2018 European control conference (ECC)",
+        "first-page": "1341",
+        "article-title": "Cautious NMPC with Gaussian process dynamics for autonomous miniature race cars",
+        "author": "Hewing",
+        "year": "2018"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.automatica.2021.109597_b20",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1146/annurev-control-090419-075625",
+        "article-title": "Learning-based model predictive control: Toward safe learning in control",
+        "volume": "3",
+        "author": "Hewing",
+        "year": "2020",
+        "journal-title": "Annual Review of Control, Robotics, and Autonomous Systems"
+      },
+      {
+        "key": "10.1016/j.automatica.2021.109597_b21",
+        "series-title": "Proceedings of the American control conference",
+        "first-page": "3135",
+        "article-title": "Real-time tube MPC applied to a 10-state Quadrotor Model",
+        "author": "Hu",
+        "year": "2018"
+      },
+      {
+        "key": "10.1016/j.automatica.2021.109597_b22",
+        "series-title": "International Conference on Artificial Intelligence and Statistics",
+        "first-page": "7166",
+        "article-title": "Data-efficient reinforcement learning with probabilistic model predictive control",
+        "author": "Kamthe",
+        "year": "2017"
+      },
+      {
+        "key": "10.1016/j.automatica.2021.109597_b23",
+        "series-title": "Probabilistic performance validation of deep learning-based robust NMPC controllers",
+        "author": "Karg",
+        "year": "2019"
+      },
+      {
+        "key": "10.1016/j.automatica.2021.109597_b24",
+        "series-title": "2018 annual American control conference (ACC)",
+        "first-page": "728",
+        "article-title": "A novel constraint tightening approach for nonlinear robust model predictive control",
+        "author": "Köhler",
+        "year": "2018"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.automatica.2021.109597_b25",
+        "doi-asserted-by": "crossref",
+        "first-page": "254",
+        "DOI": "10.1109/TAC.2018.2800789",
+        "article-title": "Nonlinear reference tracking: An economic model predictive control perspective",
+        "author": "Köhler",
+        "year": "2019",
+        "journal-title": "IEEE Transactions on Automatic Control"
+      },
+      {
+        "key": "10.1016/j.automatica.2021.109597_b26",
+        "series-title": "2018 IEEE conference on decision and control (CDC)",
+        "first-page": "6059",
+        "article-title": "Learning-based model predictive control for safe exploration",
+        "author": "Koller",
+        "year": "2018"
+      },
+      {
+        "key": "10.1016/j.automatica.2021.109597_b27",
+        "first-page": "1334",
+        "article-title": "End-to-end training of deep visuomotor policies",
+        "volume": "17",
+        "author": "Levine",
+        "year": "2016",
+        "journal-title": "Journal of Machine Learning Research"
+      },
+      {
+        "key": "10.1016/j.automatica.2021.109597_b28",
+        "series-title": "2020 IEEE International Conference on Robotics and Automation (ICRA)",
+        "first-page": "7166",
+        "article-title": "Robust model predictive shielding for safe reinforcement learning with stochastic dynamics",
+        "author": "Li",
+        "year": "2020"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.automatica.2021.109597_b29",
+        "doi-asserted-by": "crossref",
+        "first-page": "7769",
+        "DOI": "10.1016/j.ifacol.2017.08.1050",
+        "article-title": "Learning-based nonlinear model predictive control",
+        "volume": "50",
+        "author": "Limon",
+        "year": "2017",
+        "journal-title": "IFAC-PapersOnLine"
+      },
+      {
+        "issue": "8",
+        "key": "10.1016/j.automatica.2021.109597_b30",
+        "doi-asserted-by": "crossref",
+        "first-page": "947",
+        "DOI": "10.1177/0278364917712421",
+        "article-title": "Funnel libraries for real-time robust feedback motion planning",
+        "volume": "36",
+        "author": "Majumdar",
+        "year": "2017",
+        "journal-title": "International Journal of Robotics Research"
+      },
+      {
+        "key": "10.1016/j.automatica.2021.109597_b31",
+        "first-page": "1",
+        "article-title": "Safe exploration algorithms for reinforcement learning controllers",
+        "volume": "PP",
+        "author": "Mannucci",
+        "year": "2018",
+        "journal-title": "IEEE Transactions on Neural Networks and Learning Systems"
+      },
+      {
+        "issue": "12",
+        "key": "10.1016/j.automatica.2021.109597_b32",
+        "doi-asserted-by": "crossref",
+        "first-page": "2967",
+        "DOI": "10.1016/j.automatica.2014.10.128",
+        "article-title": "Model predictive control: Recent developments and future promise",
+        "volume": "50",
+        "author": "Mayne",
+        "year": "2014",
+        "journal-title": "Automatica"
+      },
+      {
+        "key": "10.1016/j.automatica.2021.109597_b33",
+        "first-page": "1",
+        "article-title": "Data-efficient autotuning with Bayesian optimization: An industrial control study",
+        "author": "Neumann-Brosig",
+        "year": "2019",
+        "journal-title": "IEEE Transactions on Control Systems Technology"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.automatica.2021.109597_b34",
+        "doi-asserted-by": "crossref",
+        "first-page": "1186",
+        "DOI": "10.1109/TRO.2019.2920206",
+        "article-title": "Barrier-certified adaptive reinforcement learning with applications to Brushbot Navigation",
+        "volume": "35",
+        "author": "Ohnishi",
+        "year": "2019",
+        "journal-title": "IEEE Transactions on Robotics"
+      },
+      {
+        "issue": "13",
+        "key": "10.1016/j.automatica.2021.109597_b35",
+        "doi-asserted-by": "crossref",
+        "first-page": "1547",
+        "DOI": "10.1177/0278364916645661",
+        "article-title": "Robust constrained learning-based NMPC enabling reliable mobile robot path tracking",
+        "volume": "35",
+        "author": "Ostafew",
+        "year": "2016",
+        "journal-title": "International Journal of Robotics Research"
+      },
+      {
+        "key": "10.1016/j.automatica.2021.109597_b36",
+        "doi-asserted-by": "crossref",
+        "first-page": "477",
+        "DOI": "10.1007/978-3-540-24743-2_32",
+        "article-title": "Safety verification of hybrid systems using barrier certificates",
+        "volume": "2993",
+        "author": "Prajna",
+        "year": "2004",
+        "journal-title": "Lecture Notes in Computer Science"
+      },
+      {
+        "key": "10.1016/j.automatica.2021.109597_b37",
+        "first-page": "248",
+        "article-title": "Gaussian Processes for machine learning",
+        "author": "Rasmussen",
+        "year": "2006"
+      },
+      {
+        "key": "10.1016/j.automatica.2021.109597_b38",
+        "series-title": "Proceedings of the American control conference, Vol. 6",
+        "first-page": "3504",
+        "article-title": "The simplex architecture for safe on-line control system upgrades",
+        "author": "Seto",
+        "year": "1998"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.automatica.2021.109597_b39",
+        "doi-asserted-by": "crossref",
+        "first-page": "135",
+        "DOI": "10.1007/BF02868568",
+        "article-title": "Tolerance regions for a multivariate normal population",
+        "volume": "16",
+        "author": "Slotani",
+        "year": "1964",
+        "journal-title": "Annals of the Institute of Statistical Mathematics"
+      },
+      {
+        "issue": "20",
+        "key": "10.1016/j.automatica.2021.109597_b40",
+        "doi-asserted-by": "crossref",
+        "first-page": "442",
+        "DOI": "10.1016/j.ifacol.2018.11.052",
+        "article-title": "Learning-based robust model predictive control with state-dependent uncertainty",
+        "volume": "51",
+        "author": "Soloperto",
+        "year": "2018",
+        "journal-title": "IFAC-PapersOnLine"
+      },
+      {
+        "key": "10.1016/j.automatica.2021.109597_b41",
+        "series-title": "Control conference (ECC), 2013 European",
+        "first-page": "382",
+        "article-title": "Adaptive model predictive control for constrained linear systems",
+        "author": "Tanaskovic",
+        "year": "2013"
+      },
+      {
+        "issue": "8",
+        "key": "10.1016/j.automatica.2021.109597_b42",
+        "doi-asserted-by": "crossref",
+        "first-page": "1038",
+        "DOI": "10.1177/0278364910369189",
+        "article-title": "LQR-trees: Feedback motion planning via sums-of-squares verification",
+        "volume": "29",
+        "author": "Tedrake",
+        "year": "2010",
+        "journal-title": "International Journal of Robotics Research"
+      },
+      {
+        "key": "10.1016/j.automatica.2021.109597_b43",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Thomas, M. M., Kardos, J. L., & Joseph, B. (1994). Shrinking horizon model predictive control applied to autoclave curing of composite laminate materials. In Proceedings of the American control conference.",
+        "DOI": "10.1109/ACC.1994.751788"
+      },
+      {
+        "key": "10.1016/j.automatica.2021.109597_b44",
+        "series-title": "Handbook of the history of logic",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/B978-0-444-52936-7.50016-1",
+        "article-title": "Statistical Learning Theory: Models, concepts, and results",
+        "author": "von Luxburg",
+        "year": "2011"
+      },
+      {
+        "key": "10.1016/j.automatica.2021.109597_b45",
+        "series-title": "2018 IEEE conference on decision and control (CDC)",
+        "first-page": "7130",
+        "article-title": "Linear model predictive safety certification for learning-based control",
+        "author": "Wabersich",
+        "year": "2018"
+      },
+      {
+        "key": "10.1016/j.automatica.2021.109597_b46",
+        "series-title": "2018 European control conference (ECC)",
+        "first-page": "1691",
+        "article-title": "Scalable synthesis of safety certificates from data with application to learning-based control",
+        "author": "Wabersich",
+        "year": "2018"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.automatica.2021.109597_b47",
+        "doi-asserted-by": "crossref",
+        "first-page": "25",
+        "DOI": "10.1007/s10107-004-0559-y",
+        "article-title": "On the implementation of an interior-point filter line-search algorithm for large-scale nonlinear programming",
+        "volume": "106",
+        "author": "Wächter",
+        "year": "2006",
+        "journal-title": "Mathematical Programming"
+      },
+      {
+        "key": "10.1016/j.automatica.2021.109597_b48",
+        "series-title": "Proceedings of the American control conference, Vol. 2018-June",
+        "first-page": "585",
+        "article-title": "Permissive Barrier Certificates for safe stabilization using sum-of-squares",
+        "author": "Wang",
+        "year": "2018"
+      },
+      {
+        "issue": "12",
+        "key": "10.1016/j.automatica.2021.109597_b49",
+        "doi-asserted-by": "crossref",
+        "first-page": "462",
+        "DOI": "10.3182/20070822-3-ZA-2920.00076",
+        "article-title": "Constructive safety using control barrier functions",
+        "volume": "40",
+        "author": "Wieland",
+        "year": "2007",
+        "journal-title": "IFAC Proceedings Volumes"
+      }
+    ],
+    "container-title": [
+      "Automatica"
+    ],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0005109821001175?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0005109821001175?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          9,
+          13
+        ]
+      ],
+      "date-time": "2025-09-13T07:51:54Z",
+      "timestamp": 1757749914000
+    },
+    "score": 53.130844,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0005109821001175"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          7
+        ]
+      ]
+    },
+    "references-count": 49,
+    "alternative-id": [
+      "S0005109821001175"
+    ],
+    "URL": "https://doi.org/10.1016/j.automatica.2021.109597",
+    "ISSN": [
+      "0005-1098"
+    ],
+    "issn-type": [
+      {
+        "value": "0005-1098",
+        "type": "print"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2021,
+          7
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "A predictive safety filter for learning-based control of constrained nonlinear dynamical systems",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Automatica",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.automatica.2021.109597",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "© 2021 Elsevier Ltd. All rights reserved.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ],
+    "article-number": "109597"
+  },
+  "accepted": true
+}

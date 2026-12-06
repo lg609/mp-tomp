@@ -1,0 +1,557 @@
+{
+  "id": "D11",
+  "checked_at": "2026-12-06",
+  "source_title": "Predictive joint trajectory scaling for manipulators with kinodynamic constraints",
+  "source_url": "https://re.public.polimi.it/handle/11311/1255956",
+  "endpoint": "https://api.crossref.org/works?query.title=Predictive+joint+trajectory+scaling+for+manipulators+with+kinodynamic+constraints&rows=3",
+  "score": 1.0,
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          31
+        ]
+      ],
+      "date-time": "2026-10-31T07:58:54Z",
+      "timestamp": 1793433534976,
+      "version": "4.5.0"
+    },
+    "reference-count": 31,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2020,
+              2,
+              1
+            ]
+          ],
+          "date-time": "2020-02-01T00:00:00Z",
+          "timestamp": 1580515200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2020,
+              2,
+              1
+            ]
+          ],
+          "date-time": "2020-02-01T00:00:00Z",
+          "timestamp": 1580515200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/100010667",
+        "name": "H2020 Industrial Leadership",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/100010667",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Control Engineering Practice"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2020,
+          2
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.conengprac.2019.104264",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2019,
+          11,
+          28
+        ]
+      ],
+      "date-time": "2019-11-28T13:12:48Z",
+      "timestamp": 1574946768000
+    },
+    "page": "104264",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 23,
+    "special_numbering": "C",
+    "title": [
+      "Predictive joint trajectory scaling for manipulators with kinodynamic constraints"
+    ],
+    "prefix": "10.1016",
+    "volume": "95",
+    "author": [
+      {
+        "given": "Marco",
+        "family": "Faroni",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Manuel",
+        "family": "Beschi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Corrado",
+        "family": "Guarino Lo Bianco",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Antonio",
+        "family": "Visioli",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "key": "10.1016/j.conengprac.2019.104264_b1",
+        "doi-asserted-by": "crossref",
+        "first-page": "162",
+        "DOI": "10.1109/TRA.2002.807543",
+        "article-title": "A new on-line algorithm for inverse kinematics of robot manipulators ensuring path tracking capability under joint limits",
+        "volume": "19",
+        "author": "Antonelli",
+        "year": "2003",
+        "journal-title": "IEEE Transactions on Robotics and Automation"
+      },
+      {
+        "key": "10.1016/j.conengprac.2019.104264_b2",
+        "doi-asserted-by": "crossref",
+        "first-page": "25",
+        "DOI": "10.1109/41.281604",
+        "article-title": "Path tracking control of a manipulator considering torque saturation",
+        "volume": "41",
+        "author": "Arai",
+        "year": "1994",
+        "journal-title": "IEEE Transactions on Industrial Electronics"
+      },
+      {
+        "key": "10.1016/j.conengprac.2019.104264_b3",
+        "doi-asserted-by": "crossref",
+        "first-page": "3",
+        "DOI": "10.1177/027836498500400301",
+        "article-title": "Time-optimal control of robotic manipulators along specified paths",
+        "volume": "4",
+        "author": "Bobrow",
+        "year": "1985",
+        "journal-title": "International Journal of Robotics Research"
+      },
+      {
+        "key": "10.1016/j.conengprac.2019.104264_b4",
+        "doi-asserted-by": "crossref",
+        "first-page": "1461",
+        "DOI": "10.1109/TCST.2013.2280464",
+        "article-title": "Real-time nonlinear model predictive path-following control of a laboratory tower crane",
+        "volume": "22",
+        "author": "Böck",
+        "year": "2014",
+        "journal-title": "IEEE Transactions on Control Systems Technology"
+      },
+      {
+        "key": "10.1016/j.conengprac.2019.104264_b5",
+        "doi-asserted-by": "crossref",
+        "first-page": "563",
+        "DOI": "10.1016/j.jprocont.2007.01.001",
+        "article-title": "Move blocking strategies in receding horizon control",
+        "volume": "17",
+        "author": "Cagienard",
+        "year": "2007",
+        "journal-title": "Journal of Process Control"
+      },
+      {
+        "key": "10.1016/j.conengprac.2019.104264_b6",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Casalino, A., Zanchettin, A. M., & Rocco, P. (2016). Online planning of optimal trajectories on assigned paths with dynamic constraints for robot manipulators. In Proceedings of the IEEE/RSJ international conference on intelligent robots and systems (pp. 979–985), Daejeon (Korea).",
+        "DOI": "10.1109/IROS.2016.7759168"
+      },
+      {
+        "key": "10.1016/j.conengprac.2019.104264_b7",
+        "doi-asserted-by": "crossref",
+        "first-page": "233",
+        "DOI": "10.1002/(SICI)1097-4563(200005)17:5<233::AID-ROB1>3.0.CO;2-Y",
+        "article-title": "Smooth and time-optimal trajectory planning for industrial manipulators along specified paths",
+        "volume": "17",
+        "author": "Costantinescu",
+        "year": "2000",
+        "journal-title": "Journal of Robotic Systems"
+      },
+      {
+        "key": "10.1016/j.conengprac.2019.104264_b8",
+        "doi-asserted-by": "crossref",
+        "first-page": "658",
+        "DOI": "10.1109/70.326570",
+        "article-title": "Path-constrained robot control with limited torques-experimental evaluation",
+        "volume": "10",
+        "author": "Dahl",
+        "year": "1994",
+        "journal-title": "IEEE Transactions on Robotics and Automation"
+      },
+      {
+        "key": "10.1016/j.conengprac.2019.104264_b9",
+        "doi-asserted-by": "crossref",
+        "first-page": "554",
+        "DOI": "10.1109/70.62044",
+        "article-title": "Torque-limited path following by online trajectory time scaling",
+        "volume": "6",
+        "author": "Dahl",
+        "year": "1990",
+        "journal-title": "IEEE Transactions on Robotics and Automation"
+      },
+      {
+        "key": "10.1016/j.conengprac.2019.104264_b10",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Dimitrov, D., Wieber, P.-B., Ferreau, H. J., & Diehl, M. (2008). On the implementation of model predictive control for on-line walking pattern generation. In Proceedings of the IEEE international conference on robotics and automation (pp. 2685–2690), Pasadena (USA).",
+        "DOI": "10.1109/ROBOT.2008.4543617"
+      },
+      {
+        "key": "10.1016/j.conengprac.2019.104264_b11",
+        "doi-asserted-by": "crossref",
+        "unstructured": "van Duijkeren, N., Verschueren, R., Pipeleers, G., Diehl, M., & Swevers, J. (2016). Path-following NMPC for serial-link robot manipulators using a path-parametric system reformulation. In Proceedings of the European control conference (pp. 477–482), Aalborg (Denmark).",
+        "DOI": "10.1109/ECC.2016.7810330"
+      },
+      {
+        "key": "10.1016/j.conengprac.2019.104264_b12",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Faroni, M., Beschi, M., Berenguel, M., & Visioli, A. (2017). Fast MPC with staircase parametrization of the inputs: Continuous input blocking. In Proceedings of the IEEE international conference on emerging technologies and factory automation (pp. 1–8), Limassol (Cyprus).",
+        "DOI": "10.1109/ETFA.2017.8247632"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.conengprac.2019.104264_b13",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.3390/robotics7030041",
+        "article-title": "Viability and feasibility of constrained kinematic control of manipulators",
+        "volume": "7",
+        "author": "Faroni",
+        "year": "2018",
+        "journal-title": "Robotics"
+      },
+      {
+        "key": "10.1016/j.conengprac.2019.104264_b14",
+        "doi-asserted-by": "crossref",
+        "first-page": "278",
+        "DOI": "10.1109/TRO.2018.2871439",
+        "article-title": "Predictive inverse kinematics for redundant manipulators with task scaling and kinematic constraints",
+        "volume": "35",
+        "author": "Faroni",
+        "year": "2019",
+        "journal-title": "IEEE Transactions on Robotics"
+      },
+      {
+        "key": "10.1016/j.conengprac.2019.104264_b15",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Faroni, M., Beschi, M., Visioli, A., & Molinari Tosatti, L. (2017). A predictive approach to redundancy resolution for robot manipulators. In Proceedings of the IFAC world congress (pp. 8975–8980), Toulouse (France).",
+        "DOI": "10.1016/j.ifacol.2017.08.1324"
+      },
+      {
+        "key": "10.1016/j.conengprac.2019.104264_b16",
+        "doi-asserted-by": "crossref",
+        "first-page": "1026",
+        "DOI": "10.1109/TAC.2015.2466911",
+        "article-title": "Nonlinear model predictive control for constrained output path following",
+        "volume": "61",
+        "author": "Faulwasser",
+        "year": "2016",
+        "journal-title": "IEEE Transactions on Automatic Control"
+      },
+      {
+        "key": "10.1016/j.conengprac.2019.104264_b17",
+        "doi-asserted-by": "crossref",
+        "first-page": "1505",
+        "DOI": "10.1109/TCST.2016.2601624",
+        "article-title": "Implementation of nonlinear model predictive path-following control for an industrial robot",
+        "volume": "25",
+        "author": "Faulwasser",
+        "year": "2017",
+        "journal-title": "IEEE Transactions on Control Systems Technology"
+      },
+      {
+        "key": "10.1016/j.conengprac.2019.104264_b18",
+        "doi-asserted-by": "crossref",
+        "first-page": "637",
+        "DOI": "10.1109/TRO.2015.2418582",
+        "article-title": "Control of redundant robots under hard joint constraints: Saturation in the null space",
+        "volume": "31",
+        "author": "Flacco",
+        "year": "2015",
+        "journal-title": "IEEE Transactions on Robotics"
+      },
+      {
+        "key": "10.1016/j.conengprac.2019.104264_b19",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1007/BF02591962",
+        "article-title": "A numerically stable dual method for solving strictly convex quadratic programs",
+        "volume": "27",
+        "author": "Goldfarb",
+        "year": "1983",
+        "journal-title": "Mathematical Programming"
+      },
+      {
+        "key": "10.1016/j.conengprac.2019.104264_b20",
+        "doi-asserted-by": "crossref",
+        "first-page": "1144",
+        "DOI": "10.1109/TRO.2011.2162268",
+        "article-title": "Online trajectory scaling for manipulators subject to high-order kinematic and dynamic constraints",
+        "volume": "27",
+        "author": "Guarino Lo Bianco",
+        "year": "2011",
+        "journal-title": "IEEE Transactions on Robotics"
+      },
+      {
+        "key": "10.1016/j.conengprac.2019.104264_b21",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Guarino Lo Bianco, C., & Ghilardelli, F. (2013). Techniques to preserve the stability of a trajectory scaling algorithm. In Proceedings of the IEEE international conference on robotics and automation (pp. 870–876), Karlsruhe (Germany).",
+        "DOI": "10.1109/ICRA.2013.6630675"
+      },
+      {
+        "key": "10.1016/j.conengprac.2019.104264_b22",
+        "doi-asserted-by": "crossref",
+        "first-page": "4115",
+        "DOI": "10.1109/TIE.2013.2284135",
+        "article-title": "A discrete-time filter for the generation of signals with asymmetric and variable bounds on velocity, acceleration, and jerk",
+        "volume": "61",
+        "author": "Guarino Lo Bianco",
+        "year": "2014",
+        "journal-title": "IEEE Transactions on Industrial Electronics"
+      },
+      {
+        "key": "10.1016/j.conengprac.2019.104264_b23",
+        "doi-asserted-by": "crossref",
+        "first-page": "298",
+        "DOI": "10.1002/oca.939",
+        "article-title": "ACADO toolkit – an open source framework for automatic control and dynamic optimization",
+        "volume": "32",
+        "author": "Houska",
+        "year": "2011",
+        "journal-title": "Optimal Control Applications & Methods"
+      },
+      {
+        "key": "10.1016/j.conengprac.2019.104264_b24",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Koenig, N., & Howard, A. (2004). Design and use paradigms for Gazebo, an open-source multi-robot simulator. In Proceedings of IEEE/RSJ international conference on intelligent robots and systems (pp. 2149–2154), Sendai (Japan).",
+        "DOI": "10.1109/IROS.2004.1389727"
+      },
+      {
+        "key": "10.1016/j.conengprac.2019.104264_b25",
+        "doi-asserted-by": "crossref",
+        "first-page": "552",
+        "DOI": "10.1109/TCST.2012.2186299",
+        "article-title": "Model predictive contouring control for biaxial systems",
+        "volume": "21",
+        "author": "Lam",
+        "year": "2013",
+        "journal-title": "IEEE Transactions on Control Systems Technology"
+      },
+      {
+        "key": "10.1016/j.conengprac.2019.104264_b26",
+        "doi-asserted-by": "crossref",
+        "first-page": "645",
+        "DOI": "10.1109/TRO.2018.2819195",
+        "article-title": "A new approach to time-optimal path parameterization based on reachability analysis",
+        "volume": "34",
+        "author": "Pham",
+        "year": "2018",
+        "journal-title": "IEEE Transactions on Robotics"
+      },
+      {
+        "key": "10.1016/j.conengprac.2019.104264_b27",
+        "series-title": "Model-based predictive control: a practical approach",
+        "author": "Rossiter",
+        "year": "2003"
+      },
+      {
+        "key": "10.1016/j.conengprac.2019.104264_b28",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Tamas, L., Nascu, I., & De Keyser, R. (2007). The NEPSAC nonlinear predictive controller in a real life experiment. In Proceedings of the IEEE international conference on intelligent engineering systems (pp. 229–234), Budapest (Hungary).",
+        "DOI": "10.1109/INES.2007.4283703"
+      },
+      {
+        "key": "10.1016/j.conengprac.2019.104264_b29",
+        "doi-asserted-by": "crossref",
+        "first-page": "2318",
+        "DOI": "10.1109/TAC.2009.2028959",
+        "article-title": "Time-optimal path tracking for robots: A convex optimization approach",
+        "volume": "54",
+        "author": "Verscheure",
+        "year": "2009",
+        "journal-title": "IEEE Transactions on Automatic Control"
+      },
+      {
+        "key": "10.1016/j.conengprac.2019.104264_b30",
+        "doi-asserted-by": "crossref",
+        "first-page": "131",
+        "DOI": "10.1016/S0959-1524(03)00028-3",
+        "article-title": "Discrete model predictive controller design using laguerre functions",
+        "volume": "14",
+        "author": "Wang",
+        "year": "2004",
+        "journal-title": "Journal of Process Control"
+      },
+      {
+        "key": "10.1016/j.conengprac.2019.104264_b31",
+        "series-title": "Model predictive control system design and implementation using MATLAB®",
+        "author": "Wang",
+        "year": "2009"
+      }
+    ],
+    "container-title": [
+      "Control Engineering Practice"
+    ],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0967066119302151?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0967066119302151?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          18
+        ]
+      ],
+      "date-time": "2025-10-18T20:46:01Z",
+      "timestamp": 1760820361000
+    },
+    "score": 61.94059,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0967066119302151"
+      }
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          2
+        ]
+      ]
+    },
+    "references-count": 31,
+    "alternative-id": [
+      "S0967066119302151"
+    ],
+    "URL": "https://doi.org/10.1016/j.conengprac.2019.104264",
+    "ISSN": [
+      "0967-0661"
+    ],
+    "issn-type": [
+      {
+        "value": "0967-0661",
+        "type": "print"
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          2
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "Predictive joint trajectory scaling for manipulators with kinodynamic constraints",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Control Engineering Practice",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.conengprac.2019.104264",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "© 2019 Elsevier Ltd. All rights reserved.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ],
+    "article-number": "104264"
+  },
+  "accepted": true
+}
