@@ -1,0 +1,126 @@
+[
+  {
+    "old": "01-thesis/chapters/ch02_theoretical_foundation/handoff-v1.1.md",
+    "new": "01-thesis/chapters/ch02-theory.md"
+  },
+  {
+    "old": "01-thesis/chapters/ch03_dynamics/handoff-v1.1.md",
+    "new": "01-thesis/chapters/ch03-dynamics.md"
+  },
+  {
+    "old": "01-thesis/chapters/ch04_vibration/handoff-v1.1.md",
+    "new": "01-thesis/chapters/ch04-vibration.md"
+  },
+  {
+    "old": "01-thesis/chapters/ch05_electromechanical/handoff-v1.1.md",
+    "new": "01-thesis/chapters/ch05-electrical.md"
+  },
+  {
+    "old": "01-thesis/chapters/ch06_learning_robust/handoff-v1.1.md",
+    "new": "01-thesis/chapters/ch06-robust-learning.md"
+  },
+  {
+    "old": "01-thesis/chapters/ch07_system_integration/handoff-v1.1.md",
+    "new": "01-thesis/chapters/ch07-integration.md"
+  },
+  {
+    "old": "research/experiment_tasks/handoff-tasks.csv",
+    "new": "01-thesis/research-tasks.csv"
+  },
+  {
+    "old": "research/experiment_tasks/handoff-tasks.md",
+    "new": "01-thesis/research-tasks.md"
+  },
+  {
+    "old": "research/research_plan/专业实践的实践计划与内容.md",
+    "new": "01-thesis/专业实践的实践计划与内容.md"
+  },
+  {
+    "old": "research/meeting_notes/handoff-generated-files.json",
+    "new": "archive/2026-12-06-handoff/records/handoff-generated-files.json"
+  },
+  {
+    "old": "research/meeting_notes/handoff-git-final.txt",
+    "new": "archive/2026-12-06-handoff/records/handoff-git-final.txt"
+  },
+  {
+    "old": "research/meeting_notes/handoff-import-report.md",
+    "new": "archive/2026-12-06-handoff/records/handoff-import-report.md"
+  },
+  {
+    "old": "research/meeting_notes/handoff-modified-files.csv",
+    "new": "archive/2026-12-06-handoff/records/handoff-modified-files.csv"
+  },
+  {
+    "old": "research/meeting_notes/handoff-moves.json",
+    "new": "archive/2026-12-06-handoff/records/handoff-moves.json"
+  },
+  {
+    "old": "research/meeting_notes/handoff-validation.json",
+    "new": "archive/2026-12-06-handoff/records/handoff-validation.json"
+  },
+  {
+    "old": "presentations/博士论文研究示意图_学术风格_可编辑_V11.pptx",
+    "new": "01-thesis/presentations/博士论文研究示意图_学术风格_可编辑_V11.pptx"
+  },
+  {
+    "old": "presentations/research_framework/博士论文研究框架与核心思路_V0.1.pptx",
+    "new": "01-thesis/presentations/博士论文研究框架与核心思路_V0.1.pptx"
+  },
+  {
+    "old": "03-literature/reading_notes/handoff-v1.1-literature.md",
+    "new": "03-literature/handoff-v1.1-literature.md"
+  },
+  {
+    "old": "05-experiments/protocols/handoff-validation-matrix.md",
+    "new": "05-experiments/handoff-validation-matrix.md"
+  },
+  {
+    "old": "figures/pdf/atlas/博士论文插图合集_矢量版.pdf",
+    "new": "figures/pdf/博士论文插图合集_矢量版.pdf"
+  },
+  {
+    "old": "figures/source/pptx/论文插图_可编辑源图.pptx",
+    "new": "figures/source/论文插图_可编辑源图.pptx"
+  },
+  {
+    "old": "scripts/manuscript/finish_handoff.py",
+    "new": "archive/2026-12-06-mp-tomp/tools/finish_handoff.py"
+  },
+  {
+    "old": "scripts/manuscript/finish_mp_tomp.py",
+    "new": "archive/2026-12-06-mp-tomp/tools/finish_mp_tomp.py"
+  },
+  {
+    "old": "scripts/manuscript/import_handoff.py",
+    "new": "archive/2026-12-06-mp-tomp/tools/import_handoff.py"
+  },
+  {
+    "old": "scripts/manuscript/rebuild_home.py",
+    "new": "archive/2026-12-06-mp-tomp/tools/rebuild_home.py"
+  },
+  {
+    "old": "scripts/manuscript/render_mp_tomp.py",
+    "new": "archive/2026-12-06-mp-tomp/tools/render_mp_tomp.py"
+  },
+  {
+    "old": "scripts/manuscript/report_handoff.py",
+    "new": "archive/2026-12-06-mp-tomp/tools/report_handoff.py"
+  },
+  {
+    "old": "scripts/manuscript/simplify_mp_tomp.py",
+    "new": "archive/2026-12-06-mp-tomp/tools/simplify_mp_tomp.py"
+  },
+  {
+    "old": "scripts/manuscript/update_mp_tomp_docx.py",
+    "new": "archive/2026-12-06-mp-tomp/tools/update_mp_tomp_docx.py"
+  },
+  {
+    "old": "scripts/manuscript/update_mp_tomp_skill.py",
+    "new": "archive/2026-12-06-mp-tomp/tools/update_mp_tomp_skill.py"
+  },
+  {
+    "old": "scripts/validation/validate_handoff.py",
+    "new": "archive/2026-12-06-mp-tomp/tools/validate_handoff.py"
+  }
+]

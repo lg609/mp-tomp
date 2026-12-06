@@ -142,10 +142,10 @@ def main():
         except Exception:
             failures+=1
             result=dict(error=traceback.format_exc())
+        Path('figures/logs').mkdir(parents=True,exist_ok=True)
         with open('figures/logs/export.jsonl','a',encoding='utf-8') as f:
             f.write(json.dumps(dict(time=now(),id=key,**result),ensure_ascii=False)+'\n')
         print(key,{k:v for k,v in result.items() if k not in ('previous','current')})
     return int(bool(failures))
 
 if __name__=='__main__': raise SystemExit(main())
-

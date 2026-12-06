@@ -1,11 +1,19 @@
-# 工程映射
+# MP-TOMP 工程目录
 
-本地沿用已有编号目录，AGENTS.md 和 config/thesis_config.yaml 由本地读取。01-thesis 放章节、草稿、修订、输出；根目录已有 Word 与 PPT 原位保留，确定主稿后登记路径，新修订另存版本。03-literature/reference_index.csv 登记引文，90-sources/material_index.csv 登记其他导入物，学校规范和附件统一在 90-sources/规范，记录来源、日期、适用批次和哈希。04-methods 管模型代码。05-experiments 管实验。figures 管源图和版本化导出，presentations 管新汇报，research 管计划、问题、推导和进度，publications 按实际投稿建立，archive 存历史。章节目录按实际结构建立。scripts 放课题代码，技能脚本不重复复制。
+项目简称 MP-TOMP，英文全称 Multi-Physics Time-Optimal Motion Planning。正式中文论文题名保持《协作机器人多物理约束时间最优运动规划方法研究》。英文项目全称和英文论文题名分别管理。
 
-工程初始化是增量操作，不覆盖既有配置。已存在的同名文件需检查字段兼容。重要变更写日期、依据、输入输出、版本和未决项。空目录不会随 Git 自动迁移，可重跑初始化。二进制按体量选择 Git、LFS 或独立受控存储，忽略派生物不能替代保密审查。先查 git status，再限定修改范围。不要自动暂存、提交、推送、重置或删除。
+按需创建目录。已有文件所在父目录才保留，没有材料时不预建章、研究方向、投稿、汇报或实验子目录。不要重新运行旧的一次性整理脚本来恢复历史路径。初始化脚本只补齐实际配置与索引文件。
 
-## 当前结构与索引
+|位置|用途|
+|---|---|
+|motion-planning-home.md|日常研究入口和常用文件直达链接|
+|01-thesis|论文与研究材料。chapters直接放各章Markdown，research-tasks.md/csv为任务，presentations为已有汇报，drafts为已有Word稿，论文思路为原始交接材料|
+|03-literature|调研及文献索引。pending为待核表及必要的元数据缓存|
+|04-methods|当前模型与方法材料，未来代码按实际内容建目录|
+|05-experiments|已有实验方案，采集实际数据后再建raw_data等目录|
+|figures|按格式管理已有图，source直接存可编辑源，figure_index.csv为唯一索引|
+|90-sources|规范、原始讨论和历史网页包|
+|archive|历史快照、一次性整理记录及移动清单|
+|config、scripts|运行配置和实际维护工具|
 
-研究按《思路1.md》组织。config 管运行配置，.agents/skills/phd-thesis-workflow 管技能，chatgpt_web 为生成快照。工程已有独立 Git 仓库，先核仓库根目录。所有目录都是本地相对位置。网页仅建议归档位置和索引行，不得声称访问过本地文件。
-
-figures/figure_index.csv 按稳定的 fig_chNN_英文短名 关联题名、章节、类型、证据、源文件、页码、数据和脚本、导出路径、推荐宽度、审核状态、版本、日期及备注。调章后保留逻辑键。实际题注由正文自动连续编号。05-experiments/experiment_index.csv 关联实验与元数据。README.md 为工程入口，CHANGELOG.md 记录重要改动。每份正式材料只设一个权威源。
+先核独立Git根目录和用户修改。正式文件只有一个权威源，二进制另存新版本，原始数据只读。图逻辑键不因章节变化而改名。网页包只作为本地规范的生成快照，历史发行包保留版本标记。未经授权不提交、推送或外传。

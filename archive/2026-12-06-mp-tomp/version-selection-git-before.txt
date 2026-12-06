@@ -1,0 +1,157 @@
+ M .agents/skills/phd-thesis-workflow/SKILL.md
+ M .agents/skills/phd-thesis-workflow/assets/project_rules.md
+ M .agents/skills/phd-thesis-workflow/assets/thesis_config_template.yaml
+ M .agents/skills/phd-thesis-workflow/references/commands.md
+ M .agents/skills/phd-thesis-workflow/references/project.md
+ M .agents/skills/phd-thesis-workflow/references/release.yaml
+ M .agents/skills/phd-thesis-workflow/references/research.md
+ M .agents/skills/phd-thesis-workflow/references/web_instructions.md
+ M .agents/skills/phd-thesis-workflow/references/web_skill.md
+ M .agents/skills/phd-thesis-workflow/scripts/export_figures.py
+ M .agents/skills/phd-thesis-workflow/scripts/init_thesis_project.py
+ M .agents/skills/phd-thesis-workflow/scripts/register_experiment.py
+ D 01-thesis/chapters/ch02_theoretical_foundation/handoff-v1.1.md
+ D 01-thesis/chapters/ch03_dynamics/handoff-v1.1.md
+ D 01-thesis/chapters/ch04_vibration/handoff-v1.1.md
+ D 01-thesis/chapters/ch05_electromechanical/handoff-v1.1.md
+ D 01-thesis/chapters/ch06_learning_robust/handoff-v1.1.md
+ D 01-thesis/chapters/ch07_system_integration/handoff-v1.1.md
+ M 01-thesis/motion-planning-research-framework.md
+ M 01-thesis/revisions/handoff-comparison.md
+ M 01-thesis/论文思路/博士论文思路.md
+ D 03-literature/reading_notes/handoff-v1.1-literature.md
+ M 04-methods/dc-bus-model-and-constraints.md
+ D 05-experiments/protocols/handoff-validation-matrix.md
+ M 90-sources/material_index.csv
+ M 90-sources/research-audit-2026-11-12.md
+ M AGENTS.md
+ M CHANGELOG.md
+ M README.md
+ M config/thesis_config.yaml
+ M figures/figure_index.csv
+ D figures/source/pptx/论文插图_可编辑源图.pptx
+ M motion-planning-home.md
+ D presentations/research_framework/博士论文研究框架与核心思路_V0.1.pptx
+ D presentations/博士论文研究示意图_学术风格_可编辑_V11.pptx
+ D research/experiment_tasks/handoff-tasks.csv
+ D research/experiment_tasks/handoff-tasks.md
+ D research/meeting_notes/handoff-generated-files.json
+ D research/meeting_notes/handoff-moves.json
+ D research/research_plan/专业实践的实践计划与内容.md
+ D scripts/manuscript/finish_handoff.py
+ D scripts/manuscript/import_handoff.py
+ D scripts/manuscript/rebuild_home.py
+?? 01-thesis/chapters/ch02-theory.md
+?? 01-thesis/chapters/ch03-dynamics.md
+?? 01-thesis/chapters/ch04-vibration.md
+?? 01-thesis/chapters/ch05-electrical.md
+?? 01-thesis/chapters/ch06-robust-learning.md
+?? 01-thesis/chapters/ch07-integration.md
+?? 01-thesis/drafts/MP-TOMP_博士学位论文_V0.2.docx
+?? 01-thesis/drafts/博士学位论文_多物理约束时间最优运动规划_V0.2.docx
+?? 01-thesis/presentations/博士论文研究框架与核心思路_V0.1.pptx
+?? 01-thesis/presentations/博士论文研究框架与核心思路_V0.2.pptx
+?? 01-thesis/presentations/博士论文研究示意图_学术风格_可编辑_V11.pptx
+?? 01-thesis/research-tasks.csv
+?? 01-thesis/research-tasks.md
+?? 01-thesis/专业实践的实践计划与内容.md
+?? 03-literature/handoff-v1.1-literature.md
+?? 03-literature/pending/README.md
+?? 05-experiments/handoff-validation-matrix.md
+?? archive/2026-12-06-handoff/records/handoff-generated-files.json
+?? archive/2026-12-06-handoff/records/handoff-git-final.txt
+?? archive/2026-12-06-handoff/records/handoff-import-report.md
+?? archive/2026-12-06-handoff/records/handoff-modified-files.csv
+?? archive/2026-12-06-handoff/records/handoff-moves.json
+?? archive/2026-12-06-handoff/records/handoff-validation.json
+?? archive/2026-12-06-mp-tomp/before.json
+?? archive/2026-12-06-mp-tomp/git-after.txt
+?? archive/2026-12-06-mp-tomp/git-before.txt
+?? archive/2026-12-06-mp-tomp/moves.json
+?? archive/2026-12-06-mp-tomp/removed-empty-directories.json
+?? archive/2026-12-06-mp-tomp/skill-before/SKILL.md
+?? archive/2026-12-06-mp-tomp/skill-before/assets/project_rules.md
+?? archive/2026-12-06-mp-tomp/skill-before/assets/thesis_config_template.yaml
+?? archive/2026-12-06-mp-tomp/skill-before/references/commands.md
+?? archive/2026-12-06-mp-tomp/skill-before/references/project.md
+?? archive/2026-12-06-mp-tomp/skill-before/references/release.yaml
+?? archive/2026-12-06-mp-tomp/skill-before/references/research.md
+?? archive/2026-12-06-mp-tomp/skill-before/references/web_instructions.md
+?? archive/2026-12-06-mp-tomp/skill-before/references/web_skill.md
+?? archive/2026-12-06-mp-tomp/skill-before/scripts/export_figures.py
+?? archive/2026-12-06-mp-tomp/skill-before/scripts/init_thesis_project.py
+?? archive/2026-12-06-mp-tomp/skill-before/scripts/register_experiment.py
+?? archive/2026-12-06-mp-tomp/summary.md
+?? archive/2026-12-06-mp-tomp/text-before/01-thesis/chapters/ch02_theoretical_foundation/handoff-v1.1.md
+?? archive/2026-12-06-mp-tomp/text-before/01-thesis/chapters/ch03_dynamics/handoff-v1.1.md
+?? archive/2026-12-06-mp-tomp/text-before/01-thesis/chapters/ch04_vibration/handoff-v1.1.md
+?? archive/2026-12-06-mp-tomp/text-before/01-thesis/chapters/ch05_electromechanical/handoff-v1.1.md
+?? archive/2026-12-06-mp-tomp/text-before/01-thesis/chapters/ch06_learning_robust/handoff-v1.1.md
+?? archive/2026-12-06-mp-tomp/text-before/01-thesis/chapters/ch07_system_integration/handoff-v1.1.md
+?? archive/2026-12-06-mp-tomp/text-before/01-thesis/motion-planning-research-framework.md
+?? archive/2026-12-06-mp-tomp/text-before/01-thesis/revisions/handoff-comparison.md
+?? archive/2026-12-06-mp-tomp/text-before/01-thesis/论文思路/HANDOFF.md
+?? archive/2026-12-06-mp-tomp/text-before/01-thesis/论文思路/reference_index.csv
+?? archive/2026-12-06-mp-tomp/text-before/01-thesis/论文思路/博士论文思路.md
+?? archive/2026-12-06-mp-tomp/text-before/01-thesis/论文思路/博士论文思路_2.md
+?? archive/2026-12-06-mp-tomp/text-before/01-thesis/论文思路/参考文献调研.md
+?? archive/2026-12-06-mp-tomp/text-before/01-thesis/论文思路/思路2.md
+?? archive/2026-12-06-mp-tomp/text-before/03-literature/dc-bus-literature-map.md
+?? archive/2026-12-06-mp-tomp/text-before/03-literature/pending/D-candidates.csv
+?? archive/2026-12-06-mp-tomp/text-before/03-literature/pending/E-candidates.csv
+?? archive/2026-12-06-mp-tomp/text-before/03-literature/pending/L-candidates.csv
+?? archive/2026-12-06-mp-tomp/text-before/03-literature/pending/README.md
+?? archive/2026-12-06-mp-tomp/text-before/03-literature/pending/V-candidates.csv
+?? archive/2026-12-06-mp-tomp/text-before/03-literature/pending/canonical_candidates.csv
+?? archive/2026-12-06-mp-tomp/text-before/03-literature/pending/metadata_conflicts.csv
+?? archive/2026-12-06-mp-tomp/text-before/03-literature/pending/reference_candidates.csv
+?? archive/2026-12-06-mp-tomp/text-before/03-literature/reading_notes/handoff-v1.1-literature.md
+?? archive/2026-12-06-mp-tomp/text-before/03-literature/reference_index.csv
+?? archive/2026-12-06-mp-tomp/text-before/04-methods/dc-bus-model-and-constraints.md
+?? archive/2026-12-06-mp-tomp/text-before/05-experiments/dc-bus-validation-plan.md
+?? archive/2026-12-06-mp-tomp/text-before/05-experiments/experiment_index.csv
+?? archive/2026-12-06-mp-tomp/text-before/05-experiments/metadata/template.yaml
+?? archive/2026-12-06-mp-tomp/text-before/05-experiments/motion-planning-first-benchmark.md
+?? archive/2026-12-06-mp-tomp/text-before/05-experiments/protocols/handoff-validation-matrix.md
+?? archive/2026-12-06-mp-tomp/text-before/90-sources/material_index.csv
+?? archive/2026-12-06-mp-tomp/text-before/90-sources/phd-thesis-workflow-chatgpt-web/chatgpt_web/PROJECT_INSTRUCTIONS.md
+?? archive/2026-12-06-mp-tomp/text-before/90-sources/phd-thesis-workflow-chatgpt-web/chatgpt_web/SETUP.md
+?? archive/2026-12-06-mp-tomp/text-before/90-sources/phd-thesis-workflow-chatgpt-web/chatgpt_web/SKILL.md
+?? archive/2026-12-06-mp-tomp/text-before/90-sources/phd-thesis-workflow-chatgpt-web/chatgpt_web/VERSION.md
+?? archive/2026-12-06-mp-tomp/text-before/90-sources/phd-thesis-workflow-chatgpt-web/chatgpt_web/academic_figure_standard.md
+?? archive/2026-12-06-mp-tomp/text-before/90-sources/phd-thesis-workflow-chatgpt-web/chatgpt_web/academic_integrity.md
+?? archive/2026-12-06-mp-tomp/text-before/90-sources/phd-thesis-workflow-chatgpt-web/chatgpt_web/beihang.md
+?? archive/2026-12-06-mp-tomp/text-before/90-sources/phd-thesis-workflow-chatgpt-web/chatgpt_web/chatgpt_codex_collaboration.md
+?? archive/2026-12-06-mp-tomp/text-before/90-sources/phd-thesis-workflow-chatgpt-web/chatgpt_web/experiment_data_management.md
+?? archive/2026-12-06-mp-tomp/text-before/90-sources/phd-thesis-workflow-chatgpt-web/chatgpt_web/figure_export_workflow.md
+?? archive/2026-12-06-mp-tomp/text-before/90-sources/phd-thesis-workflow-chatgpt-web/chatgpt_web/figure_style.yaml
+?? archive/2026-12-06-mp-tomp/text-before/90-sources/phd-thesis-workflow-chatgpt-web/chatgpt_web/quality_checklist.md
+?? archive/2026-12-06-mp-tomp/text-before/90-sources/phd-thesis-workflow-chatgpt-web/chatgpt_web/thesis_project_structure.md
+?? archive/2026-12-06-mp-tomp/text-before/90-sources/phd-thesis-workflow-chatgpt-web/chatgpt_web/thesis_research_context.md
+?? archive/2026-12-06-mp-tomp/text-before/90-sources/research-audit-2026-11-12.md
+?? archive/2026-12-06-mp-tomp/text-before/AGENTS.md
+?? archive/2026-12-06-mp-tomp/text-before/CHANGELOG.md
+?? archive/2026-12-06-mp-tomp/text-before/README.md
+?? archive/2026-12-06-mp-tomp/text-before/config/figure_style.yaml
+?? archive/2026-12-06-mp-tomp/text-before/config/thesis_config.yaml
+?? archive/2026-12-06-mp-tomp/text-before/figures/figure_index.csv
+?? archive/2026-12-06-mp-tomp/text-before/motion-planning-home.md
+?? archive/2026-12-06-mp-tomp/text-before/research/experiment_tasks/handoff-tasks.csv
+?? archive/2026-12-06-mp-tomp/text-before/research/experiment_tasks/handoff-tasks.md
+?? archive/2026-12-06-mp-tomp/text-before/research/meeting_notes/handoff-import-report.md
+?? archive/2026-12-06-mp-tomp/text-before/research/meeting_notes/handoff-modified-files.csv
+?? archive/2026-12-06-mp-tomp/text-before/research/research_plan/专业实践的实践计划与内容.md
+?? archive/2026-12-06-mp-tomp/tools/README.txt
+?? archive/2026-12-06-mp-tomp/tools/finish_handoff.py
+?? archive/2026-12-06-mp-tomp/tools/finish_mp_tomp.py
+?? archive/2026-12-06-mp-tomp/tools/import_handoff.py
+?? archive/2026-12-06-mp-tomp/tools/rebuild_home.py
+?? archive/2026-12-06-mp-tomp/tools/render_mp_tomp.py
+?? archive/2026-12-06-mp-tomp/tools/report_handoff.py
+?? archive/2026-12-06-mp-tomp/tools/simplify_mp_tomp.py
+?? archive/2026-12-06-mp-tomp/tools/update_mp_tomp_docx.py
+?? archive/2026-12-06-mp-tomp/tools/update_mp_tomp_skill.py
+?? archive/2026-12-06-mp-tomp/tools/validate_handoff.py
+?? archive/2026-12-06-mp-tomp/validation.json
+?? figures/source/论文插图_可编辑源图.pptx
+?? scripts/validation/validate_mp_tomp.py

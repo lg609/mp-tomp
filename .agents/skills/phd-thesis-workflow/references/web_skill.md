@@ -1,3 +1,5 @@
+项目简称 **MP-TOMP**，英文全称 **Multi-Physics Time-Optimal Motion Planning**。
+
 # 博士论文科研工作流
 
 本文件是 ChatGPT Project 的阅读入口。项目设置中的指令负责触发，上传本文件不会安装本地命令。默认使用与 VERSION.md 匹配的资料。若口头新决定与快照不同，标明变化并建议回写本地。

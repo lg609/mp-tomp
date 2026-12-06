@@ -9,6 +9,8 @@ sources: [../90-sources/motion-planning-discussion-2026-12-03.txt, ../90-sources
 
 # 多物理约束时间最优运动规划研究框架
 
+项目简称 **MP-TOMP**，英文全称 **Multi-Physics Time-Optimal Motion Planning**。中文学位论文题目与既定章节结构保持不变。
+
 **依据与状态。** 讨论原文第 1、5、8–11 节给出候选选题、研究框架和执行计划。以下继承其四项研究内容，优先排期母线电压主问题。章节、论文与投稿目标均为研究计划。
 
 ## 学位论文的四项内容

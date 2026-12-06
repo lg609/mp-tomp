@@ -1,0 +1,33 @@
+{
+  "active_markdown_checked": 27,
+  "broken_links": [],
+  "remaining_empty_directories": [],
+  "initializer_empty_directories": [],
+  "original_binary_files_preserved": true,
+  "docx_changed_parts": [
+    "word/document.xml"
+  ],
+  "word_page_count": [
+    56,
+    56
+  ],
+  "word_changed_pages": [
+    1,
+    2,
+    3,
+    5,
+    6
+  ],
+  "material_index_missing": [],
+  "visible_top_level_directories": [
+    "01-thesis",
+    "03-literature",
+    "04-methods",
+    "05-experiments",
+    "90-sources",
+    "archive",
+    "config",
+    "figures",
+    "scripts"
+  ]
+}

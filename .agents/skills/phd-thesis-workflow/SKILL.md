@@ -3,9 +3,11 @@ name: phd-thesis-workflow
 description: 用于北航机械专业博士的协作机器人多物理约束时间最优运动规划论文。涉及该论文的科研绘图、PPT 与插图导出、实验登记与数据分析、理论推导、文献整理、Word 写作、进度及 Git 维护时默认使用。其他独立课题仅在明确指定时使用。
 ---
 
-# 博士论文科研工作流
+# MP-TOMP 博士论文科研工作流
 
-《协作机器人多物理约束时间最优运动规划方法研究》。版本及变更见 references/release.yaml。研究基线及当前修订路径以 config/thesis_config.yaml 为准（原框架不变，导入的 V1.1 仅为研究方案增量），结合 references/research.md。按七章正文加独立结论组织。论文和科研图遵循北航规范。仅在项目独立 Git 根目录执行版本操作。
+项目简称 MP-TOMP，英文全称 Multi-Physics Time-Optimal Motion Planning。中文论文题名《协作机器人多物理约束时间最优运动规划方法研究》。版本及变更见 references/release.yaml。研究基线及当前修订路径以 config/thesis_config.yaml 为准（原框架不变，导入的 V1.1 仅为研究方案增量），结合 references/research.md。按七章正文加独立结论组织。论文和科研图遵循北航规范。仅在项目独立 Git 根目录执行版本操作。
+
+目录按需创建，有实际文件时才建父目录。章节材料直接存于 01-thesis/chapters，任务清单位于 01-thesis/research-tasks.md。
 
 1. 从目标工程读取 AGENTS.md 和 config/thesis_config.yaml。默认工程为本技能所在论文目录。另一个工程须明确指定。核查已有文件、Git 状态、权限和证据来源。保护未提交改动。严禁擅自外传、提交、推送、覆盖原件或更改既定规范。
 2. 围绕动态运动能力表征、动态可行域和时间最优求解，说明路径、状态、目标时间定义、约束、假设、验证与适用边界。区分计划、理论、算例、仿真和实测。缺证据写 TODO，Word 草稿优先红字。读取 references/integrity.md。
@@ -24,4 +26,3 @@ description: 用于北航机械专业博士的协作机器人多物理约束时�
 |新建或补齐工程|project.md|init_thesis_project.py 只补缺，不迁移|
 
 例：“把第 3、5 页做成论文图”先确认实际页面、图名与证据，裁去标题后逐图导出并看预览。“分析母线日志”先核电流测点、符号、真实刷新周期和时钟，再讨论能量平衡，不凭欠压时序断言根因。
-

@@ -1,0 +1,51 @@
+colors:
+  theory: "#253656"
+  dynamics: "#376FA7"
+  vibration: "#38796F"
+  electrical: "#B87532"
+  learning: "#7763A0"
+  risk: "#B64E4B"
+  secondary: "#64748B"
+  guide: "#94A3B8"
+  light: "#F2F5F9"
+  background: "#FFFFFF"
+fonts:
+  chinese: [SimSun, Noto Serif CJK SC, Microsoft YaHei, SimHei]
+  latin: [Times New Roman, Liberation Serif, DejaVu Serif]
+  presentation: [Microsoft YaHei, SimHei]
+width_cm: 15
+dpi: 600
+font_pt: 10.5
+padding_pt: 5
+school:
+  authority: 北航研究生院《研究生学位论文撰写规范》2025年3月版
+  priority: 校规优先，冲突时按原文核对
+  description_language: zh-CN
+  chinese_font: SimSun
+  latin_digits_font: Times New Roman
+  final_figure_text_pt: 10.5
+  minimum_effective_dpi: 300
+  numbering: 图表分别连续至附录前，公式按章
+  caption: 图下表上，五号加粗居中，题注由正文管理
+  fallback: 替代字体仅供预览，记录替换并在定稿前复核
+# 以下为项目默认值。上方调色板、宽度、导出分辨率和边距亦属项目选择。
+line_width_pt: {curve: 1.4, outline: 1.0, arrow: 1.0, grid: 0.6}
+line_styles: [solid, dashed, dashdot, dotted, dashed]
+markers: [circle, square, triangle, diamond, cross]
+marker_size_pt: 4
+grayscale_check: true
+shadow: false
+presentation:
+  aspect_ratio: "16:9"
+  title_pt: [24, 32]
+  module_title_pt: [18, 24]
+  text_pt: [14, 18]
+export:
+  formats: [SVG, PDF, PNG]
+  source: editable_or_reproducible
+  svg_mode: path
+  alternative_svg_mode: text
+  preserve_aspect_ratio: true
+  skip_hidden_slides: true
+  minimum_pixel_width_formula: ceil(width_cm / 2.54 * dpi)
+  review_at_final_size: true

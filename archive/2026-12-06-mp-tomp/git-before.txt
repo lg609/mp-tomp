@@ -1,0 +1,13 @@
+ M .agents/skills/phd-thesis-workflow/assets/thesis_config_template.yaml
+ M 90-sources/material_index.csv
+ M CHANGELOG.md
+ M scripts/manuscript/import_handoff.py
+?? 03-literature/pending/README.md
+?? archive/2026-12-06-mp-tomp/before.json
+?? research/meeting_notes/handoff-git-final.txt
+?? research/meeting_notes/handoff-import-report.md
+?? research/meeting_notes/handoff-modified-files.csv
+?? research/meeting_notes/handoff-validation.json
+?? scripts/manuscript/report_handoff.py
+?? scripts/manuscript/simplify_mp_tomp.py
+?? scripts/validation/validate_handoff.py

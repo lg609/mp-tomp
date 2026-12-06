@@ -1,3 +1,5 @@
+项目简称 **MP-TOMP**，英文全称 **Multi-Physics Time-Optimal Motion Planning**。
+
 # 《协作机器人多物理约束时间最优运动规划方法研究》
 
 北京航空航天大学机械工程及自动化学院，机械专业博士。研究依据为作者指定的《思路1.md》。本摘要保留研究问题、章节目录和验证计划。所有创新、性能改善与预期成果均待文献对照、推导和实验验证。英文题名未定稿。建议译名为 *Methods for Time-Optimal Motion Planning of Collaborative Robots under Multiphysical Constraints*。原思路有六个候选关键词，定稿按学校通常 3–5 个选取。

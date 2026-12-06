@@ -56,3 +56,8 @@ Pop-Location
 ```
 
 检查脚本只读 CSV，报告缺失、时间重复、倒序、正间隔分布和原始哈希。单位由操作者指定，仍须核对物理测点、真实刷新频率与时间同步。统计或滤波按课题编写独立脚本。验收范围见 verification.md。
+
+
+## 按需建目录
+
+当前工程为 MP-TOMP。不预建空目录。图导出时建立对应格式和日志目录，实验登记时建立该次数据目录。章节材料直接放01-thesis/chapters，任务清单放01-thesis/research-tasks.md，已有汇报放01-thesis/presentations。

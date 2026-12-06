@@ -9,6 +9,8 @@ sources: [../90-sources/motion-planning-discussion-2026-12-03.txt]
 
 # 直流母线机电耦合模型与规划约束
 
+项目简称 **MP-TOMP**，英文全称 **Multi-Physics Time-Optimal Motion Planning**。中文学位论文题目与既定章节结构保持不变。
+
 以下为讨论第 5–6 节的建模假设及其适用边界。平台拓扑、信号和模型参数由 [[dc-bus-validation-plan|实验与辨识]] 核实。
 
 ## 从路径到母线电压

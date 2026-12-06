@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-06",
+  "repository": "D:/WorkSpace/aral/core/plan",
+  "head": "09ca91b2a58f99181b5456edbf7353438e939ec3",
+  "initial_worktree": "clean",
+  "scope": "只读静态审查；未构建或执行主库测试，未访问硬件",
+  "artifacts": [
+    {
+      "id": "S01",
+      "path": "D:/WorkSpace/aral/core/plan/src/trajectory_planning/trajectory_planning.cpp",
+      "relative_path": "src/trajectory_planning/trajectory_planning.cpp",
+      "start_line": 1968,
+      "end_line": 2119,
+      "sha256": "ac1b8722ccc9a77dd3bd7a80fba79b57edd036a2454a4d573bfd5f9042da60a0",
+      "finding": "time_optimal分支、约束刷新、轮廓生成及队列装配"
+    },
+    {
+      "id": "S02",
+      "path": "D:/WorkSpace/aral/core/plan/include/plan/plan_interface.hpp",
+      "relative_path": "include/plan/plan_interface.hpp",
+      "start_line": 38,
+      "end_line": 125,
+      "sha256": "b32c170bbee587f9f8cc1e1cc99e3b4f1312dc04aee34aa72b3de7fb089f0bfe",
+      "finding": "模型/周期/运动属性及Jerk参数、效率、动能接口"
+    },
+    {
+      "id": "S03",
+      "path": "D:/WorkSpace/aral/core/plan/include/plan/plan_interface.hpp",
+      "relative_path": "include/plan/plan_interface.hpp",
+      "start_line": 193,
+      "end_line": 246,
+      "sha256": "b32c170bbee587f9f8cc1e1cc99e3b4f1312dc04aee34aa72b3de7fb089f0bfe",
+      "finding": "按时取点、周期更新、路径插入、触发规划与非实时调速"
+    },
+    {
+      "id": "S04",
+      "path": "D:/WorkSpace/aral/core/plan/include/plan/velocity_profile/cp/velocity_profile_topp.hpp",
+      "relative_path": "include/plan/velocity_profile/cp/velocity_profile_topp.hpp",
+      "start_line": 18,
+      "end_line": 118,
+      "sha256": "39514da82712afe36f17b9f3c1d72c61b10c8d30d34e015ff417c7e5de3c4981",
+      "finding": "构造输入、公共基类占位接口和内部缓存"
+    },
+    {
+      "id": "S05",
+      "path": "D:/WorkSpace/aral/core/plan/src/velocity_profile/cp/velocity_profile_topp.cpp",
+      "relative_path": "src/velocity_profile/cp/velocity_profile_topp.cpp",
+      "start_line": 978,
+      "end_line": 1095,
+      "sha256": "ec316eeb0069f1f53b49cfada1309ea826e54e1b7cd5cd8d5c82efa849faba4b",
+      "finding": "奇异及MVC变化附近离散加密"
+    },
+    {
+      "id": "S06",
+      "path": "D:/WorkSpace/aral/core/plan/src/velocity_profile/cp/velocity_profile_topp.cpp",
+      "relative_path": "src/velocity_profile/cp/velocity_profile_topp.cpp",
+      "start_line": 1331,
+      "end_line": 1667,
+      "sha256": "ec316eeb0069f1f53b49cfada1309ea826e54e1b7cd5cd8d5c82efa849faba4b",
+      "finding": "反向区间/前向选择/回溯修正，含软化加速度变化限制"
+    },
+    {
+      "id": "S07",
+      "path": "D:/WorkSpace/aral/core/plan/src/util_capability.cpp",
+      "relative_path": "src/util_capability.cpp",
+      "start_line": 443,
+      "end_line": 695,
+      "sha256": "da561ab4697e870e6913c4f685e226042a0c887be73be368a6117a648515edaa",
+      "finding": "候选速度二分及带阻尼Picard摩擦/效率迭代"
+    },
+    {
+      "id": "S08",
+      "path": "D:/WorkSpace/aral/core/plan/src/util_capability.cpp",
+      "relative_path": "src/util_capability.cpp",
+      "start_line": 379,
+      "end_line": 440,
+      "sha256": "da561ab4697e870e6913c4f685e226042a0c887be73be368a6117a648515edaa",
+      "finding": "效率象限处理、缺表回退和逐关节功率线性系数"
+    },
+    {
+      "id": "S09",
+      "path": "D:/WorkSpace/aral/core/plan/src/velocity_profile/cp/velocity_profile_topp.cpp",
+      "relative_path": "src/velocity_profile/cp/velocity_profile_topp.cpp",
+      "start_line": 1215,
+      "end_line": 1301,
+      "sha256": "ec316eeb0069f1f53b49cfada1309ea826e54e1b7cd5cd8d5c82efa849faba4b",
+      "finding": "无摩擦动力矩与加摩擦功率口径"
+    },
+    {
+      "id": "S10",
+      "path": "D:/WorkSpace/aral/core/plan/src/velocity_profile/cp/velocity_profile_topp.cpp",
+      "relative_path": "src/velocity_profile/cp/velocity_profile_topp.cpp",
+      "start_line": 1910,
+      "end_line": 2017,
+      "sha256": "ec316eeb0069f1f53b49cfada1309ea826e54e1b7cd5cd8d5c82efa849faba4b",
+      "finding": "样条拟合/回退及实际段时长计算"
+    },
+    {
+      "id": "S11",
+      "path": "D:/WorkSpace/aral/core/plan/src/velocity_profile/cp/velocity_profile_topp.cpp",
+      "relative_path": "src/velocity_profile/cp/velocity_profile_topp.cpp",
+      "start_line": 2342,
+      "end_line": 2453,
+      "sha256": "ec316eeb0069f1f53b49cfada1309ea826e54e1b7cd5cd8d5c82efa849faba4b",
+      "finding": "实际求解流程、timeout未使用和端点修正"
+    },
+    {
+      "id": "S12",
+      "path": "D:/WorkSpace/aral/core/plan/src/velocity_profile/cp/velocity_profile_topp.cpp",
+      "relative_path": "src/velocity_profile/cp/velocity_profile_topp.cpp",
+      "start_line": 2456,
+      "end_line": 2529,
+      "sha256": "ec316eeb0069f1f53b49cfada1309ea826e54e1b7cd5cd8d5c82efa849faba4b",
+      "finding": "pva实际启用分段恒加速度，step限幅"
+    },
+    {
+      "id": "S13",
+      "path": "D:/WorkSpace/aral/core/plan/src/velocity_profile/cp/velocity_profile_topp.cpp",
+      "relative_path": "src/velocity_profile/cp/velocity_profile_topp.cpp",
+      "start_line": 2202,
+      "end_line": 2338,
+      "sha256": "ec316eeb0069f1f53b49cfada1309ea826e54e1b7cd5cd8d5c82efa849faba4b",
+      "finding": "指定时长适用条件、成功降级及未启用复核"
+    },
+    {
+      "id": "S14",
+      "path": "D:/WorkSpace/aral/core/plan/src/util_capability.cpp",
+      "relative_path": "src/util_capability.cpp",
+      "start_line": 729,
+      "end_line": 748,
+      "sha256": "da561ab4697e870e6913c4f685e226042a0c887be73be368a6117a648515edaa",
+      "finding": "运动能力与加速度变化约束无交时回退"
+    },
+    {
+      "id": "S15",
+      "path": "D:/WorkSpace/aral/core/plan/src/trajectory_planning/trajectory_setup.cpp",
+      "relative_path": "src/trajectory_planning/trajectory_setup.cpp",
+      "start_line": 1808,
+      "end_line": 1824,
+      "sha256": "96fc65c05d74532a41b3baa2e893c9337eee81d7c0e679ebdb3ccd5e6cce15b7",
+      "finding": "初始化属性时刷新状态及模型功率限值"
+    },
+    {
+      "id": "S16",
+      "path": "D:/WorkSpace/aral/core/plan/src/trajectory_planning/trajectory_setup.cpp",
+      "relative_path": "src/trajectory_planning/trajectory_setup.cpp",
+      "start_line": 1934,
+      "end_line": 1993,
+      "sha256": "96fc65c05d74532a41b3baa2e893c9337eee81d7c0e679ebdb3ccd5e6cce15b7",
+      "finding": "从model读取功率，区别旧文档setPowerLimit口径"
+    },
+    {
+      "id": "S17",
+      "path": "D:/WorkSpace/aral/core/plan/src/velocity_profile/cp/velocity_profile_topp.cpp",
+      "relative_path": "src/velocity_profile/cp/velocity_profile_topp.cpp",
+      "start_line": 145,
+      "end_line": 174,
+      "sha256": "ec316eeb0069f1f53b49cfada1309ea826e54e1b7cd5cd8d5c82efa849faba4b",
+      "finding": "动能速度上界实现；不是动量约束"
+    },
+    {
+      "id": "S18",
+      "path": "D:/WorkSpace/aral/core/plan/src/util_capability.cpp",
+      "relative_path": "src/util_capability.cpp",
+      "start_line": 499,
+      "end_line": 531,
+      "sha256": "da561ab4697e870e6913c4f685e226042a0c887be73be368a6117a648515edaa",
+      "finding": "力矩限制不含摩擦；关节路径未施加笛卡尔加速度约束"
+    },
+    {
+      "id": "S19",
+      "path": "D:/WorkSpace/aral/core/plan/test/src/trajectory_planning/test_topp.cpp",
+      "relative_path": "test/src/trajectory_planning/test_topp.cpp",
+      "start_line": 7,
+      "end_line": 382,
+      "sha256": "fac75456eae799f047f9c5ad62574e16ac79c4f9b7f71639c535c75ec1080da6",
+      "finding": "四项集成用例，多为返回值检查"
+    },
+    {
+      "id": "S20",
+      "path": "D:/WorkSpace/aral/core/plan/include/plan/path_planning/path_base.hpp",
+      "relative_path": "include/plan/path_planning/path_base.hpp",
+      "start_line": 90,
+      "end_line": 144,
+      "sha256": "ac91cb1a5024ba65404c883bb1a4ee1003a21d8e976a7535ab4d617bc9c518be",
+      "finding": "现有PVA路径接口和VAJ能力接口"
+    },
+    {
+      "id": "S21",
+      "path": "D:/WorkSpace/aral/core/plan/doc/轨迹规划/TOPP/TOPP指定运行时长纯缩放落地方案.md",
+      "relative_path": "doc/轨迹规划/TOPP/TOPP指定运行时长纯缩放落地方案.md",
+      "start_line": 1,
+      "end_line": 110,
+      "sha256": "0746d8c40c59d44edabbc8ce867b74a91f4e4e64709d17321fe24773b59d0af0",
+      "finding": "纯缩放边界及未启用约束复核的设计说明"
+    },
+    {
+      "id": "S22",
+      "path": "D:/WorkSpace/aral/core/plan/doc/轨迹规划/TOPP/机械臂功率限制.md",
+      "relative_path": "doc/轨迹规划/TOPP/机械臂功率限制.md",
+      "start_line": 1,
+      "end_line": 120,
+      "sha256": "14768367856fa2ba14088e403fe702ba355cb83253d9bf4366084af29556a6da",
+      "finding": "历史功率模型文档；不能替代现行调用链"
+    },
+    {
+      "id": "S23",
+      "path": "D:/WorkSpace/aral/core/plan/README.md",
+      "relative_path": "README.md",
+      "start_line": 1,
+      "end_line": 119,
+      "sha256": "fddca6836202dad17134bb9e95e453a3b6d943bc8d6ff9963797101e4848772e",
+      "finding": "模块概念、历史路线和构建条件"
+    },
+    {
+      "id": "S24",
+      "path": "D:/WorkSpace/aral/core/plan/offline/TOPF/topf.pro",
+      "relative_path": "offline/TOPF/topf.pro",
+      "start_line": 1,
+      "end_line": 23,
+      "sha256": "95d3ada64e3e82301e5f85a51be222601c736f745dbc59b208941b7b4432c6a6",
+      "finding": "独立qmake离线路线，未列入主CMake构建"
+    },
+    {
+      "id": "S25",
+      "path": "D:/WorkSpace/aral/core/kin_dyn/src/kin_dyn_impl.cpp",
+      "relative_path": "../kin_dyn/src/kin_dyn_impl.cpp",
+      "start_line": 161,
+      "end_line": 176,
+      "sha256": "b81a385ec575ad3d916c0e745d6d58960aee9f52fbbcf547263102ea797b1a66",
+      "finding": "H以零加速度逆动力学计算，包含重力；依赖工作树未单独Git核验"
+    }
+  ],
+  "source_uploaded": false
+}

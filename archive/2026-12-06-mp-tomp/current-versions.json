@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-06",
+  "current": {
+    "01-thesis/drafts/博士学位论文_多物理约束时间最优运动规划_V0.2.docx": "ba65595cebb0e52256b1a928455ce07d5a06db713f31d4b048a81c13a2ce3fa5",
+    "01-thesis/presentations/博士论文研究框架与核心思路_V0.2.pptx": "58266ced97285e628040a39399e5e046d6a847f10be6a53b63fcb639a71716ce"
+  },
+  "archived": [
+    {
+      "old_path": "01-thesis/drafts/博士学位论文_多物理约束时间最优运动规划_V0.1.docx",
+      "path": "archive/previous-versions/博士学位论文_多物理约束时间最优运动规划_V0.1.docx",
+      "sha256": "918286287d4a805a0c03689ac2f1769aad5cdb1c48cef7e272ef0bdda4e05844",
+      "status": "已由用户V0.2替代，保留回溯"
+    },
+    {
+      "old_path": "01-thesis/drafts/MP-TOMP_博士学位论文_V0.2.docx",
+      "path": "archive/previous-versions/MP-TOMP_博士学位论文_V0.2.docx",
+      "sha256": "957ec8dd7ddfb0f2e75a36f8204989c6b6980c48e1b0510acdccf91127a29fa1",
+      "status": "已由用户V0.2替代，保留回溯"
+    },
+    {
+      "old_path": "01-thesis/presentations/博士论文研究框架与核心思路_V0.1.pptx",
+      "path": "archive/previous-versions/博士论文研究框架与核心思路_V0.1.pptx",
+      "sha256": "9edfb0772521d02e45141e0a050eece76f68cc5163bb81e2b452988441f0a923",
+      "status": "已由用户V0.2替代，保留回溯"
+    }
+  ],
+  "deleted_files": [],
+  "retained_independent_sources": [
+    "01-thesis/presentations/博士论文研究示意图_学术风格_可编辑_V11.pptx",
+    "figures/source/论文插图_可编辑源图.pptx"
+  ],
+  "note": "现行两份V0.2未检测到连续MP-TOMP文字；尊重用户版本，此次不改正文。"
+}

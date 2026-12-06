@@ -18,7 +18,8 @@ for i in range(1,1000):
     meta=base/'metadata'/(eid+'.yaml')
     if eid not in ids and not folder.exists() and not meta.exists(): break
 else: raise SystemExit('Daily sequence exhausted')
-folder.mkdir()
+folder.mkdir(parents=True)
+meta.parent.mkdir(parents=True,exist_ok=True)
 m=config(base/'metadata/template.yaml')
 m.update(id=eid,date=a.date.isoformat(),purpose=a.purpose,raw_files=[])
 for f in a.raw:

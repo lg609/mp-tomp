@@ -19,4 +19,4 @@ sources: ["01-thesis/论文思路/HANDOFF.md"]
 
 保路径属于指令几何性质，不能据此推断实际轮廓精度或零残振。优化原型仍待实现。出版社记录核查已发现D03所附DOI指向V05，见待核库。
 
-[任务清单](../../research/experiment_tasks/handoff-tasks.md) · [首页](../../motion-planning-home.md)
+[任务清单](../research-tasks.md) · [首页](../../motion-planning-home.md)

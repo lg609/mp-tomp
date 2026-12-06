@@ -8,8 +8,8 @@ outline: 七章正文加独立结论
 primary_objective: 最短有效作业时间
 additional_program_rules: false
 program: 北京航空航天大学机械工程及自动化学院机械专业博士
-candidate_manuscript: 01-thesis/drafts/博士学位论文_多物理约束时间最优运动规划_V0.1.docx
-confirmed_master: null
+candidate_manuscript: 01-thesis/drafts/博士学位论文_多物理约束时间最优运动规划_V0.2.docx
+confirmed_master: 01-thesis/drafts/博士学位论文_多物理约束时间最优运动规划_V0.2.docx
 standard: 90-sources/规范/论文撰写要求.pdf
 standard_date: 2025-03
 standard_sha256: 595c539f539366f5664ea53a28e68119d3d8c5dcbc38d41c9afa0e435f04ae25
@@ -30,4 +30,10 @@ paths:
 privacy: 本地优先，未经授权禁止外传
 research_revision: 01-thesis/论文思路/博士论文思路.md
 research_revision_status: V1.1 研究方案，待验证
-
+project_short_name: MP-TOMP
+project_full_name: Multi-Physics Time-Optimal Motion Planning
+directory_policy: 按需创建目录，不预建空章节或研究方向文件夹
+project_version: V1.2-local
+manuscript_status: 用户指定现行研究草稿，非送审定稿
+current_presentation: 01-thesis/presentations/博士论文研究框架与核心思路_V0.2.pptx
+version_authority: 以用户自行生成的论文与框架汇报V0.2为准，不将Codex同版本草稿视为主稿

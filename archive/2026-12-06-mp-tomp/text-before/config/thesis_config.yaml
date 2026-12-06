@@ -1,0 +1,32 @@
+title_cn: 协作机器人多物理约束时间最优运动规划方法研究
+title_en: null
+title_en_candidate: Methods for Time-Optimal Motion Planning of Collaborative Robots
+  under Multiphysical Constraints
+title_status: 用户已统一中文题名，英文待核
+research_source: 01-thesis/论文思路/博士论文思路_2.md
+outline: 七章正文加独立结论
+primary_objective: 最短有效作业时间
+additional_program_rules: false
+program: 北京航空航天大学机械工程及自动化学院机械专业博士
+candidate_manuscript: 01-thesis/drafts/博士学位论文_多物理约束时间最优运动规划_V0.1.docx
+confirmed_master: null
+standard: 90-sources/规范/论文撰写要求.pdf
+standard_date: 2025-03
+standard_sha256: 595c539f539366f5664ea53a28e68119d3d8c5dcbc38d41c9afa0e435f04ae25
+standard_basis: 用户指定，论文和科研图优先执行北航规范
+topics:
+  DYN: 动力学
+  VIB: 构型时变振动
+  ELE: 机电耦合
+  LRN: 机理与数据融合鲁棒自适应
+  INT: 联合规划与工程验证
+paths:
+  manuscript: 01-thesis
+  references: 03-literature
+  algorithms: 04-methods
+  experiments: 05-experiments
+  sources: 90-sources
+  figures: figures
+privacy: 本地优先，未经授权禁止外传
+research_revision: 01-thesis/论文思路/博士论文思路.md
+research_revision_status: V1.1 研究方案，待验证

@@ -1,0 +1,274 @@
+{
+  "date": "2026-12-06",
+  "markdown_files_checked": 28,
+  "missing_local_links": [],
+  "formula_checks": [
+    {
+      "file": "01-thesis/chapters/ch02_theoretical_foundation/handoff-v1.1.md",
+      "display_blocks": 18,
+      "problems": []
+    },
+    {
+      "file": "01-thesis/chapters/ch03_dynamics/handoff-v1.1.md",
+      "display_blocks": 12,
+      "problems": []
+    },
+    {
+      "file": "01-thesis/chapters/ch04_vibration/handoff-v1.1.md",
+      "display_blocks": 20,
+      "problems": []
+    },
+    {
+      "file": "01-thesis/chapters/ch05_electromechanical/handoff-v1.1.md",
+      "display_blocks": 16,
+      "problems": []
+    },
+    {
+      "file": "01-thesis/chapters/ch06_learning_robust/handoff-v1.1.md",
+      "display_blocks": 9,
+      "problems": []
+    },
+    {
+      "file": "01-thesis/chapters/ch07_system_integration/handoff-v1.1.md",
+      "display_blocks": 0,
+      "problems": []
+    },
+    {
+      "file": "01-thesis/论文思路/博士论文思路.md",
+      "display_blocks": 75,
+      "problems": []
+    }
+  ],
+  "formula_scope": "结构检查；未执行完整TeX排版或理论证明",
+  "original_v1_1_display_math_unchanged": true,
+  "figures": [
+    {
+      "id": "01",
+      "pixels": [
+        3544,
+        1828
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "sha256": "a6f972141bf7382708dab3e5107352923387b731577ef9a276324e2411109e98",
+      "pdf_readable": true,
+      "vector_drawings": 27,
+      "svg_readable": true
+    },
+    {
+      "id": "02",
+      "pixels": [
+        3544,
+        1837
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "sha256": "30834ed55ce1551135547036119882296950ed1c6bcc96acccddea7f5e270ea0",
+      "pdf_readable": true,
+      "vector_drawings": 18,
+      "svg_readable": true
+    },
+    {
+      "id": "03",
+      "pixels": [
+        3544,
+        1986
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "sha256": "5cd9094b4247ad592c53b9a77480c83549ed2204b1d28076a0c6477b70986440",
+      "pdf_readable": true,
+      "vector_drawings": 26,
+      "svg_readable": true
+    },
+    {
+      "id": "04",
+      "pixels": [
+        3544,
+        1748
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "sha256": "f8652a21d5426e2f3f4cf258247e0eff94458ef75854b70c3c26831207510de3",
+      "pdf_readable": true,
+      "vector_drawings": 23,
+      "svg_readable": true
+    },
+    {
+      "id": "05",
+      "pixels": [
+        3544,
+        1718
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "sha256": "9751146dc20d77c9c528c3a909b7c991d96eb906db146becd2fbace40fef90c7",
+      "pdf_readable": true,
+      "vector_drawings": 23,
+      "svg_readable": true
+    },
+    {
+      "id": "06",
+      "pixels": [
+        3544,
+        1816
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "sha256": "49b3c209ddeb237f3ffb1750ae09599e8b7add282d0d5c34ef98604b64dac555",
+      "pdf_readable": true,
+      "vector_drawings": 30,
+      "svg_readable": true
+    },
+    {
+      "id": "07",
+      "pixels": [
+        3544,
+        1894
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "sha256": "010f2496146793a6024293b3ab53f581ca4dccc0052054d56bce91fa9a3ad52f",
+      "pdf_readable": true,
+      "vector_drawings": 21,
+      "svg_readable": true
+    },
+    {
+      "id": "08",
+      "pixels": [
+        3544,
+        1909
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "sha256": "83fb9f2bb3f7ba5fe72311f7e81c321ded79ca5b8ac121058ce83d40c5b4bce0",
+      "pdf_readable": true,
+      "vector_drawings": 26,
+      "svg_readable": true
+    },
+    {
+      "id": "09",
+      "pixels": [
+        3544,
+        1650
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "sha256": "8fe7b2c2a404126270ca14119c556869bcc569ff603208b85df9e3ea3db8d185",
+      "pdf_readable": true,
+      "vector_drawings": 13,
+      "svg_readable": true
+    },
+    {
+      "id": "10",
+      "pixels": [
+        3544,
+        1903
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "sha256": "756068331189c6060258174a600527d8ebd8a1859396e980dd407318d77a5ab9",
+      "pdf_readable": true,
+      "vector_drawings": 24,
+      "svg_readable": true
+    },
+    {
+      "id": "11",
+      "pixels": [
+        3544,
+        1875
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "sha256": "5f72d8ded7384fb31a480efd404f6747bf8d49d4bbb777e6230e4f552857e4a2",
+      "pdf_readable": true,
+      "vector_drawings": 19,
+      "svg_readable": true
+    },
+    {
+      "id": "12",
+      "pixels": [
+        3544,
+        1779
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "sha256": "21e098129cd49b440b872b4b2d01798d9613e55d64ff91afc96d6a04d1cef72d",
+      "pdf_readable": true,
+      "vector_drawings": 37,
+      "svg_readable": true
+    },
+    {
+      "id": "13",
+      "pixels": [
+        3544,
+        1739
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "sha256": "f4665dbf0ffa3a0ccc6c259e26940b7e3b27d4745739d32b89a6af1545671159",
+      "pdf_readable": true,
+      "vector_drawings": 8,
+      "svg_readable": true
+    },
+    {
+      "id": "14",
+      "pixels": [
+        3544,
+        1803
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "sha256": "048f839d09e8827eadadbcb89ea8da2e88395a2000d597ef79e5406834ac3e74",
+      "pdf_readable": true,
+      "vector_drawings": 6,
+      "svg_readable": true
+    },
+    {
+      "id": "15",
+      "pixels": [
+        3544,
+        1759
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "sha256": "740aa499e443b977923762eb38b7fda4f707e793eb286520f922e34bafef120f",
+      "pdf_readable": true,
+      "vector_drawings": 12,
+      "svg_readable": true
+    }
+  ],
+  "all_initial_binary_sources_preserved": true,
+  "moved_files": 50,
+  "new_research_results": false
+}
