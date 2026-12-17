@@ -1,0 +1,304 @@
+{
+ "id": "E02",
+ "checked": "2026-12-07T02:46:42+00:00",
+ "events": [
+  [
+   "Crossref",
+   "题名或著录不确定，停止自动映射"
+  ],
+  [
+   "https://doi.org/10.1002/pamm.201110013",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 1,
+ "search": "https://api.crossref.org/works?query.title=Time-optimal+robot+path+tracking+with+power+and+friction+constraints&rows=5",
+ "record": {
+  "title": [
+   "Time‐optimal motion planning along prescribed paths with friction and power constraints"
+  ],
+  "author": [
+   {
+    "given": "Francisco",
+    "family": "Geu Flores",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Andrés",
+    "family": "Kecskeméthy",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Alois",
+    "family": "Pöttker",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1002/pamm.201110013",
+  "published-print": {
+   "date-parts": [
+    [
+     2011,
+     12
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2011,
+     12,
+     9
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2011,
+     12
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2011,
+     12
+    ]
+   ]
+  },
+  "container-title": [
+   "PAMM"
+  ],
+  "volume": "11",
+  "issue": "1",
+  "page": "43-44",
+  "type": "journal-article",
+  "publisher": "Wiley",
+  "URL": "https://doi.org/10.1002/pamm.201110013",
+  "link": [
+   {
+    "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1002%2Fpamm.201110013",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1002%2Fpamm.201110013",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/pamm.201110013",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 0.5925925925925926,
+ "manual": "原表 DOI 与主题对应，原题名为简写。采用出版社登记全题。",
+ "openalex": {
+  "id": "https://openalex.org/W2077797015",
+  "title": "Time‐optimal motion planning along prescribed paths with friction and power constraints",
+  "publication_year": 2011,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5071873162",
+     "display_name": "Francisco Geu Flores",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-8106-0894",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-8106-0894"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Francisco Geu Flores",
+    "raw_affiliation_strings": [
+     "Alois Pöttker, phone +00 49 231 9224350",
+     "Andrés Kecskeméthy, phone +00 49 203 3793344, fax +00 49 203 3792494",
+     "Francisco Geu Flores, phone +00 49 203 3792715",
+     "Lotharstr. 1, 47057 Duisburg"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Alois Pöttker, phone +00 49 231 9224350",
+      "institution_ids": []
+     },
+     {
+      "raw_affiliation_string": "Andrés Kecskeméthy, phone +00 49 203 3793344, fax +00 49 203 3792494",
+      "institution_ids": []
+     },
+     {
+      "raw_affiliation_string": "Francisco Geu Flores, phone +00 49 203 3792715",
+      "institution_ids": []
+     },
+     {
+      "raw_affiliation_string": "Lotharstr. 1, 47057 Duisburg",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5109093800",
+     "display_name": "Andrés Kecskeméthy",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-2044-7892",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-2044-7892"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Andrés Kecskeméthy",
+    "raw_affiliation_strings": [
+     "Alois Pöttker, phone +00 49 231 9224350",
+     "Andrés Kecskeméthy, phone +00 49 203 3793344, fax +00 49 203 3792494",
+     "Francisco Geu Flores, phone +00 49 203 3792715",
+     "Lotharstr. 1, 47057 Duisburg"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Alois Pöttker, phone +00 49 231 9224350",
+      "institution_ids": []
+     },
+     {
+      "raw_affiliation_string": "Andrés Kecskeméthy, phone +00 49 203 3793344, fax +00 49 203 3792494",
+      "institution_ids": []
+     },
+     {
+      "raw_affiliation_string": "Francisco Geu Flores, phone +00 49 203 3792715",
+      "institution_ids": []
+     },
+     {
+      "raw_affiliation_string": "Lotharstr. 1, 47057 Duisburg",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5091653072",
+     "display_name": "Alois Pöttker",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Alois Pöttker",
+    "raw_affiliation_strings": [
+     "Alois Pöttker, phone +00 49 231 9224350",
+     "Andrés Kecskeméthy, phone +00 49 203 3793344, fax +00 49 203 3792494",
+     "Francisco Geu Flores, phone +00 49 203 3792715",
+     "Karl-Funke-Str. 36, 44149 Dortmund"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Alois Pöttker, phone +00 49 231 9224350",
+      "institution_ids": []
+     },
+     {
+      "raw_affiliation_string": "Andrés Kecskeméthy, phone +00 49 203 3793344, fax +00 49 203 3792494",
+      "institution_ids": []
+     },
+     {
+      "raw_affiliation_string": "Francisco Geu Flores, phone +00 49 203 3792715",
+      "institution_ids": []
+     },
+     {
+      "raw_affiliation_string": "Karl-Funke-Str. 36, 44149 Dortmund",
+      "institution_ids": []
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1002/pamm.201110013",
+   "doi": "https://doi.org/10.1002/pamm.201110013",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1002/pamm.201110013",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210190971",
+    "display_name": "PAMM",
+    "issn_l": "1617-7061",
+    "issn": [
+     "1617-7061"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "jufo-1",
+     "norway-1"
+    ],
+    "host_organization": "https://openalex.org/P4310320595",
+    "host_organization_name": "Wiley",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320595"
+    ],
+    "host_organization_lineage_names": [
+     "Wiley"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "PAMM",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

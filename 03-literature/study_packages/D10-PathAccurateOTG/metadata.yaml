@@ -1,0 +1,87 @@
+record:
+  id: handoff-v1.1-D10
+  title: Path-Accurate Online Trajectory Generation for Jerk-Limited Industrial Robots
+  author: Friedrich Lange; Alin Albu-Schaffer
+  year: '2016'
+  doi: 10.1109/lra.2015.2506899
+  source_file: 03-literature/pending/canonical_candidates.csv
+  chapter: '3'
+  verified: 著录交叉核对，引用前核原文
+  notes: Crossref题名匹配，待人工与全文核验；全文未审读
+  original_record: '{"id": "handoff-v1.1-D10", "title": "Path-Accurate Online Trajectory
+    Generation for Jerk-Limited Industrial Robots", "author": "Friedrich Lange; Alin
+    Albu-Schaffer", "year": "2016", "doi": "10.1109/lra.2015.2506899", "source_file":
+    "03-literature/pending/canonical_candidates.csv", "chapter": "3", "verified":
+    "待核验，禁直接作为正式引文", "notes": "Crossref题名匹配，待人工与全文核验；全文未审读"}'
+  ref_id: D10
+  priority: P0
+  topic: 动力学
+  section: 第三章 3.4.4 / 第四章 4.5.2 / 第七章 7.2.4
+  plan_title: Path-Accurate Online Trajectory Generation for Jerk-Limited Industrial
+    Robots
+  plan_link: https://elib.dlr.de/101288/
+  week: '2'
+  deliverable: 按PPT完成推导、边界、对照矩阵及复现任务
+  resources: https://elib.dlr.de/101288/2/ICRA2016_RA-L-3_HD.mp4 | https://rmc.dlr.de/rm/en/staff/friedrich.lange/trajectory-generation
+  code: ''
+  reading_status: 待阅读
+  fulltext_review: 未登记
+  cited: 未登记
+  venue: IEEE Robotics and Automation Letters
+  publisher_url: https://doi.org/10.1109/lra.2015.2506899
+  metadata_status: 著录交叉核对
+  bib_key: MPTOMPD10
+  download_status: 已获取
+  oa_url: https://elib.dlr.de/101288/3/ICRA2016_RA-L_DownloadCompleted.pdf
+  pdf_path: papers/D-dynamics/D10_2016_lange_PathAccurateOnlineTrajectoryGenerationFor_1affac8d.pdf
+  pdf_version: acceptedVersion
+  source_type: elib.dlr.de
+  sha256: 1affac8d5d08bae04a0a0fd9e5ad92dac094f406721e1772b1e481d3cf056aca
+  bytes: 336134
+  downloaded: '2026-12-07T02:31:33+00:00'
+  failure: ''
+  next_step: 核版本、逐式精读并登记引用
+  note_path: study_packages/D10-PathAccurateOTG/reading_note.md
+  evidence: download_reports/evidence/D10.json
+  package: study_packages/D10-PathAccurateOTG/README.md
+  metadata_basis: Crossref + OpenAlex
+  online_year: ''
+  access_checked: '2026-12-07T02:31:19+00:00'
+  file_status: 可打开并逐页渲染
+resources:
+- id: D10
+  label: 作者 RA-L 2016 配套视频（链接已列于 DLR，未播放）
+  url: https://elib.dlr.de/101288/2/ICRA2016_RA-L-3_HD.mp4
+  checked: '2026-12-07T02:32:31+00:00'
+  status: 可访问
+  title: ''
+  local: ''
+  sha256: ''
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: video/mp4
+  kind: 视频
+  origin: 作者或团队相关，归属见说明
+- id: D10
+  label: DLR 作者轨迹生成专题：方法对照、论文和视频
+  url: https://rmc.dlr.de/rm/en/staff/friedrich.lange/trajectory-generation
+  checked: '2026-12-07T02:32:31+00:00'
+  status: 可访问
+  title: Dr. Friedrich Lange ‒ trajectory-generation
+  local: ''
+  sha256: ''
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: https://rmc.dlr.de/rm/en/staff/friedrich.lange/trajectory-generation
+  kind: 其他
+  origin: 作者或团队相关，归属见说明

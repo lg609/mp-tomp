@@ -1,0 +1,195 @@
+{
+ "id": "V03",
+ "checked": "2026-12-07T02:33:29+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1115/1.3143860",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=Modeling+and+control+of+elastic+joint+robots&rows=5",
+ "record": {
+  "title": [
+   "Modeling and Control of Elastic Joint Robots"
+  ],
+  "author": [
+   {
+    "given": "M. W.",
+    "family": "Spong",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Coordinated Science Laboratory, University of Illinois at Urbana-Champaign, Urbana, Ill. 61801"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1115/1.3143860",
+  "published-print": {
+   "date-parts": [
+    [
+     1987,
+     12,
+     1
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     1987,
+     12,
+     1
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     1987,
+     12,
+     1
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     1987,
+     12,
+     1
+    ]
+   ]
+  },
+  "container-title": [
+   "Journal of Dynamic Systems, Measurement, and Control"
+  ],
+  "volume": "109",
+  "issue": "4",
+  "page": "310-318",
+  "type": "journal-article",
+  "publisher": "ASME International",
+  "URL": "https://doi.org/10.1115/1.3143860",
+  "link": [
+   {
+    "URL": "http://asmedigitalcollection.asme.org/dynamicsystems/article-pdf/109/4/310/5604812/310_1.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "syndication"
+   },
+   {
+    "URL": "http://asmedigitalcollection.asme.org/dynamicsystems/article-pdf/109/4/310/5604812/310_1.pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W1995090200",
+  "title": "Modeling and Control of Elastic Joint Robots",
+  "publication_year": 1987,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5079586632",
+     "display_name": "Mark W. Spong",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-4626-2295",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-4626-2295"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I157725225",
+      "display_name": "University of Illinois Urbana-Champaign",
+      "ror": "https://ror.org/047426m28",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I157725225"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "M. W. Spong",
+    "raw_affiliation_strings": [
+     "Coordinated Science Laboratory, University of Illinois at Urbana-Champaign, Urbana, Ill. 61801"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Coordinated Science Laboratory, University of Illinois at Urbana-Champaign, Urbana, Ill. 61801",
+      "institution_ids": [
+       "https://openalex.org/I157725225"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1115/1.3143860",
+   "doi": "https://doi.org/10.1115/1.3143860",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1115/1.3143860",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S182161918",
+    "display_name": "Journal of Dynamic Systems Measurement and Control",
+    "issn_l": "0022-0434",
+    "issn": [
+     "0022-0434",
+     "1528-9028"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-c",
+     "jufo-1",
+     "norway-1",
+     "poland-70",
+     "russia-white-list-2"
+    ],
+    "host_organization": "https://openalex.org/P4310321320",
+    "host_organization_name": "American Society of Mechanical Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310321320"
+    ],
+    "host_organization_lineage_names": [
+     "American Society of Mechanical Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of Dynamic Systems, Measurement, and Control",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

@@ -1,0 +1,319 @@
+{
+ "id": "L23",
+ "checked": "2026-12-07T02:48:28+00:00",
+ "events": [
+  [
+   "Crossref",
+   "题名或著录不确定，停止自动映射"
+  ],
+  [
+   "https://arxiv.org/pdf/2309.05837",
+   "OK"
+  ]
+ ],
+ "start": 1,
+ "search": "https://api.crossref.org/works?query.title=Safety+Filters+for+Learning-Based+Control%3A+A+Unified+View&rows=5",
+ "record": {
+  "title": [
+   "The Safety Filter: A Unified View of Safety-Critical Control in Autonomous Systems"
+  ],
+  "author": [
+   {
+    "given": "Kai-Chieh",
+    "family": "Hsu",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Electrical and Computer Engineering, Princeton University, Princeton, New Jersey, USA; email: kaichieh@princeton.edu, haiminh@princeton.edu, jfisac@princeton.edu"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Haimin",
+    "family": "Hu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Electrical and Computer Engineering, Princeton University, Princeton, New Jersey, USA; email: kaichieh@princeton.edu, haiminh@princeton.edu, jfisac@princeton.edu"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jaime F.",
+    "family": "Fisac",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Electrical and Computer Engineering, Princeton University, Princeton, New Jersey, USA; email: kaichieh@princeton.edu, haiminh@princeton.edu, jfisac@princeton.edu"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1146/annurev-control-071723-102940",
+  "published-print": {
+   "date-parts": [
+    [
+     2024,
+     7,
+     10
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     7,
+     10
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     7,
+     10
+    ]
+   ]
+  },
+  "container-title": [
+   "Annual Review of Control, Robotics, and Autonomous Systems"
+  ],
+  "volume": "7",
+  "issue": "1",
+  "page": "47-72",
+  "type": "journal-article",
+  "publisher": "Annual Reviews",
+  "URL": "https://doi.org/10.1146/annurev-control-071723-102940",
+  "link": [
+   {
+    "URL": "https://www.annualreviews.org/content/journals/10.1146/annurev-control-071723-102940?crawler=true&mimetype=application/pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 0.41025641025641024,
+ "manual": "按原入口和主题核对完整题名，保留计划简称。",
+ "openalex": {
+  "id": "https://openalex.org/W4391741307",
+  "title": "The Safety Filter: A Unified View of Safety-Critical Control in Autonomous Systems",
+  "publication_year": 2024,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5084321291",
+     "display_name": "Kai–Chieh Hsu",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3261-7510",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3261-7510"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I20089843",
+      "display_name": "Princeton University",
+      "ror": "https://ror.org/00hx57361",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I20089843"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Kai-Chieh Hsu",
+    "raw_affiliation_strings": [
+     "Department of Electrical and Computer Engineering, Princeton University, Princeton, New Jersey, USA; email: kaichieh@princeton.edu, haiminh@princeton.edu, jfisac@princeton.edu"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electrical and Computer Engineering, Princeton University, Princeton, New Jersey, USA; email: kaichieh@princeton.edu, haiminh@princeton.edu, jfisac@princeton.edu",
+      "institution_ids": [
+       "https://openalex.org/I20089843"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5032418646",
+     "display_name": "Haimin Hu",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4217-4776",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4217-4776"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I20089843",
+      "display_name": "Princeton University",
+      "ror": "https://ror.org/00hx57361",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I20089843"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Haimin Hu",
+    "raw_affiliation_strings": [
+     "Department of Electrical and Computer Engineering, Princeton University, Princeton, New Jersey, USA; email: kaichieh@princeton.edu, haiminh@princeton.edu, jfisac@princeton.edu"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electrical and Computer Engineering, Princeton University, Princeton, New Jersey, USA; email: kaichieh@princeton.edu, haiminh@princeton.edu, jfisac@princeton.edu",
+      "institution_ids": [
+       "https://openalex.org/I20089843"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5050710435",
+     "display_name": "Jaime F. Fisac",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-2676-5090",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-2676-5090"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I20089843",
+      "display_name": "Princeton University",
+      "ror": "https://ror.org/00hx57361",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I20089843"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Jaime F. Fisac",
+    "raw_affiliation_strings": [
+     "Department of Electrical and Computer Engineering, Princeton University, Princeton, New Jersey, USA; email: kaichieh@princeton.edu, haiminh@princeton.edu, jfisac@princeton.edu"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electrical and Computer Engineering, Princeton University, Princeton, New Jersey, USA; email: kaichieh@princeton.edu, haiminh@princeton.edu, jfisac@princeton.edu",
+      "institution_ids": [
+       "https://openalex.org/I20089843"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1146/annurev-control-071723-102940",
+   "doi": "https://doi.org/10.1146/annurev-control-071723-102940",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1146/annurev-control-071723-102940",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210191328",
+    "display_name": "Annual Review of Control Robotics and Autonomous Systems",
+    "issn_l": "2573-5144",
+    "issn": [
+     "2573-5144"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "jufo-1",
+     "norway-1",
+     "poland-200",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310320373",
+    "host_organization_name": "Annual Reviews",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320373"
+    ],
+    "host_organization_lineage_names": [
+     "Annual Reviews"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Annual Review of Control, Robotics, and Autonomous Systems",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://arxiv.org/pdf/2309.05837",
+   "submittedVersion"
+  ],
+  [
+   "https://arxiv.org/pdf/2309.05837",
+   "版本待核"
+  ],
+  [
+   "https://arxiv.org/pdf/2309.05837",
+   "版本待核"
+  ]
+ ],
+ "path": "papers/L-learning/L23_2024_hsu_TheSafetyFilterAUnifiedView_9c3f859f.pdf",
+ "sha256": "9c3f859f4f81197f9078100d4eb463f594454957cd123bfbae5485ed1e697eb8",
+ "size": 11582485,
+ "pages": 26,
+ "downloaded": "2026-12-07T02:49:08+00:00",
+ "version": "arXiv",
+ "url": "https://arxiv.org/pdf/2309.05837",
+ "source": "https://arxiv.org/pdf/2309.05837"
+}

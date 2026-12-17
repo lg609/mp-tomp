@@ -1,0 +1,604 @@
+{
+ "id": "V08",
+ "checked": "2026-12-07T02:49:30+00:00",
+ "events": [
+  [
+   "https://iris.uniroma1.it/bitstream/11573/1356788/1/Palleschi_Postprint_Time-Optimal_2020.pdf",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "http://hdl.handle.net/11573/1356788",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://hdl.handle.net/11568/1046816",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://doi.org/10.1109/lra.2020.2965861",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ],
+  [
+   "https://iris.uniroma1.it/bitstream/11573/1356788/1/Palleschi_Postprint_Time-Optimal_2020.pdf",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://www.diag.uniroma1.it/~labrob/pub/papers/RAL_2020_TimeOptimalFlexibleJoints_PreprintXplore.pdf",
+   "<urlopen error [Errno 2] No such file or directory>"
+  ],
+  [
+   "http://hdl.handle.net/11573/1356788",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://hdl.handle.net/11568/1046816",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://doi.org/10.1109/lra.2020.2965861",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ],
+  [
+   "https://iris.uniroma1.it/bitstream/11573/1356788/1/Palleschi_Postprint_Time-Optimal_2020.pdf",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://www.diag.uniroma1.it/~labrob/pub/papers/RAL_2020_TimeOptimalFlexibleJoints_PreprintXplore.pdf",
+   "Command '['curl.exe', '-fsSL', '--proto', '=https', '--max-time', '80', '--max-filesize', '42000000', '-w', '\\n%{url_effective}', 'https://www.diag.uniroma1.it/~labrob/pub/papers/RAL_2020_TimeOptimalFlexibleJoints_PreprintXplore.pdf']' returned non-zero exit status 28."
+  ],
+  [
+   "http://hdl.handle.net/11573/1356788",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://hdl.handle.net/11568/1046816",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://doi.org/10.1109/lra.2020.2965861",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 11,
+ "record": {
+  "title": [
+   "Time-Optimal Trajectory Planning for Flexible Joint Robots"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-5739-1741",
+    "authenticated-orcid": false,
+    "given": "Alessandro",
+    "family": "Palleschi",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-2194-8437",
+    "authenticated-orcid": false,
+    "given": "Riccardo",
+    "family": "Mengacci",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-2559-9569",
+    "authenticated-orcid": false,
+    "given": "Franco",
+    "family": "Angelini",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-2665-3950",
+    "authenticated-orcid": false,
+    "given": "Danilo",
+    "family": "Caporale",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-9480-8857",
+    "authenticated-orcid": false,
+    "given": "Lucia",
+    "family": "Pallottino",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-0713-5608",
+    "authenticated-orcid": false,
+    "given": "Alessandro",
+    "family": "De Luca",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-5873-3173",
+    "authenticated-orcid": false,
+    "given": "Manolo",
+    "family": "Garabini",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/lra.2020.2965861",
+  "published-print": {
+   "date-parts": [
+    [
+     2020,
+     4
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2020,
+     4
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     4
+    ]
+   ]
+  },
+  "container-title": [
+   "IEEE Robotics and Automation Letters"
+  ],
+  "volume": "5",
+  "issue": "2",
+  "page": "938-945",
+  "type": "journal-article",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "URL": "https://doi.org/10.1109/lra.2020.2965861",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/7083369/8932682/08957077.pdf?arnumber=8957077",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2998865449",
+  "title": "Time-Optimal Trajectory Planning for Flexible Joint Robots",
+  "publication_year": 2020,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5067444544",
+     "display_name": "Alessandro Palleschi",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-5739-1741",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-5739-1741"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I108290504",
+      "display_name": "University of Pisa",
+      "ror": "https://ror.org/03ad39j10",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I108290504"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Alessandro Palleschi",
+    "raw_affiliation_strings": [
+     "Research Center \"Enrico Piaggio\", Dipartimento di Ingegneria dell'Informazione, University of Pisa, Largo Lucio Lazzarino 1, 56126 Pisa, Italy"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-5739-1741",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Research Center \"Enrico Piaggio\", Dipartimento di Ingegneria dell'Informazione, University of Pisa, Largo Lucio Lazzarino 1, 56126 Pisa, Italy",
+      "institution_ids": [
+       "https://openalex.org/I108290504"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5069439709",
+     "display_name": "Riccardo Mengacci",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-2194-8437",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-2194-8437"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I108290504",
+      "display_name": "University of Pisa",
+      "ror": "https://ror.org/03ad39j10",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I108290504"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Riccardo Mengacci",
+    "raw_affiliation_strings": [
+     "Research Center \"Enrico Piaggio\", Dipartimento di Ingegneria dell'Informazione, University of Pisa, Largo Lucio Lazzarino 1, 56126 Pisa, Italy"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-2194-8437",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Research Center \"Enrico Piaggio\", Dipartimento di Ingegneria dell'Informazione, University of Pisa, Largo Lucio Lazzarino 1, 56126 Pisa, Italy",
+      "institution_ids": [
+       "https://openalex.org/I108290504"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5047597226",
+     "display_name": "Franco Angelini",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2559-9569",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2559-9569"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I108290504",
+      "display_name": "University of Pisa",
+      "ror": "https://ror.org/03ad39j10",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I108290504"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I30771326",
+      "display_name": "Italian Institute of Technology",
+      "ror": "https://ror.org/042t93s57",
+      "country_code": "IT",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I30771326"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Franco Angelini",
+    "raw_affiliation_strings": [
+     "Research Center \"Enrico Piaggio\", Dipartimento di Ingegneria dell'Informazione, University of Pisa, Largo Lucio Lazzarino 1, 56126 Pisa, Italy",
+     "Soft Robotics for Human Cooperation and Rehabilitation, Fondazione Istituto Italiano di Tecnologia, via Morego, 30, 16163 Genova, Italy"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-2559-9569",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Research Center \"Enrico Piaggio\", Dipartimento di Ingegneria dell'Informazione, University of Pisa, Largo Lucio Lazzarino 1, 56126 Pisa, Italy",
+      "institution_ids": [
+       "https://openalex.org/I108290504"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Soft Robotics for Human Cooperation and Rehabilitation, Fondazione Istituto Italiano di Tecnologia, via Morego, 30, 16163 Genova, Italy",
+      "institution_ids": [
+       "https://openalex.org/I30771326"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5006094010",
+     "display_name": "Danilo Caporale",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2665-3950",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2665-3950"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I108290504",
+      "display_name": "University of Pisa",
+      "ror": "https://ror.org/03ad39j10",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I108290504"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Danilo Caporale",
+    "raw_affiliation_strings": [
+     "Research Center \"Enrico Piaggio\", Dipartimento di Ingegneria dell'Informazione, University of Pisa, Largo Lucio Lazzarino 1, 56126 Pisa, Italy"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-2665-3950",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Research Center \"Enrico Piaggio\", Dipartimento di Ingegneria dell'Informazione, University of Pisa, Largo Lucio Lazzarino 1, 56126 Pisa, Italy",
+      "institution_ids": [
+       "https://openalex.org/I108290504"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5003804011",
+     "display_name": "Lucia Pallottino",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9480-8857",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9480-8857"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I108290504",
+      "display_name": "University of Pisa",
+      "ror": "https://ror.org/03ad39j10",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I108290504"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Lucia Pallottino",
+    "raw_affiliation_strings": [
+     "Research Center \"Enrico Piaggio\", Dipartimento di Ingegneria dell'Informazione, University of Pisa, Largo Lucio Lazzarino 1, 56126 Pisa, Italy"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-9480-8857",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Research Center \"Enrico Piaggio\", Dipartimento di Ingegneria dell'Informazione, University of Pisa, Largo Lucio Lazzarino 1, 56126 Pisa, Italy",
+      "institution_ids": [
+       "https://openalex.org/I108290504"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5049914116",
+     "display_name": "Alessandro De Luca",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0713-5608",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0713-5608"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I861853513",
+      "display_name": "Sapienza University of Rome",
+      "ror": "https://ror.org/02be6w209",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I861853513"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Alessandro De Luca",
+    "raw_affiliation_strings": [
+     "Dipartimento di Ingegneria Informatica, Automatica e Gestionale, Sapienza Università di Roma, Via Ariosto 25, 00185 Roma, Italy"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-0713-5608",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Dipartimento di Ingegneria Informatica, Automatica e Gestionale, Sapienza Università di Roma, Via Ariosto 25, 00185 Roma, Italy",
+      "institution_ids": [
+       "https://openalex.org/I861853513"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5042460018",
+     "display_name": "Manolo Garabini",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-5873-3173",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-5873-3173"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I108290504",
+      "display_name": "University of Pisa",
+      "ror": "https://ror.org/03ad39j10",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I108290504"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Manolo Garabini",
+    "raw_affiliation_strings": [
+     "Research Center \"Enrico Piaggio\", Dipartimento di Ingegneria dell'Informazione, University of Pisa, Largo Lucio Lazzarino 1, 56126 Pisa, Italy"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-5873-3173",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Research Center \"Enrico Piaggio\", Dipartimento di Ingegneria dell'Informazione, University of Pisa, Largo Lucio Lazzarino 1, 56126 Pisa, Italy",
+      "institution_ids": [
+       "https://openalex.org/I108290504"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/lra.2020.2965861",
+   "doi": "https://doi.org/10.1109/lra.2020.2965861",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/lra.2020.2965861",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210169774",
+    "display_name": "IEEE Robotics and Automation Letters",
+    "issn_l": "2377-3766",
+    "issn": [
+     "2377-3766",
+     "2377-3774"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "jufo-2",
+     "ki-jl-1",
+     "norway-1",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE Robotics and Automation Letters",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://iris.uniroma1.it/bitstream/11573/1356788/1/Palleschi_Postprint_Time-Optimal_2020.pdf",
+   "submittedVersion"
+  ],
+  [
+   "https://www.diag.uniroma1.it/~labrob/pub/papers/RAL_2020_TimeOptimalFlexibleJoints_PreprintXplore.pdf",
+   "版本待核"
+  ]
+ ]
+}

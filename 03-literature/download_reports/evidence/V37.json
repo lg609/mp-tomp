@@ -1,0 +1,289 @@
+{
+ "id": "V37",
+ "checked": "2026-12-07T02:42:21+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1016/j.ymssp.2013.02.021",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=Vibration+reduction+for+flexible+systems+by+command+smoothing&rows=5",
+ "record": {
+  "title": [
+   "Vibration reduction for flexible systems by command smoothing"
+  ],
+  "author": [
+   {
+    "given": "Xumiao",
+    "family": "Xie",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jie",
+    "family": "Huang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Zan",
+    "family": "Liang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1016/j.ymssp.2013.02.021",
+  "published-print": {
+   "date-parts": [
+    [
+     2013,
+     8
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2013,
+     8
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2013,
+     8
+    ]
+   ]
+  },
+  "container-title": [
+   "Mechanical Systems and Signal Processing"
+  ],
+  "volume": "39",
+  "issue": "1-2",
+  "page": "461-470",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "URL": "https://doi.org/10.1016/j.ymssp.2013.02.021",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0888327013001003?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0888327013001003?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2101270756",
+  "title": "Vibration reduction for flexible systems by command smoothing",
+  "publication_year": 2013,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5110194201",
+     "display_name": "Xumiao Xie",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I125839683",
+      "display_name": "Beijing Institute of Technology",
+      "ror": "https://ror.org/01skt4w74",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I125839683",
+       "https://openalex.org/I890469752"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Xumiao Xie",
+    "raw_affiliation_strings": [
+     "School of Mechanical Engineering, Beijing Institute of Technology, Beijing 100081, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Mechanical Engineering, Beijing Institute of Technology, Beijing 100081, China",
+      "institution_ids": [
+       "https://openalex.org/I125839683"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5100665858",
+     "display_name": "Jie Huang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9815-5825",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9815-5825"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I125839683",
+      "display_name": "Beijing Institute of Technology",
+      "ror": "https://ror.org/01skt4w74",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I125839683",
+       "https://openalex.org/I890469752"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Jie Huang",
+    "raw_affiliation_strings": [
+     "School of Mechanical Engineering, Beijing Institute of Technology, Beijing 100081, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Mechanical Engineering, Beijing Institute of Technology, Beijing 100081, China",
+      "institution_ids": [
+       "https://openalex.org/I125839683"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5075131908",
+     "display_name": "Zan Liang",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I125839683",
+      "display_name": "Beijing Institute of Technology",
+      "ror": "https://ror.org/01skt4w74",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I125839683",
+       "https://openalex.org/I890469752"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Zan Liang",
+    "raw_affiliation_strings": [
+     "School of Mechanical Engineering, Beijing Institute of Technology, Beijing 100081, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Mechanical Engineering, Beijing Institute of Technology, Beijing 100081, China",
+      "institution_ids": [
+       "https://openalex.org/I125839683"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1016/j.ymssp.2013.02.021",
+   "doi": "https://doi.org/10.1016/j.ymssp.2013.02.021",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1016/j.ymssp.2013.02.021",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S128368299",
+    "display_name": "Mechanical Systems and Signal Processing",
+    "issn_l": "0888-3270",
+    "issn": [
+     "0888-3270",
+     "1096-1216"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "jufo-3",
+     "norway-1",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Mechanical Systems and Signal Processing",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

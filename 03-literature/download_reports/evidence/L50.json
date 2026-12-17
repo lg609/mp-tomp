@@ -1,0 +1,254 @@
+{
+ "id": "L50",
+ "checked": "2026-12-07T02:51:13+00:00",
+ "events": [
+  [
+   "Crossref",
+   "题名或著录不确定，停止自动映射"
+  ],
+  [
+   "https://doi.org/10.1007/bfb0109870",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 1,
+ "search": "https://api.crossref.org/works?query.title=Robust+model+predictive+control%3A+a+survey&rows=5",
+ "record": {
+  "title": [
+   "Robust model predictive control: A survey"
+  ],
+  "author": [
+   {
+    "given": "Alberto",
+    "family": "Bemporad",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Manfred",
+    "family": "Morari",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1007/bfb0109870",
+  "published": {
+   "date-parts": [
+    [
+     1999
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     null
+    ]
+   ]
+  },
+  "container-title": [
+   "Lecture Notes in Control and Information Sciences",
+   "Robustness in identification and control"
+  ],
+  "page": "207-226",
+  "type": "book-chapter",
+  "publisher": "Springer London",
+  "URL": "https://doi.org/10.1007/bfb0109870",
+  "link": [
+   {
+    "URL": "http://link.springer.com/content/pdf/10.1007/BFb0109870.pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "manual": "会议名称或原始年份线索补年，引用前复核",
+ "openalex": {
+  "id": "https://openalex.org/W1608758704",
+  "title": "Robust model predictive control: A survey",
+  "publication_year": 2007,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5053340099",
+     "display_name": "Alberto Bemporad",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-6761-0856",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-6761-0856"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I35440088",
+      "display_name": "ETH Zurich",
+      "ror": "https://ror.org/05a28rw58",
+      "country_code": "CH",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I35440088"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4405255889",
+      "display_name": "Automatic Control Laboratory",
+      "ror": "https://ror.org/03hjcs512",
+      "country_code": "CH",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I35440088",
+       "https://openalex.org/I4405255889"
+      ]
+     }
+    ],
+    "countries": [
+     "CH"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Alberto Bemporad",
+    "raw_affiliation_strings": [
+     "Automatic Control Laboratory, Swiss Federal Institute of Technology (ETH), Physikstrasse 3, CH-8092, Zürich, Switzerland",
+     "Swiss Federal institute of Technology (ETH)"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Automatic Control Laboratory, Swiss Federal Institute of Technology (ETH), Physikstrasse 3, CH-8092, Zürich, Switzerland",
+      "institution_ids": [
+       "https://openalex.org/I35440088",
+       "https://openalex.org/I4405255889"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Swiss Federal institute of Technology (ETH)",
+      "institution_ids": [
+       "https://openalex.org/I35440088"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5025946191",
+     "display_name": "Manfred Morari",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7696-5058",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7696-5058"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I35440088",
+      "display_name": "ETH Zurich",
+      "ror": "https://ror.org/05a28rw58",
+      "country_code": "CH",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I35440088"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4405255889",
+      "display_name": "Automatic Control Laboratory",
+      "ror": "https://ror.org/03hjcs512",
+      "country_code": "CH",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I35440088",
+       "https://openalex.org/I4405255889"
+      ]
+     }
+    ],
+    "countries": [
+     "CH"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Manfred Morari",
+    "raw_affiliation_strings": [
+     "Automatic Control Laboratory, Swiss Federal Institute of Technology (ETH), Physikstrasse 3, CH-8092, Zürich, Switzerland",
+     "Swiss Federal institute of Technology (ETH)"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Automatic Control Laboratory, Swiss Federal Institute of Technology (ETH), Physikstrasse 3, CH-8092, Zürich, Switzerland",
+      "institution_ids": [
+       "https://openalex.org/I35440088",
+       "https://openalex.org/I4405255889"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Swiss Federal institute of Technology (ETH)",
+      "institution_ids": [
+       "https://openalex.org/I35440088"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1007/bfb0109870",
+   "doi": "https://doi.org/10.1007/bfb0109870",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1007/bfb0109870",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306463937",
+    "display_name": "Springer eBooks",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4310319965",
+    "host_organization_name": "Springer Nature",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Springer Nature"
+    ],
+    "type": "ebook platform"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Lecture Notes in Control and Information Sciences",
+   "raw_type": "book-chapter"
+  }
+ },
+ "oa_candidates": []
+}

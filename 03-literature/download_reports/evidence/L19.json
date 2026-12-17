@@ -1,0 +1,64 @@
+{
+ "id": "L19",
+ "checked": "2026-12-07T02:39:51+00:00",
+ "events": [
+  [
+   "Crossref",
+   "题名或著录不确定，停止自动映射"
+  ],
+  [
+   "https://papers.neurips.cc/paper_files/paper/2021/file/0d441de75945e5acbc865406fc9a2559-Paper.pdf",
+   "OK"
+  ]
+ ],
+ "start": 1,
+ "search": "https://api.crossref.org/works?query.title=Adaptive+Conformal+Inference+Under+Distribution+Shift&rows=5",
+ "record": {
+  "title": [
+   "Adaptive Conformal Inference Under Distribution Shift"
+  ],
+  "author": [
+   {
+    "given": "Isaac",
+    "family": "Gibbs"
+   },
+   {
+    "given": "Emmanuel",
+    "family": "Candès"
+   }
+  ],
+  "DOI": "",
+  "published": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": [
+   "Advances in Neural Information Processing Systems"
+  ],
+  "type": "proceedings-article",
+  "URL": "https://papers.neurips.cc/paper_files/paper/2021/file/0d441de75945e5acbc865406fc9a2559-Paper.pdf"
+ },
+ "score": 1.0,
+ "manual": "https://papers.neurips.cc/paper_files/paper/2021/file/0d441de75945e5acbc865406fc9a2559-Paper.pdf",
+ "oa_candidates": [
+  [
+   "https://papers.neurips.cc/paper_files/paper/2021/file/0d441de75945e5acbc865406fc9a2559-Paper.pdf",
+   "版本待核"
+  ],
+  [
+   "https://arxiv.org/pdf/2106.00170",
+   "版本待核"
+  ]
+ ],
+ "path": "papers/L-learning/L19_2021_gibbs_AdaptiveConformalInferenceUnderDistributionShift_09bafbdf.pdf",
+ "sha256": "09bafbdf509e985fd5add45f13a93f426d9083814dec3e78721711aac4ec035a",
+ "size": 845022,
+ "pages": 13,
+ "downloaded": "2026-12-07T02:40:10+00:00",
+ "version": "版本待核",
+ "url": "https://papers.neurips.cc/paper_files/paper/2021/file/0d441de75945e5acbc865406fc9a2559-Paper.pdf",
+ "source": "https://papers.neurips.cc/paper_files/paper/2021/file/0d441de75945e5acbc865406fc9a2559-Paper.pdf"
+}

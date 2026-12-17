@@ -1,0 +1,18 @@
+{
+ "id": "L15",
+ "label": "作者博士学位论文全文",
+ "url": "https://www.research-collection.ethz.ch/server/api/core/bitstreams/e24c93eb-7ccc-43d6-b4e0-016c65f60c55/content",
+ "checked": "2026-12-07T02:40:22+00:00",
+ "status": "可访问",
+ "title": "ETH Library Predictive Mechanisms for Safe Learning in Control Systems Doctoral Thesis Author(s): Wabersich, Kim P. Publication date: 2021 Permanent link: https://doi.org/https://doi.org/10.3929/ethz-b-00053491",
+ "local": "study_packages/L15-PredictiveSafetyFilter/thesis/L15_content_1b4479e9.pdf",
+ "sha256": "1b4479e9b085ada01db3c1fb288b51204cea7a10ddaeba9fa34482e1fd75420d",
+ "license": "",
+ "commit": "",
+ "version": "",
+ "speaker": "",
+ "duration": "",
+ "date": "",
+ "summary": "",
+ "detail": ""
+}

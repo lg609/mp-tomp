@@ -1,0 +1,104 @@
+record:
+  id: handoff-v1.1-V05
+  title: Time-optimal and Smooth Trajectory Planning for Robot Manipulators
+  author: Tie Zhang; Meihui Zhang; Yanbiao Zou
+  year: '2021'
+  doi: 10.1007/s12555-019-0703-3
+  source_file: 03-literature/pending/canonical_candidates.csv
+  chapter: '4'
+  verified: 著录交叉核对，引用前核原文
+  notes: Crossref题名匹配，待人工与全文核验；全文未审读
+  original_record: '{"id": "handoff-v1.1-V05", "title": "Time-Optimal and Smooth Trajectory
+    Planning for Robot Manipulators", "author": "Tie Zhang; Meihui Zhang; Yanbiao
+    Zou", "year": "2020", "doi": "10.1007/s12555-019-0703-3", "source_file": "03-literature/pending/canonical_candidates.csv",
+    "chapter": "4", "verified": "待核验，禁直接作为正式引文", "notes": "Crossref题名匹配，待人工与全文核验；全文未审读"}'
+  ref_id: V05
+  priority: P0
+  topic: 振动
+  section: 第四章 4.5.1–4.5.5 / 4.6.5
+  plan_title: Time-Optimal and Smooth Trajectory Planning for Robot Manipulators
+  plan_link: https://doi.org/10.1007/s12555-019-0703-3
+  week: '3'
+  deliverable: 按PPT完成推导、边界、对照矩阵及复现任务
+  resources: https://link.springer.com/article/10.1007/s12555-019-0703-3 | https://web.mit.edu/shaping/www/onlinepapers.html
+    | https://academic.oup.com/ijpem/article-abstract/10/4/153/8777410
+  code: ''
+  reading_status: 待阅读
+  fulltext_review: 未登记
+  cited: 未登记
+  venue: International Journal of Control, Automation and Systems
+  publisher_url: https://doi.org/10.1007/s12555-019-0703-3
+  metadata_status: 著录交叉核对
+  bib_key: MPTOMPV05
+  download_status: 未取得可验证全文
+  oa_url: ''
+  pdf_path: ''
+  pdf_version: ''
+  source_type: ''
+  sha256: ''
+  bytes: ''
+  downloaded: ''
+  failure: 未取得可验证全文。HTML 或非 PDF，检查公开全文入口
+  next_step: 核题名作者年份后，经学校馆藏或作者公开稿补齐
+  note_path: study_packages/V05-TimeOptimalSmooth/reading_note.md
+  evidence: download_reports/evidence/V05.json
+  package: study_packages/V05-TimeOptimalSmooth/README.md
+  metadata_basis: Crossref + OpenAlex
+  online_year: '2020'
+  access_checked: '2026-12-07T02:32:55+00:00'
+  file_status: 缺全文
+resources:
+- id: V05
+  label: 出版社原文入口（建议校园访问）
+  url: https://link.springer.com/article/10.1007/s12555-019-0703-3
+  checked: '2026-12-07T02:32:33+00:00'
+  status: 验证页，待学校访问
+  title: Client Challenge
+  local: ''
+  sha256: ''
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: https://link.springer.com/article/10.1007/s12555-019-0703-3
+  kind: 其他
+  origin: 作者或团队相关，归属见说明
+- id: V05
+  label: MIT 输入整形论文与基础资料
+  url: https://web.mit.edu/shaping/www/onlinepapers.html
+  checked: '2026-12-07T02:49:33+00:00'
+  status: 可访问
+  title: Online Papers
+  local: ''
+  sha256: ''
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: https://web.mit.edu/shaping/www/onlinepapers.html
+  kind: 其他
+  origin: 作者或团队相关，归属见说明
+- id: V05
+  label: 整形基础综述 V02（相关，非本篇）
+  url: https://academic.oup.com/ijpem/article-abstract/10/4/153/8777410
+  checked: '2026-12-07T02:32:37+00:00'
+  status: 待核
+  title: ''
+  local: ''
+  sha256: ''
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: 'HTTP Error 403: Forbidden'
+  kind: 其他
+  origin: 作者或团队相关，归属见说明

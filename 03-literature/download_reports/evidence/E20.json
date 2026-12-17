@@ -1,0 +1,638 @@
+{
+ "id": "E20",
+ "checked": "2026-12-07T02:44:31+00:00",
+ "events": [
+  [
+   "https://www.mdpi.com/2218-6581/14/5/55/pdf?version=1745832558",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://doi.org/10.3390/robotics14050055",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Trajectory Planning for Robotic Manipulators in Automated Palletizing: A Comprehensive Review"
+  ],
+  "author": [
+   {
+    "given": "Samuel",
+    "family": "Romero",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Industrial Engineering, University of Los Andes, Bogotá 111711, Colombia"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jorge",
+    "family": "Valero",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Industrial Engineering, University of Los Andes, Bogotá 111711, Colombia"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Andrea Valentina",
+    "family": "García",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Integra S.A., Pereira 660003, Colombia"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Carlos F.",
+    "family": "Rodríguez",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Mechanical Engineering, University of Los Andes, Bogotá 111711, Colombia"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0009-0003-5416-9434",
+    "authenticated-orcid": false,
+    "given": "Ana Maria",
+    "family": "Montes",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Industrial Engineering, University of Los Andes, Bogotá 111711, Colombia"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-7354-7838",
+    "authenticated-orcid": false,
+    "given": "Cesar",
+    "family": "Marín",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Integra S.A., Pereira 660003, Colombia"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-0910-6579",
+    "authenticated-orcid": false,
+    "given": "Ruben",
+    "family": "Bolaños",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Integra S.A., Pereira 660003, Colombia"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "David",
+    "family": "Álvarez-Martínez",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Industrial Engineering, University of Los Andes, Bogotá 111711, Colombia"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.3390/robotics14050055",
+  "published-online": {
+   "date-parts": [
+    [
+     2025,
+     4,
+     26
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     4,
+     26
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     4,
+     26
+    ]
+   ]
+  },
+  "container-title": [
+   "Robotics"
+  ],
+  "volume": "14",
+  "issue": "5",
+  "page": "55",
+  "type": "journal-article",
+  "publisher": "MDPI AG",
+  "URL": "https://doi.org/10.3390/robotics14050055",
+  "link": [
+   {
+    "URL": "https://www.mdpi.com/2218-6581/14/5/55/pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W4410008026",
+  "title": "Trajectory Planning for Robotic Manipulators in Automated Palletizing: A Comprehensive Review",
+  "publication_year": 2025,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": null,
+     "display_name": "Samuel Romero",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I162096671",
+      "display_name": "Universidad de Los Andes",
+      "ror": "https://ror.org/02mhbdp94",
+      "country_code": "CO",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I162096671"
+      ]
+     }
+    ],
+    "countries": [
+     "CO"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing – original draft"
+     }
+    ],
+    "raw_author_name": "Samuel Romero",
+    "raw_affiliation_strings": [
+     "Department of Industrial Engineering, University of Los Andes, Bogotá 111711, Colombia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Industrial Engineering, University of Los Andes, Bogotá 111711, Colombia",
+      "institution_ids": [
+       "https://openalex.org/I162096671"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5062517803",
+     "display_name": "Jorge Valero",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I162096671",
+      "display_name": "Universidad de Los Andes",
+      "ror": "https://ror.org/02mhbdp94",
+      "country_code": "CO",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I162096671"
+      ]
+     }
+    ],
+    "countries": [
+     "CO"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing – original draft"
+     }
+    ],
+    "raw_author_name": "Jorge Valero",
+    "raw_affiliation_strings": [
+     "Department of Industrial Engineering, University of Los Andes, Bogotá 111711, Colombia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Industrial Engineering, University of Los Andes, Bogotá 111711, Colombia",
+      "institution_ids": [
+       "https://openalex.org/I162096671"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Andrea Valentina García",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     }
+    ],
+    "raw_author_name": "Andrea Valentina García",
+    "raw_affiliation_strings": [
+     "Integra S.A., Pereira 660003, Colombia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Integra S.A., Pereira 660003, Colombia",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5022164577",
+     "display_name": "Carlos Francisco Rodriguez",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7438-8963",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7438-8963"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I162096671",
+      "display_name": "Universidad de Los Andes",
+      "ror": "https://ror.org/02mhbdp94",
+      "country_code": "CO",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I162096671"
+      ]
+     }
+    ],
+    "countries": [
+     "CO"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/funding-acquisition",
+      "display_name": "Funding acquisition"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/supervision",
+      "display_name": "Supervision"
+     }
+    ],
+    "raw_author_name": "Carlos F. Rodríguez",
+    "raw_affiliation_strings": [
+     "Department of Mechanical Engineering, University of Los Andes, Bogotá 111711, Colombia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mechanical Engineering, University of Los Andes, Bogotá 111711, Colombia",
+      "institution_ids": [
+       "https://openalex.org/I162096671"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Ana Maria Montes",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0003-5416-9434",
+     "observed_orcids": [
+      "https://orcid.org/0009-0003-5416-9434"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I162096671",
+      "display_name": "Universidad de Los Andes",
+      "ror": "https://ror.org/02mhbdp94",
+      "country_code": "CO",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I162096671"
+      ]
+     }
+    ],
+    "countries": [
+     "CO"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/visualization",
+      "display_name": "Visualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing – original draft"
+     }
+    ],
+    "raw_author_name": "Ana Maria Montes",
+    "raw_affiliation_strings": [
+     "Department of Industrial Engineering, University of Los Andes, Bogotá 111711, Colombia"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0003-5416-9434",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Industrial Engineering, University of Los Andes, Bogotá 111711, Colombia",
+      "institution_ids": [
+       "https://openalex.org/I162096671"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5079499172",
+     "display_name": "César Augusto Marín Moreno",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7354-7838",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7354-7838"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/funding-acquisition",
+      "display_name": "Funding acquisition"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/project-administration",
+      "display_name": "Project administration"
+     }
+    ],
+    "raw_author_name": "Cesar Marín",
+    "raw_affiliation_strings": [
+     "Integra S.A., Pereira 660003, Colombia"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-7354-7838",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Integra S.A., Pereira 660003, Colombia",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5064244634",
+     "display_name": "Rubén Iván Bolaños",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0910-6579",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0910-6579"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/funding-acquisition",
+      "display_name": "Funding acquisition"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/project-administration",
+      "display_name": "Project administration"
+     }
+    ],
+    "raw_author_name": "Ruben Bolaños",
+    "raw_affiliation_strings": [
+     "Integra S.A., Pereira 660003, Colombia"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-0910-6579",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Integra S.A., Pereira 660003, Colombia",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5030554215",
+     "display_name": "David Álvarez‐Martínez",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-8411-1936",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-8411-1936"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I162096671",
+      "display_name": "Universidad de Los Andes",
+      "ror": "https://ror.org/02mhbdp94",
+      "country_code": "CO",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I162096671"
+      ]
+     }
+    ],
+    "countries": [
+     "CO"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/funding-acquisition",
+      "display_name": "Funding acquisition"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/project-administration",
+      "display_name": "Project administration"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/supervision",
+      "display_name": "Supervision"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "David Álvarez-Martínez",
+    "raw_affiliation_strings": [
+     "Department of Industrial Engineering, University of Los Andes, Bogotá 111711, Colombia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Industrial Engineering, University of Los Andes, Bogotá 111711, Colombia",
+      "institution_ids": [
+       "https://openalex.org/I162096671"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.3390/robotics14050055",
+   "doi": "https://doi.org/10.3390/robotics14050055",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/robotics14050055",
+   "pdf_url": "https://www.mdpi.com/2218-6581/14/5/55/pdf?version=1745832558",
+   "source": {
+    "id": "https://openalex.org/S4210232487",
+    "display_name": "Robotics",
+    "issn_l": "2218-6581",
+    "issn": [
+     "2218-6581"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "norway-1",
+     "poland-20",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Robotics",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://www.mdpi.com/2218-6581/14/5/55/pdf?version=1745832558",
+   "publishedVersion"
+  ]
+ ]
+}

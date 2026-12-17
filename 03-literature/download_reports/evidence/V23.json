@@ -1,0 +1,224 @@
+{
+ "id": "V23",
+ "checked": "2026-12-07T02:40:55+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1109/tmech.2020.2999743",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=Robust+trajectory+generation+for+multi-axis+vibration+avoidance&rows=5",
+ "record": {
+  "title": [
+   "Robust Trajectory Generation for Multi-Axis Vibration Avoidance"
+  ],
+  "author": [
+   {
+    "given": "Alper",
+    "family": "Dumanli",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Burak",
+    "family": "Sencer",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/tmech.2020.2999743",
+  "published-print": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": [
+   "IEEE/ASME Transactions on Mechatronics"
+  ],
+  "page": "1-1",
+  "type": "journal-article",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "URL": "https://doi.org/10.1109/tmech.2020.2999743",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/3516/4785241/09107504.pdf?arnumber=9107504",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W3033386793",
+  "title": "Robust Trajectory Generation for Multi-Axis Vibration Avoidance",
+  "publication_year": 2020,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5060490090",
+     "display_name": "Alper Dumanli",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-0970-1041",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-0970-1041"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I131249849",
+      "display_name": "Oregon State University",
+      "ror": "https://ror.org/00ysfqy60",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I131249849"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Alper Dumanli",
+    "raw_affiliation_strings": [
+     "School of Mechanical, Industrial and Manufacturing Engineering, Oregon State University, Corvallis, OR, USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Mechanical, Industrial and Manufacturing Engineering, Oregon State University, Corvallis, OR, USA",
+      "institution_ids": [
+       "https://openalex.org/I131249849"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5049704098",
+     "display_name": "Burak Sencer",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-0754-031X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-0754-031X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I131249849",
+      "display_name": "Oregon State University",
+      "ror": "https://ror.org/00ysfqy60",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I131249849"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Burak Sencer",
+    "raw_affiliation_strings": [
+     "School of Mechanical, Industrial and Manufacturing Engineering, Oregon State University, Corvallis, OR, USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Mechanical, Industrial and Manufacturing Engineering, Oregon State University, Corvallis, OR, USA",
+      "institution_ids": [
+       "https://openalex.org/I131249849"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/tmech.2020.2999743",
+   "doi": "https://doi.org/10.1109/tmech.2020.2999743",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/tmech.2020.2999743",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S13961689",
+    "display_name": "IEEE/ASME Transactions on Mechatronics",
+    "issn_l": "1083-4435",
+    "issn": [
+     "1083-4435",
+     "1941-014X"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "jufo-3",
+     "norway-2",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE/ASME Transactions on Mechatronics",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

@@ -1,0 +1,302 @@
+{
+ "id": "D24",
+ "checked": "2026-12-07T02:39:49+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1109/tmech.2024.3477006",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "A Receding Horizon Online Trajectory Generation Method for Time-Efficient Path Tracking with Dynamic Factors"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0003-2474-7451",
+    "authenticated-orcid": false,
+    "given": "Shiyu",
+    "family": "Zhang",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "School of Intelligent Engineering and Automation, Beijing University of Posts and Telecommunications, Beijing, China"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-0334-2554",
+    "authenticated-orcid": false,
+    "given": "Da",
+    "family": "Sun",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Center for Applied Autonomous Sensor Systems, &#x00D6;rebro University, &#x00D6;rebro, Sweden"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-8119-0843",
+    "authenticated-orcid": false,
+    "given": "Qianfang",
+    "family": "Liao",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Center for Applied Autonomous Sensor Systems, &#x00D6;rebro University, &#x00D6;rebro, Sweden"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/tmech.2024.3477006",
+  "published-print": {
+   "date-parts": [
+    [
+     2025,
+     10
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     10
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     10
+    ]
+   ]
+  },
+  "container-title": [
+   "IEEE/ASME Transactions on Mechatronics"
+  ],
+  "volume": "30",
+  "issue": "5",
+  "page": "3277-3288",
+  "type": "journal-article",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "URL": "https://doi.org/10.1109/tmech.2024.3477006",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx8/3516/11207545/10733982.pdf?arnumber=10733982",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W4403722104",
+  "title": "A Receding Horizon Online Trajectory Generation Method for Time-Efficient Path Tracking with Dynamic Factors",
+  "publication_year": 2024,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5100409623",
+     "display_name": "Shiyu Zhang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2474-7451",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2474-7451",
+      "https://orcid.org/0009-0009-1433-737X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I139759216",
+      "display_name": "Beijing University of Posts and Telecommunications",
+      "ror": "https://ror.org/04w9fbh59",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I139759216"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Shiyu Zhang",
+    "raw_affiliation_strings": [
+     "School of Intelligent Engineering and Automation, Beijing University of Posts and Telecommunications, Beijing, China"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-2474-7451",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Intelligent Engineering and Automation, Beijing University of Posts and Telecommunications, Beijing, China",
+      "institution_ids": [
+       "https://openalex.org/I139759216"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5022623158",
+     "display_name": "Da Ming Sun",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0334-2554",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0334-2554"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I26437253",
+      "display_name": "Örebro University",
+      "ror": "https://ror.org/05kytsw45",
+      "country_code": "SE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I26437253"
+      ]
+     }
+    ],
+    "countries": [
+     "SE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Da Sun",
+    "raw_affiliation_strings": [
+     "Center for Applied Autonomous Sensor Systems, Örebro University, Örebro, Sweden"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-0334-2554",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Center for Applied Autonomous Sensor Systems, Örebro University, Örebro, Sweden",
+      "institution_ids": [
+       "https://openalex.org/I26437253"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5029221586",
+     "display_name": "Qianfang Liao",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-8119-0843",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-8119-0843"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I26437253",
+      "display_name": "Örebro University",
+      "ror": "https://ror.org/05kytsw45",
+      "country_code": "SE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I26437253"
+      ]
+     }
+    ],
+    "countries": [
+     "SE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Qianfang Liao",
+    "raw_affiliation_strings": [
+     "Center for Applied Autonomous Sensor Systems, Örebro University, Örebro, Sweden"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-8119-0843",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Center for Applied Autonomous Sensor Systems, Örebro University, Örebro, Sweden",
+      "institution_ids": [
+       "https://openalex.org/I26437253"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/tmech.2024.3477006",
+   "doi": "https://doi.org/10.1109/tmech.2024.3477006",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/tmech.2024.3477006",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S13961689",
+    "display_name": "IEEE/ASME Transactions on Mechatronics",
+    "issn_l": "1083-4435",
+    "issn": [
+     "1083-4435",
+     "1941-014X"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "jufo-3",
+     "norway-2",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE/ASME Transactions on Mechatronics",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

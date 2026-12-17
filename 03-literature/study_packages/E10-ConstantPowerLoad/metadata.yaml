@@ -1,0 +1,88 @@
+record:
+  id: handoff-v1.1-E10
+  title: 'Constant power loads and their effects in DC distributed power systems:
+    A review'
+  author: Suresh Singh; Aditya R. Gautam; Deepak Fulwani
+  year: '2017'
+  doi: 10.1016/j.rser.2017.01.027
+  source_file: 03-literature/pending/canonical_candidates.csv
+  chapter: '5'
+  verified: 著录交叉核对，引用前核原文
+  notes: Crossref题名匹配，待人工与全文核验；全文未审读
+  original_record: '{"id": "handoff-v1.1-E10", "title": "Constant power loads and
+    their effects in DC distributed power systems: A review", "author": "Suresh Singh;
+    Aditya R. Gautam; Deepak Fulwani", "year": "2017", "doi": "10.1016/j.rser.2017.01.027",
+    "source_file": "03-literature/pending/canonical_candidates.csv", "chapter": "5",
+    "verified": "待核验，禁直接作为正式引文", "notes": "Crossref题名匹配，待人工与全文核验；全文未审读"}'
+  ref_id: E10
+  priority: P0
+  topic: 机电耦合
+  section: 第五章 5.2.3–5.2.5 / 5.3.2 / 5.4.3
+  plan_title: 'Constant power loads and their effects in DC distributed power systems:
+    A review'
+  plan_link: https://www.sciencedirect.com/science/article/pii/S1364032117300412
+  week: '7'
+  deliverable: 按PPT完成推导、边界、对照矩阵及复现任务
+  resources: https://doi.org/10.3390/en10101656 | https://doi.org/10.1007/s40565-014-0066-y
+  code: ''
+  reading_status: 待阅读
+  fulltext_review: 未登记
+  cited: 未登记
+  venue: Renewable and Sustainable Energy Reviews
+  publisher_url: https://doi.org/10.1016/j.rser.2017.01.027
+  metadata_status: 著录交叉核对
+  bib_key: MPTOMPE10
+  download_status: 未取得可验证全文
+  oa_url: ''
+  pdf_path: ''
+  pdf_version: ''
+  source_type: ''
+  sha256: ''
+  bytes: ''
+  downloaded: ''
+  failure: '未取得可验证全文。HTTP Error 403: Forbidden | HTML 或非 PDF，检查公开全文入口'
+  next_step: 核题名作者年份后，经学校馆藏或作者公开稿补齐
+  note_path: study_packages/E10-ConstantPowerLoad/reading_note.md
+  evidence: download_reports/evidence/E10.json
+  package: study_packages/E10-ConstantPowerLoad/README.md
+  metadata_basis: Crossref + OpenAlex
+  online_year: ''
+  access_checked: '2026-12-07T02:32:55+00:00'
+  file_status: 缺全文
+resources:
+- id: E10
+  label: E11：恒功率负载稳定性与补偿（开放文章，相关）
+  url: https://doi.org/10.3390/en10101656
+  checked: '2026-12-07T02:32:49+00:00'
+  status: 入口受限，E11 已由机构库取得
+  title: ''
+  local: ''
+  sha256: ''
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: 'HTTP Error 403: Forbidden'
+  kind: 其他
+  origin: 第三方
+- id: E10
+  label: E13：主动稳定化方法综述（相关）
+  url: https://doi.org/10.1007/s40565-014-0066-y
+  checked: '2026-12-07T02:32:51+00:00'
+  status: 验证页，E13 已由机构库取得
+  title: Client Challenge
+  local: ''
+  sha256: ''
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: https://link.springer.com/10.1007/s40565-014-0066-y
+  kind: 其他
+  origin: 第三方

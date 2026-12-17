@@ -1,0 +1,498 @@
+{
+ "id": "V11",
+ "checked": "2026-12-07T02:32:55+00:00",
+ "events": [
+  [
+   "https://doi.org/10.2139/ssrn.6499393",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://doi.org/10.1016/j.ymssp.2026.114670",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ],
+  [
+   "https://papers.ssrn.com/sol3/Delivery.cfm/7125bc51-a81e-4b81-baa5-619d7f135a01-MECA.pdf?abstractid=6499393&mirid=1",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://doi.org/10.2139/ssrn.6499393",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://doi.org/10.1016/j.ymssp.2026.114670",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 3,
+ "record": {
+  "title": [
+   "Trajectory generation for NURBS toolpath via reparameterization function with low residual vibration"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0009-0007-8585-5356",
+    "authenticated-orcid": false,
+    "given": "Hexiong",
+    "family": "Li",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-4762-3101",
+    "authenticated-orcid": false,
+    "given": "Xin",
+    "family": "Jiang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yifei",
+    "family": "Hu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yizhang",
+    "family": "Luo",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1016/j.ymssp.2026.114670",
+  "published-print": {
+   "date-parts": [
+    [
+     2026,
+     8
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     8
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     8
+    ]
+   ]
+  },
+  "container-title": [
+   "Mechanical Systems and Signal Processing"
+  ],
+  "volume": "258",
+  "page": "114670",
+  "article-number": "114670",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "URL": "https://doi.org/10.1016/j.ymssp.2026.114670",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0888327026008277?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0888327026008277?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W7167885374",
+  "title": "Trajectory generation for NURBS toolpath via reparameterization function with low residual vibration",
+  "publication_year": 2026,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5065859286",
+     "display_name": "Hui Li",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9198-3951",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9198-3951",
+      "https://orcid.org/0009-0001-7191-0998",
+      "https://orcid.org/0009-0004-0699-6053",
+      "https://orcid.org/0009-0001-8913-0762",
+      "https://orcid.org/0009-0002-3675-0420",
+      "https://orcid.org/0009-0003-5826-6805",
+      "https://orcid.org/0009-0004-1780-9508",
+      "https://orcid.org/0009-0005-8789-6288",
+      "https://orcid.org/0009-0006-7611-9544",
+      "https://orcid.org/0009-0007-5907-2104",
+      "https://orcid.org/0009-0009-3827-385X",
+      "https://orcid.org/0009-0009-5438-0778",
+      "https://orcid.org/0009-0009-8524-5608",
+      "https://orcid.org/0000-0001-5363-6676",
+      "https://orcid.org/0000-0001-5914-8833",
+      "https://orcid.org/0000-0002-1348-6973",
+      "https://orcid.org/0000-0002-4762-9442",
+      "https://orcid.org/0000-0002-5312-2832",
+      "https://orcid.org/0000-0002-6636-9842",
+      "https://orcid.org/0000-0002-6800-1101",
+      "https://orcid.org/0000-0002-7685-282X",
+      "https://orcid.org/0000-0002-7919-8093",
+      "https://orcid.org/0000-0002-9485-3041",
+      "https://orcid.org/0000-0003-1322-2684",
+      "https://orcid.org/0000-0003-4813-3227",
+      "https://orcid.org/0000-0003-4990-0109",
+      "https://orcid.org/0009-0000-2366-7287",
+      "https://orcid.org/0009-0000-3214-8374",
+      "https://orcid.org/0009-0000-3462-5699",
+      "https://orcid.org/0009-0000-4397-7979",
+      "https://orcid.org/0009-0000-7262-382X",
+      "https://orcid.org/0009-0000-7438-894X",
+      "https://orcid.org/0009-0000-9190-7350",
+      "https://orcid.org/0009-0001-1048-0330",
+      "https://orcid.org/0009-0001-2405-5570",
+      "https://orcid.org/0009-0001-4515-7808",
+      "https://orcid.org/0009-0001-6372-0705",
+      "https://orcid.org/0009-0001-6445-5413",
+      "https://orcid.org/0009-0002-0146-1418",
+      "https://orcid.org/0009-0002-0386-5627",
+      "https://orcid.org/0009-0002-1129-5994",
+      "https://orcid.org/0009-0002-3712-3066",
+      "https://orcid.org/0009-0002-3812-8950",
+      "https://orcid.org/0009-0002-4051-5319",
+      "https://orcid.org/0009-0002-4257-8276",
+      "https://orcid.org/0009-0002-7806-4883",
+      "https://orcid.org/0009-0003-0650-3346",
+      "https://orcid.org/0009-0003-1741-1930",
+      "https://orcid.org/0009-0003-2165-9760",
+      "https://orcid.org/0009-0003-3703-0799",
+      "https://orcid.org/0009-0003-3727-3336",
+      "https://orcid.org/0009-0003-3971-6380",
+      "https://orcid.org/0009-0003-4909-0318",
+      "https://orcid.org/0009-0003-5289-8449",
+      "https://orcid.org/0009-0003-5521-9069",
+      "https://orcid.org/0009-0003-7728-2704",
+      "https://orcid.org/0009-0003-8154-6573",
+      "https://orcid.org/0009-0003-8950-2428",
+      "https://orcid.org/0009-0003-9245-7023",
+      "https://orcid.org/0009-0004-0782-6400",
+      "https://orcid.org/0009-0004-0938-4650",
+      "https://orcid.org/0009-0004-3665-9744",
+      "https://orcid.org/0009-0004-4216-8087",
+      "https://orcid.org/0009-0004-5978-3246",
+      "https://orcid.org/0009-0004-6901-4467",
+      "https://orcid.org/0009-0004-6945-8092",
+      "https://orcid.org/0009-0004-7562-9062",
+      "https://orcid.org/0009-0004-8151-1132",
+      "https://orcid.org/0009-0004-8658-535X",
+      "https://orcid.org/0009-0005-0274-3996",
+      "https://orcid.org/0009-0005-0911-2310",
+      "https://orcid.org/0009-0005-2385-082X",
+      "https://orcid.org/0009-0005-2597-376X",
+      "https://orcid.org/0009-0005-3521-1304",
+      "https://orcid.org/0009-0005-3584-2376",
+      "https://orcid.org/0009-0005-4055-4520",
+      "https://orcid.org/0009-0005-4326-4369",
+      "https://orcid.org/0009-0005-6912-7514",
+      "https://orcid.org/0009-0005-7033-8415",
+      "https://orcid.org/0009-0005-9193-323X",
+      "https://orcid.org/0009-0005-9701-5704",
+      "https://orcid.org/0009-0006-0618-7859",
+      "https://orcid.org/0009-0006-0897-9454",
+      "https://orcid.org/0009-0006-1173-7675",
+      "https://orcid.org/0009-0006-1381-3133",
+      "https://orcid.org/0009-0006-4150-7889",
+      "https://orcid.org/0009-0006-4182-1915",
+      "https://orcid.org/0009-0006-8699-6508",
+      "https://orcid.org/0009-0006-9201-104X",
+      "https://orcid.org/0009-0006-9747-8474",
+      "https://orcid.org/0009-0007-0044-7282",
+      "https://orcid.org/0009-0007-0567-7458",
+      "https://orcid.org/0009-0007-1798-9934",
+      "https://orcid.org/0009-0007-3450-4652",
+      "https://orcid.org/0009-0007-6243-3863",
+      "https://orcid.org/0009-0007-6489-273X",
+      "https://orcid.org/0009-0007-6906-4909",
+      "https://orcid.org/0009-0007-8455-456X",
+      "https://orcid.org/0009-0007-8482-550X",
+      "https://orcid.org/0009-0007-8585-5356",
+      "https://orcid.org/0009-0007-8868-1558",
+      "https://orcid.org/0009-0007-8873-1156",
+      "https://orcid.org/0009-0007-9485-0952",
+      "https://orcid.org/0009-0008-0743-6444",
+      "https://orcid.org/0009-0008-1633-8029",
+      "https://orcid.org/0009-0008-3253-6391",
+      "https://orcid.org/0009-0008-4456-8163",
+      "https://orcid.org/0009-0008-5056-5524",
+      "https://orcid.org/0009-0008-6524-7641",
+      "https://orcid.org/0009-0008-7380-9122",
+      "https://orcid.org/0009-0008-8429-8110",
+      "https://orcid.org/0009-0009-0685-3489",
+      "https://orcid.org/0009-0009-2335-9474",
+      "https://orcid.org/0009-0009-2405-7451",
+      "https://orcid.org/0009-0009-3380-8069",
+      "https://orcid.org/0009-0009-4344-5820",
+      "https://orcid.org/0009-0009-4898-0304",
+      "https://orcid.org/0009-0009-6783-6113"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4610292",
+      "display_name": "Xiangtan University",
+      "ror": "https://ror.org/00xsfaz62",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4610292"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Hexiong Li",
+    "raw_affiliation_strings": [
+     "National Center for Applied Mathematics in Hunan, Xiangtan 411105, China",
+     "School of Mathematics and Computational Science Xiangtan University, Xiangtan 411105, China"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0007-8585-5356",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "National Center for Applied Mathematics in Hunan, Xiangtan 411105, China",
+      "institution_ids": []
+     },
+     {
+      "raw_affiliation_string": "School of Mathematics and Computational Science Xiangtan University, Xiangtan 411105, China",
+      "institution_ids": [
+       "https://openalex.org/I4610292"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5029039847",
+     "display_name": "Xin Jiang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-4762-3101",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-4762-3101"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I82880672",
+      "display_name": "Beihang University",
+      "ror": "https://ror.org/00wk2mp56",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I82880672"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Xin Jiang",
+    "raw_affiliation_strings": [
+     "Beijing Key Laboratory of Artificial Intelligence Innovation and Application in the Machine Tool Industry, School of Artificial Intelligence, Beihang University, Beijing, China",
+     "Zhengzhou Aerotropolis Institute of Artificial Intelligence, Zhengzhou, Henan 451162, China"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-4762-3101",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Beijing Key Laboratory of Artificial Intelligence Innovation and Application in the Machine Tool Industry, School of Artificial Intelligence, Beihang University, Beijing, China",
+      "institution_ids": [
+       "https://openalex.org/I82880672"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Zhengzhou Aerotropolis Institute of Artificial Intelligence, Zhengzhou, Henan 451162, China",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5100654814",
+     "display_name": "Yifei Hu",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9997-8436",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9997-8436"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4396570619",
+      "display_name": "Great Bay University",
+      "ror": "https://ror.org/01hdgge16",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4396570619"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Yifei Hu",
+    "raw_affiliation_strings": [
+     "School of Advanced Engineering, Great Bay University, Dongguan 523000, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Advanced Engineering, Great Bay University, Dongguan 523000, China",
+      "institution_ids": [
+       "https://openalex.org/I4396570619"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5005066604",
+     "display_name": "Yizhang Luo",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I82880672",
+      "display_name": "Beihang University",
+      "ror": "https://ror.org/00wk2mp56",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I82880672"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yizhang Luo",
+    "raw_affiliation_strings": [
+     "Beijing Key Laboratory of Artificial Intelligence Innovation and Application in the Machine Tool Industry, School of Artificial Intelligence, Beihang University, Beijing, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Beijing Key Laboratory of Artificial Intelligence Innovation and Application in the Machine Tool Industry, School of Artificial Intelligence, Beihang University, Beijing, China",
+      "institution_ids": [
+       "https://openalex.org/I82880672"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1016/j.ymssp.2026.114670",
+   "doi": "https://doi.org/10.1016/j.ymssp.2026.114670",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1016/j.ymssp.2026.114670",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S128368299",
+    "display_name": "Mechanical Systems and Signal Processing",
+    "issn_l": "0888-3270",
+    "issn": [
+     "0888-3270",
+     "1096-1216"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "jufo-3",
+     "norway-1",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Mechanical Systems and Signal Processing",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://papers.ssrn.com/sol3/Delivery.cfm/7125bc51-a81e-4b81-baa5-619d7f135a01-MECA.pdf?abstractid=6499393&mirid=1",
+   "版本待核"
+  ]
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "id": "E08",
+ "checked": "2026-12-07T02:43:57+00:00",
+ "events": [
+  [
+   "https://hal.science/hal-04116010/document",
+   "OK"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Optimization of energy consumption in industrial robots, a review"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-4358-7513",
+    "authenticated-orcid": false,
+    "given": "Mohsen",
+    "family": "Soori",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Behrooz",
+    "family": "Arezoo",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Roza",
+    "family": "Dastres",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1016/j.cogr.2023.05.003",
+  "published-print": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": [
+   "Cognitive Robotics"
+  ],
+  "volume": "3",
+  "page": "142-157",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "URL": "https://doi.org/10.1016/j.cogr.2023.05.003",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S2667241323000174?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S2667241323000174?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W4378070988",
+  "title": "Optimization of energy consumption in industrial robots, a review",
+  "publication_year": 2023,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5026973918",
+     "display_name": "Mohsen Soori",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4358-7513",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4358-7513"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210165134",
+      "display_name": "University of Kyrenia",
+      "ror": "https://ror.org/05wyxj832",
+      "country_code": "CY",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4210165134"
+      ]
+     }
+    ],
+    "countries": [
+     "CY"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Mohsen Soori",
+    "raw_affiliation_strings": [
+     "Department of Aeronautical Engineering, University of Kyrenia, Kyrenia, North Cyprus, Via Mersin 10, Turkey"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-4358-7513",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Aeronautical Engineering, University of Kyrenia, Kyrenia, North Cyprus, Via Mersin 10, Turkey",
+      "institution_ids": [
+       "https://openalex.org/I4210165134"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5016076814",
+     "display_name": "Behrooz Arezoo",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3054-4696",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3054-4696"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I158248296",
+      "display_name": "Amirkabir University of Technology",
+      "ror": "https://ror.org/04gzbav43",
+      "country_code": "IR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I158248296"
+      ]
+     }
+    ],
+    "countries": [
+     "IR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Behrooz Arezoo",
+    "raw_affiliation_strings": [
+     "CAD/CAPP/CAM Research Center, Department of Mechanical Engineering, Amirkabir University of Technology (Tehran Polytechnic), 424 Hafez Avenue, Tehran, 15875-4413, Iran"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "CAD/CAPP/CAM Research Center, Department of Mechanical Engineering, Amirkabir University of Technology (Tehran Polytechnic), 424 Hafez Avenue, Tehran, 15875-4413, Iran",
+      "institution_ids": [
+       "https://openalex.org/I158248296"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5028028753",
+     "display_name": "Roza Dastres",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0278-5003",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0278-5003"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I16197041",
+      "display_name": "Cyprus International University",
+      "ror": "https://ror.org/04mk5mk38",
+      "country_code": "CY",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I16197041"
+      ]
+     }
+    ],
+    "countries": [
+     "CY"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Roza Dastres",
+    "raw_affiliation_strings": [
+     "Department of Computer Engineering, Cyprus International University, North Cyprus, Via Mersin 10, Turkey"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Computer Engineering, Cyprus International University, North Cyprus, Via Mersin 10, Turkey",
+      "institution_ids": [
+       "https://openalex.org/I16197041"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1016/j.cogr.2023.05.003",
+   "doi": "https://doi.org/10.1016/j.cogr.2023.05.003",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.cogr.2023.05.003",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210183939",
+    "display_name": "Cognitive Robotics",
+    "issn_l": "2667-2413",
+    "issn": [
+     "2667-2413"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Cognitive Robotics",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://hal.science/hal-04116010/document",
+   "submittedVersion"
+  ],
+  [
+   "https://zenodo.org/records/7966999/files/Energyrobot,%20m.%20Soori.pdf",
+   "submittedVersion"
+  ],
+  [
+   "https://zenodo.org/records/7999774/files/1-s2.0-S2667241323000174-main.pdf",
+   "版本待核"
+  ]
+ ],
+ "path": "papers/E-electromechanical/E08_2023_soori_OptimizationOfEnergyConsumptionInIndustrial_0e4d63dd.pdf",
+ "sha256": "0e4d63ddaea7bea41f45daf4bb8c6c1a574711fc12759f0ad91b117eb172e4d4",
+ "size": 3673562,
+ "pages": 17,
+ "downloaded": "2026-12-07T02:44:31+00:00",
+ "version": "submittedVersion",
+ "url": "https://hal.science/hal-04116010/document",
+ "source": "https://hal.science/hal-04116010/document"
+}

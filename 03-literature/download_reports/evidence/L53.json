@@ -1,0 +1,252 @@
+{
+ "id": "L53",
+ "checked": "2026-12-07T02:47:27+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1016/j.conengprac.2007.11.003",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "http://www.nt.ntnu.no/users/skoge/prost/proceedings/ifac2005/Fullpapers/03088.pdf",
+   "Command '['curl.exe', '-fsSL', '--proto', '=https', '--max-time', '30', '--max-filesize', '42000000', '-w', '\\n%{url_effective}', 'http://www.nt.ntnu.no/users/skoge/prost/proceedings/ifac2005/Fullpapers/03088.pdf']' returned non-zero exit status 1."
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=Iterative+nonlinear+model+predictive+control.+Stability%2C+robustness+and+applications&rows=5",
+ "record": {
+  "title": [
+   "Iterative nonlinear model predictive control. Stability, robustness and applications"
+  ],
+  "author": [
+   {
+    "given": "José R.",
+    "family": "Cueli",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Carlos",
+    "family": "Bordons",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1016/j.conengprac.2007.11.003",
+  "published-print": {
+   "date-parts": [
+    [
+     2008,
+     9
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2008,
+     9
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2008,
+     9
+    ]
+   ]
+  },
+  "container-title": [
+   "Control Engineering Practice"
+  ],
+  "volume": "16",
+  "issue": "9",
+  "page": "1023-1034",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "URL": "https://doi.org/10.1016/j.conengprac.2007.11.003",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0967066107001918?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0967066107001918?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2029269644",
+  "title": "Iterative nonlinear model predictive control. Stability, robustness and applications",
+  "publication_year": 2008,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5079736328",
+     "display_name": "J.R. Cueli",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I79238269",
+      "display_name": "Universidad de Sevilla",
+      "ror": "https://ror.org/03yxnpp24",
+      "country_code": "ES",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I79238269"
+      ]
+     }
+    ],
+    "countries": [
+     "ES"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "José R. Cueli",
+    "raw_affiliation_strings": [
+     "Departamento de Ingenieria de Sistemas y Automatica, Escuela Superior de Ingenieros, Universidad de Sevilla, Camino de los descubrimientos s/n, 41092 Sevilla, Spain",
+     "Departamento de Ingeniería de Sistemas y Automática Escuela Superior de Ingenieros, Universidad de Sevilla Camino de los Descubrimientos s/n – 41092 Sevilla Spain"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Departamento de Ingenieria de Sistemas y Automatica, Escuela Superior de Ingenieros, Universidad de Sevilla, Camino de los descubrimientos s/n, 41092 Sevilla, Spain",
+      "institution_ids": [
+       "https://openalex.org/I79238269"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Departamento de Ingeniería de Sistemas y Automática Escuela Superior de Ingenieros, Universidad de Sevilla Camino de los Descubrimientos s/n – 41092 Sevilla Spain",
+      "institution_ids": [
+       "https://openalex.org/I79238269"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5035860204",
+     "display_name": "Carlos Bordons",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-5060-7888",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-5060-7888"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I79238269",
+      "display_name": "Universidad de Sevilla",
+      "ror": "https://ror.org/03yxnpp24",
+      "country_code": "ES",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I79238269"
+      ]
+     }
+    ],
+    "countries": [
+     "ES"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Carlos Bordons",
+    "raw_affiliation_strings": [
+     "Departamento de Ingenieria de Sistemas y Automatica, Escuela Superior de Ingenieros, Universidad de Sevilla, Camino de los descubrimientos s/n, 41092 Sevilla, Spain",
+     "Departamento de Ingeniería de Sistemas y Automática Escuela Superior de Ingenieros, Universidad de Sevilla Camino de los Descubrimientos s/n – 41092 Sevilla Spain"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Departamento de Ingenieria de Sistemas y Automatica, Escuela Superior de Ingenieros, Universidad de Sevilla, Camino de los descubrimientos s/n, 41092 Sevilla, Spain",
+      "institution_ids": [
+       "https://openalex.org/I79238269"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Departamento de Ingeniería de Sistemas y Automática Escuela Superior de Ingenieros, Universidad de Sevilla Camino de los Descubrimientos s/n – 41092 Sevilla Spain",
+      "institution_ids": [
+       "https://openalex.org/I79238269"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1016/j.conengprac.2007.11.003",
+   "doi": "https://doi.org/10.1016/j.conengprac.2007.11.003",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1016/j.conengprac.2007.11.003",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S105928092",
+    "display_name": "Control Engineering Practice",
+    "issn_l": "0967-0661",
+    "issn": [
+     "0967-0661",
+     "1873-6939"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-c",
+     "jufo-2",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Control Engineering Practice",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

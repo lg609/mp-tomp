@@ -1,0 +1,323 @@
+{
+ "id": "E09",
+ "checked": "2026-12-07T02:34:40+00:00",
+ "events": [
+  [
+   "https://www.mdpi.com/2218-6581/9/4/89/pdf?version=1604564765",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://doi.org/10.3390/robotics9040089",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "http://hdl.handle.net/11390/1193834",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://www.mdpi.com/2218-6581/9/4/89",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "On the Trajectory Planning for Energy Efficiency in Industrial Robotic Systems †"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-9226-5361",
+    "authenticated-orcid": false,
+    "given": "Giovanni",
+    "family": "Carabin",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Faculty of Science and Technology, Free University of Bozen-Bolzano, 39100 Bolzano, Italy"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-0770-0275",
+    "authenticated-orcid": false,
+    "given": "Lorenzo",
+    "family": "Scalera",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Polytechnic Department of Engineering and Architecture, University of Udine, 33100 Udine, Italy"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.3390/robotics9040089",
+  "published-online": {
+   "date-parts": [
+    [
+     2020,
+     10,
+     26
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2020,
+     10,
+     26
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     10,
+     26
+    ]
+   ]
+  },
+  "container-title": [
+   "Robotics"
+  ],
+  "volume": "9",
+  "issue": "4",
+  "page": "89",
+  "type": "journal-article",
+  "publisher": "MDPI AG",
+  "URL": "https://doi.org/10.3390/robotics9040089",
+  "link": [
+   {
+    "URL": "https://www.mdpi.com/2218-6581/9/4/89/pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W3096697817",
+  "title": "On the Trajectory Planning for Energy Efficiency in Industrial Robotic Systems †",
+  "publication_year": 2020,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5043361575",
+     "display_name": "Giovanni Carabin",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9226-5361",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9226-5361"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I171543936",
+      "display_name": "Free University of Bozen-Bolzano",
+      "ror": "https://ror.org/012ajp527",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I171543936"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/data-curation",
+      "display_name": "Data curation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/software",
+      "display_name": "Software"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing – original draft"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Giovanni Carabin",
+    "raw_affiliation_strings": [
+     "Faculty of Science and Technology, Free University of Bozen-Bolzano, 39100 Bolzano, Italy"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-9226-5361",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Faculty of Science and Technology, Free University of Bozen-Bolzano, 39100 Bolzano, Italy",
+      "institution_ids": [
+       "https://openalex.org/I171543936"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5075963224",
+     "display_name": "Lorenzo Scalera",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0770-0275",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0770-0275"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I129043915",
+      "display_name": "University of Udine",
+      "ror": "https://ror.org/05ht0mh31",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I129043915"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/data-curation",
+      "display_name": "Data curation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/software",
+      "display_name": "Software"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing – original draft"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Lorenzo Scalera",
+    "raw_affiliation_strings": [
+     "Polytechnic Department of Engineering and Architecture, University of Udine, 33100 Udine, Italy"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-0770-0275",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Polytechnic Department of Engineering and Architecture, University of Udine, 33100 Udine, Italy",
+      "institution_ids": [
+       "https://openalex.org/I129043915"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.3390/robotics9040089",
+   "doi": "https://doi.org/10.3390/robotics9040089",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/robotics9040089",
+   "pdf_url": "https://www.mdpi.com/2218-6581/9/4/89/pdf?version=1604564765",
+   "source": {
+    "id": "https://openalex.org/S4210232487",
+    "display_name": "Robotics",
+    "issn_l": "2218-6581",
+    "issn": [
+     "2218-6581"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "norway-1",
+     "poland-20",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Robotics",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://www.mdpi.com/2218-6581/9/4/89/pdf?version=1604564765",
+   "publishedVersion"
+  ]
+ ]
+}

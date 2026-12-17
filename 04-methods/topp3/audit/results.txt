@@ -1,0 +1,369 @@
+Start testing: Dec 10 09:45 中国标准时间
+----------------------------------------------------------
+1/1 Testing: topp3_test
+1/1 Test: topp3_test
+Command: "D:/data/phd/论文/大论文/01-多物理约束时间最优运动规划/.workflow-tests/t3d10/Release/test_topp3.exe"
+Directory: D:/data/phd/论文/大论文/01-多物理约束时间最优运动规划/.workflow-tests/t3d10
+"topp3_test" start time: Dec 10 09:45 中国标准时间
+Output:
+----------------------------------------------------------
+analytic coarse: OK T=1.56118146 solve_s=0.2702509 states=588041 edges=4722771 sample-validated discrete optimum; not continuous-domain certificate
+  max_sd=1.25 max_acc_ratio=0.555555556 max_jerk_ratio=0.925925926 max_torque_ratio=0 max_torque_rate_ratio=0 inverse_error_s=8.93951579e-12
+  analytic_T=1.4736126 relative_gap=0.0594246128
+analytic refined: OK T=1.58525486 solve_s=1.3882789 states=2935296 edges=28819378 sample-validated discrete optimum; not continuous-domain certificate
+  max_sd=1.19351547 max_acc_ratio=0.583193833 max_jerk_ratio=0.994596165 max_torque_ratio=0 max_torque_rate_ratio=0 inverse_error_s=5.40856249e-12
+  analytic_T=1.4736126 relative_gap=0.0757609314
+curved dynamics: OK T=1.87664631 solve_s=0.5409839 states=697410 edges=3307661 sample-validated discrete optimum; not continuous-domain certificate
+  max_sd=0.836660027 max_acc_ratio=0.994606888 max_jerk_ratio=0.990501741 max_torque_ratio=0.630137727 max_torque_rate_ratio=0.865219127 inverse_error_s=3.13593596e-12
+moving boundaries: OK T=1.34195621 solve_s=0.6055405 states=697410 edges=9665424 sample-validated discrete optimum; not continuous-domain certificate
+  max_sd=1.1003244 max_acc_ratio=0.439914258 max_jerk_ratio=0.976064154 max_torque_ratio=0 max_torque_rate_ratio=0 inverse_error_s=2.22044605e-16
+All tests passed.
+<end of output>
+Test time =   3.09 sec
+----------------------------------------------------------
+Test Passed.
+"topp3_test" end time: Dec 10 09:45 中国标准时间
+"topp3_test" time elapsed: 00:00:03
+----------------------------------------------------------
+
+End testing: Dec 10 09:45 中国标准时间
+
+Start testing: Dec 10 09:48 中国标准时间
+----------------------------------------------------------
+1/9 Testing: counterexamples
+1/9 Test: counterexamples
+Command: "D:/data/phd/论文/大论文/01-多物理约束时间最优运动规划/.workflow-tests/t3extra/Release/audit.exe"
+Directory: D:/data/phd/论文/大论文/01-多物理约束时间最优运动规划/.workflow-tests/t3extra
+"counterexamples" start time: Dec 10 09:48 中国标准时间
+Output:
+----------------------------------------------------------
+OK sample-validated discrete optimum; not continuous-domain certificate T=1.6431106686999 solve=0.0788625 states=155730 tested=917857 feasible=102190
+missed MVC s=0.500244140625 v=1.1764047903807 cap=0
+INVALID_INPUT zero velocity with nonzero acceleration unsupported, or invalid boundary T=0 solve=1.1e-06 states=0 tested=0 feasible=0
+NO_GRID_PATH no feasible path in this lattice (not proof of continuous infeasibility) T=0 solve=0.0009239 states=155730 tested=0 feasible=0
+VALIDATION_FAILED dense constraint check failed at s=0.500488 T=0 solve=0.0634808 states=155730 tested=917857 feasible=102190
+RESOURCE_LIMIT terminal search limit T=0 solve=0.0005358 states=155730 tested=2 feasible=1
+OK sample-validated discrete optimum; not continuous-domain certificate T=1.5774098933687 solve=0.102018 states=358179 tested=1743121 feasible=143880
+exact_endpoint_lookup=0 stored_end=0.99999999999999989
+NO_GRID_PATH no feasible path in this lattice (not proof of continuous infeasibility) T=0 solve=5.6700000000000003e-05 states=1125 tested=1 feasible=0
+zero coefficient residual rejection OK
+<end of output>
+Test time =   0.32 sec
+----------------------------------------------------------
+Test Passed.
+"counterexamples" end time: Dec 10 09:48 中国标准时间
+"counterexamples" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/9 Testing: prepare
+2/9 Test: prepare
+Command: "D:/data/phd/论文/大论文/01-多物理约束时间最优运动规划/.thesis-venv/Scripts/python.exe" "D:/data/phd/论文/大论文/01-多物理约束时间最优运动规划/04-methods/topp3/audit/model.py" "prepare" "D:/data/phd/论文/大论文/01-多物理约束时间最优运动规划/.workflow-tests/t3extra" "D:/WorkSpace/aral/core/calibration/build/aubo-description-codex/urdf/aubo_i5.urdf"
+Directory: D:/data/phd/论文/大论文/01-多物理约束时间最优运动规划/.workflow-tests/t3extra
+"prepare" start time: Dec 10 09:48 中国标准时间
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   1.35 sec
+----------------------------------------------------------
+Test Passed.
+"prepare" end time: Dec 10 09:48 中国标准时间
+"prepare" time elapsed: 00:00:01
+----------------------------------------------------------
+
+3/9 Testing: MoveJ
+3/9 Test: MoveJ
+Command: "D:/data/phd/论文/大论文/01-多物理约束时间最优运动规划/.workflow-tests/t3extra/Release/audit.exe" "MoveJ"
+Directory: D:/data/phd/论文/大论文/01-多物理约束时间最优运动规划/.workflow-tests/t3extra
+"MoveJ" start time: Dec 10 09:48 中国标准时间
+Output:
+----------------------------------------------------------
+OK sample-validated discrete optimum; not continuous-domain certificate T=1.6431106686999 solve=0.1417794 states=155730 tested=917857 feasible=102190
+OK sample-validated discrete optimum; not continuous-domain certificate T=1.6431106686999 solve=0.1359008 states=155730 tested=917857 feasible=102190
+OK sample-validated discrete optimum; not continuous-domain certificate T=1.6431106686999 solve=0.136091 states=155730 tested=917857 feasible=102190
+jump=1.1102230246252e-16 inverse_s=7.9818818221611e-11 pva_us_p50_p99_max=4.3 4.8 62.6
+<end of output>
+Test time =   0.60 sec
+----------------------------------------------------------
+Test Passed.
+"MoveJ" end time: Dec 10 09:48 中国标准时间
+"MoveJ" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/9 Testing: MoveL
+4/9 Test: MoveL
+Command: "D:/data/phd/论文/大论文/01-多物理约束时间最优运动规划/.workflow-tests/t3extra/Release/audit.exe" "MoveL"
+Directory: D:/data/phd/论文/大论文/01-多物理约束时间最优运动规划/.workflow-tests/t3extra
+"MoveL" start time: Dec 10 09:48 中国标准时间
+Output:
+----------------------------------------------------------
+OK sample-validated discrete optimum; not continuous-domain certificate T=1.6431106686999 solve=0.1403542 states=155730 tested=917857 feasible=102190
+OK sample-validated discrete optimum; not continuous-domain certificate T=1.6431106686999 solve=0.1417492 states=155730 tested=917857 feasible=102190
+OK sample-validated discrete optimum; not continuous-domain certificate T=1.6431106686999 solve=0.1378922 states=155730 tested=917857 feasible=102190
+jump=1.1102230246252e-16 inverse_s=7.9818818221611e-11 pva_us_p50_p99_max=4.3 4.7 49.9
+<end of output>
+Test time =   0.62 sec
+----------------------------------------------------------
+Test Passed.
+"MoveL" end time: Dec 10 09:48 中国标准时间
+"MoveL" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/9 Testing: Curve
+5/9 Test: Curve
+Command: "D:/data/phd/论文/大论文/01-多物理约束时间最优运动规划/.workflow-tests/t3extra/Release/audit.exe" "Curve"
+Directory: D:/data/phd/论文/大论文/01-多物理约束时间最优运动规划/.workflow-tests/t3extra
+"Curve" start time: Dec 10 09:48 中国标准时间
+Output:
+----------------------------------------------------------
+OK sample-validated discrete optimum; not continuous-domain certificate T=1.6431106686999 solve=0.1402237 states=155730 tested=917857 feasible=102190
+OK sample-validated discrete optimum; not continuous-domain certificate T=1.6431106686999 solve=0.1387645 states=155730 tested=917857 feasible=102190
+OK sample-validated discrete optimum; not continuous-domain certificate T=1.6431106686999 solve=0.1389157 states=155730 tested=917857 feasible=102190
+jump=1.1102230246252e-16 inverse_s=7.9818818221611e-11 pva_us_p50_p99_max=4.3 4.7 56.5
+<end of output>
+Test time =   0.60 sec
+----------------------------------------------------------
+Test Passed.
+"Curve" end time: Dec 10 09:48 中国标准时间
+"Curve" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/9 Testing: ZeroTangent
+6/9 Test: ZeroTangent
+Command: "D:/data/phd/论文/大论文/01-多物理约束时间最优运动规划/.workflow-tests/t3extra/Release/audit.exe" "ZeroTangent"
+Directory: D:/data/phd/论文/大论文/01-多物理约束时间最优运动规划/.workflow-tests/t3extra
+"ZeroTangent" start time: Dec 10 09:48 中国标准时间
+Output:
+----------------------------------------------------------
+OK sample-validated discrete optimum; not continuous-domain certificate T=1.7260953269521 solve=0.0851132 states=155730 tested=394299 feasible=54894
+OK sample-validated discrete optimum; not continuous-domain certificate T=1.7260953269521 solve=0.0843786 states=155730 tested=394299 feasible=54894
+OK sample-validated discrete optimum; not continuous-domain certificate T=1.7260953269521 solve=0.0844271 states=155730 tested=394299 feasible=54894
+jump=1.1102230246252e-16 inverse_s=1.7333245949658e-11 pva_us_p50_p99_max=4.3 4.7 65.4
+<end of output>
+Test time =   0.43 sec
+----------------------------------------------------------
+Test Passed.
+"ZeroTangent" end time: Dec 10 09:48 中国标准时间
+"ZeroTangent" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/9 Testing: TightJ
+7/9 Test: TightJ
+Command: "D:/data/phd/论文/大论文/01-多物理约束时间最优运动规划/.workflow-tests/t3extra/Release/audit.exe" "TightJ"
+Directory: D:/data/phd/论文/大论文/01-多物理约束时间最优运动规划/.workflow-tests/t3extra
+"TightJ" start time: Dec 10 09:48 中国标准时间
+Output:
+----------------------------------------------------------
+OK sample-validated discrete optimum; not continuous-domain certificate T=1.7260953269521 solve=0.0909289 states=155730 tested=491735 feasible=44297
+OK sample-validated discrete optimum; not continuous-domain certificate T=1.7260953269521 solve=0.0898908 states=155730 tested=491735 feasible=44297
+OK sample-validated discrete optimum; not continuous-domain certificate T=1.7260953269521 solve=0.0902859 states=155730 tested=491735 feasible=44297
+jump=1.1102230246252e-16 inverse_s=1.7333245949658e-11 pva_us_p50_p99_max=4.3 4.7 112.3
+<end of output>
+Test time =   0.45 sec
+----------------------------------------------------------
+Test Passed.
+"TightJ" end time: Dec 10 09:48 中国标准时间
+"TightJ" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/9 Testing: replay
+8/9 Test: replay
+Command: "D:/data/phd/论文/大论文/01-多物理约束时间最优运动规划/.thesis-venv/Scripts/python.exe" "D:/data/phd/论文/大论文/01-多物理约束时间最优运动规划/04-methods/topp3/audit/model.py" "check" "D:/data/phd/论文/大论文/01-多物理约束时间最优运动规划/.workflow-tests/t3extra" "D:/WorkSpace/aral/core/calibration/build/aubo-description-codex/urdf/aubo_i5.urdf"
+Directory: D:/data/phd/论文/大论文/01-多物理约束时间最优运动规划/.workflow-tests/t3extra
+"replay" start time: Dec 10 09:48 中国标准时间
+Output:
+----------------------------------------------------------
+{
+  "model_sha256": "588a88af60b2fba287d41c639752e1455975d2e6e2e909057f5eeebbb001f981",
+  "numpy": "2.2.6",
+  "MoveJ": {
+    "samples": 4128,
+    "min_margin_rad_s_rad_s2_rad_s3_Nm": [
+      2.184658272699985,
+      2.9999999999999973,
+      16.952752998899747,
+      11.364025386959984
+    ],
+    "max_utilization": [
+      0.1585817775766503,
+      0.2500000000000006,
+      0.1523623500550126,
+      0.4327061595259496
+    ],
+    "mid_tangent_norm": 0.5032891812864644
+  },
+  "MoveL": {
+    "samples": 4128,
+    "min_margin_rad_s_rad_s2_rad_s3_Nm": [
+      2.29077743824072,
+      3.1915632582069664,
+      17.11155057517989,
+      11.564403564480967
+    ],
+    "max_utilization": [
+      0.11771012238456321,
+      0.20210918544825845,
+      0.14442247124100555,
+      0.41599370046769724
+    ],
+    "mid_tangent_norm": 0.3190287189789239,
+    "max_position_m_rotation_Frobenius_mixed_J_cond": [
+      1.4365307425432754e-14,
+      3.273394498424014e-14,
+      15.724873398701893
+    ]
+  },
+  "Curve": {
+    "samples": 4128,
+    "min_margin_rad_s_rad_s2_rad_s3_Nm": [
+      2.2763682876658717,
+      3.1504023093905498,
+      16.95495442302316,
+      11.553290505039975
+    ],
+    "max_utilization": [
+      0.12325978752662471,
+      0.21239942265236256,
+      0.15225227884884207,
+      0.4166374746347078
+    ],
+    "mid_tangent_norm": 0.3345880942275379,
+    "max_position_m_rotation_Frobenius_mixed_J_cond": [
+      3.672823745641992e-14,
+      3.315577483360446e-14,
+      15.318439337485005
+    ]
+  },
+  "ZeroTangent": {
+    "samples": 4128,
+    "min_margin_rad_s_rad_s2_rad_s3_Nm": [
+      2.163394174150728,
+      2.309718472981204,
+      4.724987369133448,
+      11.286703578709735
+    ],
+    "max_utilization": [
+      0.16677161679605307,
+      0.42257038175469896,
+      0.7637506315433276,
+      0.4433770180415726
+    ],
+    "mid_tangent_norm": 3.212940164695817e-16
+  },
+  "TightJ": {
+    "samples": 4128,
+    "min_margin_rad_s_rad_s2_rad_s3_Nm": [
+      2.1930449299934365,
+      3.124999999999998,
+      0.19511388567679777,
+      11.380478667508816
+    ],
+    "max_utilization": [
+      0.15535166769625772,
+      0.21875000000000053,
+      0.9219544457292809,
+      0.42988380779081603
+    ],
+    "mid_tangent_norm": 0.5032891812864644
+  }
+}
+<end of output>
+Test time =   2.40 sec
+----------------------------------------------------------
+Test Passed.
+"replay" end time: Dec 10 09:48 中国标准时间
+"replay" time elapsed: 00:00:02
+----------------------------------------------------------
+
+9/9 Testing: topp3_test
+9/9 Test: topp3_test
+Command: "D:/data/phd/论文/大论文/01-多物理约束时间最优运动规划/.workflow-tests/t3extra/original/Release/test_topp3.exe"
+Directory: D:/data/phd/论文/大论文/01-多物理约束时间最优运动规划/.workflow-tests/t3extra/original
+"topp3_test" start time: Dec 10 09:48 中国标准时间
+Output:
+----------------------------------------------------------
+analytic coarse: OK T=1.56118146 solve_s=0.2636807 states=588041 edges=4722771 sample-validated discrete optimum; not continuous-domain certificate
+  max_sd=1.25 max_acc_ratio=0.555555556 max_jerk_ratio=0.925925926 max_torque_ratio=0 max_torque_rate_ratio=0 inverse_error_s=8.93951579e-12
+  analytic_T=1.4736126 relative_gap=0.0594246128
+analytic refined: OK T=1.58525486 solve_s=1.3772056 states=2935296 edges=28819378 sample-validated discrete optimum; not continuous-domain certificate
+  max_sd=1.19351547 max_acc_ratio=0.583193833 max_jerk_ratio=0.994596165 max_torque_ratio=0 max_torque_rate_ratio=0 inverse_error_s=5.40856249e-12
+  analytic_T=1.4736126 relative_gap=0.0757609314
+curved dynamics: OK T=1.87664631 solve_s=0.5173755 states=697410 edges=3307661 sample-validated discrete optimum; not continuous-domain certificate
+  max_sd=0.836660027 max_acc_ratio=0.994606888 max_jerk_ratio=0.990501741 max_torque_ratio=0.630137727 max_torque_rate_ratio=0.865219127 inverse_error_s=3.13593596e-12
+moving boundaries: OK T=1.34195621 solve_s=0.5808992 states=697410 edges=9665424 sample-validated discrete optimum; not continuous-domain certificate
+  max_sd=1.1003244 max_acc_ratio=0.439914258 max_jerk_ratio=0.976064154 max_torque_ratio=0 max_torque_rate_ratio=0 inverse_error_s=2.22044605e-16
+All tests passed.
+<end of output>
+Test time =   2.82 sec
+----------------------------------------------------------
+Test Passed.
+"topp3_test" end time: Dec 10 09:48 中国标准时间
+"topp3_test" time elapsed: 00:00:02
+----------------------------------------------------------
+
+End testing: Dec 10 09:48 中国标准时间
+
+repeat1.txt
+analytic coarse: OK T=1.56118146 solve_s=0.2617611 states=588041 edges=4722771 sample-validated discrete optimum; not continuous-domain certificate
+  max_sd=1.25 max_acc_ratio=0.555555556 max_jerk_ratio=0.925925926 max_torque_ratio=0 max_torque_rate_ratio=0 inverse_error_s=8.93951579e-12
+  analytic_T=1.4736126 relative_gap=0.0594246128
+analytic refined: OK T=1.58525486 solve_s=1.372669 states=2935296 edges=28819378 sample-validated discrete optimum; not continuous-domain certificate
+  max_sd=1.19351547 max_acc_ratio=0.583193833 max_jerk_ratio=0.994596165 max_torque_ratio=0 max_torque_rate_ratio=0 inverse_error_s=5.40856249e-12
+  analytic_T=1.4736126 relative_gap=0.0757609314
+curved dynamics: OK T=1.87664631 solve_s=0.5186605 states=697410 edges=3307661 sample-validated discrete optimum; not continuous-domain certificate
+  max_sd=0.836660027 max_acc_ratio=0.994606888 max_jerk_ratio=0.990501741 max_torque_ratio=0.630137727 max_torque_rate_ratio=0.865219127 inverse_error_s=3.13593596e-12
+moving boundaries: OK T=1.34195621 solve_s=0.5705773 states=697410 edges=9665424 sample-validated discrete optimum; not continuous-domain certificate
+  max_sd=1.1003244 max_acc_ratio=0.439914258 max_jerk_ratio=0.976064154 max_torque_ratio=0 max_torque_rate_ratio=0 inverse_error_s=2.22044605e-16
+All tests passed.
+
+repeat2.txt
+analytic coarse: OK T=1.56118146 solve_s=0.2637721 states=588041 edges=4722771 sample-validated discrete optimum; not continuous-domain certificate
+  max_sd=1.25 max_acc_ratio=0.555555556 max_jerk_ratio=0.925925926 max_torque_ratio=0 max_torque_rate_ratio=0 inverse_error_s=8.93951579e-12
+  analytic_T=1.4736126 relative_gap=0.0594246128
+analytic refined: OK T=1.58525486 solve_s=1.3737084 states=2935296 edges=28819378 sample-validated discrete optimum; not continuous-domain certificate
+  max_sd=1.19351547 max_acc_ratio=0.583193833 max_jerk_ratio=0.994596165 max_torque_ratio=0 max_torque_rate_ratio=0 inverse_error_s=5.40856249e-12
+  analytic_T=1.4736126 relative_gap=0.0757609314
+curved dynamics: OK T=1.87664631 solve_s=0.5196296 states=697410 edges=3307661 sample-validated discrete optimum; not continuous-domain certificate
+  max_sd=0.836660027 max_acc_ratio=0.994606888 max_jerk_ratio=0.990501741 max_torque_ratio=0.630137727 max_torque_rate_ratio=0.865219127 inverse_error_s=3.13593596e-12
+moving boundaries: OK T=1.34195621 solve_s=0.5723228 states=697410 edges=9665424 sample-validated discrete optimum; not continuous-domain certificate
+  max_sd=1.1003244 max_acc_ratio=0.439914258 max_jerk_ratio=0.976064154 max_torque_ratio=0 max_torque_rate_ratio=0 inverse_error_s=2.22044605e-16
+All tests passed.
+
+repeat3.txt
+analytic coarse: OK T=1.56118146 solve_s=0.2640828 states=588041 edges=4722771 sample-validated discrete optimum; not continuous-domain certificate
+  max_sd=1.25 max_acc_ratio=0.555555556 max_jerk_ratio=0.925925926 max_torque_ratio=0 max_torque_rate_ratio=0 inverse_error_s=8.93951579e-12
+  analytic_T=1.4736126 relative_gap=0.0594246128
+analytic refined: OK T=1.58525486 solve_s=1.385996 states=2935296 edges=28819378 sample-validated discrete optimum; not continuous-domain certificate
+  max_sd=1.19351547 max_acc_ratio=0.583193833 max_jerk_ratio=0.994596165 max_torque_ratio=0 max_torque_rate_ratio=0 inverse_error_s=5.40856249e-12
+  analytic_T=1.4736126 relative_gap=0.0757609314
+curved dynamics: OK T=1.87664631 solve_s=0.5240358 states=697410 edges=3307661 sample-validated discrete optimum; not continuous-domain certificate
+  max_sd=0.836660027 max_acc_ratio=0.994606888 max_jerk_ratio=0.990501741 max_torque_ratio=0.630137727 max_torque_rate_ratio=0.865219127 inverse_error_s=3.13593596e-12
+moving boundaries: OK T=1.34195621 solve_s=0.5771069 states=697410 edges=9665424 sample-validated discrete optimum; not continuous-domain certificate
+  max_sd=1.1003244 max_acc_ratio=0.439914258 max_jerk_ratio=0.976064154 max_torque_ratio=0 max_torque_rate_ratio=0 inverse_error_s=2.22044605e-16
+All tests passed.
+
+repeat4.txt
+analytic coarse: OK T=1.56118146 solve_s=0.2637609 states=588041 edges=4722771 sample-validated discrete optimum; not continuous-domain certificate
+  max_sd=1.25 max_acc_ratio=0.555555556 max_jerk_ratio=0.925925926 max_torque_ratio=0 max_torque_rate_ratio=0 inverse_error_s=8.93951579e-12
+  analytic_T=1.4736126 relative_gap=0.0594246128
+analytic refined: OK T=1.58525486 solve_s=2.6452985 states=2935296 edges=28819378 sample-validated discrete optimum; not continuous-domain certificate
+  max_sd=1.19351547 max_acc_ratio=0.583193833 max_jerk_ratio=0.994596165 max_torque_ratio=0 max_torque_rate_ratio=0 inverse_error_s=5.40856249e-12
+  analytic_T=1.4736126 relative_gap=0.0757609314
+curved dynamics: OK T=1.87664631 solve_s=1.6585498 states=697410 edges=3307661 sample-validated discrete optimum; not continuous-domain certificate
+  max_sd=0.836660027 max_acc_ratio=0.994606888 max_jerk_ratio=0.990501741 max_torque_ratio=0.630137727 max_torque_rate_ratio=0.865219127 inverse_error_s=3.13593596e-12
+moving boundaries: OK T=1.34195621 solve_s=0.8841917 states=697410 edges=9665424 sample-validated discrete optimum; not continuous-domain certificate
+  max_sd=1.1003244 max_acc_ratio=0.439914258 max_jerk_ratio=0.976064154 max_torque_ratio=0 max_torque_rate_ratio=0 inverse_error_s=2.22044605e-16
+All tests passed.
+
+repeat5.txt
+analytic coarse: OK T=1.56118146 solve_s=0.1551673 states=588041 edges=4722771 sample-validated discrete optimum; not continuous-domain certificate
+  max_sd=1.25 max_acc_ratio=0.555555556 max_jerk_ratio=0.925925926 max_torque_ratio=0 max_torque_rate_ratio=0 inverse_error_s=8.93951579e-12
+  analytic_T=1.4736126 relative_gap=0.0594246128
+analytic refined: OK T=1.58525486 solve_s=0.7979429 states=2935296 edges=28819378 sample-validated discrete optimum; not continuous-domain certificate
+  max_sd=1.19351547 max_acc_ratio=0.583193833 max_jerk_ratio=0.994596165 max_torque_ratio=0 max_torque_rate_ratio=0 inverse_error_s=5.40856249e-12
+  analytic_T=1.4736126 relative_gap=0.0757609314
+curved dynamics: OK T=1.87664631 solve_s=0.2992302 states=697410 edges=3307661 sample-validated discrete optimum; not continuous-domain certificate
+  max_sd=0.836660027 max_acc_ratio=0.994606888 max_jerk_ratio=0.990501741 max_torque_ratio=0.630137727 max_torque_rate_ratio=0.865219127 inverse_error_s=3.13593596e-12
+moving boundaries: OK T=1.34195621 solve_s=0.3333897 states=697410 edges=9665424 sample-validated discrete optimum; not continuous-domain certificate
+  max_sd=1.1003244 max_acc_ratio=0.439914258 max_jerk_ratio=0.976064154 max_torque_ratio=0 max_torque_rate_ratio=0 inverse_error_s=2.22044605e-16
+All tests passed.
+

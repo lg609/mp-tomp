@@ -1,0 +1,250 @@
+{
+ "id": "V18",
+ "checked": "2026-12-07T02:34:12+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1007/s12206-026-0251-8",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Design of an adaptive multi-frequency input shaping controller with a wide band for industrial robotic arms"
+  ],
+  "author": [
+   {
+    "given": "Cong-Hung",
+    "family": "Nguyen",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Kyoung-Su",
+    "family": "Park",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1007/s12206-026-0251-8",
+  "published-print": {
+   "date-parts": [
+    [
+     2026,
+     3
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     10
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     3
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     3
+    ]
+   ]
+  },
+  "container-title": [
+   "Journal of Mechanical Science and Technology"
+  ],
+  "volume": "40",
+  "issue": "3",
+  "page": "2127-2137",
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC",
+  "URL": "https://doi.org/10.1007/s12206-026-0251-8",
+  "link": [
+   {
+    "URL": "https://link.springer.com/content/pdf/10.1007/s12206-026-0251-8.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://link.springer.com/article/10.1007/s12206-026-0251-8",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://link.springer.com/content/pdf/10.1007/s12206-026-0251-8.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W7134917803",
+  "title": "Design of an adaptive multi-frequency input shaping controller with a wide band for industrial robotic arms",
+  "publication_year": 2026,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5128763111",
+     "display_name": "Cong-Hung Nguyen",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3302-9681",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3302-9681"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I12832649",
+      "display_name": "Gachon University",
+      "ror": "https://ror.org/03ryywt80",
+      "country_code": "KR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I12832649"
+      ]
+     }
+    ],
+    "countries": [
+     "KR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Cong-Hung Nguyen",
+    "raw_affiliation_strings": [
+     "Department of Mechanical Engineering, Gachon University, 1342, Seongnamdaero, Sujeong-gu, Seongnam-si, Gyeonggi-do, 13120, Korea"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mechanical Engineering, Gachon University, 1342, Seongnamdaero, Sujeong-gu, Seongnam-si, Gyeonggi-do, 13120, Korea",
+      "institution_ids": [
+       "https://openalex.org/I12832649"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5128720486",
+     "display_name": "Kyoung-Su Park",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I12832649",
+      "display_name": "Gachon University",
+      "ror": "https://ror.org/03ryywt80",
+      "country_code": "KR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I12832649"
+      ]
+     }
+    ],
+    "countries": [
+     "KR"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Kyoung-Su Park",
+    "raw_affiliation_strings": [
+     "Department of Mechanical Engineering, Gachon University, 1342, Seongnamdaero, Sujeong-gu, Seongnam-si, Gyeonggi-do, 13120, Korea"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mechanical Engineering, Gachon University, 1342, Seongnamdaero, Sujeong-gu, Seongnam-si, Gyeonggi-do, 13120, Korea",
+      "institution_ids": [
+       "https://openalex.org/I12832649"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1007/s12206-026-0251-8",
+   "doi": "https://doi.org/10.1007/s12206-026-0251-8",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1007/s12206-026-0251-8",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S11422300",
+    "display_name": "Journal of Mechanical Science and Technology",
+    "issn_l": "1738-494X",
+    "issn": [
+     "1738-494X",
+     "1976-3824"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-d",
+     "jufo-1",
+     "kci-registered",
+     "norway-1",
+     "poland-70",
+     "russia-white-list-2"
+    ],
+    "host_organization": "https://openalex.org/P4310319900",
+    "host_organization_name": "Springer Science+Business Media",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319900",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Springer Science+Business Media",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of Mechanical Science and Technology",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

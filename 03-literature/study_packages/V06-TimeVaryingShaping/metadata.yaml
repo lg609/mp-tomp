@@ -1,0 +1,150 @@
+record:
+  id: handoff-v1.1-V06
+  title: Vibration control of industrial robot arms by multi-mode time-varying input
+    shaping
+  author: Dan Kielsholm Thomsen; Rune Søe-Knudsen; Ole Balling; Xuping Zhang
+  year: '2021'
+  doi: 10.1016/j.mechmachtheory.2020.104072
+  source_file: 03-literature/pending/canonical_candidates.csv
+  chapter: '4'
+  verified: 著录交叉核对，引用前核原文
+  notes: Crossref题名匹配，待人工与全文核验；全文未审读
+  original_record: '{"id": "handoff-v1.1-V06", "title": "Vibration control of industrial
+    robot arms by multi-mode time-varying input shaping", "author": "Dan Kielsholm
+    Thomsen; Rune Søe-Knudsen; Ole Balling; Xuping Zhang", "year": "2021", "doi":
+    "10.1016/j.mechmachtheory.2020.104072", "source_file": "03-literature/pending/canonical_candidates.csv",
+    "chapter": "4", "verified": "待核验，禁直接作为正式引文", "notes": "Crossref题名匹配，待人工与全文核验；全文未审读"}'
+  ref_id: V06
+  priority: P0
+  topic: 振动
+  section: 第四章 4.2.3 / 4.3.3–4.3.4 / 4.5.3
+  plan_title: Vibration control of industrial robot arms by multi-mode time-varying
+    input shaping
+  plan_link: https://www.sciencedirect.com/science/article/pii/S0094114X20302925
+  week: '4'
+  deliverable: 按PPT完成推导、边界、对照矩阵及复现任务
+  resources: https://mpe.au.dk/en/research/examples-of-research-projects/vibration-analysis-and-control-of-ur-robot-manipulators-with-the-consideration-of-link-and-joint-flexibility
+    | https://pure.au.dk/portal/en/publications/vibration-control-of-industrial-robot-arms-by-multi-mode-time-var/
+    | https://pure.au.dk/portal/en/publications/generating-vibration-free-rest-to-rest-trajectories-for-configura/
+    | https://www.scitepress.org/PublishedPapers/2019/78345/pdf/index.html | https://www.scitepress.org/Papers/2019/78345/78345.pdf
+  code: ''
+  reading_status: 待阅读
+  fulltext_review: 未登记
+  cited: 未登记
+  venue: Mechanism and Machine Theory
+  publisher_url: https://doi.org/10.1016/j.mechmachtheory.2020.104072
+  metadata_status: 著录交叉核对
+  bib_key: MPTOMPV06
+  download_status: 未取得可验证全文
+  oa_url: ''
+  pdf_path: ''
+  pdf_version: ''
+  source_type: ''
+  sha256: ''
+  bytes: ''
+  downloaded: ''
+  failure: 未取得可验证全文。HTML 或非 PDF，检查公开全文入口
+  next_step: 核题名作者年份后，经学校馆藏或作者公开稿补齐
+  note_path: study_packages/V06-TimeVaryingShaping/reading_note.md
+  evidence: download_reports/evidence/V06.json
+  package: study_packages/V06-TimeVaryingShaping/README.md
+  metadata_basis: Crossref + OpenAlex
+  online_year: ''
+  access_checked: '2026-12-07T02:32:55+00:00'
+  file_status: 缺全文
+resources:
+- id: V06
+  label: Aarhus 机器人振动研究项目
+  url: https://mpe.au.dk/en/research/examples-of-research-projects/vibration-analysis-and-control-of-ur-robot-manipulators-with-the-consideration-of-link-and-joint-flexibility
+  checked: '2026-12-07T02:49:30+00:00'
+  status: 可访问
+  title: Vibration analysis and control of UR robot manipulators with the consideration
+    of link and joint flexibility
+  local: ''
+  sha256: ''
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: https://mpe.au.dk/en/research/examples-of-research-projects/vibration-analysis-and-control-of-ur-robot-manipulators-with-the-consideration-of-link-and-joint-flexibility
+  kind: 其他
+  origin: 作者或团队相关，归属见说明
+- id: V06
+  label: Aarhus University 作者机构入口
+  url: https://pure.au.dk/portal/en/publications/vibration-control-of-industrial-robot-arms-by-multi-mode-time-var/
+  checked: '2026-12-07T02:32:38+00:00'
+  status: 可访问
+  title: Vibration control of industrial robot arms by multi-mode time-varying input
+    shaping - Aarhus University
+  local: ''
+  sha256: ''
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: https://pure.au.dk/portal/en/publications/vibration-control-of-industrial-robot-arms-by-multi-mode-time-var/
+  kind: 其他
+  origin: 作者或团队相关，归属见说明
+- id: V06
+  label: 同组：构型相关三段输入整形
+  url: https://pure.au.dk/portal/en/publications/generating-vibration-free-rest-to-rest-trajectories-for-configura/
+  checked: '2026-12-07T02:32:42+00:00'
+  status: 可访问
+  title: Generating Vibration Free Rest-to-Rest Trajectories for Configuration Dependent
+    Dynamic Systems via 3-Segmented Input Shaping - Aarhus University
+  local: ''
+  sha256: ''
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: https://pure.au.dk/portal/en/publications/generating-vibration-free-rest-to-rest-trajectories-for-configura/
+  kind: 其他
+  origin: 作者或团队相关，归属见说明
+- id: V06
+  label: 同组早期公开论文：UR Robots 时变整形（2019）
+  url: https://www.scitepress.org/PublishedPapers/2019/78345/pdf/index.html
+  checked: '2026-12-07T02:32:38+00:00'
+  status: 已有同站 2019 会议 PDF，非 V06 正文
+  title: ''
+  local: ''
+  sha256: ''
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: https://www.scitepress.org/PublishedPapers/2019/78345/pdf/index.html
+  kind: 其他
+  origin: 作者或团队相关，归属见说明
+- id: V06
+  label: 2019 前序会议论文 PDF
+  url: https://www.scitepress.org/Papers/2019/78345/78345.pdf
+  checked: '2026-12-07T02:34:14+00:00'
+  status: 可访问
+  title: Experimental Implementation of Time-varying Input Shaping on UR Robots∗ Dan
+    Kielsholm Thomsen1,2, Rune Søe-Knudsen2, David Brandt2 and Xuping Zhang1 1Aarhus
+    University Dept. of Engineering, Inge Lehmanns Gade 1
+  local: study_packages/V06-TimeVaryingShaping/supplementary/V06_78345_7c9652e6.pdf
+  sha256: 7c9652e681ae9ad194a9fea1c648f845942f16498041e821e842108476ff8f41
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: ''
+  kind: 其他
+  origin: 作者或团队相关，归属见说明

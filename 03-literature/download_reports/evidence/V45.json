@@ -1,0 +1,290 @@
+{
+ "id": "V45",
+ "checked": "2026-12-07T02:43:22+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1016/j.jsv.2015.11.002",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=Active+vibration+control+of+flexible+joint+manipulator+using+input+shaping+and+adaptive+parameter+auto+disturbance+rejection+controller&rows=5",
+ "record": {
+  "title": [
+   "Active vibration control of Flexible Joint Manipulator using Input Shaping and Adaptive Parameter Auto Disturbance Rejection Controller"
+  ],
+  "author": [
+   {
+    "given": "W.P.",
+    "family": "Li",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "B.",
+    "family": "Luo",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "H.",
+    "family": "Huang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1016/j.jsv.2015.11.002",
+  "published-print": {
+   "date-parts": [
+    [
+     2016,
+     2
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2016,
+     2
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2016,
+     2
+    ]
+   ]
+  },
+  "container-title": [
+   "Journal of Sound and Vibration"
+  ],
+  "volume": "363",
+  "page": "97-125",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "URL": "https://doi.org/10.1016/j.jsv.2015.11.002",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0022460X15008767?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0022460X15008767?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2220507999",
+  "title": "Active vibration control of Flexible Joint Manipulator using Input Shaping and Adaptive Parameter Auto Disturbance Rejection Controller",
+  "publication_year": 2015,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5042529299",
+     "display_name": "W.P. Li",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-6019-3196",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-6019-3196"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I82880672",
+      "display_name": "Beihang University",
+      "ror": "https://ror.org/00wk2mp56",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I82880672"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "W.P. Li",
+    "raw_affiliation_strings": [
+     "School of Astronautics, Beihang University, 37 Xueyuan Road, Beijing 100191, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Astronautics, Beihang University, 37 Xueyuan Road, Beijing 100191, China",
+      "institution_ids": [
+       "https://openalex.org/I82880672"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5112305917",
+     "display_name": "Biao Luo",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3353-2586",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3353-2586",
+      "https://orcid.org/0000-0002-3350-1755"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I82880672",
+      "display_name": "Beihang University",
+      "ror": "https://ror.org/00wk2mp56",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I82880672"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "B. Luo",
+    "raw_affiliation_strings": [
+     "School of Astronautics, Beihang University, 37 Xueyuan Road, Beijing 100191, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Astronautics, Beihang University, 37 Xueyuan Road, Beijing 100191, China",
+      "institution_ids": [
+       "https://openalex.org/I82880672"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5073749115",
+     "display_name": "Hai Long Huang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4995-8151",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4995-8151"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I82880672",
+      "display_name": "Beihang University",
+      "ror": "https://ror.org/00wk2mp56",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I82880672"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "H. Huang",
+    "raw_affiliation_strings": [
+     "School of Astronautics, Beihang University, 37 Xueyuan Road, Beijing 100191, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Astronautics, Beihang University, 37 Xueyuan Road, Beijing 100191, China",
+      "institution_ids": [
+       "https://openalex.org/I82880672"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1016/j.jsv.2015.11.002",
+   "doi": "https://doi.org/10.1016/j.jsv.2015.11.002",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1016/j.jsv.2015.11.002",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S99182027",
+    "display_name": "Journal of Sound and Vibration",
+    "issn_l": "0022-460X",
+    "issn": [
+     "0022-460X",
+     "1095-8568"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-a",
+     "jufo-2",
+     "norway-2",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of Sound and Vibration",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

@@ -1,0 +1,296 @@
+{
+ "id": "V24",
+ "checked": "2026-12-07T02:41:00+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1109/tmech.2014.2307473",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=Integrated+five-axis+trajectory+shaping+and+contour+error+compensation+for+high-speed+CNC+machine+tools&rows=5",
+ "record": {
+  "title": [
+   "Integrated Five-Axis Trajectory Shaping and Contour Error Compensation for High-Speed CNC Machine Tools"
+  ],
+  "author": [
+   {
+    "given": "Mohammad R.",
+    "family": "Khoshdarregi",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Svenja",
+    "family": "Tappe",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yusuf",
+    "family": "Altintas",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/tmech.2014.2307473",
+  "published-print": {
+   "date-parts": [
+    [
+     2014,
+     12
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2014,
+     12
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2014,
+     12
+    ]
+   ]
+  },
+  "container-title": [
+   "IEEE/ASME Transactions on Mechatronics"
+  ],
+  "volume": "19",
+  "issue": "6",
+  "page": "1859-1871",
+  "type": "journal-article",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "URL": "https://doi.org/10.1109/tmech.2014.2307473",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/3516/6828811/06763083.pdf?arnumber=6763083",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2059812374",
+  "title": "Integrated Five-Axis Trajectory Shaping and Contour Error Compensation for High-Speed CNC Machine Tools",
+  "publication_year": 2014,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5023494288",
+     "display_name": "Mohammad Rezayi Khoshdarregi",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I141945490",
+      "display_name": "University of British Columbia",
+      "ror": "https://ror.org/03rmrcq20",
+      "country_code": "CA",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I141945490"
+      ]
+     }
+    ],
+    "countries": [
+     "CA"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Mohammad R. Khoshdarregi",
+    "raw_affiliation_strings": [
+     "Manufacturing Automation Laboratory, The University of British Columbia, Vancouver, BC, Canada",
+     "Manufacturing Automation Laboratory , The University of British Columbia, Vancouver, Canada"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Manufacturing Automation Laboratory, The University of British Columbia, Vancouver, BC, Canada",
+      "institution_ids": [
+       "https://openalex.org/I141945490"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Manufacturing Automation Laboratory , The University of British Columbia, Vancouver, Canada",
+      "institution_ids": [
+       "https://openalex.org/I141945490"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5040648609",
+     "display_name": "Svenja Spindeldreier",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-2473-0759",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-2473-0759"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I114112103",
+      "display_name": "Leibniz University Hannover",
+      "ror": "https://ror.org/0304hq317",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I114112103"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Svenja Tappe",
+    "raw_affiliation_strings": [
+     "Institute of Mechatronic Systems, Leibniz Universität, Hanover, Germany"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute of Mechatronic Systems, Leibniz Universität, Hanover, Germany",
+      "institution_ids": [
+       "https://openalex.org/I114112103"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5019947194",
+     "display_name": "Yusuf Altıntaş",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-4723-1298",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-4723-1298"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I141945490",
+      "display_name": "University of British Columbia",
+      "ror": "https://ror.org/03rmrcq20",
+      "country_code": "CA",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I141945490"
+      ]
+     }
+    ],
+    "countries": [
+     "CA"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yusuf Altintas",
+    "raw_affiliation_strings": [
+     "Manufacturing Automation Laboratory, The University of British Columbia, Vancouver, BC, Canada",
+     "Manufacturing Automation Laboratory , The University of British Columbia, Vancouver, Canada"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Manufacturing Automation Laboratory, The University of British Columbia, Vancouver, BC, Canada",
+      "institution_ids": [
+       "https://openalex.org/I141945490"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Manufacturing Automation Laboratory , The University of British Columbia, Vancouver, Canada",
+      "institution_ids": [
+       "https://openalex.org/I141945490"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/tmech.2014.2307473",
+   "doi": "https://doi.org/10.1109/tmech.2014.2307473",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/tmech.2014.2307473",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S13961689",
+    "display_name": "IEEE/ASME Transactions on Mechatronics",
+    "issn_l": "1083-4435",
+    "issn": [
+     "1083-4435",
+     "1941-014X"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "jufo-3",
+     "norway-2",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE/ASME Transactions on Mechatronics",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

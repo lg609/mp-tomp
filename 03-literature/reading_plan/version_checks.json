@@ -1,0 +1,62 @@
+{
+ "D04": {
+  "sha256": "b92e9469bd34474ac680860e606cda4518e046524bda0e04132e9529c34d2c07",
+  "version": "publishedVersion",
+  "basis": "期刊刊头和 DOI"
+ },
+ "D06": {
+  "sha256": "1e0a0a4ef712a8f736372a3d0ef558d89a961946797ec229de3d22dfcda246a9",
+  "version": "acceptedVersion",
+  "basis": "机构库封面明确注明作者稿"
+ },
+ "D23": {
+  "sha256": "1ad6f74857444536d880fbc868bfb4d201de8e7463aa7843da3d60c63f83591a",
+  "version": "publishedVersion",
+  "basis": "机构封面后为 Applied Sciences 排版稿"
+ },
+ "D29": {
+  "sha256": "7080f0b957ab7606a38e437b92c1e6f80a334bff7c70a40590c1cb8b595a7a5d",
+  "version": "版本待核",
+  "basis": "仅有机构库版本标签，首页未确认正式排版"
+ },
+ "E11": {
+  "sha256": "4e2d90125fc180eb97f0f04c7a59b50f5b031c065bccc1f3aa28dd2c4879cf4a",
+  "version": "publishedVersion",
+  "basis": "Energies 期刊排版"
+ },
+ "E13": {
+  "sha256": "55ffef0165adde7072fdda2f2e5017fa53f0da408ed4c9abbb94706a170e7e4c",
+  "version": "publishedVersion",
+  "basis": "卷期页码及 DOI 刊头"
+ },
+ "L19": {
+  "sha256": "09bafbdf509e985fd5add45f13a93f426d9083814dec3e78721711aac4ec035a",
+  "version": "publishedVersion",
+  "basis": "NeurIPS 官方论文集 PDF"
+ },
+ "L20": {
+  "sha256": "d75505c3c8fbb5cc3f30dff3bd356ee127364d4f079ee4213ecf999aefdce146",
+  "version": "publishedVersion",
+  "basis": "JMLR 期刊原文"
+ },
+ "L30": {
+  "sha256": "db5f22480d0c54a5421f932dba1afcd5ec3064d369c7fd595c4c81a110d7f9e4",
+  "version": "publishedVersion",
+  "basis": "PMLR 官方论文集，文件内页码与出版页码不同"
+ },
+ "L62": {
+  "sha256": "c28b33251be2b8ad560d3a175becdc4e964de9ca3f833d06d5c4fe1f0c2f97bc",
+  "version": "publishedVersion",
+  "basis": "期刊刊头页码"
+ },
+ "E18": {
+  "sha256": "5e6cc9f3fdf034c3808dfeb62a3a11e9a88c653d084c9d193dfe664e48321edc",
+  "version": "publishedVersion",
+  "basis": "中文期刊刊头和 DOI"
+ },
+ "V33": {
+  "sha256": "989d8e503fbc14dc0383028c00c8ca19bd5e6cf73da27bc2d965447b9ab02d63",
+  "version": "submittedVersion",
+  "basis": "第二页标为提交稿"
+ }
+}

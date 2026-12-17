@@ -1,0 +1,338 @@
+{
+ "id": "V17",
+ "checked": "2026-12-07T02:34:04+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1155/2010/143961",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Modeling of Configuration-Dependent Flexible Joints for a Parallel Robot"
+  ],
+  "author": [
+   {
+    "given": "Zili",
+    "family": "Zhou",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Mechanical and Materials Engineering, Queen's University, Kingston, ON, Canada, K7L 3N6"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Chris K.",
+    "family": "Mechefske",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Mechanical and Materials Engineering, Queen's University, Kingston, ON, Canada, K7L 3N6"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Fengfeng",
+    "family": "Xi",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Aerospace Engineering, Ryerson University, Toronto, ON, Canada, M5B 2K3"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1155/2010/143961",
+  "published-print": {
+   "date-parts": [
+    [
+     2010,
+     1
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2010,
+     1,
+     1
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2010,
+     1
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2010,
+     1
+    ]
+   ]
+  },
+  "container-title": [
+   "Advances in Mechanical Engineering"
+  ],
+  "volume": "2",
+  "article-number": "143961",
+  "type": "journal-article",
+  "publisher": "SAGE Publications",
+  "URL": "https://doi.org/10.1155/2010/143961",
+  "link": [
+   {
+    "URL": "https://journals.sagepub.com/doi/pdf/10.1155/2010/143961",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://journals.sagepub.com/doi/full-xml/10.1155/2010/143961",
+    "content-type": "application/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://journals.sagepub.com/doi/pdf/10.1155/2010/143961",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2037465599",
+  "title": "Modeling of Configuration-Dependent Flexible Joints for a Parallel Robot",
+  "publication_year": 2010,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5025006437",
+     "display_name": "Zili Zhou",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-5827-3317",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-5827-3317"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I204722609",
+      "display_name": "Queen's University",
+      "ror": "https://ror.org/02y72wh86",
+      "country_code": "CA",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I204722609"
+      ]
+     }
+    ],
+    "countries": [
+     "CA"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Zili Zhou",
+    "raw_affiliation_strings": [
+     "Department of Mechanical and Materials Engineering, Queen's University, Kingston, ON, Canada, K7L 3N6",
+     "#N#1 Department of Mechanical and Materials Engineering, Queen's University, Kingston, ON, Canada, K7L 3N6"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mechanical and Materials Engineering, Queen's University, Kingston, ON, Canada, K7L 3N6",
+      "institution_ids": [
+       "https://openalex.org/I204722609"
+      ]
+     },
+     {
+      "raw_affiliation_string": "#N#1 Department of Mechanical and Materials Engineering, Queen's University, Kingston, ON, Canada, K7L 3N6",
+      "institution_ids": [
+       "https://openalex.org/I204722609"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5077323266",
+     "display_name": "Chris K. Mechefske",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3509-0339",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3509-0339"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I204722609",
+      "display_name": "Queen's University",
+      "ror": "https://ror.org/02y72wh86",
+      "country_code": "CA",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I204722609"
+      ]
+     }
+    ],
+    "countries": [
+     "CA"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Chris K. Mechefske",
+    "raw_affiliation_strings": [
+     "Department of Mechanical and Materials Engineering, Queen's University, Kingston, ON, Canada, K7L 3N6",
+     "#N#1 Department of Mechanical and Materials Engineering, Queen's University, Kingston, ON, Canada, K7L 3N6"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mechanical and Materials Engineering, Queen's University, Kingston, ON, Canada, K7L 3N6",
+      "institution_ids": [
+       "https://openalex.org/I204722609"
+      ]
+     },
+     {
+      "raw_affiliation_string": "#N#1 Department of Mechanical and Materials Engineering, Queen's University, Kingston, ON, Canada, K7L 3N6",
+      "institution_ids": [
+       "https://openalex.org/I204722609"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5067337603",
+     "display_name": "Fengfeng Xi",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3176-2441",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3176-2441"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I530967",
+      "display_name": "Toronto Metropolitan University",
+      "ror": "https://ror.org/05g13zd79",
+      "country_code": "CA",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I530967"
+      ]
+     }
+    ],
+    "countries": [
+     "CA"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Fengfeng Xi",
+    "raw_affiliation_strings": [
+     "Department of Aerospace Engineering, Ryerson University, Toronto, ON, Canada, M5B 2K3",
+     "#N#2 Department of Aerospace Engineering, Ryerson University, Toronto, ON, Canada, M5B 2K3"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Aerospace Engineering, Ryerson University, Toronto, ON, Canada, M5B 2K3",
+      "institution_ids": [
+       "https://openalex.org/I530967"
+      ]
+     },
+     {
+      "raw_affiliation_string": "#N#2 Department of Aerospace Engineering, Ryerson University, Toronto, ON, Canada, M5B 2K3",
+      "institution_ids": [
+       "https://openalex.org/I530967"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1155/2010/143961",
+   "doi": "https://doi.org/10.1155/2010/143961",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1155/2010/143961",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S185389193",
+    "display_name": "Advances in Mechanical Engineering",
+    "issn_l": "1687-8132",
+    "issn": [
+     "1687-8132",
+     "1687-8140"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-d",
+     "jufo-1",
+     "ki-jl-1",
+     "norway-1",
+     "oarl",
+     "poland-40",
+     "russia-white-list-2"
+    ],
+    "host_organization": "https://openalex.org/P4310320017",
+    "host_organization_name": "SAGE Publishing",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320017"
+    ],
+    "host_organization_lineage_names": [
+     "SAGE Publishing"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Advances in Mechanical Engineering",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

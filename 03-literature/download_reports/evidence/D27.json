@@ -1,0 +1,277 @@
+{
+ "id": "D27",
+ "checked": "2026-12-07T02:40:09+00:00",
+ "events": [
+  [
+   "https://www.sciencedirect.com/science/article/am/pii/S0967066120302690",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://hal.archives-ouvertes.fr/hal-03064865/document",
+   "OK"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Sequential semidefinite optimization for physically and statistically consistent robot identification"
+  ],
+  "author": [
+   {
+    "given": "Alexandre",
+    "family": "Janot",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-9041-5175",
+    "authenticated-orcid": false,
+    "given": "Patrick M.",
+    "family": "Wensing",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1016/j.conengprac.2020.104699",
+  "published-print": {
+   "date-parts": [
+    [
+     2021,
+     2
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2021,
+     2
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     2
+    ]
+   ]
+  },
+  "container-title": [
+   "Control Engineering Practice"
+  ],
+  "volume": "107",
+  "page": "104699",
+  "article-number": "104699",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "URL": "https://doi.org/10.1016/j.conengprac.2020.104699",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0967066120302690?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0967066120302690?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W3106700483",
+  "title": "Sequential semidefinite optimization for physically and statistically consistent robot identification",
+  "publication_year": 2020,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5040559111",
+     "display_name": "Alexandre Janot",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1851-6454",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1851-6454"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I2801658355",
+      "display_name": "Office National d'Études et de Recherches Aérospatiales",
+      "ror": "https://ror.org/005y2ap84",
+      "country_code": "FR",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I2801658355"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4405258862",
+      "display_name": "Université de Toulouse",
+      "ror": "https://ror.org/01ahyrz84",
+      "country_code": "FR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4405258862"
+      ]
+     }
+    ],
+    "countries": [
+     "FR"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Alexandre Janot",
+    "raw_affiliation_strings": [
+     "French Aerospace Laboratory, Toulouse Cedex 4 31055, France",
+     "DTIS, ONERA, Université de Toulouse [Toulouse] (31000 Toulouse - France)"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "French Aerospace Laboratory, Toulouse Cedex 4 31055, France",
+      "institution_ids": []
+     },
+     {
+      "raw_affiliation_string": "DTIS, ONERA, Université de Toulouse [Toulouse] (31000 Toulouse - France)",
+      "institution_ids": [
+       "https://openalex.org/I2801658355",
+       "https://openalex.org/I4405258862"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5029126529",
+     "display_name": "Patrick M. Wensing",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9041-5175",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9041-5175"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I107639228",
+      "display_name": "University of Notre Dame",
+      "ror": "https://ror.org/00mkhxb43",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I107639228"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Patrick M. Wensing",
+    "raw_affiliation_strings": [
+     "Department of Aerospace and Mechanical Engineering, University of Notre Dame, Notre Dame, IN 46556, USA",
+     "Electrical Engineering Department, University of Notre Dame, USA (United States)"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-9041-5175",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Aerospace and Mechanical Engineering, University of Notre Dame, Notre Dame, IN 46556, USA",
+      "institution_ids": [
+       "https://openalex.org/I107639228"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Electrical Engineering Department, University of Notre Dame, USA (United States)",
+      "institution_ids": [
+       "https://openalex.org/I107639228"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1016/j.conengprac.2020.104699",
+   "doi": "https://doi.org/10.1016/j.conengprac.2020.104699",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.conengprac.2020.104699",
+   "pdf_url": "https://www.sciencedirect.com/science/article/am/pii/S0967066120302690",
+   "source": {
+    "id": "https://openalex.org/S105928092",
+    "display_name": "Control Engineering Practice",
+    "issn_l": "0967-0661",
+    "issn": [
+     "0967-0661",
+     "1873-6939"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-c",
+     "jufo-2",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "acceptedVersion",
+   "is_accepted": true,
+   "is_published": false,
+   "raw_source_name": "Control Engineering Practice",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://www.sciencedirect.com/science/article/am/pii/S0967066120302690",
+   "acceptedVersion"
+  ],
+  [
+   "https://hal.archives-ouvertes.fr/hal-03064865/document",
+   "submittedVersion"
+  ]
+ ],
+ "path": "papers/D-dynamics/D27_2021_janot_SequentialSemidefiniteOptimizationForPhysicallyAnd_80b7fe43.pdf",
+ "sha256": "80b7fe43bf8c14c69209a8fe89e1b8078813718a2cc3bbce66f4c80b65b1af07",
+ "size": 691408,
+ "pages": 19,
+ "downloaded": "2026-12-07T02:40:27+00:00",
+ "version": "submittedVersion",
+ "url": "https://hal.science/hal-03064865/document",
+ "source": "https://hal.archives-ouvertes.fr/hal-03064865/document"
+}

@@ -1,0 +1,193 @@
+{
+ "id": "D21",
+ "checked": "2026-12-07T02:33:11+00:00",
+ "events": [
+  [
+   "https://arxiv.org/pdf/1312.6533",
+   "OK"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=A+General%2C+Fast%2C+and+Robust+Implementation+of+the+Time-Optimal+Path+Parameterization+Algorithm&rows=5",
+ "record": {
+  "title": [
+   "A General, Fast, and Robust Implementation of the Time-Optimal Path Parameterization Algorithm"
+  ],
+  "author": [
+   {
+    "given": "Quang-Cuong",
+    "family": "Pham",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/tro.2014.2351113",
+  "published-print": {
+   "date-parts": [
+    [
+     2014,
+     12
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2014,
+     12
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2014,
+     12
+    ]
+   ]
+  },
+  "container-title": [
+   "IEEE Transactions on Robotics"
+  ],
+  "volume": "30",
+  "issue": "6",
+  "page": "1533-1540",
+  "type": "journal-article",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "URL": "https://doi.org/10.1109/tro.2014.2351113",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/8860/6965235/06895310.pdf?arnumber=6895310",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2026733661",
+  "title": "A General, Fast, and Robust Implementation of the Time-Optimal Path Parameterization Algorithm",
+  "publication_year": 2014,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5081279690",
+     "display_name": "Quang‐Cuong Pham",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9605-4940",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9605-4940"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I172675005",
+      "display_name": "Nanyang Technological University",
+      "ror": "https://ror.org/02e7b5302",
+      "country_code": "SG",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I172675005"
+      ]
+     }
+    ],
+    "countries": [
+     "SG"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Quang-Cuong Pham",
+    "raw_affiliation_strings": [
+     "School of Mechanical and Aerospace Engineering, Nanyang Technological University, Singapore"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Mechanical and Aerospace Engineering, Nanyang Technological University, Singapore",
+      "institution_ids": [
+       "https://openalex.org/I172675005"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/tro.2014.2351113",
+   "doi": "https://doi.org/10.1109/tro.2014.2351113",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/tro.2014.2351113",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S144620930",
+    "display_name": "IEEE Transactions on Robotics",
+    "issn_l": "1552-3098",
+    "issn": [
+     "1552-3098",
+     "1546-1904",
+     "1941-0468"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "ccf-b",
+     "cwts-core",
+     "dongbi-a",
+     "jufo-3",
+     "norway-2",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE Transactions on Robotics",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://arxiv.org/pdf/1312.6533",
+   "submittedVersion"
+  ],
+  [
+   "https://arxiv.org/pdf/1312.6533",
+   "版本待核"
+  ],
+  [
+   "https://arxiv.org/pdf/1312.6533",
+   "版本待核"
+  ]
+ ],
+ "path": "papers/D-dynamics/D21_2014_pham_AGeneralFastAndRobustImplementation_07137ba6.pdf",
+ "sha256": "07137ba645abdf49101fccc324f34e6b98502aa3a41613428013a726864b614d",
+ "size": 1588051,
+ "pages": 7,
+ "downloaded": "2026-12-07T02:33:45+00:00",
+ "version": "arXiv",
+ "url": "https://arxiv.org/pdf/1312.6533",
+ "source": "https://arxiv.org/pdf/1312.6533"
+}

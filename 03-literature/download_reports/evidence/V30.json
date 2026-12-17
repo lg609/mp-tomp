@@ -1,0 +1,360 @@
+{
+ "id": "V30",
+ "checked": "2026-12-07T02:41:22+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1109/tmech.2008.2012160",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=Motion+profile+design+to+reduce+residual+vibration+of+high-speed+positioning+stages&rows=5",
+ "record": {
+  "title": [
+   "Motion Profile Design to Reduce Residual Vibration of High-Speed Positioning Stages"
+  ],
+  "author": [
+   {
+    "family": "Huaizhong Li",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "M.D.",
+    "family": "Le",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Z.M.",
+    "family": "Gong",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "W.",
+    "family": "Lin",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/tmech.2008.2012160",
+  "published-print": {
+   "date-parts": [
+    [
+     2009,
+     4
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2009,
+     4
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2009,
+     4
+    ]
+   ]
+  },
+  "container-title": [
+   "IEEE/ASME Transactions on Mechatronics"
+  ],
+  "volume": "14",
+  "issue": "2",
+  "page": "264-269",
+  "type": "journal-article",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "URL": "https://doi.org/10.1109/tmech.2008.2012160",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx5/3516/4814791/04787110.pdf?arnumber=4787110",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2143844987",
+  "title": "Motion Profile Design to Reduce Residual Vibration of High-Speed Positioning Stages",
+  "publication_year": 2009,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5027280749",
+     "display_name": "Huaizhong Li",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-5617-702X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-5617-702X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210091207",
+      "display_name": "Singapore Institute of Manufacturing Technology",
+      "ror": "https://ror.org/00f44np30",
+      "country_code": "SG",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I115228651",
+       "https://openalex.org/I4210091207",
+       "https://openalex.org/I91275662"
+      ]
+     }
+    ],
+    "countries": [
+     "SG"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Huaizhong Li",
+    "raw_affiliation_strings": [
+     "Mechatronics Group, Singapore Institute of Manufacturing Technology, Singapore",
+     "Mechatron. Group, Singapore Inst. of Manuf. Technol., Singapore"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Mechatronics Group, Singapore Institute of Manufacturing Technology, Singapore",
+      "institution_ids": [
+       "https://openalex.org/I4210091207"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Mechatron. Group, Singapore Inst. of Manuf. Technol., Singapore",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5067571171",
+     "display_name": "Minh Due Le",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I172675005",
+      "display_name": "Nanyang Technological University",
+      "ror": "https://ror.org/02e7b5302",
+      "country_code": "SG",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I172675005"
+      ]
+     }
+    ],
+    "countries": [
+     "SG"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "M.D. Le",
+    "raw_affiliation_strings": [
+     "Nanyang Technological University, Singapore",
+     "Nanyang Technol Univ, Singapore#TAB#"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Nanyang Technological University, Singapore",
+      "institution_ids": [
+       "https://openalex.org/I172675005"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Nanyang Technol Univ, Singapore#TAB#",
+      "institution_ids": [
+       "https://openalex.org/I172675005"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5102068599",
+     "display_name": "Zhiming Gong",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210091207",
+      "display_name": "Singapore Institute of Manufacturing Technology",
+      "ror": "https://ror.org/00f44np30",
+      "country_code": "SG",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I115228651",
+       "https://openalex.org/I4210091207",
+       "https://openalex.org/I91275662"
+      ]
+     }
+    ],
+    "countries": [
+     "SG"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Z.M. Gong",
+    "raw_affiliation_strings": [
+     "Mechatronics Group, Singapore Institute of Manufacturing Technology, Singapore",
+     "Mechatron. Group, Singapore Inst. of Manuf. Technol., Singapore"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Mechatronics Group, Singapore Institute of Manufacturing Technology, Singapore",
+      "institution_ids": [
+       "https://openalex.org/I4210091207"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Mechatron. Group, Singapore Inst. of Manuf. Technol., Singapore",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": null,
+     "display_name": "W. Lin",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210091207",
+      "display_name": "Singapore Institute of Manufacturing Technology",
+      "ror": "https://ror.org/00f44np30",
+      "country_code": "SG",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I115228651",
+       "https://openalex.org/I4210091207",
+       "https://openalex.org/I91275662"
+      ]
+     }
+    ],
+    "countries": [
+     "SG"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "W. Lin",
+    "raw_affiliation_strings": [
+     "Mechatronics Group, Singapore Institute of Manufacturing Technology, Singapore",
+     "Mechatron. Group, Singapore Inst. of Manuf. Technol., Singapore"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Mechatronics Group, Singapore Institute of Manufacturing Technology, Singapore",
+      "institution_ids": [
+       "https://openalex.org/I4210091207"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Mechatron. Group, Singapore Inst. of Manuf. Technol., Singapore",
+      "institution_ids": []
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/tmech.2008.2012160",
+   "doi": "https://doi.org/10.1109/tmech.2008.2012160",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/tmech.2008.2012160",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S13961689",
+    "display_name": "IEEE/ASME Transactions on Mechatronics",
+    "issn_l": "1083-4435",
+    "issn": [
+     "1083-4435",
+     "1941-014X"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "jufo-3",
+     "norway-2",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE/ASME Transactions on Mechatronics",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

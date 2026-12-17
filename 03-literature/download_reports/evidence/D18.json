@@ -1,0 +1,939 @@
+{
+ "id": "D18",
+ "checked": "2026-12-07T02:50:39+00:00",
+ "events": [
+  [
+   "https://www.mdpi.com/1099-4300/25/4/610/pdf?version=1680517790",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://doi.org/10.3390/e25040610",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/10138148",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ],
+  [
+   "https://www.mdpi.com/1099-4300/25/4/610/pdf?version=1680517790",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://europepmc.org/articles/PMC10138148?pdf=render",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://doi.org/10.3390/e25040610",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/10138148",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 4,
+ "record": {
+  "title": [
+   "A Cartesian-Based Trajectory Optimization with Jerk Constraints for a Robot"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-6231-3673",
+    "authenticated-orcid": false,
+    "given": "Zhiwei",
+    "family": "Fan",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "State Key Laboratory of Robotics, Shenyang Institute of Automation, Chinese Academy of Sciences, Shenyang 110016, China"
+     },
+     {
+      "name": "Institutes for Robotics and Intelligent Manufacturing, Chinese Academy of Sciences, Shenyang 110169, China"
+     },
+     {
+      "name": "University of Chinese Academy of Sciences, Beijing 100049, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Kai",
+    "family": "Jia",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "State Key Laboratory of Robotics, Shenyang Institute of Automation, Chinese Academy of Sciences, Shenyang 110016, China"
+     },
+     {
+      "name": "Institutes for Robotics and Intelligent Manufacturing, Chinese Academy of Sciences, Shenyang 110169, China"
+     },
+     {
+      "name": "SIASUN Robot & Automation Co., Ltd., Shenyang 110169, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Lei",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "State Key Laboratory of Robotics, Shenyang Institute of Automation, Chinese Academy of Sciences, Shenyang 110016, China"
+     },
+     {
+      "name": "Institutes for Robotics and Intelligent Manufacturing, Chinese Academy of Sciences, Shenyang 110169, China"
+     },
+     {
+      "name": "SIASUN Robot & Automation Co., Ltd., Shenyang 110169, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Fengshan",
+    "family": "Zou",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "State Key Laboratory of Robotics, Shenyang Institute of Automation, Chinese Academy of Sciences, Shenyang 110016, China"
+     },
+     {
+      "name": "Institutes for Robotics and Intelligent Manufacturing, Chinese Academy of Sciences, Shenyang 110169, China"
+     },
+     {
+      "name": "SIASUN Robot & Automation Co., Ltd., Shenyang 110169, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Zhenjun",
+    "family": "Du",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "SIASUN Robot & Automation Co., Ltd., Shenyang 110169, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mingmin",
+    "family": "Liu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "SIASUN Robot & Automation Co., Ltd., Shenyang 110169, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yuting",
+    "family": "Cao",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "State Key Laboratory of Robotics, Shenyang Institute of Automation, Chinese Academy of Sciences, Shenyang 110016, China"
+     },
+     {
+      "name": "Institutes for Robotics and Intelligent Manufacturing, Chinese Academy of Sciences, Shenyang 110169, China"
+     },
+     {
+      "name": "University of Chinese Academy of Sciences, Beijing 100049, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-8324-6708",
+    "authenticated-orcid": false,
+    "given": "Qiang",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Automation, Jiangsu University of Science and Technology, No. 666 Changhui Road, Zhenjiang 212100, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.3390/e25040610",
+  "published-online": {
+   "date-parts": [
+    [
+     2023,
+     4,
+     3
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2023,
+     4,
+     3
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     4,
+     3
+    ]
+   ]
+  },
+  "container-title": [
+   "Entropy"
+  ],
+  "volume": "25",
+  "issue": "4",
+  "page": "610",
+  "type": "journal-article",
+  "publisher": "MDPI AG",
+  "URL": "https://doi.org/10.3390/e25040610",
+  "link": [
+   {
+    "URL": "https://www.mdpi.com/1099-4300/25/4/610/pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W4362559943",
+  "title": "A Cartesian-Based Trajectory Optimization with Jerk Constraints for a Robot",
+  "publication_year": 2023,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5087084668",
+     "display_name": "Zhiwei Fan",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-6231-3673",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-6231-3673"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I142078773",
+      "display_name": "Shenyang Institute of Automation",
+      "ror": "https://ror.org/00ft6nj33",
+      "country_code": "CN",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I142078773",
+       "https://openalex.org/I19820366"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I19820366",
+      "display_name": "Chinese Academy of Sciences",
+      "ror": "https://ror.org/034t30j35",
+      "country_code": "CN",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I19820366"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210165038",
+      "display_name": "University of Chinese Academy of Sciences",
+      "ror": "https://ror.org/05qbk4x57",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4210165038"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4391768281",
+      "display_name": "State Key Laboratory of Robotics",
+      "ror": "https://ror.org/03pcw1780",
+      "country_code": "CN",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I142078773",
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4391768281"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/software",
+      "display_name": "Software"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/visualization",
+      "display_name": "Visualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing – original draft"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Zhiwei Fan",
+    "raw_affiliation_strings": [
+     "Institutes for Robotics and Intelligent Manufacturing, Chinese Academy of Sciences, Shenyang 110169, China",
+     "State Key Laboratory of Robotics, Shenyang Institute of Automation, Chinese Academy of Sciences, Shenyang 110016, China",
+     "University of Chinese Academy of Sciences, Beijing 100049, China"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-6231-3673",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institutes for Robotics and Intelligent Manufacturing, Chinese Academy of Sciences, Shenyang 110169, China",
+      "institution_ids": [
+       "https://openalex.org/I19820366"
+      ]
+     },
+     {
+      "raw_affiliation_string": "State Key Laboratory of Robotics, Shenyang Institute of Automation, Chinese Academy of Sciences, Shenyang 110016, China",
+      "institution_ids": [
+       "https://openalex.org/I142078773",
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4391768281"
+      ]
+     },
+     {
+      "raw_affiliation_string": "University of Chinese Academy of Sciences, Beijing 100049, China",
+      "institution_ids": [
+       "https://openalex.org/I4210165038"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5000699866",
+     "display_name": "Kai Jia",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-6192-7094",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-6192-7094"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I142078773",
+      "display_name": "Shenyang Institute of Automation",
+      "ror": "https://ror.org/00ft6nj33",
+      "country_code": "CN",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I142078773",
+       "https://openalex.org/I19820366"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I19820366",
+      "display_name": "Chinese Academy of Sciences",
+      "ror": "https://ror.org/034t30j35",
+      "country_code": "CN",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I19820366"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4391768281",
+      "display_name": "State Key Laboratory of Robotics",
+      "ror": "https://ror.org/03pcw1780",
+      "country_code": "CN",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I142078773",
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4391768281"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/supervision",
+      "display_name": "Supervision"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     }
+    ],
+    "raw_author_name": "Kai Jia",
+    "raw_affiliation_strings": [
+     "Institutes for Robotics and Intelligent Manufacturing, Chinese Academy of Sciences, Shenyang 110169, China",
+     "SIASUN Robot & Automation Co., Ltd., Shenyang 110169, China",
+     "State Key Laboratory of Robotics, Shenyang Institute of Automation, Chinese Academy of Sciences, Shenyang 110016, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institutes for Robotics and Intelligent Manufacturing, Chinese Academy of Sciences, Shenyang 110169, China",
+      "institution_ids": [
+       "https://openalex.org/I19820366"
+      ]
+     },
+     {
+      "raw_affiliation_string": "SIASUN Robot & Automation Co., Ltd., Shenyang 110169, China",
+      "institution_ids": []
+     },
+     {
+      "raw_affiliation_string": "State Key Laboratory of Robotics, Shenyang Institute of Automation, Chinese Academy of Sciences, Shenyang 110016, China",
+      "institution_ids": [
+       "https://openalex.org/I142078773",
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4391768281"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Lei Zhang",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I142078773",
+      "display_name": "Shenyang Institute of Automation",
+      "ror": "https://ror.org/00ft6nj33",
+      "country_code": "CN",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I142078773",
+       "https://openalex.org/I19820366"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I19820366",
+      "display_name": "Chinese Academy of Sciences",
+      "ror": "https://ror.org/034t30j35",
+      "country_code": "CN",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I19820366"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4391768281",
+      "display_name": "State Key Laboratory of Robotics",
+      "ror": "https://ror.org/03pcw1780",
+      "country_code": "CN",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I142078773",
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4391768281"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/project-administration",
+      "display_name": "Project administration"
+     }
+    ],
+    "raw_author_name": "Lei Zhang",
+    "raw_affiliation_strings": [
+     "Institutes for Robotics and Intelligent Manufacturing, Chinese Academy of Sciences, Shenyang 110169, China",
+     "SIASUN Robot & Automation Co., Ltd., Shenyang 110169, China",
+     "State Key Laboratory of Robotics, Shenyang Institute of Automation, Chinese Academy of Sciences, Shenyang 110016, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institutes for Robotics and Intelligent Manufacturing, Chinese Academy of Sciences, Shenyang 110169, China",
+      "institution_ids": [
+       "https://openalex.org/I19820366"
+      ]
+     },
+     {
+      "raw_affiliation_string": "SIASUN Robot & Automation Co., Ltd., Shenyang 110169, China",
+      "institution_ids": []
+     },
+     {
+      "raw_affiliation_string": "State Key Laboratory of Robotics, Shenyang Institute of Automation, Chinese Academy of Sciences, Shenyang 110016, China",
+      "institution_ids": [
+       "https://openalex.org/I142078773",
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4391768281"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5001386338",
+     "display_name": "Fengshan Zou",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-0062-692X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-0062-692X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I142078773",
+      "display_name": "Shenyang Institute of Automation",
+      "ror": "https://ror.org/00ft6nj33",
+      "country_code": "CN",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I142078773",
+       "https://openalex.org/I19820366"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I19820366",
+      "display_name": "Chinese Academy of Sciences",
+      "ror": "https://ror.org/034t30j35",
+      "country_code": "CN",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I19820366"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4391768281",
+      "display_name": "State Key Laboratory of Robotics",
+      "ror": "https://ror.org/03pcw1780",
+      "country_code": "CN",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I142078773",
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4391768281"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/funding-acquisition",
+      "display_name": "Funding acquisition"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     }
+    ],
+    "raw_author_name": "Fengshan Zou",
+    "raw_affiliation_strings": [
+     "Institutes for Robotics and Intelligent Manufacturing, Chinese Academy of Sciences, Shenyang 110169, China",
+     "SIASUN Robot & Automation Co., Ltd., Shenyang 110169, China",
+     "State Key Laboratory of Robotics, Shenyang Institute of Automation, Chinese Academy of Sciences, Shenyang 110016, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institutes for Robotics and Intelligent Manufacturing, Chinese Academy of Sciences, Shenyang 110169, China",
+      "institution_ids": [
+       "https://openalex.org/I19820366"
+      ]
+     },
+     {
+      "raw_affiliation_string": "SIASUN Robot & Automation Co., Ltd., Shenyang 110169, China",
+      "institution_ids": []
+     },
+     {
+      "raw_affiliation_string": "State Key Laboratory of Robotics, Shenyang Institute of Automation, Chinese Academy of Sciences, Shenyang 110016, China",
+      "institution_ids": [
+       "https://openalex.org/I142078773",
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4391768281"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5113662207",
+     "display_name": "Zhenjun Du",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4791-4630",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4791-4630"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/resources",
+      "display_name": "Resources"
+     }
+    ],
+    "raw_author_name": "Zhenjun Du",
+    "raw_affiliation_strings": [
+     "SIASUN Robot & Automation Co., Ltd., Shenyang 110169, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "SIASUN Robot & Automation Co., Ltd., Shenyang 110169, China",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5017613188",
+     "display_name": "Mingmin Liu",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0007-5712-5647",
+     "observed_orcids": [
+      "https://orcid.org/0009-0007-5712-5647"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/data-curation",
+      "display_name": "Data curation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Mingmin Liu",
+    "raw_affiliation_strings": [
+     "SIASUN Robot & Automation Co., Ltd., Shenyang 110169, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "SIASUN Robot & Automation Co., Ltd., Shenyang 110169, China",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5101901929",
+     "display_name": "Yuting Cao",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-0738-8143",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-0738-8143"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I142078773",
+      "display_name": "Shenyang Institute of Automation",
+      "ror": "https://ror.org/00ft6nj33",
+      "country_code": "CN",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I142078773",
+       "https://openalex.org/I19820366"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I19820366",
+      "display_name": "Chinese Academy of Sciences",
+      "ror": "https://ror.org/034t30j35",
+      "country_code": "CN",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I19820366"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210165038",
+      "display_name": "University of Chinese Academy of Sciences",
+      "ror": "https://ror.org/05qbk4x57",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4210165038"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4391768281",
+      "display_name": "State Key Laboratory of Robotics",
+      "ror": "https://ror.org/03pcw1780",
+      "country_code": "CN",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I142078773",
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4391768281"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/visualization",
+      "display_name": "Visualization"
+     }
+    ],
+    "raw_author_name": "Yuting Cao",
+    "raw_affiliation_strings": [
+     "Institutes for Robotics and Intelligent Manufacturing, Chinese Academy of Sciences, Shenyang 110169, China",
+     "State Key Laboratory of Robotics, Shenyang Institute of Automation, Chinese Academy of Sciences, Shenyang 110016, China",
+     "University of Chinese Academy of Sciences, Beijing 100049, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institutes for Robotics and Intelligent Manufacturing, Chinese Academy of Sciences, Shenyang 110169, China",
+      "institution_ids": [
+       "https://openalex.org/I19820366"
+      ]
+     },
+     {
+      "raw_affiliation_string": "State Key Laboratory of Robotics, Shenyang Institute of Automation, Chinese Academy of Sciences, Shenyang 110016, China",
+      "institution_ids": [
+       "https://openalex.org/I142078773",
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4391768281"
+      ]
+     },
+     {
+      "raw_affiliation_string": "University of Chinese Academy of Sciences, Beijing 100049, China",
+      "institution_ids": [
+       "https://openalex.org/I4210165038"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5020370889",
+     "display_name": "Qiang Zhang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-8324-6708",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-8324-6708"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210096899",
+      "display_name": "Jiangsu University of Science and Technology",
+      "ror": "https://ror.org/00tyjp878",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4210096899"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/funding-acquisition",
+      "display_name": "Funding acquisition"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     }
+    ],
+    "raw_author_name": "Qiang Zhang",
+    "raw_affiliation_strings": [
+     "School of Automation, Jiangsu University of Science and Technology, No. 666 Changhui Road, Zhenjiang 212100, China"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-8324-6708",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Automation, Jiangsu University of Science and Technology, No. 666 Changhui Road, Zhenjiang 212100, China",
+      "institution_ids": [
+       "https://openalex.org/I4210096899"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.3390/e25040610",
+   "doi": "https://doi.org/10.3390/e25040610",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/e25040610",
+   "pdf_url": "https://www.mdpi.com/1099-4300/25/4/610/pdf?version=1680517790",
+   "source": {
+    "id": "https://openalex.org/S195231649",
+    "display_name": "Entropy",
+    "issn_l": "1099-4300",
+    "issn": [
+     "1099-4300"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-2",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Entropy",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://www.mdpi.com/1099-4300/25/4/610/pdf?version=1680517790",
+   "publishedVersion"
+  ],
+  [
+   "https://europepmc.org/articles/PMC10138148?pdf=render",
+   "版本待核"
+  ]
+ ]
+}

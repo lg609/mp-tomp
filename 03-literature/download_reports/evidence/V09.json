@@ -1,0 +1,240 @@
+{
+ "id": "V09",
+ "checked": "2026-12-07T02:39:51+00:00",
+ "events": [
+  [
+   "Crossref",
+   "题名或著录不确定，停止自动映射"
+  ],
+  [
+   "https://doi.org/10.1016/j.conengprac.2004.02.009",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 1,
+ "record": {
+  "title": [
+   "Time-varying input shaping technique applied to vibration reduction of an industrial robot"
+  ],
+  "author": [
+   {
+    "given": "Pyung Hun",
+    "family": "Chang",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Hyung-Soon",
+    "family": "Park",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1016/j.conengprac.2004.02.009",
+  "published-print": {
+   "date-parts": [
+    [
+     2005,
+     1
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2005,
+     1
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2005,
+     1
+    ]
+   ]
+  },
+  "container-title": [
+   "Control Engineering Practice"
+  ],
+  "volume": "13",
+  "issue": "1",
+  "page": "121-130",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "URL": "https://doi.org/10.1016/j.conengprac.2004.02.009",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0967066104000450?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0967066104000450?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ]
+ },
+ "score": 1.0,
+ "manual": "按原 ScienceDirect PII 选择期刊版本，排除同题会议稿",
+ "openalex": {
+  "id": "https://openalex.org/W1963498814",
+  "title": "Time-varying input shaping technique applied to vibration reduction of an industrial robot",
+  "publication_year": 2004,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5103048770",
+     "display_name": "Pyung Hun Chang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-8010-1359",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-8010-1359"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I157485424",
+      "display_name": "Korea Advanced Institute of Science and Technology",
+      "ror": "https://ror.org/05apxxy63",
+      "country_code": "KR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I157485424"
+      ]
+     }
+    ],
+    "countries": [
+     "KR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Pyung Hun Chang",
+    "raw_affiliation_strings": [
+     "Department of Mechanical Engineering, Korea Advanced Institute of Science and Technology, 373-1, Guseong-dong, Yuseong-gu, Daejeon, 305-701, Republic of Korea"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mechanical Engineering, Korea Advanced Institute of Science and Technology, 373-1, Guseong-dong, Yuseong-gu, Daejeon, 305-701, Republic of Korea",
+      "institution_ids": [
+       "https://openalex.org/I157485424"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5074988696",
+     "display_name": "Hyung Soon Park",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-0558-2874",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-0558-2874"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1324242722",
+      "display_name": "Shirley Ryan AbilityLab",
+      "ror": "https://ror.org/02ja0m249",
+      "country_code": "US",
+      "type": "healthcare",
+      "lineage": [
+       "https://openalex.org/I1324242722"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Hyung-Soon Park",
+    "raw_affiliation_strings": [
+     "Rehabilitation Institute of Chicago, 345 E. Superior St., Chicago, IL 60611, USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Rehabilitation Institute of Chicago, 345 E. Superior St., Chicago, IL 60611, USA",
+      "institution_ids": [
+       "https://openalex.org/I1324242722"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1016/j.conengprac.2004.02.009",
+   "doi": "https://doi.org/10.1016/j.conengprac.2004.02.009",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1016/j.conengprac.2004.02.009",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S105928092",
+    "display_name": "Control Engineering Practice",
+    "issn_l": "0967-0661",
+    "issn": [
+     "0967-0661",
+     "1873-6939"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-c",
+     "jufo-2",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Control Engineering Practice",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

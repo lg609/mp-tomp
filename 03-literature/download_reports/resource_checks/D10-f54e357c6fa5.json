@@ -1,0 +1,31 @@
+{
+ "id": "D10",
+ "label": "DLR 作者轨迹生成专题：方法对照、论文和视频",
+ "url": "https://rmc.dlr.de/rm/en/staff/friedrich.lange/trajectory-generation",
+ "checked": "2026-12-07T02:32:31+00:00",
+ "status": "可访问",
+ "title": "Dr. Friedrich Lange ‒ trajectory-generation",
+ "local": "",
+ "sha256": "",
+ "license": "",
+ "commit": "",
+ "version": "",
+ "speaker": "",
+ "duration": "",
+ "date": "",
+ "summary": "",
+ "detail": "https://rmc.dlr.de/rm/en/staff/friedrich.lange/trajectory-generation",
+ "outgoing": [
+  "http://elib.dlr.de/81150/1/force_ICRA13_header.pdf",
+  "http://elib.dlr.de/75262/1/force_ICRA12_header.pdf",
+  "http://elib.dlr.de/113129/1/Advanced_Robotics2016_final_edited.pdf",
+  "http://elib.dlr.de/101288/3/ICRA2016_RA-L_DownloadCompleted.pdf",
+  "http://elib.dlr.de/101288/2/ICRA2016_RA-L-3_HD.mp4",
+  "http://elib.dlr.de/96525/2/stop_ICRA15_header.pdf",
+  "http://elib.dlr.de/96525/3/ICRA2015_kurz_Zeitlupe.mp4",
+  "http://elib.dlr.de/99511/1/traj_ICRA14_header.pdf",
+  "http://elib.dlr.de/99511/2/ICRA2014_final.mp4",
+  "https://rmc.dlr.de/rm/de/staff/extcms/images/rmc/users/lange_fr/trajgen1.zip",
+  "https://rmc.dlr.de/rm/de/staff/extcms/images/rmc/users/lange_fr/trajgen1a.zip"
+ ]
+}

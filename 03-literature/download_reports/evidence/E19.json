@@ -1,0 +1,346 @@
+{
+ "id": "E19",
+ "checked": "2026-12-07T02:44:31+00:00",
+ "events": [
+  [
+   "https://www.sciencedirect.com/science/article/pii/S2351978918306516/pdf",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://doi.org/10.1016/j.promfg.2018.06.122",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Energy-efficient trajectory planning for an industrial robot using a multi-objective optimisation approach"
+  ],
+  "author": [
+   {
+    "given": "Sichao",
+    "family": "Liu",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yuquan",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xi Vincent",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Lihui",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1016/j.promfg.2018.06.122",
+  "published-print": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "container-title": [
+   "Procedia Manufacturing"
+  ],
+  "volume": "25",
+  "page": "517-525",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "URL": "https://doi.org/10.1016/j.promfg.2018.06.122",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S2351978918306516?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S2351978918306516?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2883861263",
+  "title": "Energy-efficient trajectory planning for an industrial robot using a multi-objective optimisation approach",
+  "publication_year": 2018,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5068371109",
+     "display_name": "Sichao Liu",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-1909-0507",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-1909-0507"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I86987016",
+      "display_name": "KTH Royal Institute of Technology",
+      "ror": "https://ror.org/026vcq606",
+      "country_code": "SE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I86987016"
+      ]
+     }
+    ],
+    "countries": [
+     "SE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Sichao Liu",
+    "raw_affiliation_strings": [
+     "Department of Production Engineering, KTH Royal Institute of Technology, Stockholm, 10044, Sweden"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Production Engineering, KTH Royal Institute of Technology, Stockholm, 10044, Sweden",
+      "institution_ids": [
+       "https://openalex.org/I86987016"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5017254188",
+     "display_name": "Yuquan Wang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4032-4830",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4032-4830"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I86987016",
+      "display_name": "KTH Royal Institute of Technology",
+      "ror": "https://ror.org/026vcq606",
+      "country_code": "SE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I86987016"
+      ]
+     }
+    ],
+    "countries": [
+     "SE"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Yuquan Wang",
+    "raw_affiliation_strings": [
+     "Department of Production Engineering, KTH Royal Institute of Technology, Stockholm, 10044, Sweden"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Production Engineering, KTH Royal Institute of Technology, Stockholm, 10044, Sweden",
+      "institution_ids": [
+       "https://openalex.org/I86987016"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5062473662",
+     "display_name": "Xi Vincent Wang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9694-0483",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9694-0483"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I86987016",
+      "display_name": "KTH Royal Institute of Technology",
+      "ror": "https://ror.org/026vcq606",
+      "country_code": "SE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I86987016"
+      ]
+     }
+    ],
+    "countries": [
+     "SE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Xi Vincent Wang",
+    "raw_affiliation_strings": [
+     "Department of Production Engineering, KTH Royal Institute of Technology, Stockholm, 10044, Sweden"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Production Engineering, KTH Royal Institute of Technology, Stockholm, 10044, Sweden",
+      "institution_ids": [
+       "https://openalex.org/I86987016"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5100434965",
+     "display_name": "Lihui Wang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-8679-8049",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-8679-8049"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I86987016",
+      "display_name": "KTH Royal Institute of Technology",
+      "ror": "https://ror.org/026vcq606",
+      "country_code": "SE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I86987016"
+      ]
+     }
+    ],
+    "countries": [
+     "SE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Lihui Wang",
+    "raw_affiliation_strings": [
+     "Department of Production Engineering, KTH Royal Institute of Technology, Stockholm, 10044, Sweden"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Production Engineering, KTH Royal Institute of Technology, Stockholm, 10044, Sweden",
+      "institution_ids": [
+       "https://openalex.org/I86987016"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1016/j.promfg.2018.06.122",
+   "doi": "https://doi.org/10.1016/j.promfg.2018.06.122",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.promfg.2018.06.122",
+   "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2351978918306516/pdf",
+   "source": {
+    "id": "https://openalex.org/S2898447089",
+    "display_name": "Procedia Manufacturing",
+    "issn_l": "2351-9789",
+    "issn": [
+     "2351-9789"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "jufo-1",
+     "norway-1",
+     "poland-40",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Procedia Manufacturing",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://www.sciencedirect.com/science/article/pii/S2351978918306516/pdf",
+   "publishedVersion"
+  ]
+ ]
+}

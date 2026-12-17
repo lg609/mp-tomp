@@ -1,0 +1,18 @@
+{
+ "id": "V12",
+ "label": "欧洲专利局 OPS 权利要求查询",
+ "url": "https://ops.epo.org/3.2/rest-services/published-data/publication/epodoc/CN122683703/claims",
+ "checked": "2026-12-07T02:34:16+00:00",
+ "status": "待核",
+ "title": "",
+ "local": "",
+ "sha256": "",
+ "license": "",
+ "commit": "",
+ "version": "",
+ "speaker": "",
+ "duration": "",
+ "date": "",
+ "summary": "",
+ "detail": "HTTP Error 403: Forbidden"
+}

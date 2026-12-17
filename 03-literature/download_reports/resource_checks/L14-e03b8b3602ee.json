@@ -1,0 +1,18 @@
+{
+ "id": "L14",
+ "label": "作者 LMPC 示例，核对适用算法",
+ "url": "https://github.com/urosolia/LMPC",
+ "checked": "2026-12-07T02:36:26+00:00",
+ "status": "远端提交已核",
+ "title": "",
+ "local": "study_packages/L14-MinimumTimeLMPC/code/L14_LMPC_506a2c40c6.zip",
+ "sha256": "08b36211346e9e69205c2e46c4b8c617622e07dd919c89b6ae57dc40bf4e83b9",
+ "license": "MIT",
+ "commit": "506a2c40c641bd34b333b1c2b9c5f067c2f9b0f7",
+ "version": "master",
+ "speaker": "",
+ "duration": "",
+ "date": "",
+ "summary": "",
+ "detail": "git ls-remote HEAD"
+}

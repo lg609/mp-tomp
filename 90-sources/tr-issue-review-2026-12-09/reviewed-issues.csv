@@ -1,0 +1,35 @@
+﻿iid,title,state,updated_at,comments_read,web_url
+20874,【arcs系统】【低频】IS20暂停/继续，报硬件错误（服务日志显示：存在欠压）,opened,2026-12-08T11:08:19.724+08:00,13,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20874
+20889,【罗升】成都现场I25机械臂运行抖动,opened,2026-12-08T19:01:36.213+08:00,3,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20889
+20878,【生产工具】厂内振动测试方案,opened,2026-12-08T11:53:18.077+08:00,3,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20878
+20841,【测试需求】测试不同jerk对节拍的影响,closed,2026-12-04T17:10:59.008+08:00,1,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20841
+20120,【关联评估】【加速度自适应】功率、速度与加速度限制适配及安全阈值评估,opened,2026-10-30T14:30:00.035+08:00,1,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20120
+20033,【测试需求】测试开启加速度自适应功能后，iS系列机械臂型号功率限制数据,closed,2026-11-16T15:38:55.107+08:00,10,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20033
+18438,【Bug】【加速度自适应】【0.32.3-alpha.39】iS20_10在3千瓦电源下设置800w功率限制运行阈值轨迹出现4关节电流过大,closed,2026-09-28T09:27:10.775+08:00,9,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/18438
+17144,【加速度自适应】iS35 规划功率会超过限制值800W，偶尔会取不到点,closed,2026-06-26T16:58:34.909+08:00,6,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/17144
+16948,【Bug】【加速度自适应功率算法限制】替换算法库后放大功率至一百万瓦依旧会出现欠压,closed,2026-04-20T19:16:05.006+08:00,27,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/16948
+16243,【Bug】【加速度自适应】大负载机械臂满载运行碰撞阈值采集轨迹时，出现的欠压问题归纳总结,closed,2026-03-23T16:02:15.531+08:00,4,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/16243
+14743,【加速度自适应】【iS35】开启加速度自适应功能后，满载满速满加速度运行测试工程时，机械臂一二关节过压，无法上电；,closed,2025-12-25T18:49:39.495+08:00,43,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/14743
+14661,【iS35】iS35二关节满速运行，过压，一二关节24V输出异常,closed,2025-11-17T14:05:07.597+08:00,57,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/14661
+20689,【测试】IS20振动抑制模态辨识,opened,2026-12-04T14:57:34.089+08:00,5,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20689
+18863,【振动抑制】G35模态辨识,closed,2026-11-24T11:23:57.942+08:00,6,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/18863
+15132,【振动抑制测试】针对算法振动抑制功能系统测试,closed,2025-11-03T09:24:07.277+08:00,2,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/15132
+14878,【Bug】部分典型轨迹开启加速度自适应后节拍下降,closed,2026-06-17T13:44:50.962+08:00,37,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/14878
+15808,【G40#2】【0.32.1-alpha.11】开启加速度自适应，最大速度变小，最大电流变大，节拍变慢,closed,2026-06-03T16:53:40.393+08:00,10,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/15808
+17559,【加速度自适应】【iS7_12】【0.32.2-alpha.44】moveJ运行时，开启加速度自适应无节拍提升,closed,2026-06-03T15:17:33.104+08:00,25,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/17559
+20062,【洪腾】【长沙阿尔伯特】加速度自适应，使用交融半径。抖动,opened,2026-11-13T12:47:35.946+08:00,54,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20062
+20268,【缩减功能插件】开启加速度自适应后，执行包含二级缩减功能的脚本时机械臂运动速度异常,opened,2026-11-19T13:53:03.489+08:00,11,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20268
+20224,【罗升】现场程序运行倍率提高会报轨迹规划失败,opened,2026-11-25T19:59:30.020+08:00,12,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20224
+14513,【加速度自适应】动态调速，软件无法取点,closed,2025-09-15T17:48:19.093+08:00,31,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/14513
+14722,"【振动抑制】【i20】【moveL/moveJ】开启振动抑制,在工程最后一个路点，出现目标位置突然改变",closed,2025-10-21T10:30:59.976+08:00,8,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/14722
+18180,【码垛工作站】【轨迹优化】码垛过程中增强轨迹顺滑度，减少抖动,closed,2026-11-19T11:37:41.925+08:00,34,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/18180
+20844,【洪腾】【长沙阿尔伯特】轨迹规划失败，目标速度超限,opened,2026-12-07T12:18:40.414+08:00,13,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20844
+20872,【A3】EtherCAT高频伺服控制ARCS系统性能及稳定性优化,opened,2026-12-04T18:32:46.040+08:00,0,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20872
+18861,【振动抑制】需要支持交融和速度模式(speedJoint/speedLine),opened,2026-11-17T19:32:37.306+08:00,2,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/18861
+19319,【振动抑制】【0.32.4-alpha.28】离线辨识后抑制时无法正常移动，抑制后逆解失败,opened,2026-10-29T16:25:15.505+08:00,0,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/19319
+15317,【Bug】【振动抑制】【i20】开启振动抑制后，运行过程中停止工程或暂停工程后恢复运行时出现目标位置突然改变,closed,2025-12-09T10:35:33.032+08:00,26,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/15317
+15123,【Bug】【振动抑制】笛卡尔整形，机械臂运动到奇异位姿附近，逆解跳变,closed,2025-11-12T14:03:08.746+08:00,10,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/15123
+14536,【振动抑制开发】振动抑制开发汇总（一阶段）,closed,2026-04-26T17:02:07.079+08:00,29,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/14536
+19639,【测试】G40 振动抑制测试,opened,2026-12-01T14:55:51.308+08:00,30,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/19639
+17312,【测试】G系列模组力矩传感器温漂/零飘测试,closed,2026-06-01T15:12:44.626+08:00,9,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/17312
+14024,【深圳法雷奥】机械臂长时间不断电运行节拍会变慢,closed,2026-11-19T15:36:50.407+08:00,13,http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/14024

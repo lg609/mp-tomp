@@ -1,0 +1,322 @@
+{
+ "id": "L64",
+ "checked": "2026-12-07T02:48:13+00:00",
+ "events": [
+  [
+   "https://doi.org/10.23919/ecc.2018.8550537",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=Robust+predictive+control+with+data-based+multi-step+prediction+models&rows=5",
+ "record": {
+  "title": [
+   "Robust predictive control with data-based multi-step prediction models"
+  ],
+  "author": [
+   {
+    "given": "Enrico",
+    "family": "Terzi",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Marcello",
+    "family": "Farina",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Lorenzo",
+    "family": "Fagiano",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Riccardo",
+    "family": "Scattolini",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.23919/ecc.2018.8550537",
+  "published-print": {
+   "date-parts": [
+    [
+     2018,
+     6
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2018,
+     6
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     6
+    ]
+   ]
+  },
+  "container-title": [
+   "2018 European Control Conference (ECC)"
+  ],
+  "page": "1710-1715",
+  "type": "proceedings-article",
+  "publisher": "IEEE",
+  "URL": "https://doi.org/10.23919/ecc.2018.8550537",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/8496738/8550039/08550537.pdf?arnumber=8550537",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2892141808",
+  "title": "Robust predictive control with data-based multi-step prediction models",
+  "publication_year": 2018,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5020811110",
+     "display_name": "Enrico Terzi",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-5788-5757",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-5788-5757"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I93860229",
+      "display_name": "Politecnico di Milano",
+      "ror": "https://ror.org/01nffqt88",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I93860229"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Enrico Terzi",
+    "raw_affiliation_strings": [
+     "Dipartimento di Elettronica, Informazione e Bioingegneria Politecnico di Milano Via Ponzio 34/5, Milano, Italy"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Dipartimento di Elettronica, Informazione e Bioingegneria Politecnico di Milano Via Ponzio 34/5, Milano, Italy",
+      "institution_ids": [
+       "https://openalex.org/I93860229"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5033116635",
+     "display_name": "Marcello Farina",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-4209-9152",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-4209-9152"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I93860229",
+      "display_name": "Politecnico di Milano",
+      "ror": "https://ror.org/01nffqt88",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I93860229"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Marcello Farina",
+    "raw_affiliation_strings": [
+     "Dipartimento di Elettronica, Informazione e Bioingegneria Politecnico di Milano Via Ponzio 34/5, Milano, Italy"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Dipartimento di Elettronica, Informazione e Bioingegneria Politecnico di Milano Via Ponzio 34/5, Milano, Italy",
+      "institution_ids": [
+       "https://openalex.org/I93860229"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5083174589",
+     "display_name": "Lorenzo Fagiano",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0109-6484",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0109-6484"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I93860229",
+      "display_name": "Politecnico di Milano",
+      "ror": "https://ror.org/01nffqt88",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I93860229"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Lorenzo Fagiano",
+    "raw_affiliation_strings": [
+     "Dipartimento di Elettronica, Informazione e Bioingegneria Politecnico di Milano Via Ponzio 34/5, Milano, Italy"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Dipartimento di Elettronica, Informazione e Bioingegneria Politecnico di Milano Via Ponzio 34/5, Milano, Italy",
+      "institution_ids": [
+       "https://openalex.org/I93860229"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5010643637",
+     "display_name": "Riccardo Scattolini",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1804-9921",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1804-9921"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I93860229",
+      "display_name": "Politecnico di Milano",
+      "ror": "https://ror.org/01nffqt88",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I93860229"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Riccardo Scattolini",
+    "raw_affiliation_strings": [
+     "Dipartimento di Elettronica, Informazione e Bioingegneria Politecnico di Milano Via Ponzio 34/5, Milano, Italy"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Dipartimento di Elettronica, Informazione e Bioingegneria Politecnico di Milano Via Ponzio 34/5, Milano, Italy",
+      "institution_ids": [
+       "https://openalex.org/I93860229"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.23919/ecc.2018.8550537",
+   "doi": "https://doi.org/10.23919/ecc.2018.8550537",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.23919/ecc.2018.8550537",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4363608272",
+    "display_name": "European Control Conference (ECC)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "2018 European Control Conference (ECC)",
+   "raw_type": "proceedings-article"
+  }
+ },
+ "oa_candidates": []
+}

@@ -1,0 +1,283 @@
+{
+ "id": "E01",
+ "checked": "2026-12-07T02:31:19+00:00",
+ "events": [
+  [
+   "https://arxiv.org/pdf/1804.00311",
+   "非完整 PDF"
+  ],
+  [
+   "https://arxiv.org/abs/1804.00311",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "https://arxiv.org/pdf/1804.00311",
+   "OK"
+  ]
+ ],
+ "start": 2,
+ "record": {
+  "title": [
+   "Trajectory Optimization of Robots With Regenerative Drive Systems: Numerical and Experimental Results"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-7630-6271",
+    "authenticated-orcid": false,
+    "given": "Poya",
+    "family": "Khalaf",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-6079-3186",
+    "authenticated-orcid": false,
+    "given": "Hanz",
+    "family": "Richter",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/tro.2019.2923920",
+  "published-print": {
+   "date-parts": [
+    [
+     2020,
+     4
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2020,
+     4
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     4
+    ]
+   ]
+  },
+  "container-title": [
+   "IEEE Transactions on Robotics"
+  ],
+  "volume": "36",
+  "issue": "2",
+  "page": "501-516",
+  "type": "journal-article",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "URL": "https://doi.org/10.1109/tro.2019.2923920",
+  "link": [
+   {
+    "URL": "https://ieeexplore.ieee.org/ielam/8860/9056603/8760550-aam.pdf",
+    "content-type": "application/pdf",
+    "content-version": "am",
+    "intended-application": "syndication"
+   },
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/8860/9056603/08760550.pdf?arnumber=8760550",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2795807253",
+  "title": "Trajectory Optimization of Robots With Regenerative Drive Systems: Numerical and Experimental Results",
+  "publication_year": 2019,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5088260896",
+     "display_name": "Poya Khalaf",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7630-6271",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7630-6271"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I102607778",
+      "display_name": "Cleveland State University",
+      "ror": "https://ror.org/002tx1f22",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I102607778"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Poya Khalaf",
+    "raw_affiliation_strings": [
+     "Department of Mechanical Engineering, Cleveland State University, Cleveland, USA",
+     "[Department of Mechanical Engineering, Cleveland State University, Cleveland, OH, USA]"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-7630-6271",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mechanical Engineering, Cleveland State University, Cleveland, USA",
+      "institution_ids": [
+       "https://openalex.org/I102607778"
+      ]
+     },
+     {
+      "raw_affiliation_string": "[Department of Mechanical Engineering, Cleveland State University, Cleveland, OH, USA]",
+      "institution_ids": [
+       "https://openalex.org/I102607778"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5051347846",
+     "display_name": "Hanz Richter",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-6079-3186",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-6079-3186"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I102607778",
+      "display_name": "Cleveland State University",
+      "ror": "https://ror.org/002tx1f22",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I102607778"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Hanz Richter",
+    "raw_affiliation_strings": [
+     "Department of Mechanical Engineering, Cleveland State University, Cleveland, USA",
+     "[Department of Mechanical Engineering, Cleveland State University, Cleveland, OH, USA]"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-6079-3186",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mechanical Engineering, Cleveland State University, Cleveland, USA",
+      "institution_ids": [
+       "https://openalex.org/I102607778"
+      ]
+     },
+     {
+      "raw_affiliation_string": "[Department of Mechanical Engineering, Cleveland State University, Cleveland, OH, USA]",
+      "institution_ids": [
+       "https://openalex.org/I102607778"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/tro.2019.2923920",
+   "doi": "https://doi.org/10.1109/tro.2019.2923920",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/tro.2019.2923920",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S144620930",
+    "display_name": "IEEE Transactions on Robotics",
+    "issn_l": "1552-3098",
+    "issn": [
+     "1552-3098",
+     "1546-1904",
+     "1941-0468"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "ccf-b",
+     "cwts-core",
+     "dongbi-a",
+     "jufo-3",
+     "norway-2",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE Transactions on Robotics",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://arxiv.org/pdf/1804.00311",
+   "submittedVersion"
+  ],
+  [
+   "https://arxiv.org/pdf/1804.00311",
+   "版本待核"
+  ],
+  [
+   "https://arxiv.org/pdf/1804.00311",
+   "版本待核"
+  ],
+  [
+   "https://arxiv.org/pdf/1804.00311",
+   "版本待核"
+  ]
+ ],
+ "path": "papers/E-electromechanical/E01_2020_khalaf_TrajectoryOptimizationOfRobotsWithRegenerative_6a6ba972.pdf",
+ "sha256": "6a6ba972e338546696a30eadbdfd72bfaef7fb645b610317fd290c896712069b",
+ "size": 2462461,
+ "pages": 13,
+ "downloaded": "2026-12-07T02:31:40+00:00",
+ "version": "arXiv",
+ "url": "https://arxiv.org/pdf/1804.00311",
+ "source": "https://arxiv.org/pdf/1804.00311"
+}

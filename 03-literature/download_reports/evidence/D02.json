@@ -1,0 +1,239 @@
+{
+ "id": "D02",
+ "checked": "2026-12-07T02:32:11+00:00",
+ "events": [
+  [
+   "https://rtcl.eecs.umich.edu/rtclweb/assets/publications/1985/shin1985minimumtimecontrol.pdf",
+   "首页题名或作者未自动匹配 IEEE \n \nTRANSACTIONS \nON AUTOMATIC CONTROL, VOL. AC-30, \n \nNO. \n6, JUNE 1985 \n53 1 \nMinimum-Time Control of Robotic"
+  ],
+  [
+   "https://doi.org/10.1109/tac.1985.1104009",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Minimum-time control of robotic manipulators with geometric path constraints"
+  ],
+  "author": [
+   {
+    "family": "Kang Shin",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "N.",
+    "family": "McKay",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/tac.1985.1104009",
+  "published-print": {
+   "date-parts": [
+    [
+     1985,
+     6
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     1985,
+     6
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     1985,
+     6
+    ]
+   ]
+  },
+  "container-title": [
+   "IEEE Transactions on Automatic Control"
+  ],
+  "volume": "30",
+  "issue": "6",
+  "page": "531-541",
+  "type": "journal-article",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "URL": "https://doi.org/10.1109/tac.1985.1104009",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx5/9/24231/01104009.pdf?arnumber=1104009",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W1970412155",
+  "title": "Minimum-time control of robotic manipulators with geometric path constraints",
+  "publication_year": 1985,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5053541912",
+     "display_name": "Kang Geun Shin",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-0086-8777",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-0086-8777"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I27837315",
+      "display_name": "University of Michigan",
+      "ror": "https://ror.org/00jmfr291",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I27837315"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Kang Shin",
+    "raw_affiliation_strings": [
+     "Department of Electrical Engineering and Computer Science, University of Michigan, Ann Arbor, MI, USA",
+     "University of Michigan Ann Arbor MI, USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electrical Engineering and Computer Science, University of Michigan, Ann Arbor, MI, USA",
+      "institution_ids": [
+       "https://openalex.org/I27837315"
+      ]
+     },
+     {
+      "raw_affiliation_string": "University of Michigan Ann Arbor MI, USA",
+      "institution_ids": [
+       "https://openalex.org/I27837315"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5038182313",
+     "display_name": "Neil David McKay",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I27837315",
+      "display_name": "University of Michigan",
+      "ror": "https://ror.org/00jmfr291",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I27837315"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "N. McKay",
+    "raw_affiliation_strings": [
+     "Department of Electrical Engineering and Computer Science, University of Michigan, Ann Arbor, MI, USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electrical Engineering and Computer Science, University of Michigan, Ann Arbor, MI, USA",
+      "institution_ids": [
+       "https://openalex.org/I27837315"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/tac.1985.1104009",
+   "doi": "https://doi.org/10.1109/tac.1985.1104009",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/tac.1985.1104009",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S184954342",
+    "display_name": "IEEE Transactions on Automatic Control",
+    "issn_l": "0018-9286",
+    "issn": [
+     "0018-9286",
+     "1558-2523",
+     "2334-3303"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-a",
+     "jufo-3",
+     "ki-jl-1",
+     "norway-2",
+     "poland-200",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE Transactions on Automatic Control",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

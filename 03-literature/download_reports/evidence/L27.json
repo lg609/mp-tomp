@@ -1,0 +1,362 @@
+{
+ "id": "L27",
+ "checked": "2026-12-07T02:48:28+00:00",
+ "events": [
+  [
+   "Crossref",
+   "题名或著录不确定，停止自动映射"
+  ],
+  [
+   "https://re.public.polimi.it/bitstream/11311/1308196/1/1-s2.0-S2405896325027314-main.pdf",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://doi.org/10.1016/j.ifacol.2025.12.055",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "https://hdl.handle.net/2117/460193",
+   "Command '['curl.exe', '-fsSL', '--proto', '=https', '--max-time', '46', '--max-filesize', '42000000', '-w', '\\n%{url_effective}', 'https://hdl.handle.net/2117/460193']' returned non-zero exit status 28."
+  ],
+  [
+   "https://hdl.handle.net/11311/1308196",
+   "HTTP Error 500: Internal Server Error"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 1,
+ "search": "https://api.crossref.org/works?query.title=Adaptive+Scenario-Based+Predictive+Control+with+Set+Membership&rows=5",
+ "record": {
+  "title": [
+   "Adaptive Scenario-Based Predictive Control: A Set Membership Learning Approach"
+  ],
+  "author": [
+   {
+    "given": "Erick",
+    "family": "Meza",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Alessandro",
+    "family": "Del Duca",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Fredy",
+    "family": "Ruiz",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Carlos",
+    "family": "Ocampo-Martinez",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1016/j.ifacol.2025.12.055",
+  "published-print": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "container-title": [
+   "IFAC-PapersOnLine"
+  ],
+  "volume": "59",
+  "issue": "26",
+  "page": "323-328",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "URL": "https://doi.org/10.1016/j.ifacol.2025.12.055",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S2405896325027314?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S2405896325027314?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ]
+ },
+ "score": 0.8292682926829268,
+ "manual": "按原入口和主题核对完整题名，保留计划简称。",
+ "openalex": {
+  "id": "https://openalex.org/W4417233189",
+  "title": "Adaptive Scenario-Based Predictive Control: A Set Membership Learning Approach",
+  "publication_year": 2025,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": null,
+     "display_name": "Erick Meza",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I9617848",
+      "display_name": "Universitat Politècnica de Catalunya",
+      "ror": "https://ror.org/03mb6wj31",
+      "country_code": "ES",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I9617848"
+      ]
+     }
+    ],
+    "countries": [
+     "ES"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Erick Meza",
+    "raw_affiliation_strings": [
+     "Automatic Control Department, Universitat Politècnica de Catalunya -BarcelonaTech, Barcelona, Spain"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Automatic Control Department, Universitat Politècnica de Catalunya -BarcelonaTech, Barcelona, Spain",
+      "institution_ids": [
+       "https://openalex.org/I9617848"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Alessandro Del Duca",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I93860229",
+      "display_name": "Politecnico di Milano",
+      "ror": "https://ror.org/01nffqt88",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I93860229"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Alessandro Del Duca",
+    "raw_affiliation_strings": [
+     "Dipartimento di Elettronica, Informazione e Bioingegneria, Politecnico di Milano, Milano, Italy"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Dipartimento di Elettronica, Informazione e Bioingegneria, Politecnico di Milano, Milano, Italy",
+      "institution_ids": [
+       "https://openalex.org/I93860229"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5090940285",
+     "display_name": "Fredy Ruíz",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2276-3722",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2276-3722"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I93860229",
+      "display_name": "Politecnico di Milano",
+      "ror": "https://ror.org/01nffqt88",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I93860229"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Fredy Ruiz",
+    "raw_affiliation_strings": [
+     "Dipartimento di Elettronica, Informazione e Bioingegneria, Politecnico di Milano, Milano, Italy"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Dipartimento di Elettronica, Informazione e Bioingegneria, Politecnico di Milano, Milano, Italy",
+      "institution_ids": [
+       "https://openalex.org/I93860229"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5087920265",
+     "display_name": "Carlos Ocampo‐Martínez",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9251-6044",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9251-6044"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I9617848",
+      "display_name": "Universitat Politècnica de Catalunya",
+      "ror": "https://ror.org/03mb6wj31",
+      "country_code": "ES",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I9617848"
+      ]
+     }
+    ],
+    "countries": [
+     "ES"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Carlos Ocampo-Martinez",
+    "raw_affiliation_strings": [
+     "Automatic Control Department, Universitat Politècnica de Catalunya -BarcelonaTech, Barcelona, Spain"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Automatic Control Department, Universitat Politècnica de Catalunya -BarcelonaTech, Barcelona, Spain",
+      "institution_ids": [
+       "https://openalex.org/I9617848"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1016/j.ifacol.2025.12.055",
+   "doi": "https://doi.org/10.1016/j.ifacol.2025.12.055",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.ifacol.2025.12.055",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S2898405271",
+    "display_name": "IFAC-PapersOnLine",
+    "issn_l": "2405-8963",
+    "issn": [
+     "2405-8963",
+     "2405-8971"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "jufo-1",
+     "norway-1",
+     "poland-20",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IFAC-PapersOnLine",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://re.public.polimi.it/bitstream/11311/1308196/1/1-s2.0-S2405896325027314-main.pdf",
+   "submittedVersion"
+  ],
+  [
+   "https://re.public.polimi.it/bitstream/11311/1308196/1/1-s2.0-S2405896325027314-main.pdf",
+   "版本待核"
+  ]
+ ]
+}

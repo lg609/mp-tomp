@@ -1,0 +1,275 @@
+{
+ "id": "D10",
+ "checked": "2026-12-07T02:31:19+00:00",
+ "events": [
+  [
+   "https://elib.dlr.de/101288/3/ICRA2016_RA-L_DownloadCompleted.pdf",
+   "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1007)>"
+  ],
+  [
+   "https://elib.dlr.de/101288/2/ICRA2016_RA-L-3_HD.mp4",
+   "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1007)>"
+  ],
+  [
+   "https://elib.dlr.de/101288/",
+   "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1007)>"
+  ],
+  [
+   "https://doi.org/10.1109/lra.2015.2506899",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ],
+  [
+   "https://elib.dlr.de/101288/3/ICRA2016_RA-L_DownloadCompleted.pdf",
+   "OK"
+  ]
+ ],
+ "start": 5,
+ "record": {
+  "title": [
+   "Path-Accurate Online Trajectory Generation for Jerk-Limited Industrial Robots"
+  ],
+  "author": [
+   {
+    "given": "Friedrich",
+    "family": "Lange",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Alin",
+    "family": "Albu-Schaffer",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/lra.2015.2506899",
+  "published-print": {
+   "date-parts": [
+    [
+     2016,
+     1
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2016,
+     1
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2016,
+     1
+    ]
+   ]
+  },
+  "container-title": [
+   "IEEE Robotics and Automation Letters"
+  ],
+  "volume": "1",
+  "issue": "1",
+  "page": "82-89",
+  "type": "journal-article",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "URL": "https://doi.org/10.1109/lra.2015.2506899",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/7083369/7163696/07350121.pdf?arnumber=7350121",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2247358180",
+  "title": "Path-Accurate Online Trajectory Generation for Jerk-Limited Industrial Robots",
+  "publication_year": 2015,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5102141937",
+     "display_name": "Friedrich Lange",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I2898391981",
+      "display_name": "Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR)",
+      "ror": "https://ror.org/04bwf3e34",
+      "country_code": "DE",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I1305996414",
+       "https://openalex.org/I2898391981"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Friedrich Lange",
+    "raw_affiliation_strings": [
+     "Robotics and Mechatronics Center, German Aerospace Center (DLR), Wessling, Germany"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Robotics and Mechatronics Center, German Aerospace Center (DLR), Wessling, Germany",
+      "institution_ids": [
+       "https://openalex.org/I2898391981"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5080814983",
+     "display_name": "Alin Albu‐Schäffer",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-5343-9074",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-5343-9074"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I2898391981",
+      "display_name": "Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR)",
+      "ror": "https://ror.org/04bwf3e34",
+      "country_code": "DE",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I1305996414",
+       "https://openalex.org/I2898391981"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I62916508",
+      "display_name": "Technical University of Munich",
+      "ror": "https://ror.org/02kkvpp62",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I62916508"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Alin Albu-Schaffer",
+    "raw_affiliation_strings": [
+     "Department of Informatics, Technical University Munich, Garching, Germany",
+     "Robotics and Mechatronics Center, German Aerospace Center (DLR), Wessling, Germany"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Informatics, Technical University Munich, Garching, Germany",
+      "institution_ids": [
+       "https://openalex.org/I62916508"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Robotics and Mechatronics Center, German Aerospace Center (DLR), Wessling, Germany",
+      "institution_ids": [
+       "https://openalex.org/I2898391981"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/lra.2015.2506899",
+   "doi": "https://doi.org/10.1109/lra.2015.2506899",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/lra.2015.2506899",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210169774",
+    "display_name": "IEEE Robotics and Automation Letters",
+    "issn_l": "2377-3766",
+    "issn": [
+     "2377-3766",
+     "2377-3774"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "jufo-2",
+     "ki-jl-1",
+     "norway-1",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE Robotics and Automation Letters",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://elib.dlr.de/101288/3/ICRA2016_RA-L_DownloadCompleted.pdf",
+   "acceptedVersion"
+  ]
+ ],
+ "path": "papers/D-dynamics/D10_2016_lange_PathAccurateOnlineTrajectoryGenerationFor_1affac8d.pdf",
+ "sha256": "1affac8d5d08bae04a0a0fd9e5ad92dac094f406721e1772b1e481d3cf056aca",
+ "size": 336134,
+ "pages": 8,
+ "downloaded": "2026-12-07T02:31:33+00:00",
+ "version": "acceptedVersion",
+ "url": "https://elib.dlr.de/101288/3/ICRA2016_RA-L_DownloadCompleted.pdf",
+ "source": "https://elib.dlr.de/101288/3/ICRA2016_RA-L_DownloadCompleted.pdf"
+}

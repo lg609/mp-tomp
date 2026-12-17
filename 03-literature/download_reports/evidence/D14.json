@@ -1,0 +1,259 @@
+{
+ "id": "D14",
+ "checked": "2026-12-07T02:32:50+00:00",
+ "events": [
+  [
+   "https://dr.ntu.edu.sg/bitstream/10356/146877/2/Time%20optimal%20path%20tracking%20via%20reachability%20analysis.pdf",
+   "OK"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Time-Optimal Path Tracking via Reachability Analysis"
+  ],
+  "author": [
+   {
+    "given": "Hung",
+    "family": "Pham",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Quang-Cuong",
+    "family": "Pham",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/icra.2018.8460576",
+  "published-print": {
+   "date-parts": [
+    [
+     2018,
+     5
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2018,
+     5
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     5
+    ]
+   ]
+  },
+  "container-title": [
+   "2018 IEEE International Conference on Robotics and Automation (ICRA)"
+  ],
+  "page": "3007-3012",
+  "type": "proceedings-article",
+  "publisher": "IEEE",
+  "URL": "https://doi.org/10.1109/icra.2018.8460576",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/8449910/8460178/08460576.pdf?arnumber=8460576",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2796229232",
+  "title": "Time-Optimal Path Tracking via Reachability Analysis",
+  "publication_year": 2018,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5101616947",
+     "display_name": "Hung Pham",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-6116-1359",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-6116-1359"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I172675005",
+      "display_name": "Nanyang Technological University",
+      "ror": "https://ror.org/02e7b5302",
+      "country_code": "SG",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I172675005"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4405273216",
+      "display_name": "Air Traffic Management Research Institute",
+      "ror": "https://ror.org/05fw23758",
+      "country_code": "SG",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I4405273216"
+      ]
+     }
+    ],
+    "countries": [
+     "SG"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Hung Pham",
+    "raw_affiliation_strings": [
+     "Air Traffic Management Research Institute (ATMRI) and Singapore Centre for 3D Printing (SC3DP), Nanyang Technological University, Singapore"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Air Traffic Management Research Institute (ATMRI) and Singapore Centre for 3D Printing (SC3DP), Nanyang Technological University, Singapore",
+      "institution_ids": [
+       "https://openalex.org/I172675005",
+       "https://openalex.org/I4405273216"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5081279690",
+     "display_name": "Quang‐Cuong Pham",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9605-4940",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9605-4940"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I172675005",
+      "display_name": "Nanyang Technological University",
+      "ror": "https://ror.org/02e7b5302",
+      "country_code": "SG",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I172675005"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4405273216",
+      "display_name": "Air Traffic Management Research Institute",
+      "ror": "https://ror.org/05fw23758",
+      "country_code": "SG",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I4405273216"
+      ]
+     }
+    ],
+    "countries": [
+     "SG"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Quang-Cuong Pham",
+    "raw_affiliation_strings": [
+     "Air Traffic Management Research Institute (ATMRI) and Singapore Centre for 3D Printing (SC3DP), Nanyang Technological University, Singapore"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Air Traffic Management Research Institute (ATMRI) and Singapore Centre for 3D Printing (SC3DP), Nanyang Technological University, Singapore",
+      "institution_ids": [
+       "https://openalex.org/I172675005",
+       "https://openalex.org/I4405273216"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/icra.2018.8460576",
+   "doi": "https://doi.org/10.1109/icra.2018.8460576",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/icra.2018.8460576",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210217939",
+    "display_name": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+    "issn_l": "1050-4729",
+    "issn": [
+     "1050-4729",
+     "2577-087X"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "norway-1"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "2018 IEEE International Conference on Robotics and Automation (ICRA)",
+   "raw_type": "proceedings-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://dr.ntu.edu.sg/bitstream/10356/146877/2/Time%20optimal%20path%20tracking%20via%20reachability%20analysis.pdf",
+   "submittedVersion"
+  ],
+  [
+   "https://arxiv.org/pdf/1709.05101",
+   "版本待核"
+  ],
+  [
+   "https://arxiv.org/pdf/1709.05101",
+   "版本待核"
+  ]
+ ],
+ "path": "papers/D-dynamics/D14_2018_pham_TimeOptimalPathTrackingViaReachability_56d6d33b.pdf",
+ "sha256": "56d6d33bbe6472ce949ac6d11093708f14f6a1b3d04181004add5c27c95a082a",
+ "size": 458508,
+ "pages": 6,
+ "downloaded": "2026-12-07T02:33:16+00:00",
+ "version": "submittedVersion",
+ "url": "https://cf002.cdn.4science.cloud/4s-assetstore-dspacecrisntu/16/39/88/163988266242617598897672789894420920289?response-content-type=application%2Fpdf&response-content-disposition=attachment%3B%20filename%3D%22Time%20optimal%20path%20tracking%20via%20reachability%20analysis.pdf%22&Expires=1796610908&Signature=jpOyl31aXIx8ji9NmU1lvDx5~IRHw32JX8t8TdlMGWGcq4MLCD07KfEzufBGakbQZaUQFkJliZFe9fSoBFTWwGHZO~hibdVsD6gKhq9sD6kjlX1-DcNSEt8mS31u0dF3EPvJlvr34kSglggonTHlUAG9DhR~Si~1WmUNXqkjgxkyEx6DS77kK~Ow3kFyeG42MOJD1cONxVimLj-nH0QfIN5Q2UL2DMY6asFbpuBQcubRGdewTQEcSj0SFsF9B6dfSPztlfb4EcppR6uKaRA4E5fwMq8iIWOui1WByYD2hsmcR1I6IuP9Z-d2mC6LV31owNxN~jeeIfeHn1gfpHuExQ__&Key-Pair-Id=K20AKEP5FKG3TS",
+ "source": "https://dr.ntu.edu.sg/bitstream/10356/146877/2/Time%20optimal%20path%20tracking%20via%20reachability%20analysis.pdf"
+}

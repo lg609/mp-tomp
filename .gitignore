@@ -13,3 +13,10 @@ figures/png_*/
 figures/pdf/
 figures/svg/
 figures/tiff/
+
+# Literature originals and third-party archives are stored locally.
+/03-literature/**/*.pdf
+/03-literature/study_packages/**/*.zip
+/03-literature/study_packages/**/*.mp4
+/03-literature/reading_plan/*.pptx
+/01-thesis/presentations/literature/*.pptx

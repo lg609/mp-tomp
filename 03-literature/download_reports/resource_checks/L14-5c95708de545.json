@@ -1,0 +1,32 @@
+{
+ "id": "L14",
+ "label": "作者报告列表",
+ "url": "https://urosolia.github.io/talks/",
+ "checked": "2026-12-07T02:33:02+00:00",
+ "status": "可访问",
+ "title": "Talks | Ugo Rosolia",
+ "local": "",
+ "sha256": "",
+ "license": "",
+ "commit": "",
+ "version": "",
+ "speaker": "",
+ "duration": "",
+ "date": "",
+ "summary": "",
+ "detail": "https://urosolia.github.io/talks/",
+ "outgoing": [
+  "https://urosolia.github.io/presentations/AI_Sicily.pdf",
+  "https://urosolia.github.io/presentations/ATMOS.pdf",
+  "https://urosolia.github.io/presentations/MiddleMile.pdf",
+  "https://urosolia.github.io/presentations/ETH.pdf",
+  "https://www.youtube.com/watch?v=6XXgmUAK-oU",
+  "https://urosolia.github.io/presentations/NeurIPS_2021_workshop.pdf",
+  "https://urosolia.github.io/presentations/Telluride.pdf",
+  "https://urosolia.github.io/presentations/mines_paris_v2.pdf",
+  "https://urosolia.github.io/presentations/VARS.pdf",
+  "https://urosolia.github.io/presentations/Racing_short.pdf",
+  "https://www.youtube.com/watch?v=hC9FbAerr00",
+  "https://github.com/urosolia"
+ ]
+}

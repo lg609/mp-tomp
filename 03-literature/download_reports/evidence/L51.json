@@ -1,0 +1,191 @@
+{
+ "id": "L51",
+ "checked": "2026-12-07T02:52:36+00:00",
+ "events": [
+  [
+   "Crossref",
+   "题名或著录不确定，停止自动映射"
+  ],
+  [
+   "https://escholarship.org/content/qt1wt3d4vr/qt1wt3d4vr.pdf?t=onippm",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://www.escholarship.org/content/qt1wt3d4vr/qt1wt3d4vr.pdf",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://escholarship.org/uc/item/1wt3d4vr",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://doi.org/10.1109/mcs.2016.2602087",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 1,
+ "search": "https://api.crossref.org/works?query.title=Stochastic+model+predictive+control%3A+an+overview+and+perspectives+for+future+research&rows=5",
+ "record": {
+  "title": [
+   "Stochastic Model Predictive Control: An Overview and Perspectives for Future Research"
+  ],
+  "author": [
+   {
+    "given": "Ali",
+    "family": "Mesbah"
+   }
+  ],
+  "DOI": "10.1109/mcs.2016.2602087",
+  "published-print": {
+   "date-parts": [
+    [
+     2016,
+     12
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2016,
+     12
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2016,
+     12
+    ]
+   ]
+  },
+  "container-title": [
+   "IEEE Control Systems"
+  ],
+  "volume": "36",
+  "issue": "6",
+  "page": "30-44",
+  "type": "journal-article",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "URL": "https://doi.org/10.1109/mcs.2016.2602087",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/5488303/7740970/07740982.pdf?arnumber=7740982",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "manual": "Crossref 缺作者。L51 据 UC Berkeley 机构稿，L56 作者顺序及拼写待原文核对。",
+ "openalex": {
+  "id": "https://openalex.org/W2557055507",
+  "title": "Stochastic Model Predictive Control: An Overview and Perspectives for Future Research",
+  "publication_year": 2016,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5101555401",
+     "display_name": "Ali Mesbah",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-1700-0600",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-1700-0600"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I95457486",
+      "display_name": "University of California, Berkeley",
+      "ror": "https://ror.org/01an7q238",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I95457486"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Ali Mesbah",
+    "raw_affiliation_strings": [
+     "University of California (UC), Berkeley"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of California (UC), Berkeley",
+      "institution_ids": [
+       "https://openalex.org/I95457486"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/mcs.2016.2602087",
+   "doi": "https://doi.org/10.1109/mcs.2016.2602087",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/mcs.2016.2602087",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S20265620",
+    "display_name": "IEEE Control Systems",
+    "issn_l": "1066-033X",
+    "issn": [
+     "1066-033X",
+     "1941-000X"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "jufo-2",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE Control Systems",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://escholarship.org/content/qt1wt3d4vr/qt1wt3d4vr.pdf?t=onippm",
+   "submittedVersion"
+  ],
+  [
+   "https://www.escholarship.org/content/qt1wt3d4vr/qt1wt3d4vr.pdf",
+   "版本待核"
+  ]
+ ]
+}

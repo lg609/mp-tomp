@@ -1,0 +1,1596 @@
+[
+  {
+    "issue": {
+      "iid": 18861,
+      "title": "【振动抑制】需要支持交融和速度模式(speedJoint/speedLine)",
+      "description": "",
+      "state": "opened",
+      "labels": [
+        "1-开发需求",
+        "feature",
+        "运动功能"
+      ],
+      "created_at": "2026-08-03T17:27:57.905+08:00",
+      "updated_at": "2026-11-17T19:32:37.306+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/18861",
+      "user_notes_count": 2
+    },
+    "notes": [
+      {
+        "id": 807881,
+        "body": "## 历史 Issue 关联\n以下是与当前 Issue 向量相似度较高的历史问题（按相似度排序），供排查参考：\n\n- `#17649` 【APP】运行工程，选择“自动”运行，但是起始点不是第一个点就可以点击 【完成】按钮 (`http://git.aubo-robotics.cn:8001/arcs/TR/-/issues/17649`) `opened` — 相似度 `77.03%`\n- `#17605` 【DVT1-1】【G40】【振动抑制】开启振动抑制功能后，抑制效果不明显 (`http://git.aubo-robotics.cn:8001/arcs/TR/-/issues/17605`) `closed` — 相似度 `74.81%`\n- `#13262` 【曾麟】【比亚迪】【SDK】更新0.31.0-rc.31后，速度变慢问题 (`http://git.aubo-robotics.cn:8001/arcs/TR/-/issues/13262`) `closed` — 相似度 `74.32%`\n- `#16239` 【Bug】【0.31.0-rc.75】【爱信&电装】轨迹不同，六关节移动速度不一致 (`http://git.aubo-robotics.cn:8001/arcs/TR/-/issues/16239`) `closed` — 相似度 `73.42%`\n- `#14328` 振动抑制功能导入 (`http://git.aubo-robotics.cn:8001/arcs/TR/-/issues/14328`) `closed` — 相似度 `73.14%`\n\n---\n<sub>此列表基于向量相似度自动生成，未经过 LLM 深度分析，仅供参考。</sub>",
+        "system": false,
+        "created_at": "2026-08-03T17:27:59.218+08:00",
+        "updated_at": "2026-08-03T17:27:59.218+08:00"
+      },
+      {
+        "id": 807882,
+        "body": "assigned to @llzzyy",
+        "system": true,
+        "created_at": "2026-08-03T17:28:07.456+08:00",
+        "updated_at": "2026-08-03T17:28:07.459+08:00"
+      },
+      {
+        "id": 807883,
+        "body": "marked this issue as related to #18838",
+        "system": true,
+        "created_at": "2026-08-03T17:28:31.094+08:00",
+        "updated_at": "2026-08-03T17:28:31.096+08:00"
+      },
+      {
+        "id": 897561,
+        "body": "已采用离线建表的二维插值地图方案来实现交融和速度模式的支持。功能已实现并发布：\n- 40版本： 0.40.157\n- 41版本： 0.41.21",
+        "system": false,
+        "created_at": "2026-11-17T19:32:37.284+08:00",
+        "updated_at": "2026-11-17T19:32:37.284+08:00"
+      }
+    ],
+    "notes_complete": true
+  },
+  {
+    "issue": {
+      "iid": 19319,
+      "title": "【振动抑制】【0.32.4-alpha.28】离线辨识后抑制时无法正常移动，抑制后逆解失败",
+      "description": "ARCS人家版本：0.32.4-alpha.28  、0.32.1-rc.35\n\n测试设备：iS20\n\n测试现象：\n\n1. 0.32.1-rc.35 版本可以正常离线辨识抑制，抑制效果显著\n\n   [离线辨识_关节1.log](/uploads/a70b596ea78d8e91d08468170b35e588/%E7%A6%BB%E7%BA%BF%E8%BE%A8%E8%AF%86_%E5%85%B3%E8%8A%821.log)\n2. 0.32.4-alpha.28 版本离线辨识后抑制时无法正常移动，抑制后逆解失败\n\n   [aubo_control(1).log](/uploads/42f2dffb5ce36d8ad8af4b31e88e5b2b/aubo_control_1_.log)",
+      "state": "opened",
+      "labels": [
+        "0-aubo_control",
+        "bug"
+      ],
+      "created_at": "2026-08-31T11:11:55.436+08:00",
+      "updated_at": "2026-10-29T16:25:15.505+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/19319",
+      "user_notes_count": 0
+    },
+    "notes": [
+      {
+        "id": 836629,
+        "body": "assigned to @zhangleilei",
+        "system": true,
+        "created_at": "2026-08-31T11:11:55.533+08:00",
+        "updated_at": "2026-08-31T11:11:55.536+08:00"
+      },
+      {
+        "id": 847665,
+        "body": "mentioned in issue #18838",
+        "system": true,
+        "created_at": "2026-09-11T09:27:45.962+08:00",
+        "updated_at": "2026-09-11T09:27:45.963+08:00"
+      },
+      {
+        "id": 882413,
+        "body": "marked this issue as related to #19590",
+        "system": true,
+        "created_at": "2026-10-29T16:25:15.465+08:00",
+        "updated_at": "2026-10-29T16:25:15.466+08:00"
+      }
+    ],
+    "notes_complete": true
+  },
+  {
+    "issue": {
+      "iid": 15317,
+      "title": "【Bug】【振动抑制】【i20】开启振动抑制后，运行过程中停止工程或暂停工程后恢复运行时出现目标位置突然改变",
+      "description": "ARCS软件版本:0.32.0-alpha.283 +补丁包\n\n测试设备：i20\n\n测试现象：开启振动抑制后，运行过程中停止工程或暂停工程后恢复运行时出现目标位置突然改变；未开启时无此现象；\n\n[aubo_control.1.log](/uploads/f543f4237d2b2f4dd399c4be3b70fd20/aubo_control.1.log)\n\n[aubo_control.log](/uploads/3fdd20819f69f4888f42d6a54dd6300d/aubo_control.log)\n\n[aubo_scope.log](/uploads/1c0efdf54678f1f93421787d3ef89d97/aubo_scope.log)\n\n[rob1_20251112093209.csv](/uploads/0941b2989cb8ca90c0ca876df7135beb/rob1_20251112093209.csv)\n\n[rob1_20251112093358.csv](/uploads/25086d0e15c97b8c3993c06a9964aa03/rob1_20251112093358.csv)\n\n[rob1_20251112093408.csv](/uploads/f24a9f4a77b1ac180a15b1a1beff90cd/rob1_20251112093408.csv)",
+      "state": "closed",
+      "labels": [
+        "Fixed",
+        "confirmed",
+        "测试人：林天云"
+      ],
+      "created_at": "2025-11-12T09:36:36.976+08:00",
+      "updated_at": "2025-12-09T10:35:33.032+08:00",
+      "closed_at": "2025-12-09T10:35:33.029+08:00",
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/15317",
+      "user_notes_count": 26
+    },
+    "notes": [
+      {
+        "id": 609732,
+        "body": "assigned to @haoshuai",
+        "system": true,
+        "created_at": "2025-11-12T09:36:37.062+08:00",
+        "updated_at": "2025-11-12T09:36:37.065+08:00"
+      },
+      {
+        "id": 609736,
+        "body": "marked this issue as related to #14537",
+        "system": true,
+        "created_at": "2025-11-12T09:37:37.165+08:00",
+        "updated_at": "2025-11-12T09:37:37.169+08:00"
+      },
+      {
+        "id": 615406,
+        "body": "assigned to @tyw and unassigned @haoshuai",
+        "system": true,
+        "created_at": "2025-11-20T10:02:40.790+08:00",
+        "updated_at": "2025-11-20T10:02:40.793+08:00"
+      },
+      {
+        "id": 615563,
+        "body": "@xinqiang  振动抑制过程中，是不是不支持暂停继续操作，继续时整形前后跳点了\n```\n11/12/25 09:33:57.998075 [3287691] DEBUG     rob1::alg - trajectory_plan.hpp:2789 rsCalJointCommand pose  err:0,0,0,0,0,0,0\n11/12/25 09:33:57.998095 [3287691] ERROR     rob1::alg - trajectory_plan.hpp:2830 ret_update: 0 update_target: 1\n11/12/25 09:33:57.998117 [3287691] ERROR     rob1::alg - trajectory_plan.hpp:2832 震动抑制标志:, 1, 规划器输出q:, 0.96285139360859,-0.278791954076228,1.454482741608731,0.1618553874755837,1.570924716391984,0.9628316911125117,0 ,\n11/12/25 09:33:57.998134 [3287691] ERROR     rob1::alg - trajectory_plan.hpp:2834 点类型:, JOINT, 规划器输出（处理后）q:, 0.962851,-0.278792,1.45448,0.161855,1.57092,0.962832 ,\n11/12/25 09:33:57.998182 [3287691] ERROR     rob1::alg - trajectory_plan.hpp:2866 整形前q: 0.962851,-0.278792,1.45448,0.161855,1.57092,0.962832 整形前pose: 0.749832,0.767695,0.734646,-3.14113,0.000438015,1.57082\n11/12/25 09:33:57.998339 [3287691] ERROR     rob1::alg - trajectory_plan.hpp:2942 整形后q: 0.814494,0.454681,0.940035,2.28519,0.451866,1.39602 整形后pose: 0.09469513029246923,-0.2969120350612181,1.560132357300121,-1.130370398311549,0.07129020614702544,-2.403293312642651\n11/12/25 09:33:57.998482 [3287691] DEBUG     rob1::alg - trajectory_plan.hpp:2991 PlanStatus changed from 3 to 4\n11/12/25 09:33:57.998505 [3287691] ERROR     rob1 - Target(-1) joint positions is changed too fast:[0.9628513907643895, -0.27879195675878365, 1.4544831577245945, 0.161855405184363, 1.5709247077762103, 0.9628316836572314] -- > [0.8144938762941382, 0.4546810406956099, 0.9400352298055354, 2.285187213922105, 0.45186556972974645, 1.3960193666741132] qd_max: [1.626083154031984, 1.626083154031984, 3.317853627553577, 4.665731663747218, 4.665731663747218, 4.665731663747218]\n11/12/25 09:33:57.998509 [3287691] DEBUG     rob1 - motion_control.cpp:5602 Dispatch SafetyEventType.ProtectiveStopTriggered\n```",
+        "system": false,
+        "created_at": "2025-11-20T13:09:31.746+08:00",
+        "updated_at": "2025-11-20T13:09:31.746+08:00"
+      },
+      {
+        "id": 615597,
+        "body": "可以支持暂停。暂停的时候，不要往整形的接口丢数据了，整形接口不继续运算位置就不会跳变，继续启动时再丢数据。这里的逻辑软件看看怎么做 @haoshuai",
+        "system": false,
+        "created_at": "2025-11-20T13:36:57.339+08:00",
+        "updated_at": "2025-11-20T13:36:57.339+08:00"
+      },
+      {
+        "id": 615602,
+        "body": "@lintianyun 请用 0.32.0-alpha.290 + 补丁 [aubo_control_tr15317.tar.gz](/uploads/04a4b49197c75689e5f1ddb4963c24bd/aubo_control_tr15317.tar.gz) 测试此问题",
+        "system": false,
+        "created_at": "2025-11-20T13:43:36.187+08:00",
+        "updated_at": "2025-11-20T14:23:56.317+08:00"
+      },
+      {
+        "id": 615656,
+        "body": "软件版本：0.32.0-alpha.290 + 补丁 [aubo_control_tr15317.tar.gz](/uploads/04a4b49197c75689e5f1ddb4963c24bd/aubo_control_tr15317.tar.gz)\n\n固件版本:1.1.14-rc.16\n\n测试现象：关节和直线混合轨迹，每个路点之间等待 1S ,开启振动抑制后，运行过程中**暂停工程后恢复运行**、**停止工程时，依旧**出现标题现象； @tyw \n\n[aubo_control.1.log](/uploads/f23e42a18994350d467c53ec01b89478/aubo_control.1.log)\n\n[aubo_control.log](/uploads/d1cefc91e625e953c94678fabaf83467/aubo_control.log)\n\n[aubo_scope.log](/uploads/a819242c34e5f957404f95f626a2e862/aubo_scope.log)\n\n[rob1_20251120142228.csv](/uploads/538245ede9aad3536c9c7e84bb338219/rob1_20251120142228.csv)\n\n![20251120_142145.mp4](/uploads/4966a137e978ec5052c648a3278e2238/20251120_142145.mp4)",
+        "system": false,
+        "created_at": "2025-11-20T14:23:56.265+08:00",
+        "updated_at": "2025-11-20T14:24:04.002+08:00"
+      },
+      {
+        "id": 616071,
+        "body": "@lintianyun  0.32.0-alpha.290 + 补丁 [aral_wrapper.so_tr15317.tar.gz](/uploads/1ee7fb5413025533ba1c4ea5e505ff90/aral_wrapper.so_tr15317.tar.gz) 测试",
+        "system": false,
+        "created_at": "2025-11-20T18:26:26.804+08:00",
+        "updated_at": "2025-11-21T09:52:27.256+08:00"
+      },
+      {
+        "id": 616072,
+        "body": "mentioned in commit aubo_control@cb715f578aeb341800073d9aa1513bacdb7707d7",
+        "system": true,
+        "created_at": "2025-11-20T18:26:49.958+08:00",
+        "updated_at": "2025-11-20T18:26:49.966+08:00"
+      },
+      {
+        "id": 616075,
+        "body": "mentioned in merge request aubo_control!4500",
+        "system": true,
+        "created_at": "2025-11-20T18:27:39.117+08:00",
+        "updated_at": "2025-11-20T18:27:39.136+08:00"
+      },
+      {
+        "id": 616339,
+        "body": "替换该补丁包后，运行过程中**暂停工程后恢复运行**、**停止工程时**，能够正常停止和暂停后恢复工程；测试通过；",
+        "system": false,
+        "created_at": "2025-11-21T09:52:27.207+08:00",
+        "updated_at": "2025-11-21T10:02:17.402+08:00"
+      },
+      {
+        "id": 616347,
+        "body": "暂停后继续运行，振动抑制效果还明显吗 @lintianyun",
+        "system": false,
+        "created_at": "2025-11-21T09:54:41.205+08:00",
+        "updated_at": "2025-11-21T09:54:41.205+08:00"
+      },
+      {
+        "id": 616364,
+        "body": "暂停后继续运行，目标点的振动抑制没有效果，相当于没有开启；",
+        "system": false,
+        "created_at": "2025-11-21T09:59:48.892+08:00",
+        "updated_at": "2025-11-21T09:59:48.892+08:00"
+      },
+      {
+        "id": 616382,
+        "body": "亚伟哥， @tyw  替换该补丁包后，关节运动开启振动抑制效果正常，直线运动开启振动抑制后，轨迹运行工程中出现异响，异响伴随整个轨迹；\n\n[aubo_control.1.log](/uploads/a20df8c16eadffa29e85da47bfa89af3/aubo_control.1.log)\n\n[aubo_control.log](/uploads/7a96dc6a55233ea7e9a1fb4395619a69/aubo_control.log)",
+        "system": false,
+        "created_at": "2025-11-21T10:11:26.436+08:00",
+        "updated_at": "2025-11-21T10:11:26.436+08:00"
+      },
+      {
+        "id": 618159,
+        "body": "@lintianyun  0.32.0-alpha.290 + 补丁 [aral_wrapper.so_tr15317_1125.tar.gz](/uploads/de20dab243ae0401c768659714632c0a/aral_wrapper.so_tr15317_1125.tar.gz)",
+        "system": false,
+        "created_at": "2025-11-25T11:07:54.534+08:00",
+        "updated_at": "2025-11-25T13:34:12.363+08:00"
+      },
+      {
+        "id": 618160,
+        "body": "mentioned in commit aubo_control@7ea7025cc74845e6374c1073bcaf4e9d4efdf536",
+        "system": true,
+        "created_at": "2025-11-25T11:08:17.112+08:00",
+        "updated_at": "2025-11-25T11:08:17.122+08:00"
+      },
+      {
+        "id": 618294,
+        "body": "ARCS软件版本:0.32.0-alpha.290 + aral\\_wrapper.so\\_tr15317_1125.tar.gz补丁包\n\n测试设备： i20_39 + iS 控制柜\n\n测试现象：\n\n1. 替换该补丁包后，关节运动开启振动抑制效果正常，直线运动开启振动抑制后，无异响且抖动肉眼可见减小\n2. 替换该补丁包后，关节运动、直线运动运行过程中**暂停工程后恢复运行**、**停止工程时**，能够正常停止和暂停后恢复工程；测试通过；",
+        "system": false,
+        "created_at": "2025-11-25T13:34:12.310+08:00",
+        "updated_at": "2025-11-25T13:34:12.310+08:00"
+      },
+      {
+        "id": 618305,
+        "body": "csv数据和日志传一下 @lintianyun",
+        "system": false,
+        "created_at": "2025-11-25T13:35:26.803+08:00",
+        "updated_at": "2025-11-25T13:35:26.803+08:00"
+      },
+      {
+        "id": 618337,
+        "body": "[moveJ_open.csv](/uploads/e0cb1ae9e67312b2353332a54bbbe2d8/moveJ_open.csv)\n\n[moveL_close.csv](/uploads/54e573ea84cfa7c1ba5e6b8da1540f39/moveL_close.csv)\n\n[moveL_open.csv](/uploads/3f2853b261a74b1a12bf3b305de06da7/moveL_open.csv)\n\n[moveJ_close.csv](/uploads/9d4a3a79fea3754035b81997ef11932d/moveJ_close.csv)\n\n[aubo_control.1.log](/uploads/37c03090fbfeb7e6bc3228a7c4482232/aubo_control.1.log)\n\n[aubo_control.2.log](/uploads/8a6c9e4a63f77d90547fec38fcefa598/aubo_control.2.log)\n\n[aubo_control.3.log](/uploads/39e3626172d0e26e6752a71ff1d9522f/aubo_control.3.log)\n\n[aubo_control.log](/uploads/e98357e4b1f3a5194b66e75e2d885b0f/aubo_control.log)",
+        "system": false,
+        "created_at": "2025-11-25T13:50:51.099+08:00",
+        "updated_at": "2025-11-25T13:50:51.099+08:00"
+      },
+      {
+        "id": 618351,
+        "body": "跳点问题的关键：`规划器取出的点` 和 `振动抑制整形后的点` 是有差异的，要避免它们直接切换引起轨不连续。\n比如之前的逻辑，用户调用 stop，会立即关闭振动抑制，导致下发的路点直接从 `振动抑制整形后的点` 切换到 `规划器取出的点`，报错位置突然改变。\n\n目前的策略总结：\n1. 开启了振动抑制，对于正常到位的轨迹，会在到位后（整形前和整形后的点相同）再延时 750ms，才告知上层软件到位。\n2. 开启了振动抑制，轨迹运行中，外部调用了`停止`请求，会保持振动抑制开启（路点还是会整形），在到位后（整形前和整形后的点相同）立即关闭振动抑制，告知上层软件停止完成。\n3. 开启了振动抑制，轨迹运行中，外部调用了`暂停`请求，会保持振动抑制开启（路点还是会整形），在到位后（整形前和整形后的点相同）立即关闭振动抑制，告知上层软件暂停完成完成。",
+        "system": false,
+        "created_at": "2025-11-25T14:03:34.456+08:00",
+        "updated_at": "2025-11-25T14:03:34.456+08:00"
+      },
+      {
+        "id": 618542,
+        "body": " @lintianyun 请用这个补丁再测一下 [aral_wrapper.so_tr15317_11251535.tar.gz](/uploads/782cc0bcc22a6825177540a153c614f5/aral_wrapper.so_tr15317_11251535.tar.gz)\n\n去除了额外750ms等待",
+        "system": false,
+        "created_at": "2025-11-25T15:35:30.322+08:00",
+        "updated_at": "2025-11-25T15:36:58.722+08:00"
+      },
+      {
+        "id": 618544,
+        "body": "那我路点之间还需要添加至少 1s 等待吗",
+        "system": false,
+        "created_at": "2025-11-25T15:36:58.690+08:00",
+        "updated_at": "2025-11-25T15:36:58.690+08:00"
+      },
+      {
+        "id": 618545,
+        "body": "加一个 sleep(0) 或者 sync_program_point() 应该就行",
+        "system": false,
+        "created_at": "2025-11-25T15:38:08.721+08:00",
+        "updated_at": "2025-11-25T15:38:19.949+08:00"
+      },
+      {
+        "id": 618574,
+        "body": "抑制开启后不需要等待，但是辨识阶段的等待不能去掉",
+        "system": false,
+        "created_at": "2025-11-25T15:45:25.997+08:00",
+        "updated_at": "2025-11-25T15:45:25.997+08:00"
+      },
+      {
+        "id": 618686,
+        "body": "一、路点之间的等待去除后，抑制抖动效果不明显；  @xinqiang \n\n[aubo_control.1.log](/uploads/9637efaa5ff3f9d004924077a7950c14/aubo_control.1.log)\n\n[aubo_control.2.log](/uploads/97dfcc5417674c3f3c1fdd1cd32093ce/aubo_control.2.log)\n\n[aubo_control.log](/uploads/39a0951542a80245456bfc81ff2912a2/aubo_control.log)\n\n[moveL_close.csv](/uploads/7748658d8dff9f9c2a677b5b8623892f/moveL_close.csv)\n\n[moveL_open.csv](/uploads/a6e45b6962e948ae616167cd952cb5d7/moveL_open.csv)\n\n二、\n\nARCS软件版本:0.32.0-alpha.290 + aral_wrapper.so_tr15317_11251535.tar.gz补丁包\n\n测试设备： i20_39 + iS 控制柜\n\n路点之间增加等待5s\n\n测试现象：\n\n1. 关节运动、直线运动开启振动抑制后，无异响且抖动肉眼可见减小；\n2. 替换该补丁包后，关节运动、直线运动运行过程中**暂停工程后恢复运行**、**停止工程时**，能够正常停止和暂停后恢复工程；",
+        "system": false,
+        "created_at": "2025-11-25T16:42:55.265+08:00",
+        "updated_at": "2025-11-25T16:42:55.265+08:00"
+      },
+      {
+        "id": 618756,
+        "body": "路点不等待，抑制前/后的抖动都不明显，是因为还没有表现出抖动的衰减过程就往下一个路点运动了。  \n现在关节运动和直线运动的到位判断，需要判断【整形后的实际位置】与【整形前的指令位置】误差小于定位阈值。  \n直线运动判断的是笛卡尔pose的定位吧，现在到位阈值是多少 @tyw \n![图片](/uploads/dccca26c03ab1fcf0c6b54c10e2e61d7/图片.png)",
+        "system": false,
+        "created_at": "2025-11-25T17:31:34.946+08:00",
+        "updated_at": "2025-11-25T17:31:34.946+08:00"
+      },
+      {
+        "id": 618775,
+        "body": "```c++\n            // 如果整形前后点位相同，认为到达了目标，同时满足规划层已经没有点时退出整形\n            bool arrive = true;\n            if (tp.point.type == DescribeSpace::JOINT) {\n                for (int i = 0; i < CARTESIAN_DOF; i++) {\n                    if (fabs(in_q[i] - out_q[i]) > 1e-7) {\n                        arrive = false;\n                    }\n                }\n            } else {\n                for (int i = 0; i < CARTESIAN_DOF; i++) {\n                    if (fabs(in_pose[i] - out_pose[i]) > 1e-7) {\n                        arrive = false;\n                    }\n                }\n            }\n```\n\n阈值 1e-7",
+        "system": false,
+        "created_at": "2025-11-25T17:49:06.714+08:00",
+        "updated_at": "2025-11-25T17:49:06.714+08:00"
+      },
+      {
+        "id": 618807,
+        "body": "上边测试的数据，定位阈值远大于e-7，误差e-2就往下一个路点运动了",
+        "system": false,
+        "created_at": "2025-11-25T17:55:30.249+08:00",
+        "updated_at": "2025-11-25T17:55:30.249+08:00"
+      },
+      {
+        "id": 618819,
+        "body": "是那个时间点的运动？我看下",
+        "system": false,
+        "created_at": "2025-11-25T17:58:29.821+08:00",
+        "updated_at": "2025-11-25T17:58:29.821+08:00"
+      },
+      {
+        "id": 618865,
+        "body": "目前看，软件内部的 750ms 可以去掉，但是工程里的 sleep(1) 还是要留着。\n\n笔记：\n```\n软件里面判断一个路点到位（checkout）会使用 traj.end_of_path，而即使整形前后点位不一致时，traj.end_of_path 依然会被赋值为 true。checkout 成功后，就会执行工程的下一个指令。\n\ncheckout 的逻辑相对复杂，先不动那块逻辑，担心出其他问题，通过外部加 sleep 来满足振动抑制的功能。\n```",
+        "system": false,
+        "created_at": "2025-11-25T19:13:59.193+08:00",
+        "updated_at": "2025-11-25T19:13:59.193+08:00"
+      },
+      {
+        "id": 618867,
+        "body": "mentioned in commit aubo_control@e00a717cc48de95da23f658cd1611ba07025b9dc",
+        "system": true,
+        "created_at": "2025-11-25T19:15:27.433+08:00",
+        "updated_at": "2025-11-25T19:15:27.442+08:00"
+      },
+      {
+        "id": 618979,
+        "body": "mentioned in commit aubo_control@46c61275615bd75a3a6f6dba8adb854159c3ca13",
+        "system": true,
+        "created_at": "2025-11-25T22:24:36.394+08:00",
+        "updated_at": "2025-11-25T22:24:36.403+08:00"
+      },
+      {
+        "id": 618981,
+        "body": "mentioned in commit arcs_release@7cdcf4e167186aaf9ba2e00f851ce58d9019ce39",
+        "system": true,
+        "created_at": "2025-11-25T22:24:37.476+08:00",
+        "updated_at": "2025-11-25T22:24:37.480+08:00"
+      },
+      {
+        "id": 624297,
+        "body": "v0.32.0-beta.1\n\nv0.32.1-alpha.1",
+        "system": false,
+        "created_at": "2025-12-03T16:29:45.111+08:00",
+        "updated_at": "2025-12-03T16:29:45.111+08:00"
+      },
+      {
+        "id": 627596,
+        "body": "ARCS软件版本：0.32.1-alpha.1、0.32.0-beta.1\\\n测试设备：i20 + iS控制柜 测试轨迹：直线与关节运动结合，每个路点之间等待 1 s\\\n测试现象：\n\n1. 关节运动、直线运动开启振动抑制后，无异响且抖动肉眼可见减小，振动抑制效果明显；\n2. 关节运动、直线运动运行过程中**暂停工程后恢复运行**、**停止工程时**，能够正常停止和暂停后恢复工程；",
+        "system": false,
+        "created_at": "2025-12-09T10:35:22.886+08:00",
+        "updated_at": "2025-12-09T10:35:22.886+08:00"
+      }
+    ],
+    "notes_complete": true
+  },
+  {
+    "issue": {
+      "iid": 15123,
+      "title": "【Bug】【振动抑制】笛卡尔整形，机械臂运动到奇异位姿附近，逆解跳变",
+      "description": "整形后笛卡尔轨迹连续，当运动到奇异位姿附近时，逆解得到的关节q跳变。",
+      "state": "closed",
+      "labels": [
+        "Fixed"
+      ],
+      "created_at": "2025-10-28T09:32:36.518+08:00",
+      "updated_at": "2025-11-12T14:03:08.746+08:00",
+      "closed_at": "2025-11-12T14:03:08.743+08:00",
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/15123",
+      "user_notes_count": 10
+    },
+    "notes": [
+      {
+        "id": 600519,
+        "body": "assigned to @lg609",
+        "system": true,
+        "created_at": "2025-10-28T09:32:36.643+08:00",
+        "updated_at": "2025-10-28T09:32:36.649+08:00"
+      },
+      {
+        "id": 600520,
+        "body": "![图片](/uploads/3d69487dfad71138ba9150cda15c15c0/图片.png)  \n[TrajectoryPlan_zero.csv](/uploads/7d59b78084ed33001163cba65b9e898f/TrajectoryPlan_zero.csv)",
+        "system": false,
+        "created_at": "2025-10-28T09:33:37.547+08:00",
+        "updated_at": "2025-10-28T09:33:37.547+08:00"
+      },
+      {
+        "id": 600522,
+        "body": "![图片](/uploads/256745174744dcb4914b6090dd4b41e9/图片.png)  \n[TrajectoryPlan_Cartesian.csv](/uploads/7841d793d3a1bbef8d7b77e6fead3a65/TrajectoryPlan_Cartesian.csv)",
+        "system": false,
+        "created_at": "2025-10-28T09:34:44.779+08:00",
+        "updated_at": "2025-10-28T09:34:44.779+08:00"
+      },
+      {
+        "id": 600635,
+        "body": "运动到奇异位姿附近时就不能在笛卡尔空间进行整形了 @xinqiang",
+        "system": false,
+        "created_at": "2025-10-28T10:57:33.577+08:00",
+        "updated_at": "2025-10-28T10:58:35.497+08:00"
+      },
+      {
+        "id": 600636,
+        "body": "奇异位姿处本身就没有逆解，你先测试其他典型轨迹吧 @xinqiang",
+        "system": false,
+        "created_at": "2025-10-28T10:58:35.437+08:00",
+        "updated_at": "2025-10-28T14:03:37.192+08:00"
+      },
+      {
+        "id": 601471,
+        "body": "现在是根据轨迹在线进行笛卡尔空间整形的，那到奇异位姿附近该怎么处理呢，振动抑制方案需要修改吗 @lg609",
+        "system": false,
+        "created_at": "2025-10-29T10:25:09.746+08:00",
+        "updated_at": "2025-10-29T10:25:09.746+08:00"
+      },
+      {
+        "id": 601476,
+        "body": "整形的轨迹是moveJ？",
+        "system": false,
+        "created_at": "2025-10-29T10:34:57.500+08:00",
+        "updated_at": "2025-10-29T10:34:57.500+08:00"
+      },
+      {
+        "id": 601480,
+        "body": "整形moveJ正解后的pose，和moveL的pose，都是对pose整形",
+        "system": false,
+        "created_at": "2025-10-29T10:41:08.032+08:00",
+        "updated_at": "2025-10-29T10:41:08.032+08:00"
+      },
+      {
+        "id": 601481,
+        "body": "所以moveJ和moveL都涉及整形后pose的逆解，都会出现逆解跳变",
+        "system": false,
+        "created_at": "2025-10-29T10:42:00.917+08:00",
+        "updated_at": "2025-10-29T10:42:00.917+08:00"
+      },
+      {
+        "id": 602043,
+        "body": "@haoshuai",
+        "system": false,
+        "created_at": "2025-10-29T18:15:50.957+08:00",
+        "updated_at": "2025-10-29T19:55:53.631+08:00"
+      },
+      {
+        "id": 610025,
+        "body": "关节moveJ运动，整形方案由笛卡尔空间整形变成关节空间整形，该问题已解决。",
+        "system": false,
+        "created_at": "2025-11-12T14:02:37.544+08:00",
+        "updated_at": "2025-11-12T14:02:37.544+08:00"
+      }
+    ],
+    "notes_complete": true
+  },
+  {
+    "issue": {
+      "iid": 14536,
+      "title": "【振动抑制开发】振动抑制开发汇总（一阶段）",
+      "description": "",
+      "state": "closed",
+      "labels": [
+        "Fixed",
+        "confirmed",
+        "控制器软件层面fixed",
+        "测试人：林天云"
+      ],
+      "created_at": "2025-09-04T17:13:25.504+08:00",
+      "updated_at": "2026-04-26T17:02:07.079+08:00",
+      "closed_at": "2026-04-22T18:46:26.653+08:00",
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/14536",
+      "user_notes_count": 29
+    },
+    "notes": [
+      {
+        "id": 573624,
+        "body": "http://git.aubo-robotics.cn:8001/arcs/common_interface/-/merge_requests/1039  \n基于这次提交，如果接口定下来的话。就要开始分配界面的任务了 @lw @gaoshiqi",
+        "system": false,
+        "created_at": "2025-09-04T17:14:32.541+08:00",
+        "updated_at": "2025-09-04T17:20:48.397+08:00"
+      },
+      {
+        "id": 573630,
+        "body": "控制器提供了开启振动抑制的接口和振动抑制参数辨识接口。\n\n振动抑制使用起来分为两个过程： 振动辨识 和 振动抑制\n\n- 辨识\n 开启辨识后，用户每走一段轨迹，需要辨识出一组参数。并将得到的辨识参数存储到ins中，这样走完多个轨迹段之后，ins中将存在了多组辨识出来的参数。这些参数需要按照不同的名称区分开（参考设置TCP） \n\n- 振动抑制\n 当辨识结束后，用户正常运动时，通过对应节点将辨识出的参数下发到控制器进而给到算法。这里每一段轨迹都要有对应的一组辨识出的参数。  \n\n@gaoshiqi 看下这个节点应该如何设计",
+        "system": false,
+        "created_at": "2025-09-04T17:20:48.353+08:00",
+        "updated_at": "2025-09-05T08:51:22.432+08:00"
+      },
+      {
+        "id": 573631,
+        "body": "@haoshuai 控制器层将先按照此种方式通过脚本形式验证基础功能",
+        "system": false,
+        "created_at": "2025-09-04T17:21:20.831+08:00",
+        "updated_at": "2025-09-04T17:21:20.831+08:00"
+      },
+      {
+        "id": 573633,
+        "body": "assigned to @gaoshiqi",
+        "system": true,
+        "created_at": "2025-09-04T17:21:31.496+08:00",
+        "updated_at": "2025-09-04T17:21:31.500+08:00"
+      },
+      {
+        "id": 573635,
+        "body": "added #14537 as child task",
+        "system": true,
+        "created_at": "2025-09-04T17:23:08.196+08:00",
+        "updated_at": "2025-09-04T17:23:08.198+08:00"
+      },
+      {
+        "id": 573735,
+        "body": "changed title from **【{-震-}动抑制开发】{-震-}动抑制开发汇总** to **【{+振+}动抑制开发】{+振+}动抑制开发汇总**",
+        "system": true,
+        "created_at": "2025-09-04T20:20:56.630+08:00",
+        "updated_at": "2025-09-04T20:20:56.633+08:00"
+      },
+      {
+        "id": 573755,
+        "body": "mentioned in merge request common_interface!1039",
+        "system": true,
+        "created_at": "2025-09-04T22:31:48.920+08:00",
+        "updated_at": "2025-09-04T22:31:48.929+08:00"
+      },
+      {
+        "id": 573759,
+        "body": "核心就是辨识过程怎么设计，我的设想： \n1. 振动抑制参数在【配置】界面管理，存储在 `ins` 文件中，可以手动设置，也可以辨识（与TCP标定、负载辨识类似）  \n2. 自动辨识：需要能够运行工程，在运行过程中自动记录数据、然后自动计算，并自动更新到 ins 文件 \n3. 可以在运行汉堡菜单中增加一个【振动辨识/轨迹优化】的按钮，用户按下这个种生产的脚本就是用户辨识的脚本，结果写入 ins 文件（怎么写入也要考虑，后续 aubo_scope 可能和 aubo_control 不在一个设备上）   \n4. 编程页面：类似TCP/负载设置，在 Move 节点增加下拉，用于选择【振动抑制】的参数；还可以在【设置】节点中增加【振动抑制】参数设置选项，这些选择都是通过下拉来交互（类似TCP、坐标系等）；振动抑制的等级在【配置】页面处理好；为了一键关闭震动一直，在主程序节点可以增加【振动抑制】的开关\n5. 同样的交互方式后续也可以用于碰撞阈值的细化，对于有碰撞力要求的场景，可以针对每一段轨迹都设置一套【碰撞阈值】",
+        "system": false,
+        "created_at": "2025-09-04T22:47:48.913+08:00",
+        "updated_at": "2025-09-19T09:00:26.750+08:00"
+      },
+      {
+        "id": 573830,
+        "body": "mentioned in commit common_interface@107d65240c6137a863158849186d9b237ca7e277",
+        "system": true,
+        "created_at": "2025-09-05T09:26:18.977+08:00",
+        "updated_at": "2025-09-05T09:26:18.984+08:00"
+      },
+      {
+        "id": 573838,
+        "body": "mentioned in commit common_interface@732253ad6caa0f7b63637e0442c2258e9603752d",
+        "system": true,
+        "created_at": "2025-09-05T09:33:56.752+08:00",
+        "updated_at": "2025-09-05T09:33:56.760+08:00"
+      },
+      {
+        "id": 573842,
+        "body": "mentioned in commit aubo_control@9ce605fb4ec2d99b74460d5fe025e84ac257ea01",
+        "system": true,
+        "created_at": "2025-09-05T09:38:07.014+08:00",
+        "updated_at": "2025-09-05T09:38:07.020+08:00"
+      },
+      {
+        "id": 574984,
+        "body": "mentioned in commit common_interface@8cc457236e887e25a70ba82d1754c074d5bbd4d5",
+        "system": true,
+        "created_at": "2025-09-08T09:45:40.215+08:00",
+        "updated_at": "2025-09-08T09:45:40.230+08:00"
+      },
+      {
+        "id": 575204,
+        "body": "mentioned in commit common_interface@d8916e910b5a77a2a1ef9d6143287fe127037f87",
+        "system": true,
+        "created_at": "2025-09-08T14:01:43.244+08:00",
+        "updated_at": "2025-09-08T14:01:43.261+08:00"
+      },
+      {
+        "id": 575826,
+        "body": "mentioned in commit aubo_control@1660ee9614d5042a92469574f8736a9031d5533b",
+        "system": true,
+        "created_at": "2025-09-09T14:29:53.451+08:00",
+        "updated_at": "2025-09-09T14:29:53.474+08:00"
+      },
+      {
+        "id": 575831,
+        "body": "mentioned in commit aubo_control@9a572ad9c1cb112dab745c9b81cad414355967ca",
+        "system": true,
+        "created_at": "2025-09-09T14:36:54.296+08:00",
+        "updated_at": "2025-09-09T14:36:54.302+08:00"
+      },
+      {
+        "id": 582822,
+        "body": "assigned to @haoshuai and unassigned @gaoshiqi",
+        "system": true,
+        "created_at": "2025-09-18T21:17:13.309+08:00",
+        "updated_at": "2025-09-18T21:17:13.312+08:00"
+      },
+      {
+        "id": 582906,
+        "body": "@gaoshiqi @Wangsongyi  麻烦开展一下有线/无线节点界面的设计。 并给出下预计的截止时间",
+        "system": false,
+        "created_at": "2025-09-19T09:00:26.697+08:00",
+        "updated_at": "2025-09-19T09:00:26.697+08:00"
+      },
+      {
+        "id": 582925,
+        "body": "@haoshuai 交互思路从你这出，然后产品那边细化，有了思路、确认方案都要开会沟通下",
+        "system": false,
+        "created_at": "2025-09-19T09:17:16.403+08:00",
+        "updated_at": "2025-09-19T09:18:57.700+08:00"
+      },
+      {
+        "id": 627507,
+        "body": "assigned to @tyw and unassigned @haoshuai",
+        "system": true,
+        "created_at": "2025-12-09T09:16:23.666+08:00",
+        "updated_at": "2025-12-09T09:16:23.669+08:00"
+      },
+      {
+        "id": 638083,
+        "body": "# 交互方案 ver3\n\n辨识阶段和补偿阶段，示教器脚本框架相同，无需重新生成。\n\n开启wp路点的振动抑制，脚本伪代码：\n```lua\n\n-- 存储振动参数\nvibration_params = {}\n\n-- 添加一组振动参数\n-- id：唯一id\n-- waypoint_start：路径起点\n-- waypoint_end：路径终点\n-- robot_type：机械臂型号\n-- payload：当前实际的负载参数\n-- omega：振动频率\n-- zeta：振动阻尼比\nfunction insertVibrationParams(id, waypoint_start, waypoint_end, robot_type, payload, omega, zeta)\n    local param = {\n                      [\"waypoint_start\"] = waypoint_start,\n                      [\"waypoint_end\"] = waypoint_end,\n                      [\"robot_type\"] = robot_type,\n                      [\"payload\"] = payload,\n                      [\"omega\"] = omega,\n                      [\"zeta\"] = zeta\n                  }\n    vibration_params[id] = param\nend\n\n-- 判断是否需要重新辨识\n-- id：唯一id\n-- waypoint_start：路径起点\n-- waypoint_end：路径终点\n-- 返回：true 需要重新辨识\nfunction isNeedReCalibration(id, waypoint_start, waypoint_end)\n    local need_calibration = true\n    local param = vibration_params[id]\n    if param then\n        -- 判断起点是否差异太大\n        -- waypoint_start == param[\"waypoint_start\"]\n\n        -- 判断终点是否差异太大\n        -- waypoint_end == param[\"waypoint_end\"]\n\n        -- 判断机械臂型号是否不同\n        -- getRobotType() == param[\"robot_type\"]\n\n        -- 负载是否差异太大\n        -- getPayload() == param[\"payload\"]\n\n    end\n    return need_calibration\nend\n\n-- 获取 id 对应的 omega 参数\nfunction getOmega(id)\n    local param = vibration_params[id]\n    if param then\n        return param[\"omega\"]\n    end\n    return nil\nend\n\n-- 获取 id 对应的 zeta 参数\nfunction getZeta(id)\n    local param = vibration_params[id]\n    if param then\n        return param[\"zeta\"]\n    end\n    return nil\nend\n\n\n---------------------------    在 wp 点开启振动抑制    ----------------\n\n-- 等待上一个运动到位\nsync_program_point()\n\n-- 获取当前位置，即路径起始点\nwaypoint_start_p = getTcpPose() \n\n\nvar_need_recalibration = isNeedReCalibration(id, waypoint_start_p, wp)\n\nif (var_need_recalibration) then\n    开始记录关节数据，类似 startRecord\nelse\n    omega = getOmega(id)\n    zeta = getZeta(id)\n    if (omega == nil or zeta == nil) then\n        -- 报错停止\n        return\n    end\n    enableVibrationSuppress(omega, zeta, 2)\nend\n\nmoveLine(wp)\n\nsleep(1)\nif (var_need_recalibration) then\n    停止记录关节数据，类似 stopRecord\n    \n    -- 给到算法计算 omega振动频率和 zeta振动阻尼比\n    omega, zeta, ret = calibVibrationParams(q, qd, target_q, target_qd, target_qdd, tcp_offset)\n    -- 存储到内存\n    insertVibrationParams(id, waypoint_start_p, wp, getRobotType(), getPayload(), omega, zeta)\nelse\n    -- 什么也不用做，因为会自动退出振动抑制\nend\n```\n\n软件首次启动，需要重新辨识，辨识结果存储在内存\n\n示教器-路点界面，怎加一个振动抑制的开关，并且可传入一个振动抑制等级参数，等级范围 1~3, 等级越高抑制效果越明显响应速度相应变慢",
+        "system": false,
+        "created_at": "2025-12-25T14:50:16.471+08:00",
+        "updated_at": "2025-12-25T16:53:51.412+08:00"
+      },
+      {
+        "id": 655627,
+        "body": "mentioned in commit common_interface@27fe46c6891587bfb66e992b78d20e1b8073a81d",
+        "system": true,
+        "created_at": "2026-01-23T09:44:12.130+08:00",
+        "updated_at": "2026-01-23T09:44:12.138+08:00"
+      },
+      {
+        "id": 655661,
+        "body": "mentioned in commit aubo_control@88161d0633eb84ed0b4acdb3b86f59f0de233cff",
+        "system": true,
+        "created_at": "2026-01-23T10:02:06.876+08:00",
+        "updated_at": "2026-01-23T10:02:06.885+08:00"
+      },
+      {
+        "id": 655662,
+        "body": "mentioned in commit aubo_script@ac4d8dd8bc945362e01b82d81acb2b25cb7ec855",
+        "system": true,
+        "created_at": "2026-01-23T10:02:32.225+08:00",
+        "updated_at": "2026-01-23T10:02:32.229+08:00"
+      },
+      {
+        "id": 655667,
+        "body": "mentioned in commit common_interface@fc3a8ff11ded366e9809649833f370517ec20f0b",
+        "system": true,
+        "created_at": "2026-01-23T10:04:00.466+08:00",
+        "updated_at": "2026-01-23T10:04:00.474+08:00"
+      },
+      {
+        "id": 655673,
+        "body": "mentioned in merge request common_interface!1160",
+        "system": true,
+        "created_at": "2026-01-23T10:04:47.929+08:00",
+        "updated_at": "2026-01-23T10:04:48.016+08:00"
+      },
+      {
+        "id": 655683,
+        "body": "mentioned in commit aubo_control@7de3e64ee6189cc873e63ccfe304736f5e105a8f",
+        "system": true,
+        "created_at": "2026-01-23T10:07:08.504+08:00",
+        "updated_at": "2026-01-23T10:07:08.513+08:00"
+      },
+      {
+        "id": 655685,
+        "body": "mentioned in merge request aubo_control!4700",
+        "system": true,
+        "created_at": "2026-01-23T10:07:27.052+08:00",
+        "updated_at": "2026-01-23T10:07:27.069+08:00"
+      },
+      {
+        "id": 655689,
+        "body": "mentioned in merge request aubo_script!938",
+        "system": true,
+        "created_at": "2026-01-23T10:08:23.088+08:00",
+        "updated_at": "2026-01-23T10:08:23.095+08:00"
+      },
+      {
+        "id": 655690,
+        "body": "mentioned in commit aubo_script@2613cdb63d0a7422ad24e8233af11f28900c8e27",
+        "system": true,
+        "created_at": "2026-01-23T10:08:28.070+08:00",
+        "updated_at": "2026-01-23T10:08:28.082+08:00"
+      },
+      {
+        "id": 655692,
+        "body": "mentioned in commit arcs_release@caa9329883a49333556b2da956e575bbe33905e3",
+        "system": true,
+        "created_at": "2026-01-23T10:08:29.341+08:00",
+        "updated_at": "2026-01-23T10:08:29.346+08:00"
+      },
+      {
+        "id": 655935,
+        "body": "mentioned in commit common_interface@52698952472de62e697b359c5cf005f1c5675c40",
+        "system": true,
+        "created_at": "2026-01-23T14:05:50.033+08:00",
+        "updated_at": "2026-01-23T14:05:50.038+08:00"
+      },
+      {
+        "id": 655937,
+        "body": "mentioned in commit arcs_release@ca6fcf829b65cd2cef39c4c7a4554fe75d0d1627",
+        "system": true,
+        "created_at": "2026-01-23T14:05:51.332+08:00",
+        "updated_at": "2026-01-23T14:05:51.338+08:00"
+      },
+      {
+        "id": 656131,
+        "body": "mentioned in commit aubo_control@7cddd345e449d7e238390e68c0200c9cb5054d8c",
+        "system": true,
+        "created_at": "2026-01-23T16:30:24.691+08:00",
+        "updated_at": "2026-01-23T16:30:24.703+08:00"
+      },
+      {
+        "id": 656192,
+        "body": "mentioned in commit aubo_control@56cce8a0893e63c8340516e1f60bb0f7ff770401",
+        "system": true,
+        "created_at": "2026-01-23T16:51:54.783+08:00",
+        "updated_at": "2026-01-23T16:51:54.791+08:00"
+      },
+      {
+        "id": 656199,
+        "body": "mentioned in commit aubo_control@e1189e7a7931ad25e5caf37f1cbcc7440de8559b",
+        "system": true,
+        "created_at": "2026-01-23T17:00:10.884+08:00",
+        "updated_at": "2026-01-23T17:00:10.901+08:00"
+      },
+      {
+        "id": 656201,
+        "body": "mentioned in commit arcs_release@69ed1359120ee2cf02cb3848e023e9b08b9372bd",
+        "system": true,
+        "created_at": "2026-01-23T17:00:12.025+08:00",
+        "updated_at": "2026-01-23T17:00:12.028+08:00"
+      },
+      {
+        "id": 671861,
+        "body": "mentioned in commit hardware_interface@611f7f4114c587d9112bfb066d6bd642f5c66216",
+        "system": true,
+        "created_at": "2026-03-04T11:13:02.942+08:00",
+        "updated_at": "2026-03-04T11:13:02.947+08:00"
+      },
+      {
+        "id": 671863,
+        "body": "mentioned in merge request hardware_interface!2218",
+        "system": true,
+        "created_at": "2026-03-04T11:13:41.541+08:00",
+        "updated_at": "2026-03-04T11:13:41.545+08:00"
+      },
+      {
+        "id": 672199,
+        "body": "mentioned in commit aubo_script@1a79d56fc8b037b1f0d8dea8fb3f1a6a170f3a7c",
+        "system": true,
+        "created_at": "2026-03-04T17:29:15.856+08:00",
+        "updated_at": "2026-03-04T17:29:15.866+08:00"
+      },
+      {
+        "id": 672200,
+        "body": "mentioned in commit aubo_script@98ff559c56c165316d5debbcdd2d66e258d38992",
+        "system": true,
+        "created_at": "2026-03-04T17:29:15.863+08:00",
+        "updated_at": "2026-03-04T17:29:15.875+08:00"
+      },
+      {
+        "id": 672202,
+        "body": "mentioned in commit hardware_interface@abb2a31214ec444d8e67b20a9cae362446d587ff",
+        "system": true,
+        "created_at": "2026-03-04T17:29:50.656+08:00",
+        "updated_at": "2026-03-04T17:29:50.683+08:00"
+      },
+      {
+        "id": 672204,
+        "body": "mentioned in commit arcs_release@0176c3399003c5a03c9ce883b0001c9ba14542c3",
+        "system": true,
+        "created_at": "2026-03-04T17:29:51.732+08:00",
+        "updated_at": "2026-03-04T17:29:51.735+08:00"
+      },
+      {
+        "id": 672218,
+        "body": "@lintianyun \n\n0.32.1-alpha.68\n\n测试方法：\n\n参考如下示例结构，示例中在 Waypoint_2 和 Waypoint_4 点开启振动抑制。\n\n- 如果机械臂型号支持振动抑制功能，工程运行第一遍为振动辨识，从第二遍开始为振动抑制。\n- 如果机械臂型号不支持振动抑制功能（没有刚度数据），运行效果和不启用振动抑制一致。\n\n![image](/uploads/c87c816dbb4e211ff04ab89593855674/image.png)",
+        "system": false,
+        "created_at": "2026-03-04T17:39:54.224+08:00",
+        "updated_at": "2026-03-04T17:39:54.224+08:00"
+      },
+      {
+        "id": 672607,
+        "body": "ARCS软件版本:0.32.1-alpha.68\n\n测试设备：i20_39\n\n测试现象：\n\n1. 目前测试来看，i20_39机械臂在循环运行第一遍和第二遍时，抖动现象无明显变化；采集了工程运行两遍的CSV如下，亚伟哥麻烦看一下振动抑制生效了吗，肉眼目前看不出差距；\n\n   [data_collection.csv](/uploads/47be3156594359012ee614746379e50e/data_collection.csv)\n\n   [aubo_control.1.log](/uploads/f3d54899e72a531e2a778684c36cc8e0/aubo_control.1.log)\n\n   [aubo_control.log](/uploads/10e67527070bda41ebe07aecef8685d5/aubo_control.log)\n2. 有几个疑问点想咨询一下：\n   1. 支持振动抑制功能和不支持振动抑制功能到型号区别在于是否有刚度数据，这点我该如何看测试的机械臂是否有刚度数据；\n   2. 我理解的：同一工程，在循环运行时，第一遍负责辨识，后面无论循环多少遍，都是开启了振动抑制；同时，工程结束后再次运行，第一遍依旧需要重新辨识对吗",
+        "system": false,
+        "created_at": "2026-03-05T15:40:41.154+08:00",
+        "updated_at": "2026-03-05T17:12:36.528+08:00"
+      },
+      {
+        "id": 672635,
+        "body": "mentioned in commit aubo_script@92c6b959f53f9fa493267ed97decc28617047bf8",
+        "system": true,
+        "created_at": "2026-03-05T15:51:34.293+08:00",
+        "updated_at": "2026-03-05T15:51:34.297+08:00"
+      },
+      {
+        "id": 672637,
+        "body": "mentioned in merge request aubo_script!942",
+        "system": true,
+        "created_at": "2026-03-05T15:52:00.867+08:00",
+        "updated_at": "2026-03-05T15:52:00.876+08:00"
+      },
+      {
+        "id": 672645,
+        "body": "mentioned in commit aubo_script@3a35517480010a46b52b9300c5698a277a2945d2",
+        "system": true,
+        "created_at": "2026-03-05T15:55:16.269+08:00",
+        "updated_at": "2026-03-05T15:55:16.290+08:00"
+      },
+      {
+        "id": 672647,
+        "body": "mentioned in commit arcs_release@bffe887b0e003a0a50ccc30841440cb798ef2095",
+        "system": true,
+        "created_at": "2026-03-05T15:55:17.387+08:00",
+        "updated_at": "2026-03-05T15:55:17.390+08:00"
+      },
+      {
+        "id": 672775,
+        "body": "1. 这台臂软件判断不支持振动抑制\n\n![image](/uploads/fbd75c38e2ea9f7b04f6cd80850264d4/image.png)\n\n2.1 运行工程后，在主页的 log 里能看到是否支持振动抑制\n\n![image](/uploads/d2355aaf1c37db3aaee790e2f3916933/image.png)\n\n另外，关节刚度数据在配置文件里，红框里的就是刚度数据\n\n![image](/uploads/ad5b5b6e5d374c76a1939a4f1a22d0cb/image.png)\n\n\n2.2 理解的对",
+        "system": false,
+        "created_at": "2026-03-05T17:12:36.488+08:00",
+        "updated_at": "2026-03-05T17:15:18.571+08:00"
+      },
+      {
+        "id": 672807,
+        "body": "好的，我看这台机械臂只有一二关节的M40A_h103没有刚度系数，其它关节都有，也就是说必须整臂六个关节模块都有刚度系数才能支持振动抑制功能的开启；",
+        "system": false,
+        "created_at": "2026-03-05T17:27:23.751+08:00",
+        "updated_at": "2026-03-05T17:27:23.751+08:00"
+      },
+      {
+        "id": 672823,
+        "body": "我找张晶要了M40A_h103的刚度系数并添加完成，目前支持振动抑制，测试时发现：辨识结束生成振动抑制参数后，第二遍工程在开启了振动抑制的路点处出现报错，从日志信息来看好像是是亚伟哥上午给的 `vibration_suppress.lua` 里 `on_start`  函数的传参问题导致的报错？   @tyw \n\n![image](/uploads/1895ae12d858bca1544dc6d77b92d21e/image.png) ![image](/uploads/42180023691e817173db4f0b9ad7b3f7/image.png)",
+        "system": false,
+        "created_at": "2026-03-05T17:41:53.228+08:00",
+        "updated_at": "2026-03-06T09:51:12.740+08:00"
+      },
+      {
+        "id": 673071,
+        "body": "mentioned in commit aubo_script@e8ba6fe266a40916c0241b03505868d87277c741",
+        "system": true,
+        "created_at": "2026-03-06T09:43:09.524+08:00",
+        "updated_at": "2026-03-06T09:43:09.532+08:00"
+      },
+      {
+        "id": 673073,
+        "body": "mentioned in merge request aubo_script!943",
+        "system": true,
+        "created_at": "2026-03-06T09:43:29.322+08:00",
+        "updated_at": "2026-03-06T09:43:29.327+08:00"
+      },
+      {
+        "id": 673083,
+        "body": "修改 `vibration_suppress.lua` 后，脚本未再抛出错误，在第二遍开启振动抑制段机械臂反复剧烈抖动且aubo_control 发生崩溃重启；\n\n亚伟哥，关节位置突变了 @tyw \n\n[aubo_control.log](/uploads/d225fbe99dbb96a9777dbfd84d577e13/aubo_control.log)\n\n[aubo_control_20260306_09_38_28](/uploads/b3c7d78e77dc787e162b75ccaf597de4/aubo_control_20260306_09_38_28)\n\n[aubo_control_20260306_09_38_28.dmp](/uploads/d9e94ca3d225b4e9cb1cba76c682fb3d/aubo_control_20260306_09_38_28.dmp)\n\n![image.png](/uploads/3c0d5a63e2a7ca25885a51bb732db373/image.png)",
+        "system": false,
+        "created_at": "2026-03-06T09:51:12.687+08:00",
+        "updated_at": "2026-03-06T09:51:12.687+08:00"
+      },
+      {
+        "id": 673091,
+        "body": "天云，在这个版本上，你用以前的方式测一下振动抑制",
+        "system": false,
+        "created_at": "2026-03-06T09:54:41.442+08:00",
+        "updated_at": "2026-03-06T09:55:34.907+08:00"
+      },
+      {
+        "id": 673113,
+        "body": "以前的方法测试振动抑制，没有报错，但是没有之前的那种明显的抑制抖动的效果，疑似振动抑制未开启\n\n[enable_aubo_control.log](/uploads/80f0a76a86fe945e1f0ebbcc63338928/enable_aubo_control.log)\n\n![image.png](/uploads/2ad4dcd6fc5c24ba343ecd39eead30a8/image.png)",
+        "system": false,
+        "created_at": "2026-03-06T10:15:17.673+08:00",
+        "updated_at": "2026-03-06T10:15:48.088+08:00"
+      },
+      {
+        "id": 673165,
+        "body": "把算法的 debug 打开，然后再跑一下",
+        "system": false,
+        "created_at": "2026-03-06T10:48:56.745+08:00",
+        "updated_at": "2026-03-06T11:02:52.791+08:00"
+      },
+      {
+        "id": 673175,
+        "body": "[aubo_control.1.log](/uploads/4a004074b1a70067c7467d707ebc414f/aubo_control.1.log)\n\n[aubo_control.log](/uploads/5dce98decad14d61b9888539bd348534/aubo_control.log)",
+        "system": false,
+        "created_at": "2026-03-06T11:07:00.696+08:00",
+        "updated_at": "2026-03-06T11:07:00.696+08:00"
+      },
+      {
+        "id": 673546,
+        "body": "目标位置突然改变的原因已明确：轴动规划最后一个点的type变为NOT_DEFINED，正常应为 JOINT，导致整形后的点位突变。\n\n预计下周一发版的新算法解决。\n\n```\nrob1::alg - trajectory_plan.hpp:3103 点类型 JOINT\n03/06/26 13:08:36.730282 [30119] DEBUG     rob1::alg - trajectory_plan.hpp:3104 规划输出 q:-0.000125809,-0.191771,1.26205,-0.11697,1.57088,-0.0011448  pose:1.14516,-0.208961,1.23018,-3.13927,0.00247693,1.56984\n03/06/26 13:08:36.730309 [30119] DEBUG     rob1::alg - trajectory_plan.hpp:3118 整形前 q:-0.000125809,-0.191771,1.26205,-0.11697,1.57088,-0.0011448, pose:1.145159792687697,-0.2089609657663344,1.230184626683151,-3.139272135899934,0.002476928222431315,1.569841297229649\n03/06/26 13:08:36.730314 [30119] DEBUG     rob1::alg - trajectory_plan.hpp:3120 整形后 q:-0.000122349,-0.193697,1.27534,-0.101752,1.57088,-0.00113541, pose:1.148517190607552,-0.208964664460059,1.217312059270781,-3.139272043956078,0.002482699406150005,1.569863788532888\n03/06/26 13:08:36.735661 [30119] DEBUG     rob1::alg - trajectory_plan.hpp:2844  id: 19 28us retval: 0 type: 0 q: -0.0001258085992942855,-0.1917711088453183,1.26205312602695,-0.1169696309878931,1.570882634015073,-0.001144803940747312,0 qd: -1.656104841821674e-20,9.218309029759036e-18,-6.361699505483467e-17,-7.283498014648624e-17,1.136123103241286e-20,-1.506984987237839e-19,0 qdd: -0,0,-0,-0,0,-0,0 tcp: 0,0,0,0,0,0\n03/06/26 13:08:36.735729 [30119] DEBUG     rob1::alg - trajectory_plan.hpp:3033 rsCalJointCommand pose  err:0,0,0,0,0,0,0\n03/06/26 13:08:36.735734 [30119] DEBUG     rob1::alg - trajectory_plan.hpp:3100 vib_suppress_enable:1, ret_update: 0, plan_status:1\n03/06/26 13:08:36.735735 [30119] DEBUG     rob1::alg - trajectory_plan.hpp:3103 点类型 JOINT\n03/06/26 13:08:36.735739 [30119] DEBUG     rob1::alg - trajectory_plan.hpp:3104 规划输出 q:-0.000125809,-0.191771,1.26205,-0.11697,1.57088,-0.0011448  pose:1.14516,-0.208961,1.23018,-3.13927,0.00247693,1.56984\n03/06/26 13:08:36.735767 [30119] DEBUG     rob1::alg - trajectory_plan.hpp:3118 整形前 q:-0.000125809,-0.191771,1.26205,-0.11697,1.57088,-0.0011448, pose:1.145159792588692,-0.2089609657662199,1.230184627051899,-3.139272135899936,0.002476928222210367,1.569841297229639\n03/06/26 13:08:36.735771 [30119] DEBUG     rob1::alg - trajectory_plan.hpp:3120 整形后 q:-0.000122524,-0.193599,1.27467,-0.102523,1.57088,-0.00113622, pose:1.148351662177485,-0.2089644799398407,1.21796488647595,-3.13927204783426,0.002482391928408764,1.569862973770473\n03/06/26 13:08:36.741206 [30119] DEBUG     rob1::alg - trajectory_plan.hpp:2834  id: -1 23us NOT_DEFINED, retval: 40003\n03/06/26 13:08:36.741216 [30119] DEBUG     rob1::alg - trajectory_plan.hpp:3100 vib_suppress_enable:1, ret_update: 40003, plan_status:0\n03/06/26 13:08:36.741217 [30119] DEBUG     rob1::alg - trajectory_plan.hpp:3103 点类型 NOT_DEFINED\n03/06/26 13:08:36.741224 [30119] DEBUG     rob1::alg - trajectory_plan.hpp:3104 规划输出 q:-0.000125809,-0.191771,1.26205,-0.11697,1.57088,-0.0011448  pose:1.14516,-0.208961,1.23018,-3.13927,0.00247693,1.56984\n03/06/26 13:08:36.741340 [30119] DEBUG     rob1::alg - trajectory_plan.hpp:3144 整形前 pose:1.14516,-0.208961,1.23018,-3.13927,0.00247693,1.56984, q:-0.0001258085992942855,-0.1917711088453183,1.26205312602695,-0.1169696309878931,1.570882634015073,-0.001144803940747312,0\n03/06/26 13:08:36.741346 [30119] DEBUG     rob1::alg - trajectory_plan.hpp:3146 整形后 pose:0.329147,-0.198447,1.26486,-0.972182,1.11997,0.450522, q:-0.2662414677478587,0.3181226557343805,1.768800060023742,-2.678110509462047,2.841619838536508,0.2234565547293916,2.149185559409422e-321\n03/06/26 13:08:36.741869 [30119] DEBUG     rob1::alg - trajectory_plan.hpp:3218 PlanStatus changed from 1 to 0\n03/06/26 13:08:36.741881 [30119] ERROR     rob1 - motion_control.cpp:6611 Target(19) joint positions is changed too fast:[-0.00012252384042823276, -0.19359949081431296, 1.2746710764888387, -0.10252336280768663, 1.5708819866073473, -0.0011362165463017606] -- > [-0.2662414677478587, 0.31812265573438053, 1.7688000600237423, -2.678110509462047, 2.8416198385365083, 0.22345655472939163] qd_max: [1.8212100267410278, 1.8212100267410278, 3.317850112915039, 5.171350002288818, 5.171350002288818, 5.171350002288818]\n03/06/26 13:08:04.693603 [30110] BACKTRACE rob1 - robot_module.cpp:889 Safety mode SafetyModeType.Undefined not expect event SafetyEventType.SafeguardStopReset\n03/06/26 13:08:36.741883 [30119] DEBUG     rob1 - motion_control.cpp:6613 motion_control.cpp:6613 Dispatch SafetyEventType.ProtectiveStopTriggered\n03/06/26 13:08:36.741891 [30119] INFO      core - aubo_control.cpp:1675  C30039: Safety mode changed: SafetyModeType.ProtectiveStop\n```",
+        "system": false,
+        "created_at": "2026-03-06T17:57:42.484+08:00",
+        "updated_at": "2026-03-06T17:57:42.484+08:00"
+      },
+      {
+        "id": 673547,
+        "body": "@dengyuxin 誉鑫看下算法崩溃\n```\naubo_control: v0.32.1-alpha.68+da259ed\nStack trace (most recent call last) in thread 3346871:\n#14   Object \"\", at 0xffffffffffffffff, in \n#13   Object \"/lib/x86_64-linux-gnu/libc.so.6\", at 0x7f97e88d18bf, in __xmknodat\n#12   Object \"/lib/x86_64-linux-gnu/libc.so.6\", at 0x7f97e883fac2, in pthread_condattr_setpshared\n#11   Object \"/lib/x86_64-linux-gnu/libstdc++.so.6\", at 0x7f97e8ab0252, in std::error_code::default_error_condition() const\n#10   Object \"/opt/arcs/0.32.1-alpha.68/bin/aubo_control\", at 0x7dafbc, in arcs::aubo_control::MotionControlImpl::trajProduce()\n#9    Object \"/opt/arcs/0.32.1-alpha.68/bin/aubo_control\", at 0x7da331, in arcs::aubo_control::MotionControlImpl::trajProduce()\n#8    Object \"/opt/arcs/0.32.1-alpha.68/bin/aubo_control\", at 0x7d5ec2, in arcs::aubo_control::MotionControlImpl::trajProduce()\n#7    Object \"/opt/arcs/0.32.1-alpha.68/bin/aubo_control\", at 0x782740, in arcs::aubo_control::MotionControlImpl::stopFromCurrentPosition(std::vector<double, std::allocator<double> > const&)\n#6    Object \"/opt/arcs/0.32.1-alpha.68/extensions/aral_wrapper/aral_wrapper.so\", at 0x7f97deaf2f2e, in arcs::aubo_control::TrajectoryPlan1::emergencyStop(int, arcs::common_interface::Trajectory const&)\n#5    Object \"/opt/arcs/0.32.1-alpha.68/extensions/fake_robot/../../lib/libaral.so\", at 0x7f97e1f28a18, in ARAL::RobotHandler::tpUpdateCycle(double const&, ARAL::interface::TrajectoryPoint&)\n#4    Object \"/opt/arcs/0.32.1-alpha.68/extensions/fake_robot/../../lib/libaral.so\", at 0x7f97e1d2d55c, in ARAL::plan::TrajectoryPlan::updateCycle(ARAL::plan::TrajectoryPoint&, double)\n#3    Object \"/opt/arcs/0.32.1-alpha.68/extensions/fake_robot/../../lib/libaral.so\", at 0x7f97e1d6e73e, in ARAL::plan::TrajectoryPlan::step(double&, ARAL::plan::TrajectoryPoint&)\n#2    Object \"/opt/arcs/0.32.1-alpha.68/extensions/fake_robot/../../lib/libaral.so\", at 0x7f97e1d68343, in ARAL::plan::TrajectoryPlan::stepQueue(double&, ARAL::plan::TrajectoryPoint&)\n#1    Object \"/opt/arcs/0.32.1-alpha.68/extensions/fake_robot/../../lib/libaral.so\", at 0x7f97e1d40b3d, in ARAL::plan::TrajectoryQueue::step(ARAL::plan::TPStatus const&, double&, ARAL::plan::TrajectoryPoint&)\n#0    Object \"/opt/arcs/0.32.1-alpha.68/extensions/fake_robot/../../lib/libaral.so\", at 0x7f97e1cd33e0, in ARAL::plan::PathComposite::lookup(double, ARAL::plan::CartesianType const&) const\n```",
+        "system": false,
+        "created_at": "2026-03-06T17:58:53.532+08:00",
+        "updated_at": "2026-03-06T18:15:45.249+08:00"
+      },
+      {
+        "id": 673573,
+        "body": "麻烦上传下日志 @tyw",
+        "system": false,
+        "created_at": "2026-03-06T18:15:45.214+08:00",
+        "updated_at": "2026-03-06T18:15:45.214+08:00"
+      },
+      {
+        "id": 673574,
+        "body": "http://git.aubo-robotics.cn:8001/arcs/TR/-/issues/14536#note_673083",
+        "system": false,
+        "created_at": "2026-03-06T18:16:18.810+08:00",
+        "updated_at": "2026-03-06T18:16:18.810+08:00"
+      },
+      {
+        "id": 673605,
+        "body": "mentioned in commit aral/core/plan@f3da64f5bba7d8500f897bb6e0d11774ea268804",
+        "system": true,
+        "created_at": "2026-03-06T18:37:20.371+08:00",
+        "updated_at": "2026-03-06T18:37:20.376+08:00"
+      },
+      {
+        "id": 673610,
+        "body": "mentioned in merge request aral/core/plan!1397",
+        "system": true,
+        "created_at": "2026-03-06T18:39:30.763+08:00",
+        "updated_at": "2026-03-06T18:39:30.773+08:00"
+      },
+      {
+        "id": 673618,
+        "body": "![image](/uploads/23d3fb11ff385ad402b7827407d904de/image.png)|\n猜测可能是这崩的，下周加日志让软件同事复现下 @dengyuxin \n\n日志中有高频重复性急停规划，被反复触发了；另外急停规划前还会先规划个speedJ，可以关注下 @tyw\n![image](/uploads/71d415583cd6e372f6e3f360d87151f5/image.png)",
+        "system": false,
+        "created_at": "2026-03-06T19:54:44.825+08:00",
+        "updated_at": "2026-03-06T19:56:13.041+08:00"
+      },
+      {
+        "id": 673619,
+        "body": "mentioned in commit aral/core/aral@968f78311b3725b244334914c7adb0610a1b1e43",
+        "system": true,
+        "created_at": "2026-03-06T21:07:35.731+08:00",
+        "updated_at": "2026-03-06T21:07:35.737+08:00"
+      },
+      {
+        "id": 673763,
+        "body": "mentioned in commit aubo_script@18c33c62cbf182a4dfaffdfebeba39d92962a60d",
+        "system": true,
+        "created_at": "2026-03-09T10:26:51.266+08:00",
+        "updated_at": "2026-03-09T10:26:51.336+08:00"
+      },
+      {
+        "id": 673765,
+        "body": "mentioned in commit arcs_release@dfefa7fc4dc68b9b906b1f2ca35bfbe1c5576ace",
+        "system": true,
+        "created_at": "2026-03-09T10:26:52.778+08:00",
+        "updated_at": "2026-03-09T10:26:52.782+08:00"
+      },
+      {
+        "id": 673833,
+        "body": "高频重复性急停规划，我在软件层判断处理一下",
+        "system": false,
+        "created_at": "2026-03-09T10:58:35.211+08:00",
+        "updated_at": "2026-03-09T10:58:35.211+08:00"
+      },
+      {
+        "id": 673836,
+        "body": "mentioned in merge request aral/core/interface!1170",
+        "system": true,
+        "created_at": "2026-03-09T11:01:20.703+08:00",
+        "updated_at": "2026-03-09T11:01:20.706+08:00"
+      },
+      {
+        "id": 673872,
+        "body": "mentioned in commit aral/core/interface@61cd624f0f56635db5f512832124d43e00ff9be0",
+        "system": true,
+        "created_at": "2026-03-09T11:27:02.099+08:00",
+        "updated_at": "2026-03-09T11:27:02.105+08:00"
+      },
+      {
+        "id": 673923,
+        "body": "mentioned in commit aral/core/aral@1184bdcd3f06c3661458be188e6175ff5bb32af0",
+        "system": true,
+        "created_at": "2026-03-09T13:26:19.132+08:00",
+        "updated_at": "2026-03-09T13:26:19.137+08:00"
+      },
+      {
+        "id": 674034,
+        "body": "mentioned in commit aubo_control@ad79f7485ff907d26533a564f4d421c78b5b1131",
+        "system": true,
+        "created_at": "2026-03-09T14:08:42.194+08:00",
+        "updated_at": "2026-03-09T14:08:42.201+08:00"
+      },
+      {
+        "id": 674042,
+        "body": "@lintianyun 基于0.40.100 正式算法包测试",
+        "system": false,
+        "created_at": "2026-03-09T14:11:24.670+08:00",
+        "updated_at": "2026-03-09T14:11:24.670+08:00"
+      },
+      {
+        "id": 674044,
+        "body": "mentioned in merge request aubo_control!4783",
+        "system": true,
+        "created_at": "2026-03-09T14:14:06.417+08:00",
+        "updated_at": "2026-03-09T14:14:06.430+08:00"
+      },
+      {
+        "id": 674112,
+        "body": "mentioned in commit aubo_control@49fd5fdfdba227d832b499f69cf4efc733a5a1d3",
+        "system": true,
+        "created_at": "2026-03-09T14:31:11.453+08:00",
+        "updated_at": "2026-03-09T14:31:11.488+08:00"
+      },
+      {
+        "id": 674115,
+        "body": "mentioned in merge request aubo_control!4784",
+        "system": true,
+        "created_at": "2026-03-09T14:31:12.984+08:00",
+        "updated_at": "2026-03-09T14:31:13.007+08:00"
+      },
+      {
+        "id": 674320,
+        "body": "ARCS软件版本：0.32.1-alpha.70\n\n算法版本：0.40.100\n\n测试设备：i20_39\n\n测试现象：\n\n1. 部分路点开启振动抑制后，机械臂运行第二遍时相关路点抖动效果确有减小；功能效果无误；\n2. 开启振动抑制的路点，整形后的轨迹对比第一遍辨识时轨迹略有不同；视频中路点4（最高点）轨迹较为明显；麻烦亚伟哥看一下是否是正常现象 @tyw \n\n   [aubo_control.1.log](/uploads/078904bca4c81bae72f06a2d1065ef01/aubo_control.1.log)\n\n   [aubo_control.log](/uploads/e51fda9e2075122dabb78314115b56f7/aubo_control.log)\n\n   [data_collection.csv](/uploads/e8fe1af7ee286e49af09b27a86a13a3b/data_collection.csv)\n\n   ![normal_video.mp4](/uploads/9776eb79133bdc64411a26b9d4d3431a/normal_video.mp4)\n3. 无论是直线运动、关节运动亦或者关节直线混合运动，振动抑制功能均能够正常发挥肉眼可见抑制效果，同时，在奇异位姿开启振动抑制功能测试时目前也未出现报错现象；",
+        "system": false,
+        "created_at": "2026-03-09T16:18:57.978+08:00",
+        "updated_at": "2026-03-09T16:18:57.978+08:00"
+      },
+      {
+        "id": 674413,
+        "body": "`整形后的轨迹对比第一遍辨识时轨迹略有不同` 符合预期，整形前后的关节角对比：\n\n![image](/uploads/d1825aae76fe945f3e115ddbd7fc5114/image.png)",
+        "system": false,
+        "created_at": "2026-03-09T17:18:48.180+08:00",
+        "updated_at": "2026-03-09T17:30:23.547+08:00"
+      },
+      {
+        "id": 676260,
+        "body": "mentioned in commit aubo_control@00b61ffdf0c9809c413920eea6f744d278d24201",
+        "system": true,
+        "created_at": "2026-03-11T16:55:34.908+08:00",
+        "updated_at": "2026-03-11T16:55:34.913+08:00"
+      },
+      {
+        "id": 676262,
+        "body": "mentioned in merge request aubo_control!4799",
+        "system": true,
+        "created_at": "2026-03-11T16:56:13.998+08:00",
+        "updated_at": "2026-03-11T16:56:14.016+08:00"
+      },
+      {
+        "id": 676308,
+        "body": "mentioned in commit aubo_control@3f98a79f3c0fa9113c0b91e53e53a8a2792d314b",
+        "system": true,
+        "created_at": "2026-03-11T17:05:16.800+08:00",
+        "updated_at": "2026-03-11T17:05:16.813+08:00"
+      },
+      {
+        "id": 676311,
+        "body": "mentioned in commit arcs_release@a037b88aeff9b458b45fd25d6a44a48076b236d4",
+        "system": true,
+        "created_at": "2026-03-11T17:05:18.262+08:00",
+        "updated_at": "2026-03-11T17:05:18.271+08:00"
+      },
+      {
+        "id": 680927,
+        "body": "marked this issue as related to #16724",
+        "system": true,
+        "created_at": "2026-03-19T14:08:13.848+08:00",
+        "updated_at": "2026-03-19T14:08:13.850+08:00"
+      },
+      {
+        "id": 689153,
+        "body": "mentioned in issue #14328",
+        "system": true,
+        "created_at": "2026-04-01T16:52:19.710+08:00",
+        "updated_at": "2026-04-01T16:52:19.712+08:00"
+      },
+      {
+        "id": 707429,
+        "body": "@lintianyun 振动抑制测试完成了吧，TR是否可以关闭了",
+        "system": false,
+        "created_at": "2026-04-22T18:02:04.548+08:00",
+        "updated_at": "2026-04-22T18:15:07.856+08:00"
+      },
+      {
+        "id": 707446,
+        "body": "还有二阶段，二阶段完成后再关闭吧  @haohongguang",
+        "system": false,
+        "created_at": "2026-04-22T18:15:07.809+08:00",
+        "updated_at": "2026-04-22T18:15:07.809+08:00"
+      },
+      {
+        "id": 707573,
+        "body": "<p>changed title from <code class=\"idiff\">【振动抑制开发】振动抑制开发汇总</code> to <code class=\"idiff\">【振动抑制开发】振动抑制开发汇总<span class=\"idiff left right addition\">（一阶段）</span></code></p>",
+        "system": true,
+        "created_at": "2026-04-22T18:42:39.036+08:00",
+        "updated_at": "2026-04-22T18:42:39.038+08:00"
+      },
+      {
+        "id": 707574,
+        "body": "二阶段单独在 http://git.aubo-robotics.cn:8001/arcs/TR/-/issues/16724 跟进吧。issue 太长了。",
+        "system": false,
+        "created_at": "2026-04-22T18:43:18.430+08:00",
+        "updated_at": "2026-04-22T18:46:24.006+08:00"
+      },
+      {
+        "id": 710729,
+        "body": "mentioned in commit aral/core/plan@ffefe9490c4833c69b4f010ebd12365086c1e213",
+        "system": true,
+        "created_at": "2026-04-26T17:02:06.611+08:00",
+        "updated_at": "2026-04-26T17:02:06.675+08:00"
+      }
+    ],
+    "notes_complete": true
+  },
+  {
+    "issue": {
+      "iid": 19639,
+      "title": "【测试】G40 振动抑制测试",
+      "description": "1. 使用行脚本开启振动抑制 `setOnlineVibrationSuppressEnable(true)`\n2. 满载情况下对比开启/关闭效果：不限于 speedJ/speedL/moveL/moveJ/moveC 示教以及工程(是否交融，多种运动交融，比如：moveJ + moveL)\n3. 采集csv数据，多段路劲单关节运动查看规划是否连续，交融路径段亦是如此\n4. 对比开关振动抑制后的节拍",
+      "state": "opened",
+      "labels": [],
+      "created_at": "2026-09-14T16:58:45.901+08:00",
+      "updated_at": "2026-12-01T14:55:51.308+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/19639",
+      "user_notes_count": 30
+    },
+    "notes": [
+      {
+        "id": 849433,
+        "body": "assigned to @lintianyun",
+        "system": true,
+        "created_at": "2026-09-14T16:58:56.283+08:00",
+        "updated_at": "2026-09-14T16:58:56.286+08:00"
+      },
+      {
+        "id": 849435,
+        "body": "changed the description",
+        "system": true,
+        "created_at": "2026-09-14T16:59:17.478+08:00",
+        "updated_at": "2026-09-14T16:59:17.481+08:00"
+      },
+      {
+        "id": 849462,
+        "body": "只测试G系列吗，iS或者iH系列是否需要验证测试",
+        "system": false,
+        "created_at": "2026-09-14T17:08:12.381+08:00",
+        "updated_at": "2026-09-14T17:09:02.175+08:00"
+      },
+      {
+        "id": 849465,
+        "body": "目前只验证 G40 和 G35",
+        "system": false,
+        "created_at": "2026-09-14T17:09:02.152+08:00",
+        "updated_at": "2026-09-14T17:09:40.606+08:00"
+      },
+      {
+        "id": 849466,
+        "body": "changed the description",
+        "system": true,
+        "created_at": "2026-09-14T17:09:23.051+08:00",
+        "updated_at": "2026-09-14T17:09:23.054+08:00"
+      },
+      {
+        "id": 850094,
+        "body": "ARCS软件版本：0.32.3-rc.8\n\n固件版本：1.0.0-alpha.34\n\n测试设备：G40_10 (40KG满载)\n\n测试现象：\n\n1. 对比开启和关闭振动抑制后moveJ、moveL现象：振动有明显降低，但无法彻底抑振，还是较为明显。数据如下：\n\n   [moveJ.zip](/uploads/c4d53d26d74d5a19d6299a0c120a64fc/moveJ.zip)、[moveL.zip](/uploads/c8051fdb61ca907af2840d01aeed5142/moveL.zip)\n2. 对比开启和关闭振动抑制后多种运动交融（moveJ+moveL）现象：与现象一一致。数据如下：\n\n   [moveJ+moveL.zip](/uploads/ee900d826dcb973d67773a1043f04fab/moveJ+moveL.zip)\n3. speedL和speedJ 下开启和关闭振动抑制轨迹抑制效果明显，开启振动抑制speedL （Z+）时，三关节会出现较大电流声；\n\n   [speedL.zip](/uploads/2cd3962c7a7c82af6252d76aa15ded66/speedL.zip)",
+        "system": false,
+        "created_at": "2026-09-15T11:34:10.080+08:00",
+        "updated_at": "2026-09-15T13:38:54.002+08:00"
+      },
+      {
+        "id": 850163,
+        "body": "@llzzyy",
+        "system": false,
+        "created_at": "2026-09-15T13:38:07.086+08:00",
+        "updated_at": "2026-09-15T13:38:07.086+08:00"
+      },
+      {
+        "id": 850706,
+        "body": "@xuchongming 发的关节位置轨迹应该是连续的，没有爬坡的现象。但是电流噪音很大，甚至有发散的感觉。\n![image](/uploads/ad7f95075e2ccdb0af16bcaa8232e2ff/image.png){width=1607 height=646}\n![image](/uploads/5ca7824dd5b5e5b43f382aa4869b325c/image.png){width=1286 height=606}",
+        "system": false,
+        "created_at": "2026-09-15T17:45:13.852+08:00",
+        "updated_at": "2026-09-15T17:45:13.852+08:00"
+      },
+      {
+        "id": 851000,
+        "body": "@lintianyun 针对关节异响需要测试，对比关掉速度前馈前后，异响强度有没有变化。",
+        "system": false,
+        "created_at": "2026-09-16T09:31:32.286+08:00",
+        "updated_at": "2026-09-16T09:32:25.644+08:00"
+      },
+      {
+        "id": 851003,
+        "body": "ok",
+        "system": false,
+        "created_at": "2026-09-16T09:32:25.608+08:00",
+        "updated_at": "2026-09-16T09:32:25.608+08:00"
+      },
+      {
+        "id": 851077,
+        "body": "1. 关闭速度前馈后，开启振动抑制和关闭振动抑制，异响均消失；\n2. 开启速度前馈，开启振动抑制有异响，关闭振动抑制无异响；\n\n应该是振动抑制放大了速度前馈产生的异响；关闭速度前馈后开启振动抑制的数据如下：  @llzzyy \n\n[振动抑制异响问题.zip](/uploads/dec933325b0bc57a7278e1339a6cfd11/%E6%8C%AF%E5%8A%A8%E6%8A%91%E5%88%B6%E5%BC%82%E5%93%8D%E9%97%AE%E9%A2%98.zip)",
+        "system": false,
+        "created_at": "2026-09-16T10:07:34.238+08:00",
+        "updated_at": "2026-09-16T10:07:34.238+08:00"
+      },
+      {
+        "id": 851089,
+        "body": "@zhangleilei 想确认一下，我在日志debug里看到的整形前后的关节轨迹是伺服实际接收到的么？",
+        "system": false,
+        "created_at": "2026-09-16T10:17:12.625+08:00",
+        "updated_at": "2026-09-16T10:17:12.625+08:00"
+      },
+      {
+        "id": 851097,
+        "body": "整形后数据是软件下发给伺服的，伺服是怎么处理的就不知道了，有可能会继续插补",
+        "system": false,
+        "created_at": "2026-09-16T10:19:42.617+08:00",
+        "updated_at": "2026-09-16T10:19:42.617+08:00"
+      },
+      {
+        "id": 851772,
+        "body": "![image](/uploads/0192d638657d893fcf936223490a1939/image.png)\n\n下发的数据存在重复点",
+        "system": false,
+        "created_at": "2026-09-16T15:25:10.952+08:00",
+        "updated_at": "2026-09-16T15:25:10.952+08:00"
+      },
+      {
+        "id": 851799,
+        "body": "异常差分速度，两个周期以上位置不更新，速度指令差分速度变成零，导致速度突变引入噪音 ![1789542388321_89F0F039-428D-4561-BA70-DE44B9EC7D10](/uploads/8251e3274ced1991a27e280dfa12c6f2/1789542388321_89F0F039-428D-4561-BA70-DE44B9EC7D10.png){width=1398 height=765}\n正常差分速度![1789542411617_C9FE8843-E0ED-403b-A3AF-A7C532454D25](/uploads/64ade1c99b35f52ea318991cc0c4c237/1789542411617_C9FE8843-E0ED-403b-A3AF-A7C532454D25.png){width=1398 height=765}",
+        "system": false,
+        "created_at": "2026-09-16T15:35:45.028+08:00",
+        "updated_at": "2026-09-17T10:24:52.623+08:00"
+      },
+      {
+        "id": 852384,
+        "body": "![image](/uploads/4445e0e628b279ccdd091b26b95c1492/image.png)\n\n[aubo_control.log](/uploads/a40828e68d77459e08afcfb485734e5b/aubo_control.log)\n\n@llzzyy 李博，整形计算太耗时了",
+        "system": false,
+        "created_at": "2026-09-17T10:24:52.536+08:00",
+        "updated_at": "2026-09-17T10:24:52.536+08:00"
+      },
+      {
+        "id": 852471,
+        "body": "收到，我看一下，怎么优化。",
+        "system": false,
+        "created_at": "2026-09-17T10:40:11.273+08:00",
+        "updated_at": "2026-09-17T10:40:11.273+08:00"
+      },
+      {
+        "id": 852553,
+        "body": "@雷雷 针对臂在竖直的时候抖动过大问题，我认为目前比较大的问题是电流饱和。在测试中，关节加速度为500（满加速度1145），此时三关节已出现电流饱和。速度环没有很好跟随，输入整形效果没有办法验证（可以看到有一个凸起）。之后关节加速度降为为300，抖动消失。\n![image](/uploads/6d4dff4b71d463f7b0af0dc2aa1f90bd/image.png)\n![image](/uploads/6ea0222feb5ed763039793dace87c867/image.png){width=1157 height=507}",
+        "system": false,
+        "created_at": "2026-09-17T11:17:01.638+08:00",
+        "updated_at": "2026-09-17T11:17:01.638+08:00"
+      },
+      {
+        "id": 852972,
+        "body": "@lintianyun 这个耗时的问题已经优化，我打了个测试包，麻烦再测一下耗时。[libaral.so](/uploads/cbd63d2bbc39de9cd74619c79b096913/libaral.so)",
+        "system": false,
+        "created_at": "2026-09-17T15:43:12.429+08:00",
+        "updated_at": "2026-09-17T15:43:12.429+08:00"
+      },
+      {
+        "id": 853023,
+        "body": "[异响问题采集.zip](/uploads/52c6d39cc08fda8e4e866de82f5e3e1a/%E5%BC%82%E5%93%8D%E9%97%AE%E9%A2%98%E9%87%87%E9%9B%86.zip)\n\n开启振动抑制后还是有异响",
+        "system": false,
+        "created_at": "2026-09-17T16:28:36.432+08:00",
+        "updated_at": "2026-09-17T16:28:36.432+08:00"
+      },
+      {
+        "id": 854041,
+        "body": "![image](/uploads/d74a0d911dc6b7e988a23e843bd3f61a/image.png)\n\n@llzzyy 李博，算法数据有重复点",
+        "system": false,
+        "created_at": "2026-09-18T14:04:20.624+08:00",
+        "updated_at": "2026-09-18T14:04:20.624+08:00"
+      },
+      {
+        "id": 854046,
+        "body": "数据记录有问题，从日志看没搜到重复点",
+        "system": false,
+        "created_at": "2026-09-18T14:09:12.397+08:00",
+        "updated_at": "2026-09-18T14:09:12.397+08:00"
+      },
+      {
+        "id": 854049,
+        "body": "@xuchongming 许工，如果只是数据记录的问题，应该不存在指令位置算出的速度在0和真值之间来回跳变的问题。你那能安排一下，看一下实际接收到的指令位置么？",
+        "system": false,
+        "created_at": "2026-09-18T14:15:32.408+08:00",
+        "updated_at": "2026-09-18T14:15:32.408+08:00"
+      },
+      {
+        "id": 854064,
+        "body": "@llzzyy 李博 找到原因了，你可以看下连续两次整形前的数据，耗时了\n\n![image](/uploads/44b00a32713f5d439d881c0c50a6bbca/image.png)",
+        "system": false,
+        "created_at": "2026-09-18T14:22:06.333+08:00",
+        "updated_at": "2026-09-18T14:22:06.333+08:00"
+      },
+      {
+        "id": 854261,
+        "body": "mentioned in commit aubo_control@9abdf8a1a1ecfed6ccebec3f25144c7220ab0655",
+        "system": true,
+        "created_at": "2026-09-18T15:25:17.684+08:00",
+        "updated_at": "2026-09-18T15:25:17.756+08:00"
+      },
+      {
+        "id": 854271,
+        "body": "mentioned in merge request aubo_control!5907",
+        "system": true,
+        "created_at": "2026-09-18T15:27:37.515+08:00",
+        "updated_at": "2026-09-18T15:27:37.561+08:00"
+      },
+      {
+        "id": 855035,
+        "body": "@lintianyun 天云，将算法的 DEBUG 改成 INFO 测试，可能是日志打印影响了",
+        "system": false,
+        "created_at": "2026-09-20T10:15:21.293+08:00",
+        "updated_at": "2026-09-20T10:15:21.293+08:00"
+      },
+      {
+        "id": 855348,
+        "body": "@zhangleilei @llzzyy 雷雷哥、李博这个issue的修复有合并到32.3最新版本吗，需要更换控制柜测试；我想知道是否还需要替换补丁包",
+        "system": false,
+        "created_at": "2026-09-20T14:24:53.973+08:00",
+        "updated_at": "2026-09-20T14:24:53.973+08:00"
+      },
+      {
+        "id": 855372,
+        "body": "没有合并，需要替换算法的补丁包",
+        "system": false,
+        "created_at": "2026-09-20T14:26:23.801+08:00",
+        "updated_at": "2026-09-20T14:27:28.176+08:00"
+      },
+      {
+        "id": 855592,
+        "body": "分别测试了两条机械臂：G40、G35，在替换补丁包并开启振动抑制开启debug后，均未出现异响（怀疑是不是当时测试的机械臂问题）；我取了一台DEBUG开启前后的日志和CSV，雷雷哥你看一下\n\n[关闭debug.zip](/uploads/06f4bc2c1cca20a2cbe6b794aa877132/%E5%85%B3%E9%97%ADdebug.zip)\n\n[开启debug.zip](/uploads/39249d852658fd147da131769c993e67/%E5%BC%80%E5%90%AFdebug.zip)",
+        "system": false,
+        "created_at": "2026-09-20T15:33:42.606+08:00",
+        "updated_at": "2026-09-20T17:09:58.521+08:00"
+      },
+      {
+        "id": 855597,
+        "body": "@lintianyun 都开启了算法的 DEBUG 吗",
+        "system": false,
+        "created_at": "2026-09-20T15:34:56.774+08:00",
+        "updated_at": "2026-09-20T15:34:56.774+08:00"
+      },
+      {
+        "id": 855602,
+        "body": "测试G35和G40的时候都开了，都没有异响",
+        "system": false,
+        "created_at": "2026-09-20T15:35:46.662+08:00",
+        "updated_at": "2026-09-20T15:35:46.662+08:00"
+      },
+      {
+        "id": 856023,
+        "body": "异响应该就是耗时的问题，这次的数据基本在1ms内能完成。整形这边的时间相对固定。\n\n![image](/uploads/972eab8c59bea46c455fb270787b717e/image.png){width=510 height=329}\n![image](/uploads/b62409bcdb80702df48c9229acb80ff9/image.png){width=900 height=445}\n![image](/uploads/56b497e29ba5a3fe8831e1a4554f1f79/image.png){width=634 height=600}",
+        "system": false,
+        "created_at": "2026-09-20T18:20:11.667+08:00",
+        "updated_at": "2026-09-20T18:20:11.667+08:00"
+      },
+      {
+        "id": 909543,
+        "body": "@zhangleilei 雷雷哥，麻烦看下，是否还要继续测试；",
+        "system": false,
+        "created_at": "2026-11-27T15:32:54.055+08:00",
+        "updated_at": "2026-12-01T14:56:07.301+08:00"
+      },
+      {
+        "id": 912135,
+        "body": "需要 上面的几个问题需要给出结论",
+        "system": false,
+        "created_at": "2026-12-01T14:56:07.238+08:00",
+        "updated_at": "2026-12-01T14:56:07.238+08:00"
+      }
+    ],
+    "notes_complete": true
+  },
+  {
+    "issue": {
+      "iid": 17312,
+      "title": "【测试】G系列模组力矩传感器温漂/零飘测试",
+      "description": "1. 在室温，使用坤维上位机软件读取关节力矩传感器测量值和温度值；  \n2. 模组放置高温箱，设置60℃，静置两个小时后，再用坤维上位机软件读取关节力矩传感器测量值和温度值；  \n3. 测试结果统计/补充到下表：   \n[温漂测试结果.xlsx](/uploads/79678f27b2b3b0f52e0d10f9021bcb5f/温漂测试结果.xlsx)   \n  \n注：需要测试25/40/50模组，有样品后持续跟踪测试，做好数据统计",
+      "state": "closed",
+      "labels": [
+        "confirmed",
+        "测试人：林天云"
+      ],
+      "created_at": "2026-04-28T10:20:24.972+08:00",
+      "updated_at": "2026-06-01T15:12:44.626+08:00",
+      "closed_at": "2026-06-01T15:12:44.623+08:00",
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/17312",
+      "user_notes_count": 9
+    },
+    "notes": [
+      {
+        "id": 711657,
+        "body": "assigned to @wangyu",
+        "system": true,
+        "created_at": "2026-04-28T10:20:25.048+08:00",
+        "updated_at": "2026-04-28T10:20:25.052+08:00"
+      },
+      {
+        "id": 712197,
+        "body": "里程碑分配：2026年第18周任务，理由：测试任务短期完成",
+        "system": false,
+        "created_at": "2026-04-28T16:24:01.809+08:00",
+        "updated_at": "2026-04-28T16:24:01.809+08:00"
+      },
+      {
+        "id": 712423,
+        "body": "@xinqiang @tyw 18周测完的话，需要今天能提供下测试的模块，@lintianyun 收到模块后，评论下模组类型和数量",
+        "system": false,
+        "created_at": "2026-04-28T17:48:07.074+08:00",
+        "updated_at": "2026-04-28T17:48:07.074+08:00"
+      },
+      {
+        "id": 712499,
+        "body": "有8个25模组可以测了，到三楼工艺室拿 @lintianyun",
+        "system": false,
+        "created_at": "2026-04-28T18:25:17.805+08:00",
+        "updated_at": "2026-04-28T19:22:05.769+08:00"
+      },
+      {
+        "id": 712560,
+        "body": "八个25模组在19点时已经全部记录完成常温数据放入60°高温箱中；预计两小时后给出温漂测试结果",
+        "system": false,
+        "created_at": "2026-04-28T19:22:05.721+08:00",
+        "updated_at": "2026-04-28T19:22:05.721+08:00"
+      },
+      {
+        "id": 712925,
+        "body": "八个25模组测试完成，无异常温漂数据；测试通过；数据如下：  @xinqiang @wangyu \n\n[温漂测试结果.xlsx](/uploads/6f8e466cd37db2634c9980dab7a6e1b2/%E6%B8%A9%E6%BC%82%E6%B5%8B%E8%AF%95%E7%BB%93%E6%9E%9C.xlsx)\n\n![image.png](/uploads/3031e4df4de7fb4de9a2c496d1b43377/image.png)",
+        "system": false,
+        "created_at": "2026-04-29T10:21:54.404+08:00",
+        "updated_at": "2026-04-29T10:21:54.404+08:00"
+      },
+      {
+        "id": 712927,
+        "body": "模组还在一楼码垛房，如需使用可让闫工取走； @xinqiang",
+        "system": false,
+        "created_at": "2026-04-29T10:22:54.867+08:00",
+        "updated_at": "2026-04-29T10:22:54.867+08:00"
+      },
+      {
+        "id": 719864,
+        "body": "5楼装配室有3个58，2个45。上午做下高温测试 @lintianyun",
+        "system": false,
+        "created_at": "2026-05-11T09:12:22.184+08:00",
+        "updated_at": "2026-05-11T09:13:01.734+08:00"
+      },
+      {
+        "id": 720305,
+        "body": "[温漂测试结果 (1).xlsx](/uploads/64a9681e9b64caf49e194a27c5bef72a/%E6%B8%A9%E6%BC%82%E6%B5%8B%E8%AF%95%E7%BB%93%E6%9E%9C__1_.xlsx)\n\n已更新  @xinqiang \n\n![image.png](/uploads/47eacf4fbab818d9e152178707d7f38e/image.png)",
+        "system": false,
+        "created_at": "2026-05-11T14:42:00.039+08:00",
+        "updated_at": "2026-05-11T14:42:00.039+08:00"
+      },
+      {
+        "id": 742027,
+        "body": "@cuifang 看下问题是否可以关闭",
+        "system": false,
+        "created_at": "2026-05-29T19:53:51.933+08:00",
+        "updated_at": "2026-05-29T19:53:51.933+08:00"
+      }
+    ],
+    "notes_complete": true
+  },
+  {
+    "issue": {
+      "iid": 14024,
+      "title": "【深圳法雷奥】机械臂长时间不断电运行节拍会变慢",
+      "description": "客户描述：机械臂原本运动节拍在4.3s左右，如果长时间运行一到两周或者一个月，节拍会慢慢增加至5s左右，此时需要断控制柜电源重启才能恢复正常节拍。\n \n正常现象视频：  \n![正常视频](/uploads/c296bfd6524da3e309e72a37a99c34fd/正常视频.mp4)\n \n非正常现象视频：  \n![非正常视频](/uploads/e81f3a7b7f36f97c705764d978608584/非正常视频.mp4)\n \n非正常现象视频第三个放料的位置时候，机械臂不动2-3s，程序这里实际上只等待了0.1s而已，这个现象出现的时候客户没有及时拷贝日志，暂无法定位分析。\n \n这个是正常节拍记录的数据：从待机位置到取料位置，再到第一个放料位置，然后回到放料位置上方。[a.csv](/uploads/73962194a81b978dd48b044b6b4cbee8/a.csv)\n\n现场工程名字：app_20250428 \n[report_20250729_10_44_09.zip](/uploads/4f1e726ce786c772ae27884b6da21566/report_20250729_10_44_09.zip)\n\n现场版本信息：\n![固件版本](/uploads/1243d1c4435e5630b9fc9a40f9722b48/固件版本.jpg)\n\n![软件版本](/uploads/464c4f5db76aadd94045be238417c79b/软件版本.jpg)\n\n我们这边需要复现测试。",
+      "state": "closed",
+      "labels": [
+        "现场验证中"
+      ],
+      "created_at": "2025-07-29T15:28:02.241+08:00",
+      "updated_at": "2026-11-19T15:36:50.407+08:00",
+      "closed_at": "2026-11-19T15:36:50.398+08:00",
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/14024",
+      "user_notes_count": 13
+    },
+    "notes": [
+      {
+        "id": 542454,
+        "body": "assigned to @lw",
+        "system": true,
+        "created_at": "2025-07-29T15:28:02.377+08:00",
+        "updated_at": "2025-07-29T15:28:02.381+08:00"
+      },
+      {
+        "id": 542457,
+        "body": "changed the description",
+        "system": true,
+        "created_at": "2025-07-29T15:29:27.053+08:00",
+        "updated_at": "2025-07-29T15:29:27.056+08:00"
+      },
+      {
+        "id": 542459,
+        "body": "assigned to @tyw and unassigned @lw",
+        "system": true,
+        "created_at": "2025-07-29T15:34:11.861+08:00",
+        "updated_at": "2025-07-29T15:34:11.864+08:00"
+      },
+      {
+        "id": 542460,
+        "body": "changed the description",
+        "system": true,
+        "created_at": "2025-07-29T15:34:11.884+08:00",
+        "updated_at": "2025-07-29T15:34:11.888+08:00"
+      },
+      {
+        "id": 542737,
+        "body": "app_20250428 工程逻辑没有看到异常点。\n\n此日志不包含 视频中的 2~3秒 异常等待时间点。\n\n查看了日志中的业务逻辑循环周期，基本在 5~6秒 之间：\n![image](/uploads/fd75839602aca31e4d417de07e8c5931/image.png)",
+        "system": false,
+        "created_at": "2025-07-29T17:10:29.034+08:00",
+        "updated_at": "2025-07-29T17:12:09.855+08:00"
+      },
+      {
+        "id": 542743,
+        "body": "@tyw startRecord做一下压测，避免这个导致崩溃、卡死、内存泄漏等情况  \nbuff/cache 在这种情况下很可能会不断累加",
+        "system": false,
+        "created_at": "2025-07-29T17:12:09.813+08:00",
+        "updated_at": "2025-07-29T17:12:09.813+08:00"
+      },
+      {
+        "id": 544373,
+        "body": "昨天用 0.31.0-rc.46 测了 11h，buff/cache 从 544Mb>1467Mb\n![fbafc74db4d01288813cd09acab50a8d](/uploads/2393595dfac1ae4a3788223ff2775a1a/fbafc74db4d01288813cd09acab50a8d.png) \n![c2f2edc066dd2c363f22aeb3e219a981](/uploads/164447e3830cc790eca4cc4d3c256ba4/c2f2edc066dd2c363f22aeb3e219a981.png)\n\n但是这个现象有可能是 web 引起的，所以数据不可用。\n![image](/uploads/0829a1a9957ce05b708ef98afd4d6ccf/image.png)\n\n@lintianyun 今晚麻烦跑两台 0.31.0-rc.47 版本做对比，一台有 record 指令，另一台没有 record 指令，都跑一晚上看看。",
+        "system": false,
+        "created_at": "2025-07-30T17:39:39.995+08:00",
+        "updated_at": "2025-07-30T17:39:39.995+08:00"
+      },
+      {
+        "id": 546117,
+        "body": "@lintianyun 测试有结果吗",
+        "system": false,
+        "created_at": "2025-07-31T18:57:43.297+08:00",
+        "updated_at": "2025-07-31T18:57:43.297+08:00"
+      },
+      {
+        "id": 546118,
+        "body": "抱歉昨天机械臂有人在使用，没来得及跑，一会跑起来到明天做对比测试",
+        "system": false,
+        "created_at": "2025-07-31T18:58:47.616+08:00",
+        "updated_at": "2025-07-31T18:58:47.616+08:00"
+      },
+      {
+        "id": 546169,
+        "body": "ARCS软件版本:0.31.0-rc.47\n\n测试设备：iS7、i5H\n\n清除缓存开始运行工程，运行至明早反馈结果\n\n![image.png](/uploads/49d8f983460f2929e9bf3c6932dfe7cd/image.png)\n\n![image.png](/uploads/9497a5fd5c953423dfac6220de820e12/image.png)",
+        "system": false,
+        "created_at": "2025-07-31T19:53:18.282+08:00",
+        "updated_at": "2025-07-31T19:53:18.282+08:00"
+      },
+      {
+        "id": 546250,
+        "body": "运行12H，无 record 指令的从 `609Mb-->1286Mb;`  含有record指令单从`633Mb-->1757Mb`    @tyw \n\n![image.png](/uploads/c788b2fce3aaf9586cc7b5bb48e6f2bd/image.png)\n\n![image.png](/uploads/334b7f01a7ed1782b0cff36e5ab832ad/image.png)",
+        "system": false,
+        "created_at": "2025-08-01T08:43:13.907+08:00",
+        "updated_at": "2025-08-01T08:43:13.907+08:00"
+      },
+      {
+        "id": 546341,
+        "body": "有 record 的这台持续跑着",
+        "system": false,
+        "created_at": "2025-08-01T09:55:29.374+08:00",
+        "updated_at": "2025-08-01T09:55:48.442+08:00"
+      },
+      {
+        "id": 546641,
+        "body": "又跑了5H  @tyw \n\n![image.png](/uploads/143ca6e417124777e0093f70b3f0836a/image.png)",
+        "system": false,
+        "created_at": "2025-08-01T14:56:42.842+08:00",
+        "updated_at": "2025-08-01T14:56:42.842+08:00"
+      },
+      {
+        "id": 546819,
+        "body": "好的，再继续跑",
+        "system": false,
+        "created_at": "2025-08-01T16:03:33.759+08:00",
+        "updated_at": "2025-08-01T16:03:33.759+08:00"
+      },
+      {
+        "id": 547481,
+        "body": "@tyw  周末持续运行，到目前为止，示教器界面已经卡死，远程SSH与VNC均无法连接，同时也无法呼出终端；",
+        "system": false,
+        "created_at": "2025-08-04T08:47:33.393+08:00",
+        "updated_at": "2025-08-04T08:47:33.393+08:00"
+      },
+      {
+        "id": 547501,
+        "body": "好的。麻烦用 0.31.0-rc.48 测试下。rc.47 会有卡死问题。",
+        "system": false,
+        "created_at": "2025-08-04T09:07:37.078+08:00",
+        "updated_at": "2025-08-04T09:07:37.078+08:00"
+      },
+      {
+        "id": 582143,
+        "body": "9月11号更新进展，cp from 钉钉：\n\n现场的版本是0.31.0-rc.27的，运行工程会导致 aubo_control 的 CPU 占用越来越高\n\n![1757559875731_1a1586eb2c384e6185f05c54128490f7](/uploads/f30aea9eac1460be51d37008a4beab37/1757559875731_1a1586eb2c384e6185f05c54128490f7.png)\n\n应该就是导致 节拍变慢以及机械臂运动偶发卡顿 的原因。通过升级到 0.31.0-rc.57 及以上来处理。",
+        "system": false,
+        "created_at": "2025-09-18T09:47:48.072+08:00",
+        "updated_at": "2025-09-18T09:47:48.072+08:00"
+      }
+    ],
+    "notes_complete": true
+  }
+]

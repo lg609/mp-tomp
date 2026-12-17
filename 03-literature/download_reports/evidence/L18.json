@@ -1,0 +1,308 @@
+{
+ "id": "L18",
+ "checked": "2026-12-07T02:48:28+00:00",
+ "events": [
+  [
+   "Crossref",
+   "题名或著录不确定，停止自动映射"
+  ],
+  [
+   "https://arxiv.org/pdf/2211.01860",
+   "OK"
+  ]
+ ],
+ "start": 1,
+ "search": "https://api.crossref.org/works?query.title=Learning+safety+in+model-based+reinforcement+learning+using+model+predictive+control+and+Gaussian+processes&rows=5",
+ "record": {
+  "title": [
+   "Learning safety in model-based Reinforcement Learning using MPC and Gaussian Processes"
+  ],
+  "author": [
+   {
+    "given": "Filippo",
+    "family": "Airaldi",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Bart De",
+    "family": "Schutter",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Azita",
+    "family": "Dabiri",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1016/j.ifacol.2023.10.563",
+  "published-print": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": [
+   "IFAC-PapersOnLine"
+  ],
+  "volume": "56",
+  "issue": "2",
+  "page": "5759-5764",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "URL": "https://doi.org/10.1016/j.ifacol.2023.10.563",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S2405896323009308?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S2405896323009308?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ]
+ },
+ "score": 0.8875739644970414,
+ "manual": "按原入口和主题核对完整题名，保留计划简称。",
+ "openalex": {
+  "id": "https://openalex.org/W4388917550",
+  "title": "Learning safety in model-based Reinforcement Learning using MPC and Gaussian Processes",
+  "publication_year": 2023,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5015084398",
+     "display_name": "Filippo Airaldi",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-6595-2932",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-6595-2932"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I98358874",
+      "display_name": "Delft University of Technology",
+      "ror": "https://ror.org/02e2c7k09",
+      "country_code": "NL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I98358874"
+      ]
+     }
+    ],
+    "countries": [
+     "NL"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Filippo Airaldi",
+    "raw_affiliation_strings": [
+     "Delft Center for Systems and Control, Delft University of Technology, Mekelweg 2, 2628 CD Delft, The Netherlands"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Delft Center for Systems and Control, Delft University of Technology, Mekelweg 2, 2628 CD Delft, The Netherlands",
+      "institution_ids": [
+       "https://openalex.org/I98358874"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5026547410",
+     "display_name": "Bart De Schutter",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9867-6196",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9867-6196"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I98358874",
+      "display_name": "Delft University of Technology",
+      "ror": "https://ror.org/02e2c7k09",
+      "country_code": "NL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I98358874"
+      ]
+     }
+    ],
+    "countries": [
+     "NL"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Bart De Schutter",
+    "raw_affiliation_strings": [
+     "Delft Center for Systems and Control, Delft University of Technology, Mekelweg 2, 2628 CD Delft, The Netherlands"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Delft Center for Systems and Control, Delft University of Technology, Mekelweg 2, 2628 CD Delft, The Netherlands",
+      "institution_ids": [
+       "https://openalex.org/I98358874"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5022595935",
+     "display_name": "Azita Dabiri",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4051-4896",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4051-4896",
+      "https://orcid.org/0000-0002-1296-7580"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I98358874",
+      "display_name": "Delft University of Technology",
+      "ror": "https://ror.org/02e2c7k09",
+      "country_code": "NL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I98358874"
+      ]
+     }
+    ],
+    "countries": [
+     "NL"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Azita Dabiri",
+    "raw_affiliation_strings": [
+     "Delft Center for Systems and Control, Delft University of Technology, Mekelweg 2, 2628 CD Delft, The Netherlands"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Delft Center for Systems and Control, Delft University of Technology, Mekelweg 2, 2628 CD Delft, The Netherlands",
+      "institution_ids": [
+       "https://openalex.org/I98358874"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1016/j.ifacol.2023.10.563",
+   "doi": "https://doi.org/10.1016/j.ifacol.2023.10.563",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.ifacol.2023.10.563",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S2898405271",
+    "display_name": "IFAC-PapersOnLine",
+    "issn_l": "2405-8963",
+    "issn": [
+     "2405-8963",
+     "2405-8971"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "jufo-1",
+     "norway-1",
+     "poland-20",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IFAC-PapersOnLine",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://arxiv.org/pdf/2211.01860",
+   "submittedVersion"
+  ],
+  [
+   "https://arxiv.org/pdf/2211.01860",
+   "版本待核"
+  ],
+  [
+   "https://arxiv.org/pdf/2211.01860",
+   "版本待核"
+  ]
+ ],
+ "path": "papers/L-learning/L18_2023_airaldi_LearningSafetyInModelBasedReinforcement_41e845d8.pdf",
+ "sha256": "41e845d810ddde8b7c98003229f381265ce3152c880c933251f90dde5c16ed94",
+ "size": 174744,
+ "pages": 8,
+ "downloaded": "2026-12-07T02:48:41+00:00",
+ "version": "arXiv",
+ "url": "https://arxiv.org/pdf/2211.01860",
+ "source": "https://arxiv.org/pdf/2211.01860"
+}

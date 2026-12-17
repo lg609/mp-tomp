@@ -1,6 +1,6 @@
 ---
 name: phd-thesis-workflow
-description: 用于北航机械专业博士的协作机器人多物理约束时间最优运动规划论文。涉及该论文的科研绘图、PPT 与插图导出、实验登记与数据分析、理论推导、文献整理、Word 写作、进度及 Git 维护时默认使用。其他独立课题仅在明确指定时使用。
+description: 用于北航机械专业博士的协作机器人多物理约束时间最优运动规划论文。涉及该论文的科研绘图、PPT 与插图导出、实验登记与数据分析、理论推导、文献检索下载、按编号论文精读及配套PPT、Word 写作、进度及 Git 维护时默认使用。其他独立课题仅在明确指定时使用。
 ---
 
 # MP-TOMP 博士论文科研工作流
@@ -21,8 +21,12 @@ description: 用于北航机械专业博士的协作机器人多物理约束时�
 |科研图、答辩、技术路线|figures.md、beihang.md|先审物理逻辑，再制作可编辑汇报版与独立论文版|
 |批量导出、索引|export.md、quality.md、commands.md|export_figures.py → validate_figures.py → 人工看图 → update_figure_index.py|
 |实验和比较|experiments.md|register_experiment.py、audit_samples.py，审查时间轴、单位和基线，再统计和绘图|
-|导入、文献、进度、版本|collaboration.md、project.md|核来源、查重、保留历史、登记并报告|
+|文献检索、下载、著录与作者资料|literature.md、collaboration.md、project.md|复用工程 literature_* 脚本，核来源、去重、登记版本与失败|
+|精读D05、精读V06或其他编号|paper-reading.md、literature.md、integrity.md|精确定位索引与全文，按 assets/paper-reading-template.md 生成中文报告；需要PPT时读取图形和演示模块|
+|导入、进度、版本|collaboration.md、project.md|核来源、保留历史、登记并报告|
 |生成或更新网页版资料包|sync.md、release.yaml|先审查脱敏预览，再运行 build_web.py 发布并校验|
 |新建或补齐工程|project.md|init_thesis_project.py 只补缺，不迁移|
 
 例：“把第 3、5 页做成论文图”先确认实际页面、图名与证据，裁去标题后逐图导出并看预览。“分析母线日志”先核电流测点、符号、真实刷新周期和时钟，再讨论能量平衡，不凭欠压时序断言根因。
+
+“精读 + 文献编号”直接进入 references/paper-reading.md。先用 scripts/prepare_reading.py 查本地全文、哈希、配套资料及已有报告，再实际阅读原文。全文缺失或证据有限时交付注明范围的导读与待核表。使用说明见 references/commands.md 的文献与精读部分。

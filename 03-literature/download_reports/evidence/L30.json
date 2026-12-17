@@ -1,0 +1,74 @@
+{
+ "id": "L30",
+ "checked": "2026-12-07T02:48:41+00:00",
+ "events": [
+  [
+   "Crossref",
+   "题名或著录不确定，停止自动映射"
+  ],
+  [
+   "https://raw.githubusercontent.com/mlresearch/v331/main/assets/liang26a/liang26a.pdf",
+   "OK"
+  ]
+ ],
+ "start": 1,
+ "search": "https://api.crossref.org/works?query.title=Time-aware+Motion+Planning+in+Dynamic+Environments+with+Conformal+Prediction&rows=5",
+ "record": {
+  "title": [
+   "Time-aware Motion Planning in Dynamic Environments with Conformal Prediction"
+  ],
+  "author": [
+   {
+    "given": "Kaier",
+    "family": "Liang"
+   },
+   {
+    "given": "Licheng",
+    "family": "Luo"
+   },
+   {
+    "given": "Yixuan",
+    "family": "Wang"
+   },
+   {
+    "given": "Mingyu",
+    "family": "Cai"
+   },
+   {
+    "given": "Cristian Ioan",
+    "family": "Vasile"
+   }
+  ],
+  "DOI": "",
+  "published": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "container-title": [
+   "Proceedings of The 8th Annual Learning for Dynamics and Control Conference"
+  ],
+  "volume": "331",
+  "page": "183-195",
+  "type": "proceedings-article",
+  "URL": "https://proceedings.mlr.press/v331/liang26a.html"
+ },
+ "score": 1.0,
+ "manual": "https://proceedings.mlr.press/v331/liang26a.html",
+ "oa_candidates": [
+  [
+   "https://raw.githubusercontent.com/mlresearch/v331/main/assets/liang26a/liang26a.pdf",
+   "版本待核"
+  ]
+ ],
+ "path": "papers/L-learning/L30_2026_liang_TimeAwareMotionPlanningInDynamic_db5f2248.pdf",
+ "sha256": "db5f22480d0c54a5421f932dba1afcd5ec3064d369c7fd595c4c81a110d7f9e4",
+ "size": 934883,
+ "pages": 13,
+ "downloaded": "2026-12-07T02:48:44+00:00",
+ "version": "版本待核",
+ "url": "https://raw.githubusercontent.com/mlresearch/v331/main/assets/liang26a/liang26a.pdf",
+ "source": "https://raw.githubusercontent.com/mlresearch/v331/main/assets/liang26a/liang26a.pdf"
+}

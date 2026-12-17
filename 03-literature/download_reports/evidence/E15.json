@@ -1,0 +1,300 @@
+{
+ "id": "E15",
+ "checked": "2026-12-07T02:35:24+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1016/j.epsr.2024.110851",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Constant power load issue in DC/DC multi-converter systems: past studies and recent trends"
+  ],
+  "author": [
+   {
+    "given": "Mohammad Mohsen",
+    "family": "Rahimian",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-6970-7253",
+    "authenticated-orcid": false,
+    "given": "Hamid Reza",
+    "family": "Mohammadi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Josep M.",
+    "family": "Guerrero",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1016/j.epsr.2024.110851",
+  "published-print": {
+   "date-parts": [
+    [
+     2024,
+     10
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     10
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     10
+    ]
+   ]
+  },
+  "container-title": [
+   "Electric Power Systems Research"
+  ],
+  "volume": "235",
+  "page": "110851",
+  "article-number": "110851",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "URL": "https://doi.org/10.1016/j.epsr.2024.110851",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0378779624007375?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0378779624007375?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W4400224845",
+  "title": "Constant power load issue in DC/DC multi-converter systems: past studies and recent trends",
+  "publication_year": 2024,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5008887961",
+     "display_name": "Mohammad Mohsen Rahimian",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-7087-4385",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-7087-4385"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I105818395",
+      "display_name": "University of Kashan",
+      "ror": "https://ror.org/015zmr509",
+      "country_code": "IR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I105818395"
+      ]
+     }
+    ],
+    "countries": [
+     "IR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Mohammad Mohsen Rahimian",
+    "raw_affiliation_strings": [
+     "Faculty of Electrical and Computer Engineering, University of Kashan, Kashan, Iran"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Faculty of Electrical and Computer Engineering, University of Kashan, Kashan, Iran",
+      "institution_ids": [
+       "https://openalex.org/I105818395"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5074348708",
+     "display_name": "Hamid Reza Mohammadi",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-6970-7253",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-6970-7253"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I105818395",
+      "display_name": "University of Kashan",
+      "ror": "https://ror.org/015zmr509",
+      "country_code": "IR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I105818395"
+      ]
+     }
+    ],
+    "countries": [
+     "IR"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Hamid Reza Mohammadi",
+    "raw_affiliation_strings": [
+     "Faculty of Electrical and Computer Engineering, University of Kashan, Kashan, Iran"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-6970-7253",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Faculty of Electrical and Computer Engineering, University of Kashan, Kashan, Iran",
+      "institution_ids": [
+       "https://openalex.org/I105818395"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5072189850",
+     "display_name": "Josep Maria Guerrero",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-5236-4592",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-5236-4592"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I891191580",
+      "display_name": "Aalborg University",
+      "ror": "https://ror.org/04m5j1k67",
+      "country_code": "DK",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I891191580"
+      ]
+     }
+    ],
+    "countries": [
+     "DK"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Josep M. Guerrero",
+    "raw_affiliation_strings": [
+     "Center for Research on Microgrids, University of Aalborg, Aalborg, Denmark",
+     "Aalborg University, The Faculty of Engineering and Science, DK"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Center for Research on Microgrids, University of Aalborg, Aalborg, Denmark",
+      "institution_ids": [
+       "https://openalex.org/I891191580"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Aalborg University, The Faculty of Engineering and Science, DK",
+      "institution_ids": [
+       "https://openalex.org/I891191580"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1016/j.epsr.2024.110851",
+   "doi": "https://doi.org/10.1016/j.epsr.2024.110851",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1016/j.epsr.2024.110851",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S151498627",
+    "display_name": "Electric Power Systems Research",
+    "issn_l": "0378-7796",
+    "issn": [
+     "0378-7796",
+     "1873-2046"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-c",
+     "jufo-2",
+     "ki-jl-1",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Electric Power Systems Research",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

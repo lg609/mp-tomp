@@ -1,0 +1,240 @@
+{
+ "id": "L52",
+ "checked": "2026-12-07T02:47:24+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1016/j.conengprac.2006.11.013",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.conengprac.2006.11.013?fields=title,openAccessPdf",
+   "HTTP Error 404: Not Found"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=Iterative+learning+control+applied+to+batch+processes%3A+an+overview&rows=5",
+ "record": {
+  "title": [
+   "Iterative learning control applied to batch processes: An overview"
+  ],
+  "author": [
+   {
+    "given": "Jay H.",
+    "family": "Lee",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Kwang S.",
+    "family": "Lee",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1016/j.conengprac.2006.11.013",
+  "published-print": {
+   "date-parts": [
+    [
+     2007,
+     10
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2007,
+     10
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2007,
+     10
+    ]
+   ]
+  },
+  "container-title": [
+   "Control Engineering Practice"
+  ],
+  "volume": "15",
+  "issue": "10",
+  "page": "1306-1318",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "URL": "https://doi.org/10.1016/j.conengprac.2006.11.013",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0967066106002279?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0967066106002279?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W4239749515",
+  "title": "Iterative learning control applied to batch processes: An overview",
+  "publication_year": 2007,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5070891335",
+     "display_name": "Jay H. Lee",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-6134-6118",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-6134-6118"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I130701444",
+      "display_name": "Georgia Institute of Technology",
+      "ror": "https://ror.org/01zkghx44",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Jay H. Lee",
+    "raw_affiliation_strings": [
+     "School of Chemical Engineering, Georgia Institute of Technology, 311 Ferst Dr. NW, Atlanta, GA 30332-0100, USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Chemical Engineering, Georgia Institute of Technology, 311 Ferst Dr. NW, Atlanta, GA 30332-0100, USA",
+      "institution_ids": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5054165172",
+     "display_name": "Kwang‐Sik Lee",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-6400-7517",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-6400-7517"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I148751991",
+      "display_name": "Sogang University",
+      "ror": "https://ror.org/056tn4839",
+      "country_code": "KR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I148751991"
+      ]
+     }
+    ],
+    "countries": [
+     "KR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Kwang S. Lee",
+    "raw_affiliation_strings": [
+     "Department of Chemical and Biomolecular Engineering, Sogang University, 1-Shinsoodong, Mapogu, Seoul 121-742, Republic of Korea"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Chemical and Biomolecular Engineering, Sogang University, 1-Shinsoodong, Mapogu, Seoul 121-742, Republic of Korea",
+      "institution_ids": [
+       "https://openalex.org/I148751991"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1016/j.conengprac.2006.11.013",
+   "doi": "https://doi.org/10.1016/j.conengprac.2006.11.013",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1016/j.conengprac.2006.11.013",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S105928092",
+    "display_name": "Control Engineering Practice",
+    "issn_l": "0967-0661",
+    "issn": [
+     "0967-0661",
+     "1873-6939"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-c",
+     "jufo-2",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Control Engineering Practice",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

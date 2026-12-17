@@ -1,0 +1,224 @@
+{
+ "id": "V04",
+ "checked": "2026-12-07T02:33:33+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1016/j.rcim.2018.05.009",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Preshaping input trajectories of industrial robots for vibration suppression"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-0203-383X",
+    "authenticated-orcid": false,
+    "given": "Joonyoung",
+    "family": "Kim",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-9639-5291",
+    "authenticated-orcid": false,
+    "given": "Elizabeth A.",
+    "family": "Croft",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1016/j.rcim.2018.05.009",
+  "published-print": {
+   "date-parts": [
+    [
+     2018,
+     12
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2018,
+     12
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     12
+    ]
+   ]
+  },
+  "container-title": [
+   "Robotics and Computer-Integrated Manufacturing"
+  ],
+  "volume": "54",
+  "page": "35-44",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "URL": "https://doi.org/10.1016/j.rcim.2018.05.009",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0736584518300693?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0736584518300693?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2806279927",
+  "title": "Preshaping input trajectories of industrial robots for vibration suppression",
+  "publication_year": 2018,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5100739355",
+     "display_name": "Joon-Young Kim",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0203-383X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0203-383X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Joonyoung Kim",
+    "raw_affiliation_strings": [
+     "Robotics Research Institute, Hyundai Robotics, Yongin, Republic of Korea"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-0203-383X",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Robotics Research Institute, Hyundai Robotics, Yongin, Republic of Korea",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5035882135",
+     "display_name": "Elizabeth A. Croft",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9639-5291",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9639-5291"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I56590836",
+      "display_name": "Monash University",
+      "ror": "https://ror.org/02bfwt286",
+      "country_code": "AU",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I56590836"
+      ]
+     }
+    ],
+    "countries": [
+     "AU"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Elizabeth A. Croft",
+    "raw_affiliation_strings": [
+     "Faculty of Engineering, Monash University, Melbourne, Australia"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-9639-5291",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Faculty of Engineering, Monash University, Melbourne, Australia",
+      "institution_ids": [
+       "https://openalex.org/I56590836"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1016/j.rcim.2018.05.009",
+   "doi": "https://doi.org/10.1016/j.rcim.2018.05.009",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1016/j.rcim.2018.05.009",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S118216261",
+    "display_name": "Robotics and Computer-Integrated Manufacturing",
+    "issn_l": "0736-5845",
+    "issn": [
+     "0736-5845",
+     "1879-2537"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-a",
+     "jufo-3",
+     "ki-jl-1",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Robotics and Computer-Integrated Manufacturing",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

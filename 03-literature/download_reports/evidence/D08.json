@@ -1,0 +1,242 @@
+{
+ "id": "D08",
+ "checked": "2026-12-07T02:32:11+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1109/tro.2011.2162268",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Online Trajectory Scaling for Manipulators Subject to High-Order Kinematic and Dynamic Constraints"
+  ],
+  "author": [
+   {
+    "given": "Corrado",
+    "family": "Guarino Lo Bianco",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Oscar",
+    "family": "Gerelli",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/tro.2011.2162268",
+  "published-print": {
+   "date-parts": [
+    [
+     2011,
+     12
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2011,
+     12
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2011,
+     12
+    ]
+   ]
+  },
+  "container-title": [
+   "IEEE Transactions on Robotics"
+  ],
+  "volume": "27",
+  "issue": "6",
+  "page": "1144-1152",
+  "type": "journal-article",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "URL": "https://doi.org/10.1109/tro.2011.2162268",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx5/8860/6094076/05986741.pdf?arnumber=5986741",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W1980701644",
+  "title": "Online Trajectory Scaling for Manipulators Subject to High-Order Kinematic and Dynamic Constraints",
+  "publication_year": 2011,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5035476966",
+     "display_name": "Corrado Guarino Lo Bianco",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0046-9242",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0046-9242"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I124601658",
+      "display_name": "University of Parma",
+      "ror": "https://ror.org/02k7wn190",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I124601658"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Corrado Guarino Lo Bianco",
+    "raw_affiliation_strings": [
+     "Department of Information Engineering, University of Parma, Parma, Italy",
+     "Dept. of Inf. Eng., Univ. of Parma, Parma, Italy"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Information Engineering, University of Parma, Parma, Italy",
+      "institution_ids": [
+       "https://openalex.org/I124601658"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Dept. of Inf. Eng., Univ. of Parma, Parma, Italy",
+      "institution_ids": [
+       "https://openalex.org/I124601658"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5082874586",
+     "display_name": "Oscar Gerelli",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I124601658",
+      "display_name": "University of Parma",
+      "ror": "https://ror.org/02k7wn190",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I124601658"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Oscar Gerelli",
+    "raw_affiliation_strings": [
+     "Department of Information Engineering, University of Parma, Parma, Italy",
+     "Dept. of Inf. Eng., Univ. of Parma, Parma, Italy"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Information Engineering, University of Parma, Parma, Italy",
+      "institution_ids": [
+       "https://openalex.org/I124601658"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Dept. of Inf. Eng., Univ. of Parma, Parma, Italy",
+      "institution_ids": [
+       "https://openalex.org/I124601658"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/tro.2011.2162268",
+   "doi": "https://doi.org/10.1109/tro.2011.2162268",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/tro.2011.2162268",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S144620930",
+    "display_name": "IEEE Transactions on Robotics",
+    "issn_l": "1552-3098",
+    "issn": [
+     "1552-3098",
+     "1546-1904",
+     "1941-0468"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "ccf-b",
+     "cwts-core",
+     "dongbi-a",
+     "jufo-3",
+     "norway-2",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE Transactions on Robotics",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

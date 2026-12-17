@@ -1,0 +1,227 @@
+record:
+  id: handoff-v1.1-E01
+  title: 'Trajectory Optimization of Robots With Regenerative Drive Systems: Numerical
+    and Experimental Results'
+  author: Poya Khalaf; Hanz Richter
+  year: '2020'
+  doi: 10.1109/tro.2019.2923920
+  source_file: 03-literature/pending/canonical_candidates.csv
+  chapter: '5'
+  verified: 著录交叉核对，引用前核原文
+  notes: Crossref题名匹配，待人工与全文核验；全文未审读
+  original_record: '{"id": "handoff-v1.1-E01", "title": "Trajectory Optimization of
+    Robots With Regenerative Drive Systems: Numerical and Experimental Results", "author":
+    "Poya Khalaf; Hanz Richter", "year": "2020", "doi": "10.1109/tro.2019.2923920",
+    "source_file": "03-literature/pending/canonical_candidates.csv", "chapter": "5",
+    "verified": "待核验，禁直接作为正式引文", "notes": "Crossref题名匹配，待人工与全文核验；全文未审读"}'
+  ref_id: E01
+  priority: P0
+  topic: 机电耦合
+  section: 第五章 5.2.1–5.2.2 / 5.3.1 / 5.5.3
+  plan_title: 'Trajectory Optimization of Robots With Regenerative Drive Systems:
+    Numerical and Experimental Results'
+  plan_link: https://arxiv.org/abs/1804.00311
+  week: '6'
+  deliverable: 按PPT完成推导、边界、对照矩阵及复现任务
+  resources: https://engagedscholarship.csuohio.edu/etdarchive/1125/ | https://academic.csuohio.edu/richter-hanz/wp-content/uploads/sites/61/2023/02/Modeling1.pdf
+    | https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession_num=csu1552923998768344&disposition=inline
+    | https://www.youtube.com/watch?v=DmRABfKjJDg | https://www.youtube.com/watch?v=z7B2AlWAXis
+    | https://academic.csuohio.edu/richter-hanz/wp-content/uploads/sites/61/2023/02/Trajectory.pdf
+    | https://www.youtube.com/watch?v=-wqAdJ92OIY | https://github.com/csurowing/regenrobotics
+    | https://academic.csuohio.edu/richter-hanz/control-and-optimization-of-robots-with-energy-regeneration/
+  code: https://github.com/csurowing/regenrobotics
+  reading_status: 待阅读
+  fulltext_review: 未登记
+  cited: 未登记
+  venue: IEEE Transactions on Robotics
+  publisher_url: https://doi.org/10.1109/tro.2019.2923920
+  metadata_status: 著录交叉核对
+  bib_key: MPTOMPE01
+  download_status: 已获取
+  oa_url: https://arxiv.org/pdf/1804.00311
+  pdf_path: papers/E-electromechanical/E01_2020_khalaf_TrajectoryOptimizationOfRobotsWithRegenerative_6a6ba972.pdf
+  pdf_version: arXiv
+  source_type: arxiv.org
+  sha256: 6a6ba972e338546696a30eadbdfd72bfaef7fb645b610317fd290c896712069b
+  bytes: 2462461
+  downloaded: '2026-12-07T02:31:40+00:00'
+  failure: ''
+  next_step: 核版本、逐式精读并登记引用
+  note_path: study_packages/E01-RegenerativeDrive/reading_note.md
+  evidence: download_reports/evidence/E01.json
+  package: study_packages/E01-RegenerativeDrive/README.md
+  metadata_basis: Crossref + OpenAlex
+  online_year: ''
+  access_checked: '2026-12-07T02:31:19+00:00'
+  file_status: 可打开并逐页渲染
+resources:
+- id: E01
+  label: Khalaf 博士学位论文（2019）
+  url: https://engagedscholarship.csuohio.edu/etdarchive/1125/
+  checked: '2026-12-07T02:32:49+00:00'
+  status: 可访问
+  title: '"Design, Control, and Optimization of Robots with Advanced Energy Regen"
+    by Poya Khalaf'
+  local: ''
+  sha256: ''
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: https://engagedscholarship.csuohio.edu/etdarchive/1125/
+  kind: 学位论文
+  origin: 作者或团队相关，归属见说明
+- id: E01
+  label: 团队建模讲义
+  url: https://academic.csuohio.edu/richter-hanz/wp-content/uploads/sites/61/2023/02/Modeling1.pdf
+  checked: '2026-12-07T02:33:51+00:00'
+  status: 可访问
+  title: 'Energy-Oriented Design, Control and Optimization of Robotic Systems Synopsis
+    of Results from NSF Grant #1536035 Hanz Richter, PhD Professor, Mechanical Engineering
+    Department Cleveland State University Modeling'
+  local: study_packages/E01-RegenerativeDrive/supplementary/E01_Modeling1_366712aa.pdf
+  sha256: 366712aa3cc8167f8f46805482f3cfd8fb2d6607d745f2e674ce19ac457b5771
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: ''
+  kind: 讲义
+  origin: 作者或团队相关，归属见说明
+- id: E01
+  label: Khalaf 博士学位论文公开下载入口
+  url: https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession_num=csu1552923998768344&disposition=inline
+  checked: '2026-12-07T02:43:10+00:00'
+  status: 仅响应，内容待核
+  title: ''
+  local: ''
+  sha256: ''
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send
+  kind: 学位论文
+  origin: 作者或团队相关，归属见说明
+- id: E01
+  label: 团队演示二
+  url: https://www.youtube.com/watch?v=DmRABfKjJDg
+  checked: '2026-12-07T02:33:57+00:00'
+  status: 平台标题和频道已核
+  title: Case2
+  local: ''
+  sha256: ''
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: https://www.youtube.com/watch
+  channel: Hanz Richter
+  kind: 视频
+  origin: 作者或团队相关，归属见说明
+- id: E01
+  label: 团队演示一
+  url: https://www.youtube.com/watch?v=z7B2AlWAXis
+  checked: '2026-12-07T02:33:51+00:00'
+  status: 平台标题和频道已核
+  title: Case1
+  local: ''
+  sha256: ''
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: https://www.youtube.com/watch
+  channel: Hanz Richter
+  kind: 视频
+  origin: 作者或团队相关，归属见说明
+- id: E01
+  label: 团队轨迹优化讲义
+  url: https://academic.csuohio.edu/richter-hanz/wp-content/uploads/sites/61/2023/02/Trajectory.pdf
+  checked: '2026-12-07T02:33:51+00:00'
+  status: 可访问
+  title: 'Energy-Oriented Design, Control and Optimization of Robotic Systems Synopsis
+    of Results from NSF Grant #1536035 Hanz Richter, PhD Professor, Mechanical Engineering
+    Department Cleveland State University Trajecto'
+  local: study_packages/E01-RegenerativeDrive/supplementary/E01_Trajectory_51047c5f.pdf
+  sha256: 51047c5f9774aed98f9c8cc36e3b22907dcefe98a4d0ba30bcf8d4331a183098
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: ''
+  kind: 讲义
+  origin: 作者或团队相关，归属见说明
+- id: E01
+  label: 团队演示三
+  url: https://www.youtube.com/watch?v=-wqAdJ92OIY
+  checked: '2026-12-07T02:33:59+00:00'
+  status: 平台标题和频道已核
+  title: Case3
+  local: ''
+  sha256: ''
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: https://www.youtube.com/watch
+  channel: Hanz Richter
+  kind: 视频
+  origin: 作者或团队相关，归属见说明
+- id: E01
+  label: 作者项目页列出的程序
+  url: https://github.com/csurowing/regenrobotics
+  checked: '2026-12-07T02:36:17+00:00'
+  status: 远端提交已核
+  title: ''
+  local: study_packages/E01-RegenerativeDrive/code/E01_regenrobotics_296d53364a.zip
+  sha256: 2e8c3991208698f23ff63272532b509cbdac808235423abf09bf1fc3fa0767a4
+  license: 未确认，禁止据此推断可再分发
+  commit: 296d53364a46bf838ce42b2c2f88d824ad9f607a
+  version: master
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: Richter 项目页指向 DCoptPuma，需核对与论文算例的对应关系。
+  detail: git ls-remote HEAD
+  kind: 代码
+  origin: 作者或团队相关，归属见说明
+- id: E01
+  label: Richter 作者课题页面：代码、Case 1–3 实验视频
+  url: https://academic.csuohio.edu/richter-hanz/control-and-optimization-of-robots-with-energy-regeneration/
+  checked: '2026-12-07T02:32:47+00:00'
+  status: 可访问
+  title: Control and Optimization of Robots with Energy Regeneration – Richter, Hanz
+  local: ''
+  sha256: ''
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: https://academic.csuohio.edu/richter-hanz/control-and-optimization-of-robots-with-energy-regeneration/
+  kind: 其他
+  origin: 作者或团队相关，归属见说明

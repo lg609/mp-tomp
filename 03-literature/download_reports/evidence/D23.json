@@ -1,0 +1,461 @@
+{
+ "id": "D23",
+ "checked": "2026-12-07T02:33:11+00:00",
+ "events": [
+  [
+   "https://www.mdpi.com/2076-3417/11/9/4303/pdf?version=1620890757",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://hal-lirmm.ccsd.cnrs.fr/lirmm-03260126v1/file/applsci-11-04303-v2.pdf",
+   "OK"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Inertial Parameter Identification in Robotics: A Survey"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-8155-0965",
+    "authenticated-orcid": false,
+    "given": "Quentin",
+    "family": "Leboutet",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Institute for Cognitive Systems, Technical University of Munich, Arcistrasse 21, 80333 Munich, Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-0037-2616",
+    "authenticated-orcid": false,
+    "given": "Julien",
+    "family": "Roux",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "LIRMM, Université de Montpellier, 34095 Montpellier, France"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-1851-6454",
+    "authenticated-orcid": false,
+    "given": "Alexandre",
+    "family": "Janot",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "ONERA the French Aerospacelab, 6, Chemin de la Vauve aux Granges, 91123 Palaiseau, France"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-8967-9472",
+    "authenticated-orcid": false,
+    "given": "Julio Rogelio",
+    "family": "Guadarrama-Olvera",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Institute for Cognitive Systems, Technical University of Munich, Arcistrasse 21, 80333 Munich, Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-0770-8717",
+    "authenticated-orcid": false,
+    "given": "Gordon",
+    "family": "Cheng",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Institute for Cognitive Systems, Technical University of Munich, Arcistrasse 21, 80333 Munich, Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.3390/app11094303",
+  "published-online": {
+   "date-parts": [
+    [
+     2021,
+     5,
+     10
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2021,
+     5,
+     10
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     5,
+     10
+    ]
+   ]
+  },
+  "container-title": [
+   "Applied Sciences"
+  ],
+  "volume": "11",
+  "issue": "9",
+  "page": "4303",
+  "type": "journal-article",
+  "publisher": "MDPI AG",
+  "URL": "https://doi.org/10.3390/app11094303",
+  "link": [
+   {
+    "URL": "https://www.mdpi.com/2076-3417/11/9/4303/pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W3161569736",
+  "title": "Inertial Parameter Identification in Robotics: A Survey",
+  "publication_year": 2021,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5005972192",
+     "display_name": "Quentin Leboutet",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-8155-0965",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-8155-0965"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I62916508",
+      "display_name": "Technical University of Munich",
+      "ror": "https://ror.org/02kkvpp62",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I62916508"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Quentin Leboutet",
+    "raw_affiliation_strings": [
+     "Institute for Cognitive Systems, Technical University of Munich, Arcistrasse 21, 80333 Munich, Germany"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-8155-0965",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute for Cognitive Systems, Technical University of Munich, Arcistrasse 21, 80333 Munich, Germany",
+      "institution_ids": [
+       "https://openalex.org/I62916508"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5076104556",
+     "display_name": "Julien Roux",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-0037-2616",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-0037-2616"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I19894307",
+      "display_name": "Université de Montpellier",
+      "ror": "https://ror.org/051escj72",
+      "country_code": "FR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I19894307"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210101743",
+      "display_name": "Laboratoire d'Informatique, de Robotique et de Microélectronique de Montpellier",
+      "ror": "https://ror.org/013yean28",
+      "country_code": "FR",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I1294671590",
+       "https://openalex.org/I1326498283",
+       "https://openalex.org/I151295451",
+       "https://openalex.org/I19894307",
+       "https://openalex.org/I4210101743",
+       "https://openalex.org/I4210159245",
+       "https://openalex.org/I4405261681"
+      ]
+     }
+    ],
+    "countries": [
+     "FR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Julien Roux",
+    "raw_affiliation_strings": [
+     "LIRMM, Université de Montpellier, 34095 Montpellier, France"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-0037-2616",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "LIRMM, Université de Montpellier, 34095 Montpellier, France",
+      "institution_ids": [
+       "https://openalex.org/I19894307",
+       "https://openalex.org/I4210101743"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5040559111",
+     "display_name": "Alexandre Janot",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1851-6454",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1851-6454"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I2801658355",
+      "display_name": "Office National d'Études et de Recherches Aérospatiales",
+      "ror": "https://ror.org/005y2ap84",
+      "country_code": "FR",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I2801658355"
+      ]
+     }
+    ],
+    "countries": [
+     "FR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Alexandre Janot",
+    "raw_affiliation_strings": [
+     "ONERA the French Aerospacelab, 6, Chemin de la Vauve aux Granges, 91123 Palaiseau, France"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-1851-6454",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "ONERA the French Aerospacelab, 6, Chemin de la Vauve aux Granges, 91123 Palaiseau, France",
+      "institution_ids": [
+       "https://openalex.org/I2801658355"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5076458394",
+     "display_name": "J. Rogelio Guadarrama-Olvera",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-8967-9472",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-8967-9472"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I62916508",
+      "display_name": "Technical University of Munich",
+      "ror": "https://ror.org/02kkvpp62",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I62916508"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Julio Rogelio Guadarrama-Olvera",
+    "raw_affiliation_strings": [
+     "Institute for Cognitive Systems, Technical University of Munich, Arcistrasse 21, 80333 Munich, Germany"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-8967-9472",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute for Cognitive Systems, Technical University of Munich, Arcistrasse 21, 80333 Munich, Germany",
+      "institution_ids": [
+       "https://openalex.org/I62916508"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5048975019",
+     "display_name": "Gordon Cheng",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-0770-8717",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-0770-8717"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I62916508",
+      "display_name": "Technical University of Munich",
+      "ror": "https://ror.org/02kkvpp62",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I62916508"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Gordon Cheng",
+    "raw_affiliation_strings": [
+     "Institute for Cognitive Systems, Technical University of Munich, Arcistrasse 21, 80333 Munich, Germany"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-0770-8717",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute for Cognitive Systems, Technical University of Munich, Arcistrasse 21, 80333 Munich, Germany",
+      "institution_ids": [
+       "https://openalex.org/I62916508"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.3390/app11094303",
+   "doi": "https://doi.org/10.3390/app11094303",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/app11094303",
+   "pdf_url": "https://www.mdpi.com/2076-3417/11/9/4303/pdf?version=1620890757",
+   "source": {
+    "id": "https://openalex.org/S4210205812",
+    "display_name": "Applied Sciences",
+    "issn_l": "2076-3417",
+    "issn": [
+     "2076-3417"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "norway-1",
+     "oarl",
+     "poland-100",
+     "russia-white-list-2",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Applied Sciences",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://www.mdpi.com/2076-3417/11/9/4303/pdf?version=1620890757",
+   "publishedVersion"
+  ],
+  [
+   "https://hal-lirmm.ccsd.cnrs.fr/lirmm-03260126v1/file/applsci-11-04303-v2.pdf",
+   "submittedVersion"
+  ]
+ ],
+ "path": "papers/D-dynamics/D23_2021_leboutet_InertialParameterIdentificationInRoboticsA_1ad6f748.pdf",
+ "sha256": "1ad6f74857444536d880fbc868bfb4d201de8e7463aa7843da3d60c63f83591a",
+ "size": 3423883,
+ "pages": 42,
+ "downloaded": "2026-12-07T02:36:03+00:00",
+ "version": "submittedVersion",
+ "url": "https://hal-lirmm.ccsd.cnrs.fr/lirmm-03260126v1/file/applsci-11-04303-v2.pdf",
+ "source": "https://hal-lirmm.ccsd.cnrs.fr/lirmm-03260126v1/file/applsci-11-04303-v2.pdf"
+}

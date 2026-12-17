@@ -1,0 +1,197 @@
+{
+ "id": "L40",
+ "checked": "2026-12-07T02:46:26+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1109/jra.1987.1087145",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=Minimum+operations+and+minimum+parameters+of+the+dynamic+models+of+tree+structure+robots&rows=5",
+ "record": {
+  "title": [
+   "Minimum operations and minimum parameters of the dynamic models of tree structure robots"
+  ],
+  "author": [
+   {
+    "given": "W.",
+    "family": "Khalil",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "J.-F.",
+    "family": "Kleinfinger",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/jra.1987.1087145",
+  "published-print": {
+   "date-parts": [
+    [
+     1987,
+     12
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     1987,
+     12
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     1987,
+     12
+    ]
+   ]
+  },
+  "container-title": [
+   "IEEE Journal on Robotics and Automation"
+  ],
+  "volume": "3",
+  "issue": "6",
+  "page": "517-526",
+  "type": "journal-article",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "URL": "https://doi.org/10.1109/jra.1987.1087145",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx5/56/23640/01087145.pdf?arnumber=1087145",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2121501130",
+  "title": "Minimum operations and minimum parameters of the dynamic models of tree structure robots",
+  "publication_year": 1987,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5109833895",
+     "display_name": "Wisama Khalil",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "W. Khalil",
+    "raw_affiliation_strings": [
+     "Ecole Nationale Supérieure de Mécanique, Nantes, France",
+     "Ecole Nationale Supérieure de Mécanique Nantes Cedex, France"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Ecole Nationale Supérieure de Mécanique, Nantes, France",
+      "institution_ids": []
+     },
+     {
+      "raw_affiliation_string": "Ecole Nationale Supérieure de Mécanique Nantes Cedex, France",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5002157268",
+     "display_name": "J. Kleinfinger",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "J.-F. Kleinfinger",
+    "raw_affiliation_strings": [
+     "Ecole Nationale Supérieure de Mécanique, Nantes, France",
+     "Ecole Nationale Superieure de Mecanique, Nantes, France"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Ecole Nationale Supérieure de Mécanique, Nantes, France",
+      "institution_ids": []
+     },
+     {
+      "raw_affiliation_string": "Ecole Nationale Superieure de Mecanique, Nantes, France",
+      "institution_ids": []
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/jra.1987.1087145",
+   "doi": "https://doi.org/10.1109/jra.1987.1087145",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/jra.1987.1087145",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S105799543",
+    "display_name": "IEEE Journal on Robotics and Automation",
+    "issn_l": "0882-4967",
+    "issn": [
+     "0882-4967",
+     "2374-8710"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE Journal on Robotics and Automation",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

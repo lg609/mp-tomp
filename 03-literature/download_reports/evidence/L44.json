@@ -1,0 +1,298 @@
+{
+ "id": "L44",
+ "checked": "2026-12-07T02:46:42+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1109/iros.2009.5354469",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=Using+robust+regressions+and+residual+analysis+to+verify+the+reliability+of+LS+estimation%3A+application+in+robotics&rows=5",
+ "record": {
+  "title": [
+   "Using robust regressions and residual analysis to verify the reliability of LS estimation: Application in robotics"
+  ],
+  "author": [
+   {
+    "given": "A.",
+    "family": "Janot",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "P.O",
+    "family": "Vandanjon",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "M.",
+    "family": "Gautier",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/iros.2009.5354469",
+  "published-print": {
+   "date-parts": [
+    [
+     2009,
+     10
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2009,
+     10
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2009,
+     10
+    ]
+   ]
+  },
+  "container-title": [
+   "2009 IEEE/RSJ International Conference on Intelligent Robots and Systems"
+  ],
+  "page": "1962-1967",
+  "type": "proceedings-article",
+  "publisher": "IEEE",
+  "URL": "https://doi.org/10.1109/iros.2009.5354469",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx5/5342790/5353884/05354469.pdf?arnumber=5354469",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2163838766",
+  "title": "Using robust regressions and residual analysis to verify the reliability of LS estimation: Application in robotics",
+  "publication_year": 2009,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5040559111",
+     "display_name": "Alexandre Janot",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1851-6454",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1851-6454"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I2738703131",
+      "display_name": "Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
+      "ror": "https://ror.org/00jjx8s55",
+      "country_code": "FR",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I2738703131"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210085861",
+      "display_name": "Laboratoire d'Intégration des Systèmes et des Technologies",
+      "ror": "https://ror.org/000dbcc61",
+      "country_code": "FR",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I2738703131",
+       "https://openalex.org/I277688954",
+       "https://openalex.org/I4210085861",
+       "https://openalex.org/I4210117989"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210095651",
+      "display_name": "Haption (France)",
+      "ror": "https://ror.org/00pzdbj03",
+      "country_code": "FR",
+      "type": "company",
+      "lineage": [
+       "https://openalex.org/I4210095651"
+      ]
+     }
+    ],
+    "countries": [
+     "FR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "A. Janot",
+    "raw_affiliation_strings": [
+     "Service de Robotique Interactive Atelier Relais de Soulgé Route de Laval, HAPTION S.A. and CEA LIST, Solugesur Ouette, France"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Service de Robotique Interactive Atelier Relais de Soulgé Route de Laval, HAPTION S.A. and CEA LIST, Solugesur Ouette, France",
+      "institution_ids": [
+       "https://openalex.org/I2738703131",
+       "https://openalex.org/I4210085861",
+       "https://openalex.org/I4210095651"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5048763987",
+     "display_name": "Pierre‐Olivier Vandanjon",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1833-4669",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1833-4669"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "P.O Vandanjon",
+    "raw_affiliation_strings": [
+     "Laboratoire Central des Ponts et Chaussées, Bouguenais, France"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Laboratoire Central des Ponts et Chaussées, Bouguenais, France",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5101665387",
+     "display_name": "Maxime Gautier",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3927-0054",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3927-0054"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4405260337",
+      "display_name": "Université de Nantes",
+      "ror": "https://ror.org/03kjmz544",
+      "country_code": "FR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4405260337",
+       "https://openalex.org/I97188460"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I97188460",
+      "display_name": "Nantes Université",
+      "ror": "https://ror.org/03gnr7b55",
+      "country_code": "FR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I97188460"
+      ]
+     }
+    ],
+    "countries": [
+     "FR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "M. Gautier",
+    "raw_affiliation_strings": [
+     "Université de Nantes, Nantes, France"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Université de Nantes, Nantes, France",
+      "institution_ids": [
+       "https://openalex.org/I4405260337",
+       "https://openalex.org/I97188460"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/iros.2009.5354469",
+   "doi": "https://doi.org/10.1109/iros.2009.5354469",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/iros.2009.5354469",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4393918188",
+    "display_name": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+    "issn_l": "2153-0858",
+    "issn": [
+     "2153-0858"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "jufo-1",
+     "norway-1"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "2009 IEEE/RSJ International Conference on Intelligent Robots and Systems",
+   "raw_type": "proceedings-article"
+  }
+ },
+ "oa_candidates": []
+}

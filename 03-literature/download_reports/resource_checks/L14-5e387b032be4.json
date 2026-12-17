@@ -1,0 +1,22 @@
+{
+ "id": "L14",
+ "label": "作者博客：MPC Part II – Learning from data",
+ "url": "https://urosolia.github.io/jekyll/update/2021/08/06/MPC-Part-II.html",
+ "checked": "2026-12-07T02:32:57+00:00",
+ "status": "可访问",
+ "title": "Model Predictive Control Part II: Learning from data | Ugo Rosolia",
+ "local": "",
+ "sha256": "",
+ "license": "",
+ "commit": "",
+ "version": "",
+ "speaker": "",
+ "duration": "",
+ "date": "",
+ "summary": "",
+ "detail": "https://urosolia.github.io/jekyll/update/2021/08/06/MPC-Part-II.html",
+ "outgoing": [
+  "https://github.com/urosolia/LMPC/tree/master/LinearLMPC",
+  "https://github.com/urosolia"
+ ]
+}

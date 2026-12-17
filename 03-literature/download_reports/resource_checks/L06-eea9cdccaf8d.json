@@ -1,0 +1,18 @@
+{
+ "id": "L06",
+ "label": "DeLaN 实现线索",
+ "url": "https://github.com/milutter/deep_lagrangian_networks",
+ "checked": "2026-12-07T02:36:24+00:00",
+ "status": "远端提交已核",
+ "title": "",
+ "local": "",
+ "sha256": "",
+ "license": "",
+ "commit": "18a943d07fa25193c52d239b5fb2478900d4259a",
+ "version": "main",
+ "speaker": "",
+ "duration": "",
+ "date": "",
+ "summary": "",
+ "detail": "git ls-remote HEAD"
+}

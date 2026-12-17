@@ -1,0 +1,243 @@
+{
+ "id": "L33",
+ "checked": "2026-12-07T02:45:50+00:00",
+ "events": [
+  [
+   "https://arxiv.org/pdf/1902.00683",
+   "OK"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=Nonlinear+system+identification%3A+a+user-oriented+road+map&rows=5",
+ "record": {
+  "title": [
+   "Nonlinear System Identification: A User-Oriented Road Map"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0003-0492-6137",
+    "authenticated-orcid": false,
+    "given": "Johan",
+    "family": "Schoukens",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Lennart",
+    "family": "Ljung",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/mcs.2019.2938121",
+  "published-print": {
+   "date-parts": [
+    [
+     2019,
+     12
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2019,
+     12
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     12
+    ]
+   ]
+  },
+  "container-title": [
+   "IEEE Control Systems"
+  ],
+  "volume": "39",
+  "issue": "6",
+  "page": "28-99",
+  "type": "journal-article",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "URL": "https://doi.org/10.1109/mcs.2019.2938121",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/5488303/8897097/08897147.pdf?arnumber=8897147",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2914963303",
+  "title": "Nonlinear System Identification: A User-Oriented Road Map",
+  "publication_year": 2019,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5076996530",
+     "display_name": "Johan Schoukens",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-0492-6137",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-0492-6137"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I83019370",
+      "display_name": "Eindhoven University of Technology",
+      "ror": "https://ror.org/02c2kyt77",
+      "country_code": "NL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I83019370"
+      ]
+     }
+    ],
+    "countries": [
+     "NL"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Johan Schoukens",
+    "raw_affiliation_strings": [
+     "Department of Electrical Engineering, Technical University Eindhoven, The Netherlands"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-0492-6137",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electrical Engineering, Technical University Eindhoven, The Netherlands",
+      "institution_ids": [
+       "https://openalex.org/I83019370"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5078405221",
+     "display_name": "Lennart Ljung",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-4881-8955",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-4881-8955"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I102134673",
+      "display_name": "Linköping University",
+      "ror": "https://ror.org/05ynxx418",
+      "country_code": "SE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I102134673"
+      ]
+     }
+    ],
+    "countries": [
+     "SE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Lennart Ljung",
+    "raw_affiliation_strings": [
+     "Chair of automatic control, Linköping University, Sweden"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Chair of automatic control, Linköping University, Sweden",
+      "institution_ids": [
+       "https://openalex.org/I102134673"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/mcs.2019.2938121",
+   "doi": "https://doi.org/10.1109/mcs.2019.2938121",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/mcs.2019.2938121",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S20265620",
+    "display_name": "IEEE Control Systems",
+    "issn_l": "1066-033X",
+    "issn": [
+     "1066-033X",
+     "1941-000X"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "jufo-2",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE Control Systems",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://arxiv.org/pdf/1902.00683",
+   "submittedVersion"
+  ],
+  [
+   "https://arxiv.org/pdf/1902.00683",
+   "版本待核"
+  ]
+ ],
+ "path": "papers/L-learning/L33_2019_schoukens_NonlinearSystemIdentificationAUserOriented_e9b4f8cc.pdf",
+ "sha256": "e9b4f8cc78f82c27d5441c379b1d8120b151aa6fddb245612f525dd5372b8dfa",
+ "size": 10697881,
+ "pages": 121,
+ "downloaded": "2026-12-07T02:48:22+00:00",
+ "version": "arXiv",
+ "url": "https://arxiv.org/pdf/1902.00683",
+ "source": "https://arxiv.org/pdf/1902.00683"
+}

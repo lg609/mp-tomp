@@ -1,0 +1,294 @@
+{
+ "id": "D16",
+ "checked": "2026-12-07T02:47:49+00:00",
+ "events": [
+  [
+   "Crossref",
+   "题名或著录不确定，停止自动映射"
+  ],
+  [
+   "https://doi.org/10.1109/iros58592.2024.10802342",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 1,
+ "search": "https://api.crossref.org/works?query.title=Cooperative+multi-arm+time-optimal+path+parameterization+with+third-order+constraints&rows=5",
+ "record": {
+  "title": [
+   "Time-Optimal Path Parameterization for Cooperative Multi-Arm Robotic Systems with Third-Order Constraints"
+  ],
+  "author": [
+   {
+    "given": "Maximilian",
+    "family": "Dio",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Friedrich-Alexander-Universit&#x00E4;t Erlangen-N&#x00FC;rnberg,Chair of Automatic Control"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Knut",
+    "family": "Graichen",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Friedrich-Alexander-Universit&#x00E4;t Erlangen-N&#x00FC;rnberg,Chair of Automatic Control"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Andreas",
+    "family": "Völz",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Friedrich-Alexander-Universit&#x00E4;t Erlangen-N&#x00FC;rnberg,Chair of Automatic Control"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/iros58592.2024.10802342",
+  "published-print": {
+   "date-parts": [
+    [
+     2024,
+     10,
+     14
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     10,
+     14
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     10,
+     14
+    ]
+   ]
+  },
+  "container-title": [
+   "2024 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)"
+  ],
+  "page": "3043-3048",
+  "type": "proceedings-article",
+  "publisher": "IEEE",
+  "URL": "https://doi.org/10.1109/iros58592.2024.10802342",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx8/10801246/10801290/10802342.pdf?arnumber=10802342",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 0.6706586826347305,
+ "manual": "原表 DOI 与主题对应，原题名为简写。采用出版社登记全题。",
+ "openalex": {
+  "id": "https://openalex.org/W4405786304",
+  "title": "Time-Optimal Path Parameterization for Cooperative Multi-Arm Robotic Systems with Third-Order Constraints",
+  "publication_year": 2024,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5113069980",
+     "display_name": "Maximilian Dio",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I181369854",
+      "display_name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+      "ror": "https://ror.org/00f7hpc57",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I181369854"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Maximilian Dio",
+    "raw_affiliation_strings": [
+     "Friedrich-Alexander-Universität Erlangen-Nürnberg,Chair of Automatic Control"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Friedrich-Alexander-Universität Erlangen-Nürnberg,Chair of Automatic Control",
+      "institution_ids": [
+       "https://openalex.org/I181369854"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5021957729",
+     "display_name": "Knut Graichen",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2865-8093",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2865-8093"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I181369854",
+      "display_name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+      "ror": "https://ror.org/00f7hpc57",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I181369854"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Knut Graichen",
+    "raw_affiliation_strings": [
+     "Friedrich-Alexander-Universität Erlangen-Nürnberg,Chair of Automatic Control"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Friedrich-Alexander-Universität Erlangen-Nürnberg,Chair of Automatic Control",
+      "institution_ids": [
+       "https://openalex.org/I181369854"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5102899468",
+     "display_name": "Andreas Völz",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-8040-6400",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-8040-6400"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I181369854",
+      "display_name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+      "ror": "https://ror.org/00f7hpc57",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I181369854"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Andreas Völz",
+    "raw_affiliation_strings": [
+     "Friedrich-Alexander-Universität Erlangen-Nürnberg,Chair of Automatic Control"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Friedrich-Alexander-Universität Erlangen-Nürnberg,Chair of Automatic Control",
+      "institution_ids": [
+       "https://openalex.org/I181369854"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/iros58592.2024.10802342",
+   "doi": "https://doi.org/10.1109/iros58592.2024.10802342",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/iros58592.2024.10802342",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4393918188",
+    "display_name": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+    "issn_l": "2153-0858",
+    "issn": [
+     "2153-0858"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "jufo-1",
+     "norway-1"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "2024 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+   "raw_type": "proceedings-article"
+  }
+ },
+ "oa_candidates": []
+}

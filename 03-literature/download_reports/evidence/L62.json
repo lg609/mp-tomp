@@ -1,0 +1,404 @@
+{
+ "id": "L62",
+ "checked": "2026-12-07T02:48:04+00:00",
+ "events": [
+  [
+   "https://www.sciencedirect.com/science/article/pii/S0959152418304050/pdf",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://doi.org/10.1016/j.jprocont.2018.10.003",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "https://zenodo.org/records/14581245",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "https://zenodo.org/records/14581245/files/fulltext.pdf",
+   "OK"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=Dual+robust+nonlinear+model+predictive+control%3A+a+multi-stage+approach&rows=5",
+ "record": {
+  "title": [
+   "Dual robust nonlinear model predictive control: A multi-stage approach"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-5723-8971",
+    "authenticated-orcid": false,
+    "given": "S.",
+    "family": "Thangavel",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "S.",
+    "family": "Lucia",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-1599-2634",
+    "authenticated-orcid": false,
+    "given": "R.",
+    "family": "Paulen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "S.",
+    "family": "Engell",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1016/j.jprocont.2018.10.003",
+  "published-print": {
+   "date-parts": [
+    [
+     2018,
+     12
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2018,
+     12
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     12
+    ]
+   ]
+  },
+  "container-title": [
+   "Journal of Process Control"
+  ],
+  "volume": "72",
+  "page": "39-51",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "URL": "https://doi.org/10.1016/j.jprocont.2018.10.003",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0959152418304050?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0959152418304050?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2900939565",
+  "title": "Dual robust nonlinear model predictive control: A multi-stage approach",
+  "publication_year": 2018,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5083232890",
+     "display_name": "Sakthi Thangavel",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-5723-8971",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-5723-8971"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I200332995",
+      "display_name": "TU Dortmund University",
+      "ror": "https://ror.org/01k97gp34",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I200332995"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "S. Thangavel",
+    "raw_affiliation_strings": [
+     "Process Dynamics and Operations Group, Department of Chemical and Biochemical Engineering, Technische Universität Dortmund, Emil-Figge-Strasse 70, 44227 Dortmund, Germany"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-5723-8971",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Process Dynamics and Operations Group, Department of Chemical and Biochemical Engineering, Technische Universität Dortmund, Emil-Figge-Strasse 70, 44227 Dortmund, Germany",
+      "institution_ids": [
+       "https://openalex.org/I200332995"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5052312024",
+     "display_name": "Sergio Lucia",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3347-5593",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3347-5593"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I200332995",
+      "display_name": "TU Dortmund University",
+      "ror": "https://ror.org/01k97gp34",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I200332995"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4577782",
+      "display_name": "Technische Universität Berlin",
+      "ror": "https://ror.org/03v4gjf40",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4577782"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "S. Lucia",
+    "raw_affiliation_strings": [
+     "Fakultät Elektrotechnik und Informatik, Technische Universität Berlin, Ernst-Reuter-Platz 7, 10587 Berlin, Germany",
+     "Process Dynamics and Operations Group, Department of Chemical and Biochemical Engineering, Technische Universität Dortmund, Emil-Figge-Strasse 70, 44227 Dortmund, Germany"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Fakultät Elektrotechnik und Informatik, Technische Universität Berlin, Ernst-Reuter-Platz 7, 10587 Berlin, Germany",
+      "institution_ids": [
+       "https://openalex.org/I4577782"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Process Dynamics and Operations Group, Department of Chemical and Biochemical Engineering, Technische Universität Dortmund, Emil-Figge-Strasse 70, 44227 Dortmund, Germany",
+      "institution_ids": [
+       "https://openalex.org/I200332995"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5038687192",
+     "display_name": "Radoslav Paulen",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-1599-2634",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-1599-2634"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I110757952",
+      "display_name": "Slovak University of Technology in Bratislava",
+      "ror": "https://ror.org/0561ghm58",
+      "country_code": "SK",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I110757952"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I200332995",
+      "display_name": "TU Dortmund University",
+      "ror": "https://ror.org/01k97gp34",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I200332995"
+      ]
+     }
+    ],
+    "countries": [
+     "DE",
+     "SK"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "R. Paulen",
+    "raw_affiliation_strings": [
+     "Faculty of Chemical and Food Technology, Slovak University of Technology in Bratislava, Radlinského 9, 812 37 Bratislava, Slovakia",
+     "Process Dynamics and Operations Group, Department of Chemical and Biochemical Engineering, Technische Universität Dortmund, Emil-Figge-Strasse 70, 44227 Dortmund, Germany"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-1599-2634",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Faculty of Chemical and Food Technology, Slovak University of Technology in Bratislava, Radlinského 9, 812 37 Bratislava, Slovakia",
+      "institution_ids": [
+       "https://openalex.org/I110757952"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Process Dynamics and Operations Group, Department of Chemical and Biochemical Engineering, Technische Universität Dortmund, Emil-Figge-Strasse 70, 44227 Dortmund, Germany",
+      "institution_ids": [
+       "https://openalex.org/I200332995"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5033400754",
+     "display_name": "Sebastian Engell",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3125-9846",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3125-9846"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I200332995",
+      "display_name": "TU Dortmund University",
+      "ror": "https://ror.org/01k97gp34",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I200332995"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "S. Engell",
+    "raw_affiliation_strings": [
+     "Process Dynamics and Operations Group, Department of Chemical and Biochemical Engineering, Technische Universität Dortmund, Emil-Figge-Strasse 70, 44227 Dortmund, Germany"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Process Dynamics and Operations Group, Department of Chemical and Biochemical Engineering, Technische Universität Dortmund, Emil-Figge-Strasse 70, 44227 Dortmund, Germany",
+      "institution_ids": [
+       "https://openalex.org/I200332995"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1016/j.jprocont.2018.10.003",
+   "doi": "https://doi.org/10.1016/j.jprocont.2018.10.003",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.jprocont.2018.10.003",
+   "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0959152418304050/pdf",
+   "source": {
+    "id": "https://openalex.org/S96000363",
+    "display_name": "Journal of Process Control",
+    "issn_l": "0959-1524",
+    "issn": [
+     "0959-1524",
+     "1873-2771"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-b",
+     "jufo-2",
+     "norway-2",
+     "poland-140",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of Process Control",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://www.sciencedirect.com/science/article/pii/S0959152418304050/pdf",
+   "publishedVersion"
+  ]
+ ],
+ "path": "papers/L-learning/L62_2018_thangavel_DualRobustNonlinearModelPredictiveControl_c28b3325.pdf",
+ "sha256": "c28b33251be2b8ad560d3a175becdc4e964de9ca3f833d06d5c4fe1f0c2f97bc",
+ "size": 2319744,
+ "pages": 13,
+ "downloaded": "2026-12-07T02:48:44+00:00",
+ "version": "版本待核",
+ "url": "https://zenodo.org/records/14581245/files/fulltext.pdf",
+ "source": "https://zenodo.org/records/14581245/files/fulltext.pdf"
+}

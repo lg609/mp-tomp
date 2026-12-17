@@ -1,0 +1,33 @@
+id: DYN_20261210_001
+date: '2026-12-10'
+kind: 离线数值仿真与本机性能测试
+purpose: 三阶网格算法复核及ARAL适配可行性
+robot: AUBO i5 六轴 URDF，非实机
+urdf: D:/WorkSpace/aral/core/calibration/build/aubo-description-codex/urdf/aubo_i5.urdf
+urdf_sha256: 588a88af60b2fba287d41c639752e1455975d2e6e2e909057f5eeebbb001f981
+payload: 零外载，基座固定，末端为第六子连杆
+controller: 未连接
+power_brake_temperature_sensors: 不适用
+algorithm: topp3_aral_v0.1
+plan_head: 20a3ee1744c246464a4ab80fdf873ab2638ad093
+environment: Windows x64 i9-14900HX MSVC 19.44.35230 Release Python 3.10.11 NumPy
+  2.2.6
+phase: 归一化 [0,1]，相位速度/加速度/jerk上限2/5/10，静止起止
+paths:
+- MoveJ
+- MoveL
+- Curve
+- ZeroTangent
+- TightJ
+limits: 位置、速度、effort来自URDF。假设加速度4 rad/s²、jerk 20 rad/s³，TightJ第一轴2.5 rad/s³
+sampling: 4097点能力表，16段每段258点双侧回放，4001时刻取点。无传感时钟
+repeats: 原包另跑5次，模型3次，顺序执行，未绑核
+metrics: 时长、耗时、状态及边数、最小余量、逆映射及FK误差
+failures: 复现段内漏检及精确终点拒绝，详见报告
+todo: 原库接口交叉验证、七轴分支、区间界、修复回归
+report: 04-methods/topp3/topp3-review.md
+evidence: 04-methods/topp3/audit/evidence.json
+raw_local:
+- .workflow-tests/t3d10
+- .workflow-tests/t3extra
+disclosure: 本地内部使用

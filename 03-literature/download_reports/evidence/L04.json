@@ -1,0 +1,307 @@
+{
+ "id": "L04",
+ "checked": "2026-12-07T02:35:49+00:00",
+ "events": [
+  [
+   "https://arxiv.org/pdf/1701.04395",
+   "OK"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Linear Matrix Inequalities for Physically Consistent Inertial Parameter Identification: A Statistical Perspective on the Mass Distribution"
+  ],
+  "author": [
+   {
+    "given": "Patrick M.",
+    "family": "Wensing",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sangbae",
+    "family": "Kim",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jean-Jacques E.",
+    "family": "Slotine",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/lra.2017.2729659",
+  "published-print": {
+   "date-parts": [
+    [
+     2018,
+     1
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2018,
+     1
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     1
+    ]
+   ]
+  },
+  "container-title": [
+   "IEEE Robotics and Automation Letters"
+  ],
+  "volume": "3",
+  "issue": "1",
+  "page": "60-67",
+  "type": "journal-article",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "URL": "https://doi.org/10.1109/lra.2017.2729659",
+  "link": [
+   {
+    "URL": "http://ieeexplore.ieee.org/ielaam/7083369/8013191/7987066-aam.pdf",
+    "content-type": "application/pdf",
+    "content-version": "am",
+    "intended-application": "syndication"
+   },
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/7083369/8013191/07987066.pdf?arnumber=7987066",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2736363424",
+  "title": "Linear Matrix Inequalities for Physically Consistent Inertial Parameter Identification: A Statistical Perspective on the Mass Distribution",
+  "publication_year": 2017,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5029126529",
+     "display_name": "Patrick M. Wensing",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9041-5175",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9041-5175"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I107639228",
+      "display_name": "University of Notre Dame",
+      "ror": "https://ror.org/00mkhxb43",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I107639228"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Patrick M. Wensing",
+    "raw_affiliation_strings": [
+     "Department of Aerospace and Mechanical Engineering, University of Notre Dame, Notre Dame, IN, USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Aerospace and Mechanical Engineering, University of Notre Dame, Notre Dame, IN, USA",
+      "institution_ids": [
+       "https://openalex.org/I107639228"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5101912751",
+     "display_name": "Sangbae Kim",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0218-6801",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0218-6801"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I63966007",
+      "display_name": "Massachusetts Institute of Technology",
+      "ror": "https://ror.org/042nb2s44",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I63966007"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Sangbae Kim",
+    "raw_affiliation_strings": [
+     "Department of Mechanical Engineering, Massachusetts Institute of Technology, Cambridge, MA, USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mechanical Engineering, Massachusetts Institute of Technology, Cambridge, MA, USA",
+      "institution_ids": [
+       "https://openalex.org/I63966007"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5044026747",
+     "display_name": "Jean-Jacques E. Slotine",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7161-7812",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7161-7812"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I63966007",
+      "display_name": "Massachusetts Institute of Technology",
+      "ror": "https://ror.org/042nb2s44",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I63966007"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Jean-Jacques E. Slotine",
+    "raw_affiliation_strings": [
+     "Department of Mechanical Engineering, Massachusetts Institute of Technology, Cambridge, MA, USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mechanical Engineering, Massachusetts Institute of Technology, Cambridge, MA, USA",
+      "institution_ids": [
+       "https://openalex.org/I63966007"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/lra.2017.2729659",
+   "doi": "https://doi.org/10.1109/lra.2017.2729659",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/lra.2017.2729659",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210169774",
+    "display_name": "IEEE Robotics and Automation Letters",
+    "issn_l": "2377-3766",
+    "issn": [
+     "2377-3766",
+     "2377-3774"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "jufo-2",
+     "ki-jl-1",
+     "norway-1",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE Robotics and Automation Letters",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://arxiv.org/pdf/1701.04395",
+   "submittedVersion"
+  ],
+  [
+   "https://arxiv.org/pdf/1701.04395",
+   "版本待核"
+  ],
+  [
+   "https://arxiv.org/pdf/1701.04395",
+   "版本待核"
+  ]
+ ],
+ "path": "papers/L-learning/L04_2018_wensing_LinearMatrixInequalitiesForPhysicallyConsistent_0fd388eb.pdf",
+ "sha256": "0fd388eb03e34935d5e5a1e2ddc059bad1b062206c6823f760d5858fafb7541e",
+ "size": 3759372,
+ "pages": 8,
+ "downloaded": "2026-12-07T02:36:18+00:00",
+ "version": "arXiv",
+ "url": "https://arxiv.org/pdf/1701.04395",
+ "source": "https://arxiv.org/pdf/1701.04395"
+}

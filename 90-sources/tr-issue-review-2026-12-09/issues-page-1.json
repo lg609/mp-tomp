@@ -1,0 +1,1535 @@
+{
+  "pagination": {
+    "X-Total": null,
+    "X-Total-Pages": null,
+    "X-Next-Page": "2",
+    "X-Page": "1"
+  },
+  "issues": [
+    {
+      "iid": 20911,
+      "title": "【BUG】外部轴轴组添加/删除外部轴后，再次添加外部轴会失败",
+      "description": "[aubo_control.log](/uploads/abd8d480354269f71191b120ac6751b8/aubo_control.log)  \n![image](/uploads/8de224bbdc3a7cc2c6fe3eb8d2f6f639/image.png){width=900 height=568}   \n\n\n问题所在：  \n没有轴组，创建轴组并放入第一个轴的调用：   \naddgroupadd  \naxisGroupAddAxis==>enableAxisGroup(没问题)   \n放入第二个轴  \naxisGroupAddAxis==>enableAxisGroup(有问题)  \n\n删除第二个轴\naddgroupdelete==>addgroupadd==>axisGroupAddAxis==>enableAxisGroup(没问题)  \n再次放入第二个轴  \naxisGroupAddAxis==>enableAxisGroup(有问题)  \n\naddgroupdelete会内部调用disableAxisGroup  \n\n放入第二个轴的时候应该disableAxisGroup==>axisGroupAddAxis==>enableAxisGroup",
+      "state": "opened",
+      "labels": [],
+      "created_at": "2026-12-09T14:47:28.946+08:00",
+      "updated_at": "2026-12-09T14:52:57.738+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20911",
+      "user_notes_count": 0
+    },
+    {
+      "iid": 20910,
+      "title": "【BUG】外部轴轴组添加轴失败后，不应该再界面上显示",
+      "description": "![image](/uploads/a29364d4c4dd2ac6fa14eefe4729541e/image.png){width=900 height=197}[aubo_control.log](/uploads/b4bf2cd25ae5ce2575aab6fe4e613307/aubo_control.log)  \n![image](/uploads/5e9c49666f68e5ebd602442009a92cdf/image.png){width=461 height=600}  \n\n\nARCS:5.0.0-ALPHA.31  \nAPP:0.10.3-rc.10",
+      "state": "opened",
+      "labels": [],
+      "created_at": "2026-12-09T14:13:04.584+08:00",
+      "updated_at": "2026-12-09T14:13:19.119+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20910",
+      "user_notes_count": 0
+    },
+    {
+      "iid": 20909,
+      "title": "【佰能盈天】现场profinet通讯控制程序启动正常但是不能控制停止",
+      "description": "客户现场上位机版本是0.31.1-rc.38，与上位机进行profinet通讯，现场反馈之前上位机可以控制程序启动停止，现在发现只能控制启动不能停止了，附件是客户发过来的视频和日志文件，时间在12月8号下午17:06分左右，受累看下情况，谢谢![版本信息](/uploads/9d5e938d3fe917deafcd59e1bf79a8d0/版本信息.jpg){width=450 height=600}\n\n![控制视频](/uploads/df3106d4160568d933df78fb6d22e2a3/控制视频.mp4){width=338 height=600}[report_20261208_17_14_24.zip](/uploads/c0e45f51ba97c398b06d78f90502cceb/report_20261208_17_14_24.zip)",
+      "state": "opened",
+      "labels": [],
+      "created_at": "2026-12-09T13:54:24.848+08:00",
+      "updated_at": "2026-12-09T13:54:24.848+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20909",
+      "user_notes_count": 0
+    },
+    {
+      "iid": 20908,
+      "title": "浙江巨化子程序嵌套功能需求",
+      "description": "![d6bfe5e2b4de4fde81f5e7538a633ac6](/uploads/b62be82b176f13d3f14caf3a51e7b64a/d6bfe5e2b4de4fde81f5e7538a633ac6.png){width=405 height=540}\n现场调试需求：能否开放或者新增子程序嵌套子程序功能",
+      "state": "opened",
+      "labels": [],
+      "created_at": "2026-12-09T11:49:35.842+08:00",
+      "updated_at": "2026-12-09T12:08:10.351+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/issues/20908",
+      "user_notes_count": 0
+    },
+    {
+      "iid": 20907,
+      "title": "【佳士】拍急停触发了Fault",
+      "description": "问题描述：拍急停不应该触发重置接口板，但是现象是触发了重置接口板\n\n初步分析：触发了Fault\n\n```log\n12/09/26 10:37:20.197764 [1481] WARNING   robot_driver1 - rtlink.c:1134 IFACEBOARD LOG ==> Control board emergency stop button down.\n\n12/09/26 10:37:20.200025 [909] WARNING   rob1 - Robot powered off at RobotModeType.Running SafetyModeType.Normal. Robot mode is wrong. Try to fix it by calling `doPoweroff` and rejudge safety mode.\n\n\n12/09/26 10:37:20.217432 [1481] WARNING   robot_driver1 - node.c:794 Joint5 TRACE RPDO丢失警告 (code: 0x00000004, arg: 0x00000000)\n12/09/26 10:37:20.217435 [1481] WARNING   robot_driver1 - node.c:794 Joint4 TRACE RPDO丢失警告 (code: 0x00000004, arg: 0x00000000)\n12/09/26 10:37:20.217436 [1481] WARNING   robot_driver1 - node.c:794 Joint6 TRACE RPDO丢失警告 (code: 0x00000004, arg: 0x00000000)\n12/09/26 10:37:20.217441 [1481] WARNING   robot_driver1 - node.c:794 Joint3 TRACE RPDO丢失警告 (code: 0x00000004, arg: 0x00000000)\n12/09/26 10:37:20.217442 [1481] WARNING   robot_driver1 - node.c:794 Joint1 TRACE RPDO丢失警告 (code: 0x00000004, arg: 0x00000000)\n12/09/26 10:37:20.222382 [1481] WARNING   robot_driver1 - node.c:794 Joint2 TRACE RPDO丢失警告 (code: 0x00000004, arg: 0x00000000)\n12/09/26 10:37:20.223092 [1353] TRACE_L1  RuntimeMachine - Add new Instaneous command 'setStandardDigitalOutput'(9) to RuntimeMachine queue, size:1 -2:thread: Secondary task result: true\n12/09/26 10:37:20.223142 [1353] DEBUG     aubo_comm - jsonrpc_asio.h:67 [conn_id:1] 0.000128825s req: {\"id\":\"a3Lacsah-NhZ5-XfzL\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.IoControl.setStandardDigitalOutput\",\"params\":{\"index\":0,\"value\":false}} rep: {\"id\":\"a3Lacsah-NhZ5-XfzL\",\"jsonrpc\":\"2.0\",\"result\":0}\n12/09/26 10:37:20.225017 [909] INFO      RuntimeMachine - IL2: Execute command 'setStandardDigitalOutput' issued.\n12/09/26 10:37:20.258077 [1481] WARNING   robot_driver1 - node.c:794 Joint4 TRACE 通信协议层错误 (code: 0x00008003, arg: 0x00000000)\n12/09/26 10:37:20.258080 [1481] WARNING   robot_driver1 - node.c:794 Joint5 TRACE 通信协议层错误 (code: 0x00008003, arg: 0x00000000)\n12/09/26 10:37:20.258082 [1481] WARNING   robot_driver1 - node.c:794 Joint6 TRACE 通信协议层错误 (code: 0x00008003, arg: 0x00000000)\n12/09/26 10:37:20.258087 [1481] WARNING   robot_driver1 - node.c:794 Joint1 TRACE 通信协议层错误 (code: 0x00008003, arg: 0x00000000)\n12/09/26 10:37:20.258089 [1481] WARNING   robot_driver1 - node.c:794 Joint3 TRACE 通信协议层错误 (code: 0x00008003, arg: 0x00000000)\n12/09/26 10:37:20.258093 [1481] WARNING   robot_driver1 - rtlink.c:1134 IFACEBOARD LOG ==> Node of id 5 under bus 1 FAULT. Error code: 0x0008.(via EMERGENCY msg)\n12/09/26 10:37:20.258094 [1481] WARNING   robot_driver1 - rtlink.c:1134 IFACEBOARD LOG ==> Node of id 4 under bus 1 FAULT. Error code: 0x0008.(via EMERGENCY msg)\n12/09/26 10:37:20.258094 [1481] WARNING   robot_driver1 - rtlink.c:1134 IFACEBOARD LOG ==> Node of id 6 under bus 1 FAULT. Error code: 0x0008.(via EMERGENCY msg)\n12/09/26 10:37:20.258095 [1481] WARNING   robot_driver1 - rtlink.c:1134 IFACEBOARD LOG ==> Node of id 3 under bus 2 FAULT. Error code: 0x0008.(via EMERGENCY msg)\n12/09/26 10:37:20.258095 [1481] WARNING   robot_driver1 - rtlink.c:1134 IFACEBOARD LOG ==> Node of id 1 under bus 2 FAULT. Error code: 0x0008.(via EMERGENCY msg)\n12/09/26 10:37:20.258096 [1481] WARNING   robot_driver1 - rtlink.c:1134 IFACEBOARD LOG ==> Node of id 2 under bus 2 FAULT.(via TPDO300)\n12/09/26 10:37:20.262479 [1481] WARNING   robot_driver1 - node.c:794 Joint2 TRACE 通信协议层错误 (code: 0x00008003, arg: 0x00000000)\n12/09/26 10:37:20.262483 [1481] WARNING   robot_driver1 - rtlink.c:1134 IFACEBOARD LOG ==> Fault stop triggered: FAULT_NODES\n12/09/26 10:37:20.265024 [909] DEBUG     robot_driver1 - robot_hw.cpp:9834 safety_status->fault != 0\n12/09/26 10:37:20.267341 [1481] WARNING   robot_driver1 - node.c:794 Joint1 TRACE 过流 (code: 0x00002310, arg: 0x00000000)\n12/09/26 10:37:20.267343 [1481] WARNING   robot_driver1 - node.c:794 Joint2 TRACE 过流 (code: 0x00002310, arg: 0x00000000)\n12/09/26 10:37:20.270134 [909] DEBUG     rob1 - io_control.cpp:1059 Dispatch SafetyEventType.FaultOccur\n12/09/26 10:37:20.270161 [909] INFO      rob1:alarm -  C30039: Safety mode changed: SafetyModeType.Fault\n```\n\n[arcs_report_20261209111618(1).zip](/uploads/3961b2b9bbbf24d59fb80a7281b445eb/arcs_report_20261209111618_1_.zip)",
+      "state": "opened",
+      "labels": [],
+      "created_at": "2026-12-09T11:35:32.651+08:00",
+      "updated_at": "2026-12-09T11:41:42.887+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20907",
+      "user_notes_count": 3
+    },
+    {
+      "iid": 20906,
+      "title": "【需求】外部轴 moveProcessWithAxisGroup 接口开发",
+      "description": "现在 `moveJointWithAxisGroup` 和 `moveLineWithAxisGroup` 已经开发了，`moveProcess` 还没有对应的外部轴接口。",
+      "state": "opened",
+      "labels": [],
+      "created_at": "2026-12-09T10:38:40.592+08:00",
+      "updated_at": "2026-12-09T10:39:43.114+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20906",
+      "user_notes_count": 1
+    },
+    {
+      "iid": 20905,
+      "title": "【5.0.0-alpha.33】【aubo_control】重启后接口板失联",
+      "description": "### 版本信息\n\n| 项目 | 值 |\n| --- | --- |\n| 软件版本 | 5.0.0-alpha.33（arcs_release 56e878f / aubo_control ecd7a49 / webscope 11da837） |\n| 机械臂类型 | aubo_i10H_B0 |\n| 控制柜类型 | cb_standard |\n| app / webscope 版本 | 5.0.0-alpha.33（同一安装包） |\n| 固件版本 | 关节 1.1.32（6 轴相同）、主控板 1.3.2（从板同）、工具 1.3.3、底座 1.3.0、手柄 0（无）；取自连接正常时段的 trace 快照 rob1_*.csv，与 RPC 返回的 1001032/1003002/1003003/1003000 一致 |\n| 系统环境 | Ubuntu 22.04.3 LTS，内核 5.15.137-rt71（PREEMPT_RT），Intel Celeron N3160 |\n\n### 问题说明\n\n重启 aubo_control（`systemctl restart aubo_control`，ExecStop 为 `kill -HUP`）后，控制器再也发现不了机械臂接口板，持续循环报错：\n\n```\n[INFO ] robot_driver1 - robot_hw.cpp:8007 Search interfaceboard over enp1s0 ...\n[WARN ] robot_driver1 - robot_hw.cpp:8059 searching interfaceboard, Found interfaceboard enp1s0 TIMEOUT\n[INFO ] robot_driver1 - robot_hw.cpp:8007 Search interfaceboard over enp2s0 ...\n[ERROR] robot_driver1 - robot_hw.cpp:12181 No NICs found interface board.\n[ERROR] rob1 - Connected to robot rob1 FAILED, return value is -10\n```\n\n此时接口板本身并没有死：enp2s0 上仍能持续收到约 200 帧/秒的数据（3 秒采样 RX +603 包、TX +1 包），源 MAC 固定为配置中的 `port_mac = \"01:01:01:01:01:01\"`，ethertype 0x8858、长度 108 字节；控制器侧照样每 5.3 秒重连一次，全部失败。把控制器停掉 60 秒后接口板仍在发流，不会回到\"等待被发现\"状态。**只有整机断电重启才能恢复。**\n\n### 复现步骤\n\n1. 整机断电重启，控制器自启，机械臂正常连接（enp2s0 双向各约 200 Hz，日志无 `FAILED -10`）\n2. 修改 `/root/arcs_ws/config/aubo_control.conf`（本次仅将 `log_level` 由 TraceL3 改为 Info）\n3. 执行 `systemctl restart aubo_control`\n4. 观察 `/root/arcs_ws/log/aubo_control.log` 与 enp2s0 流量：机械臂失联，且断电前无法自行恢复\n\n### 复现次数\n\n**必现（2/2）**。21:10:29 执行 `systemctl restart`、21:12 再按 `stop` → 等 10s → `start` 各一次，两次均复现；至 21:22 采集日志时已重试 300+ 次，成功 0 次。\n\n补充：当天 16:36 ~ 21:00 该机一直处于同样状态（20 个轮转日志里累计数千次 `FAILED -10`、成功 0 次），21:00 整机断电后恢复正常；21:10 一次服务重启又复发。说明该状态无法通过软件手段自行退出。\n\n### 关键证据\n\n- 重启前（21:06，正常）：enp2s0 3 秒 RX +603 / TX +602 包，收发平衡；日志无失败记录\n- 重启后（21:10 起）：RX +603 / TX +1 包，抓包里只有接口板单向发流，控制器不再应答；累计 `FAILED -10` 300+ 次\n- 抓包：`01:01:01:01:01:01 > cc:82:7f:45:da:1b`，ethertype 0x8858，108 字节，间隔 5 ms（已附 pcap）\n\n### 相关文件\n\n完整日志包见下方评论附件（`trXXXX_TR_logs_20261208-212254.tar.gz`，约 32 MB），包含：\n\n- `log/aubo_control.log` + `aubo_control.1~20.log`（12-08 18:40 ~ 21:23）\n- `log/aubo_scope.log`、`log/log_genie.log`\n- `log/.crash/aubo_control/*.dmp`、`log/.crash/aubo_scope/`\n- `log/.trace/`（aubo_control.trace、RT_timetrace_*.txt）\n- `log/webscope/backend*.log`\n- `system_monitor/`（system_info_monitor.csv、temperature_log.csv、record_system_info.log*）\n- `env/`（env_snapshot.txt、dmesg.txt、journal_arcs.txt、enp2s0_search_frames.pcap）\n\n### 补充观察（可能相关的次生问题）\n\n- `log_level = \"TraceL3\"` 时日志写入约 173 KB/s，每个控制周期都打印 trace，5 MB 文件约 30 秒轮转一次，同时持续出现 `Period delay exceed 20%: 25035 > 6000. CycleTime is 0.005s`（约 20 次/秒），疑为日志 I/O 拖累实时线程\n- 重启瞬间出现 `Period delay exceed 20%: 300004 ~ 470004`（单次阻塞 300~470 ms）\n- 将日志级别降为 Info 后上述 trace 与高频告警消失，说明降级有效；但该改动需要重启服务生效，进而触发了本 issue 的失联问题",
+      "state": "opened",
+      "labels": [
+        "0-aubo_control",
+        "1-关键问题",
+        "bug"
+      ],
+      "created_at": "2026-12-08T21:25:56.373+08:00",
+      "updated_at": "2026-12-09T15:14:30.471+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20905",
+      "user_notes_count": 4
+    },
+    {
+      "iid": 20904,
+      "title": "【硬件适配】【定制】i12H_B0（KWR75B 力控末端）",
+      "description": "@lw @gaoshiqi @zhangleilei @zhangjing @haohongguang @wangyu @lvzhen\n\n---\n填写和更新内容时，需提供数据或截图，并附源文件链接。\n\n【关联 Issue】\n\n- #20341：`i12_B3【i12H_B3】`（KWR87D 力控末端），同系列 B 代码定制适配参考。\n- #19841：`i7_B0【i7H_B0】`（KWR75B 力控末端），同为 KWR75B 末端导入参考。\n\n【产品信息】\n\n1. 型号：\n\n| 产品型号 | 内部型号 | 基线型号 |\n|---|---|---|\n| i12H_B0 | i12H_B0 | `i12H_10` |\n\n2. 产品特点：\n\n    1. i(H) 系列 12 kg 力控版机械臂\n    2. 内置 KWR75B 力控末端\n    3. 定制类别：力控版；版本名称：KWR75B；版本代码：`B0`\n    4. 关键部件代码：`A`；迭代内容：内置力控末端\n    5. 物料编码：`111B87`\n\n3. 序列号规格、规格书\n\n![i12H_B0 序列号与版本追溯记录](/uploads/d5a5abf17da48b1dac0e1117923b1b85/i12H_B0-serial-version-record.png)\n\n规格书：该定制型号暂无独立规格书，主要参数参考基线型号 `i12H_10`。\n\n【模型文件】待补充\n\n【描述文件】待补充\n\n【参数更新情况】\n\n- [ ] 关节摩擦力参数 @zhangjing\n- [ ] 力矩系数\n- [ ] 机械臂限值（关节角、速度、加速度）\n- [ ] 动力学参数\n- [ ] 连杆质量（必要更新）\n\n【软件适配】 @luxin\n\n- [ ] 软件更新序列号适配规则\n- [ ] 机械臂模型及资源文件增加 `i12H_B0`\n- [ ] 内置 KWR75B 力控末端配置适配\n- [ ] 软件支持版本：填写发布版本号\n- [ ] 固件适配 @tengchao\n- [ ] 固件支持版本：填写固件发布版本号 @tengchao\n- [ ] 碰撞阈值工程增加轨迹\n\n【产品资料更新】\n\n- [ ] 产品尺寸图\n- [ ] P点运动范围\n- [ ] 底座安装尺寸图\n- [ ] 末端安装尺寸图\n- [ ] 负载曲线\n- [ ] 外发模型\n\n【测试情况】填写测试验收情况 @haohongguang\n\n- [ ] 验收软件版本\n- [ ] 验收固件版本\n- [ ] 型号识别、配置加载及激活测试\n- [ ] `i12H_B0` 模型及 KWR75B 力控末端显示、加载测试\n- [ ] 参数、模型与规格书/实机一致性测试\n- [ ] 基线型号 `i12H_10` 及同系列回归、升级和降级测试\n- [ ] 测试遇到的问题和关联 TR",
+      "state": "opened",
+      "labels": [
+        "0-new_hardware",
+        "测试人：李开"
+      ],
+      "created_at": "2026-12-08T20:08:28.549+08:00",
+      "updated_at": "2026-12-09T09:31:55.664+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20904",
+      "user_notes_count": 1
+    },
+    {
+      "iid": 20903,
+      "title": "【JointGoPro】伺服端运动控制偏置功能完善",
+      "description": "目前运动控制基本功能如单一速度运行，单一电流运行，单一位置运行满足，偏置等参数可以设置但功能未实现，需实现",
+      "state": "opened",
+      "labels": [],
+      "created_at": "2026-12-08T17:51:18.170+08:00",
+      "updated_at": "2026-12-08T18:08:06.862+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20903",
+      "user_notes_count": 0
+    },
+    {
+      "iid": 20902,
+      "title": "User experience",
+      "description": "用户标识: lbh \n\n 事件时间: 2026-12-08 17:22:44.486 \n\n 事件类型: User Report \n\n 事件描述:  \n\n 事件来源: 用户\n\n[report_20261208_17_22_44.7z](/uploads/38ba5248b54aaa7abfb8315a02ede13f/report_20261208_17_22_44.7z)",
+      "state": "closed",
+      "labels": [
+        "bug"
+      ],
+      "created_at": "2026-12-08T17:23:40.135+08:00",
+      "updated_at": "2026-12-08T17:24:28.118+08:00",
+      "closed_at": "2026-12-08T17:24:27.968+08:00",
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20902",
+      "user_notes_count": 0
+    },
+    {
+      "iid": 20901,
+      "title": "【BUG】【关节限值】可输入关节运动参数与规格书不符",
+      "description": "**版本及样机信息（此处可以直接上传关于界面图片和固件界面图片）**\n\n软件版本：arcs 0.32.3-rc.29/arcs 0.32.3-rc.30\n\n**必现**\\\n\\\n**操作步骤：**\n\n1. 在安全-关节限制等界面能够确认关节限值范围\n\n   ![image.png](/uploads/eaad18be37196280b4310282acce8efb/image.png){width=\"493\" height=\"291\"}\n2. 此时输入限值范围的最大值237，小键盘提示输入值不在可输入范围内，且小键盘确认按钮不使能，无法输入最大值\n\n   ![3d49fff1fa617c82f58f0f26f1e91b28.jpg](/uploads/6b120ea7b94bc92e64e5e0897e23a7c2/3d49fff1fa617c82f58f0f26f1e91b28.jpg){width=\"900\" height=\"507\"}\n3. 该现象违背规格书所描述的可输入运动参数\n\n   ![7068043c29e975e9f263f410b5d16ad3.png](/uploads/6f8039e9150b7e0ea257166a173ebb44/7068043c29e975e9f263f410b5d16ad3.png){width=\"754\" height=\"600\"}\n\n\\\n\\\n**推测原因（非必填）**",
+      "state": "opened",
+      "labels": [
+        "bug"
+      ],
+      "created_at": "2026-12-08T17:22:05.919+08:00",
+      "updated_at": "2026-12-09T14:49:53.158+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20901",
+      "user_notes_count": 2
+    },
+    {
+      "iid": 20900,
+      "title": "【需求】软件示教器/手柄自定义功能加入iO输出配置功能",
+      "description": "",
+      "state": "opened",
+      "labels": [],
+      "created_at": "2026-12-08T16:07:08.113+08:00",
+      "updated_at": "2026-12-09T10:41:09.795+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20900",
+      "user_notes_count": 1
+    },
+    {
+      "iid": 20899,
+      "title": "【商用】【灵手智能】moveline过程中突然报canbus错误",
+      "description": "@zhangleilei 日志如下：\n\nreport_20261208_11_54_49.zip\n\n我这边看到的报canbus错误是因为通信问题，这种还是先上门排查然后实在不行就返厂？\n\n![image.png](/uploads/fc8dcaeedc9c3b1eddf0dbf8d9b0976e/image.png){width=900 height=571}",
+      "state": "opened",
+      "labels": [],
+      "created_at": "2026-12-08T15:09:57.112+08:00",
+      "updated_at": "2026-12-08T16:59:25.365+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20899",
+      "user_notes_count": 4
+    },
+    {
+      "iid": 20898,
+      "title": "大寰夹爪PGC-300-60,末端485模式连接，夹爪初始化后，提示通信错误",
+      "description": "- 软件版本：0.32.1-rc.79\n- 固件版本：1.1.15-rc.14\n- 工具固件版本：V1.2.40\n- 工具硬件版本：V1.0.0\n- 问题：大寰夹爪PGC-300-60,末端485模式连接，点击启用，夹爪初始化完成蓝灯可亮，但界面提示通信错误，希望帮助排查问题原因。\n- 采用usb转485模式连接时，夹爪可正常工作\n- 现象与日志截图：\n- ![image](/uploads/ccfe7f6d4e8bb323909b30b0fe6e53a9/image.png){width=799 height=578}\n- ![5a46c00c42448d078ae2cb27e8827190](/uploads/35e8abd1c0a5809ec275045787cc801a/5a46c00c42448d078ae2cb27e8827190.mp4){width=338 height=600}\n- ![a10b6d30115e25bc506344a7b9fba3bc](/uploads/2fd00ebf2d1ee56e3d57a48c891e6b02/a10b6d30115e25bc506344a7b9fba3bc.png){width=900 height=449}\n- ![image](/uploads/f397d2e570e809f0dfc8fa65ca747e33/image.png){width=900 height=548}\n- 完整日志：[report_20261208_13_55_52.zip](/uploads/d58b4088846eb9b7804256ea3fe651ee/report_20261208_13_55_52.zip)",
+      "state": "opened",
+      "labels": [],
+      "created_at": "2026-12-08T15:05:17.199+08:00",
+      "updated_at": "2026-12-08T15:54:42.742+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20898",
+      "user_notes_count": 0
+    },
+    {
+      "iid": 20897,
+      "title": "【海思科技】客户运行代码时JsonRPC报错",
+      "description": "客户描述，相同代码在另一台工控机上运行是没问题，更换新的电脑后运行报错\n\n![fee740f4112fb42f5191bed3f4c8886c](/uploads/a59f82b8e9d6cbb25946d0552494ae33/fee740f4112fb42f5191bed3f4c8886c.jpg){width=900 height=507}\n\n![443ce6d56e0f41e477b53cb990b49bb8](/uploads/c155779cd0c5576de28f7cc4f109b90c/443ce6d56e0f41e477b53cb990b49bb8.png){width=900 height=93}\n\n[aubo_control.log](/uploads/dfdbb6645dd5d699ba70922c8c6a9b2c/aubo_control.log)",
+      "state": "closed",
+      "labels": [
+        "Bugs-不是问题"
+      ],
+      "created_at": "2026-12-08T15:02:13.503+08:00",
+      "updated_at": "2026-12-08T15:57:11.813+08:00",
+      "closed_at": "2026-12-08T15:57:11.808+08:00",
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20897",
+      "user_notes_count": 1
+    },
+    {
+      "iid": 20896,
+      "title": "【Bug】joint_go在debug版本点击“刷新”按钮后，提示缓冲区越界",
+      "description": "点击“刷新”按钮，弹窗提示为\n\n![image.png](/uploads/1948e6897f256b8b20a4831d56d21335/image.png){width=455 height=332}\n\nvscode终端输出：\n\n![image.png](/uploads/1e77e3605d4d3f19c3f489565df356bd/image.png){width=900 height=515}\n\n![image.png](/uploads/ed2ab1f49d5943c682a3e0f33b1c2351/image.png){width=900 height=207}",
+      "state": "opened",
+      "labels": [],
+      "created_at": "2026-12-08T14:33:36.067+08:00",
+      "updated_at": "2026-12-08T14:33:36.067+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20896",
+      "user_notes_count": 0
+    },
+    {
+      "iid": 20895,
+      "title": "【bug】【基本功能】【arcs 0.32.1-rc.78】固件升级工具模块失败",
+      "description": "用户标识: lbh\n\n事件时间: 2026-12-08 11:48:06.890\n\n事件类型: User Report\n\n事件描述:进行从1.1.15-rc.22到1.1.15-rc.14的单模块固件升级，按顺序升级至工具模块时失败\n\n![image.png](/uploads/b4822f1865a765e408b4cbbaa4a24191/image.png){width=\"900\" height=\"588\"}\n\n事件来源: 用户\n\n[report_20261208_11_48_06.7z](/uploads/fb616380f7197a13ef5d6d6e11658dcd/report_20261208_11_48_06.7z)",
+      "state": "closed",
+      "labels": [
+        "bug"
+      ],
+      "created_at": "2026-12-08T11:48:56.866+08:00",
+      "updated_at": "2026-12-08T17:02:59.347+08:00",
+      "closed_at": "2026-12-08T17:02:59.343+08:00",
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20895",
+      "user_notes_count": 3
+    },
+    {
+      "iid": 20894,
+      "title": "【硬件适配】S3/S5 Pure【S3_30、S5_30、S3_31、S5_31】",
+      "description": "@lw @gaoshiqi @zhangleilei @zhangjing @haohongguang @wangyu\n\n---\n填写和更新内容时，需提供数据或截图，并附源文件链接。\n\n【关联 Issue】\n\n- 参考：此前 S3/S5 适配 Issue #18918（S3_T0、S3_13）\n\n【产品信息】\n\n1. 型号：\n\n| 产品型号 | 内部型号 | 基线型号 |\n|---|---|---|\n| S3 Pure | `S3_30` | S3【`S3_13`】 |\n| S5 Pure | `S5_30` | S5【`S5_13`】 |\n| S3 Pure | `S3_31` | S3【`S3_14`】 |\n| S5 Pure | `S5_31` | S5【`S5_14`】 |\n\n2. 产品特点：\n\n    1. 机械臂单品，不含底座控制器。\n    2. S3/S5 Pure 系列机械臂适配。\n    3. 本次新增/适配内部型号：`S3_30`、`S5_30`、`S3_31`、`S5_31`。\n    4. 参数按对应基线型号继承并完成适配验证。\n\n3. 序列号规格、规格书\n\n![S3/S5 Pure 序列号版本追溯记录](/uploads/6104b6a2a9125513dd818d415a2cc054/S3S5Pure-serial-version-record.png)\n\n上图为“机械臂-量产版本变更追溯记录（新）”S 系列子表，含 S3_13、S5_13、S3_14、S5_14 及本次新增的 S3 Pure【S3_30】、S5 Pure【S5_30】、S3 Pure【S3_31】、S5 Pure【S5_31】。\n\n规格书：[S3/S5 规格书](https://alidocs.dingtalk.com/i/nodes/YQBnd5ExVEwL2p4dF0R3rbBQ8yeZqMmz?utm_scene=team_space&iframeQuery=anchorId%3D1042861158350)\n\n【模型文件】待补充\n\n【描述文件】待补充\n\n【参数更新情况】\n\n- [ ] 关节摩擦力参数 @zhangjing\n- [ ] 力矩系数\n- [ ] 机械臂限值（关节角、速度、加速度）\n- [ ] 动力学参数\n- [ ] 连杆质量（必要更新）\n\n【软件适配】\n\n- [ ] 软件更新序列号适配规则\n- [ ] 增加 `S3_30`、`S5_30`、`S3_31`、`S5_31` 型号识别和配置\n- [ ] 校验 S3 Pure、S5 Pure 与内部型号映射关系\n- [ ] 软件支持版本：填写发布版本号\n- [ ] 固件适配 @tengchao\n- [ ] 固件支持版本：填写固件发布版本号 @tengchao\n- [ ] 碰撞阈值工程增加轨迹\n\n【产品资料更新】\n\n- [ ] 产品尺寸图\n- [ ] P 点运动范围\n- [ ] 底座安装尺寸图\n- [ ] 末端安装尺寸图\n- [ ] 负载曲线\n- [ ] 外发模型\n\n【测试情况】填写测试验收情况 @haohongguang\n\n- [ ] 验收软件版本\n- [ ] 验收固件版本\n- [ ] `S3_30`、`S5_30`、`S3_31`、`S5_31` 型号识别、配置加载及激活测试\n- [ ] S3 Pure、S5 Pure 产品型号与内部型号映射测试\n- [ ] 参数、模型与规格书/实机一致性测试\n- [ ] 与确认后的基线型号进行回归、升级和降级测试\n- [ ] 测试遇到的问题和关联 TR",
+      "state": "opened",
+      "labels": [
+        "0-new_hardware"
+      ],
+      "created_at": "2026-12-08T10:59:53.000+08:00",
+      "updated_at": "2026-12-08T13:20:51.964+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20894",
+      "user_notes_count": 1
+    },
+    {
+      "iid": 20892,
+      "title": "【lbh】安全模式-防护停止",
+      "description": "用户标识: lbh \n\n 事件时间: 2026-12-08 09:43:35.249 \n\n 事件类型: ProtectiveStop \n\n 事件描述:  \n\n 事件来源: 控制器\n\n[report_20261208_09_43_35.7z](/uploads/2eef36f2444b15d91ef45606a7198c04/report_20261208_09_43_35.7z)",
+      "state": "closed",
+      "labels": [
+        "bug"
+      ],
+      "created_at": "2026-12-08T09:50:29.288+08:00",
+      "updated_at": "2026-12-08T10:06:10.034+08:00",
+      "closed_at": "2026-12-08T09:51:18.501+08:00",
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20892",
+      "user_notes_count": 1
+    },
+    {
+      "iid": 20891,
+      "title": "【朗安】【李再帅】Aubostudio APP经常闪退",
+      "description": "[00RLogs.zip](/uploads/98ee5e8c9b16595340938679d56f3bb0/00RLogs.zip)\nApp 版本:0.10.3-rc.14 控制器版本:0.32.3-rc.18\n发生时间大概在早上九点",
+      "state": "opened",
+      "labels": [
+        "0-web_scope",
+        "9-待测试",
+        "Fixed"
+      ],
+      "created_at": "2026-12-08T09:33:21.001+08:00",
+      "updated_at": "2026-12-08T14:54:05.820+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20891",
+      "user_notes_count": 20
+    },
+    {
+      "iid": 20890,
+      "title": "【需求】七轴机械臂基座 IMU 数据开放及浮动基座动力学适配优化",
+      "description": "### 1. 需求背景\n\n轮式折叠双七轴人形机器人在底盘移动、躯干折叠升降及双臂协同作业过程中，需要获取上半身实时姿态信息，并适应机械臂基座姿态及运动状态变化。\n\n拟验证七轴机械臂基座姿态传感器能否通过 ARCS SDK 和 RTDE 向整机具身控制器提供所需数据，为评估能否减少独立腰部 IMU 及通信线束提供依据。\n\n### 2. 现状及竞品参考\n\n#### 遨博接口与真机结果\n\nARCS 文档将 `RobotConfig::getGravity()` 定义为安装姿态的重力向量。基座装有姿态传感器时，接口从传感器读取数据。未配备时，接口返回用户设置值。[ARCS RobotConfig 接口文档](https://docs.aubo-robotics.cn/arcs_api/en/group__RobotConfig.html)\n\n2026-12-07 在具身控制器上通过本地网络连接 `172.16.31.105`。RPC 仅枚举到 `rob1`，机型为六轴 `aubo_ES3`，仿真关闭，机器人为 `Running`，安全状态为 `Normal`。控制器版本为 `0.32.3-rc.18+2fdeca014`，客户端 SDK 版本为 `0.27.1-rc.4+b46f170`。测试使用只读查询和 RTDE 输出订阅，基座姿态未做受控变化。\n\n| 验证项 | 真机结果 |\n| --- | --- |\n| RPC `30004`，`rob1.RobotConfig.getGravity` | 以约 50 Hz 连续查询 100 次，全部成功，返回值均为 `[-0.150556004264227, 0.254063254461667, -9.79554923178442]`。RPC 往返延迟 P50 为 1.27 ms，P95 为 1.57 ms。 |\n| RTDE `30010`，基座重力向量与 IMU | 登录成功，协议版本为 1。通过 `getOutputMaps()` 枚举 742 个输出字段，未发现基座重力向量或基座 IMU 字段。`getGravity`、`gravity`、`R1_gravity`、`R1_actual_gravity` 和 `R1_base_imu` 均在 SDK 的配方检查阶段返回 `-1`。 |\n| RTDE `30010`，关节重力矩 | 按 100 Hz 订阅 `timestamp`、`R1_actual_q`、`R1_actual_qd` 和 `R1_joint_gravity_torque`，收到 298 帧。按首末帧控制器时间戳计算约 100.0 Hz。重力矩为六个关节的量，RPC `getJointGravityTorques()` 也返回同类数据。输出菜单还列出了工具端加速度字段 `R1_actual_tool_accelerometer`。 |\n\n该 ES3 和版本组合已确认 RPC 可读取安装重力向量，RTDE 可订阅关节重力矩。静态重复读取无法判定重力向量来自传感器还是配置，也无法测出传感器实际刷新频率。七轴双臂仍需验证左右臂读数、基座变姿时的动态响应、未使能状态以及 RTDE 基座 IMU 输出。\n\n#### 天机 Marvin\n\n- 支持机械臂重力方向参数配置（GravityX/Y/Z、GRV）。\n- 支持浮动基座相关动力学配置及专用接口。\n- 设置浮动基座模式下 IMU 硬件缺失检测机制，错误码为 `ARM_DYNA_FLOAT_NO_GYRO = 14`。\n- 通过 `OnGetBuf(DCSS *ret)` 提供双臂统一实时状态反馈机制。\n\n建议参考天机浮动基座动力学设计及传感器异常检测机制，完善遨博七轴机械臂在人形机器人动态基座场景下的适配能力。\n\n### 3. 优化需求\n\n#### P0 基座 IMU 数据开放\n\n- 明确七轴基座姿态传感器硬件规格、安装位置及数据采集能力。\n- 在目标七轴双臂设备上确认左右臂 `getGravity()` 的数据来源和更新机制，验证基座姿态变化时能否持续反馈，并测量数据刷新频率和延迟。\n- 若硬件支持，开放三轴加速度、三轴角速度、姿态四元数及重力向量。\n- 支持 SDK 查询及 RTDE 实时订阅。基座 IMU 数据的有效更新频率建议不低于 100 Hz。\n- 提供采样时间戳、数据有效性状态、坐标系及单位说明。\n- 支持控制器正常供电且机械臂未使能、静止及运动状态下的数据反馈。\n- 支持左右机械臂独立读取及时间同步。\n\n#### P1 浮动基座动力学适配\n\n- 支持固定基座与动态基座应用场景配置。\n- 评估基座姿态变化时的实时重力补偿机制。\n- 评估底盘移动、折叠升降过程中的基座惯性运动补偿能力。\n- 完善 IMU 数据异常、通信中断、传感器故障及数据超时检测机制。\n- 明确动态基座条件下位置控制、力控、拖动示教、阻抗控制及碰撞检测的适用范围。\n\n### 4. 预期目标\n\n实现双七轴机械臂基座 IMU 数据复用，满足轮式折叠人形机器人躯干姿态监测、状态感知及后续全身运动控制开发需求，具备取消独立腰部 IMU 的条件。\n\n### 5. 验收要求（建议）\n\n- 在目标七轴双臂及对应控制器版本上，分别验证 SDK 查询和 RTDE 输出可获取左右臂基座 IMU 数据。记录基座静止、受控变姿和机械臂未使能时的结果。\n- 核对 RTDE 接收频率和传感器采样时间戳。基座 IMU 有效更新频率以 100 Hz 为建议目标，具体结合硬件能力评估。\n- 折叠升降过程中姿态数据连续、有效。\n- 双臂基座 IMU 数据可进行统一坐标系转换及一致性校验。\n- 传感器异常或数据中断时具有明确的状态反馈。\n- 新增数据反馈功能不影响现有伺服控制周期及运动控制稳定性。\n- 完成不同基座姿态下的重力补偿及力控适用性验证。\n\n### 6. 参考资料\n\n遨博 ARCS API：\n\n[https://docs.aubo-robotics.cn/arcs_api/zh/group__RobotConfig.html#gabcbfda702cca8f0a891289954c678658](https://docs.aubo-robotics.cn/arcs_api/zh/group__RobotConfig.html#gabcbfda702cca8f0a891289954c678658)\n\n遨博 RTDE 输出菜单\n\n[RTDE Menu](https://developer.aubo-robotics.cn/en/guide_sdk/9_appendix/2_rtde_recipe.html)\n\n天机 Marvin SDK：\n\n[https://github.com/cynthia-you/TJ_FX_ROBOT_CONTRL_SDK/tree/master](https://github.com/cynthia-you/TJ_FX_ROBOT_CONTRL_SDK/tree/master)\n\n天机 Marvin SDK 控制接口：\n\n[https://raw.githubusercontent.com/cynthia-you/TJ_FX_ROBOT_CONTRL_SDK/master/contrlSDK100343/MarvinSDK.h](https://raw.githubusercontent.com/cynthia-you/TJ_FX_ROBOT_CONTRL_SDK/master/contrlSDK100343/MarvinSDK.h)\n\n天机 Marvin SDK 浮动基座相关错误码参考：\n\n[https://github.com/zhaowieyi111/TJ_SIM](https://github.com/zhaowieyi111/TJ_SIM)\n\n天机 Marvin 双臂对外知识库：\n\n[https://alidocs.dingtalk.com/i/p/WO4GjWeoDKJeQzDR/docs/XPwkYGxZV3vZ11axUrnpg0a2WAgozOKL](https://alidocs.dingtalk.com/i/p/WO4GjWeoDKJeQzDR/docs/XPwkYGxZV3vZ11axUrnpg0a2WAgozOKL)\n\n天机官方技术文档：\n\n[https://docs.gentorobotics.ai/zh-CN/](https://docs.gentorobotics.ai/zh-CN/)",
+      "state": "opened",
+      "labels": [
+        "1-产品需求",
+        "2-人型双臂",
+        "SDK",
+        "● Reqt-功能改进",
+        "● Reqt-新增功能",
+        "力控功能"
+      ],
+      "created_at": "2026-12-07T17:59:51.318+08:00",
+      "updated_at": "2026-12-09T09:43:29.313+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20890",
+      "user_notes_count": 4
+    },
+    {
+      "iid": 20889,
+      "title": "【罗升】成都现场I25机械臂运行抖动",
+      "description": "客户现场上位机版本由0.31.1-rc.44更新到0.31.1-rc.84，机械臂运行抖动位置看着比之前明显些，抖动时有拍急停，是其中一个抖动位置，受累看下情况是不是需要修改配置文件增加vff_gain = [0,0,0,0,0,0]，时间在12月7号下午17：27分，谢谢[report_20261207_17_28_49.zip](/uploads/d16c19674c488c1c477e9f52a21c9603/report_20261207_17_28_49.zip)",
+      "state": "opened",
+      "labels": [
+        "客户反馈",
+        "运动功能",
+        "问题_0.31.1"
+      ],
+      "created_at": "2026-12-07T17:51:33.714+08:00",
+      "updated_at": "2026-12-08T19:01:36.213+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20889",
+      "user_notes_count": 3
+    },
+    {
+      "iid": 20888,
+      "title": "【lbh】Software crash",
+      "description": "用户标识: lbh \n\n 事件时间: 2026-12-07 15:02:20.171 \n\n 事件类型: Software crash \n\n 事件描述:  \n\n 事件来源: 有线示教器\n\n[report_20261207_15_02_20.7z](/uploads/d29bf2bae3364e6acb100ac04f34e77c/report_20261207_15_02_20.7z)",
+      "state": "closed",
+      "labels": [
+        "0-wired_scope",
+        "bug",
+        "崩溃"
+      ],
+      "created_at": "2026-12-07T17:46:50.184+08:00",
+      "updated_at": "2026-12-07T17:47:39.702+08:00",
+      "closed_at": "2026-12-07T17:47:32.881+08:00",
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20888",
+      "user_notes_count": 0
+    },
+    {
+      "iid": 20887,
+      "title": "【BUG】【0.32.3rc28】【力控装配】插孔自适应模式选的不对",
+      "description": "现象：guide_traj_type 应该为2\n\n\n\n\n![image](/uploads/0f9cfd6f2866ffef016f541c2d145880/image.png){width=900 height=497}\n\n![image](/uploads/f689e722fd4a054decc9be23cec0e7c5/image.png){width=900 height=522}",
+      "state": "opened",
+      "labels": [
+        "bug",
+        "力控功能"
+      ],
+      "created_at": "2026-12-07T17:30:49.646+08:00",
+      "updated_at": "2026-12-07T18:42:56.711+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20887",
+      "user_notes_count": 7
+    },
+    {
+      "iid": 20885,
+      "title": "【lbh】其他",
+      "description": "用户标识: lbh \n\n 事件时间: 2026-12-07 17:16:11.635 \n\n 事件类型: User Report \n\n 事件描述:  \n\n 事件来源: 用户\n\n[report_20261207_17_16_11.7z](/uploads/7cf9227c5d4f71dd15b1977d23aa7628/report_20261207_17_16_11.7z)",
+      "state": "closed",
+      "labels": [
+        "bug"
+      ],
+      "created_at": "2026-12-07T17:16:58.226+08:00",
+      "updated_at": "2026-12-07T17:29:33.806+08:00",
+      "closed_at": "2026-12-07T17:17:16.985+08:00",
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20885",
+      "user_notes_count": 1
+    },
+    {
+      "iid": 20884,
+      "title": "【lbh】其他",
+      "description": "用户标识: lbh \n\n 事件时间: 2026-12-07 17:11:08.860 \n\n 事件类型: User Report \n\n 事件描述:  \n\n 事件来源: 用户\n\n[report_20261207_17_11_08.7z](/uploads/4afe3936af5fa160242c9e88dab0ffba/report_20261207_17_11_08.7z)",
+      "state": "closed",
+      "labels": [
+        "bug"
+      ],
+      "created_at": "2026-12-07T17:13:16.181+08:00",
+      "updated_at": "2026-12-07T17:14:00.605+08:00",
+      "closed_at": "2026-12-07T17:14:00.484+08:00",
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20884",
+      "user_notes_count": 0
+    },
+    {
+      "iid": 20883,
+      "title": "【上海启智】运行中跟踪精度弹窗报错",
+      "description": "![Screenshot_20261207_123838](/uploads/1b69cb1486b1c5e621c5102ce64c8984/Screenshot_20261207_123838.jpg){width=270 height=600}\n\n[cb_J60232_20261207120015.7z](/uploads/5d13c58f2f4650ca0f08757810bb482d/cb_J60232_20261207120015.7z)\n\n![image](/uploads/2878c1d31552220c6708111935636347/image.png){width=900 height=172}\n\n@luxin 鲁工，帮忙确认下是否是软件bug",
+      "state": "opened",
+      "labels": [
+        "● Bugs-待开发确认",
+        "伺服问题"
+      ],
+      "created_at": "2026-12-07T16:33:41.107+08:00",
+      "updated_at": "2026-12-08T13:53:58.450+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20883",
+      "user_notes_count": 2
+    },
+    {
+      "iid": 20882,
+      "title": "【需求】S控制柜系统更新（默认开启浏览器功能）",
+      "description": "1. 之前出厂的系统，默认不开启浏览器功能\n2. 需要更新下系统，出厂默认开启浏览器\n3. 现在出厂每台都需要执行下开启浏览器的脚本",
+      "state": "opened",
+      "labels": [],
+      "created_at": "2026-12-07T16:27:42.988+08:00",
+      "updated_at": "2026-12-07T16:33:31.149+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20882",
+      "user_notes_count": 2
+    },
+    {
+      "iid": 20881,
+      "title": "【arcs码垛工作站】【IS20】运行码垛工程，点击停止时出现轨迹规划异常弹窗",
+      "description": "**测试版本**\n\narcs软件：0.32.1-rc.79\n\n码垛专机：2.5.3-a3\n\n日志：[pallet_file_2026-12-07_14h43m.tar.gz](/uploads/e5984077877e7a9de6bdf397279f47a1/pallet_file_2026-12-07_14h43m.tar.gz)\n\n描述：运行码垛工程，点击停止时出现轨迹规划异常弹窗，日志显示减速轮廓规划失败\n\n![f53ef35c842a44681bd4e6c39c4b634d](/uploads/22d8c5a582be8cec466d17eca2db80a9/f53ef35c842a44681bd4e6c39c4b634d.png){width=900 height=287}",
+      "state": "opened",
+      "labels": [
+        "0-packlog",
+        "bug",
+        "轨迹规划"
+      ],
+      "created_at": "2026-12-07T15:43:05.905+08:00",
+      "updated_at": "2026-12-09T13:59:45.893+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20881",
+      "user_notes_count": 13
+    },
+    {
+      "iid": 20880,
+      "title": "【BUG】【0.32.3rc28】【力控装配】web和scope的界面参数画面设置不一样，web缺少刚度",
+      "description": "arcs：【0.32.3rc28】\n\n现象：网页web端的力控装配如下\n\n![image](/uploads/d25258fc8f7482dc6ea546acca1c8ca9/image.png){width=900 height=512}\n\nscope的力控装配如下：\n\n![82497e0009954fd54120429cd8cbb25c](/uploads/26a7ef6e30ff7574d53f988edbb109eb/82497e0009954fd54120429cd8cbb25c.jpg){width=451 height=600}",
+      "state": "opened",
+      "labels": [
+        "0-web_scope",
+        "bug",
+        "● Bugt-功能缺失",
+        "力控功能"
+      ],
+      "created_at": "2026-12-07T15:05:24.651+08:00",
+      "updated_at": "2026-12-07T15:06:23.193+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20880",
+      "user_notes_count": 0
+    },
+    {
+      "iid": 20879,
+      "title": "【lbh】运行跟踪精度测试程序触发防护停止",
+      "description": "用户标识: lbh \n\n 事件时间: 2026-12-07 14:23:53.487 \n\n 事件类型: ProtectiveStop \n\n 事件描述:  \n\n 事件来源: 控制器\n\n[report_20261207_14_23_53.7z](/uploads/94b8ea2d12f3ab1c10381b88a4bc400d/report_20261207_14_23_53.7z)",
+      "state": "opened",
+      "labels": [
+        "bug"
+      ],
+      "created_at": "2026-12-07T14:26:26.121+08:00",
+      "updated_at": "2026-12-07T14:27:54.320+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20879",
+      "user_notes_count": 0
+    },
+    {
+      "iid": 20878,
+      "title": "【生产工具】厂内振动测试方案",
+      "description": "- [ ] 数据分析\n- [ ] 过程管控\n- [ ] 数据追溯\n- [ ] 数据标记",
+      "state": "opened",
+      "labels": [
+        "生产工具"
+      ],
+      "created_at": "2026-12-07T13:58:25.117+08:00",
+      "updated_at": "2026-12-08T11:53:18.077+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20878",
+      "user_notes_count": 3
+    },
+    {
+      "iid": 20877,
+      "title": "【南昌智聪】两台设备在运行中报错“找不到工具板”“机器人线缆未连接”",
+      "description": "_软件bug使用此模板_  \n\n**标题格式：【项目（如果有）】【BUG】【功能模块】问题描述**<br>    \n\n**版本及样机信息（此处可以直接上传关于界面图片和固件界面图片）**      \n\n1. 软件版本：        \n2. 固件版本：   \n3. 机械臂类型：    \n4. 控制柜类型： \n\n**是否必现（如果偶现需标明出现次数）** <br>\n\n   出现  1 次  \n\n**使用场景描述：** <br>  车辆外观检测 \n   <br> \n**期望解决的时间（时间解决时间请参考里程碑）：** <br>    \n- [ ] 正常版本迭代<br>  \n- [ ] 0.28.5版本解决<br> \n- [ ] 0.29.2版本解决<br> \n- [ ] 0.31.0版本解决<br> \n- [ ] 2026年12 月 11日之前解决<br> \n\n**问题描述（具体情况）：**  <br>  两台设备运行中几乎同时出现“找不到工具板”“机器人线缆未连接”\n\n1. 问题发生的前置情况描述         \n2. 预期效果（应该是什么样）       \n3. 实际效果（实际是什么样）      \n \n**操作步骤：** <br>\n\n1.    \n2.    \n3.    \n\n\n**图片或视频（弹窗照片和问题视频需要拍摄整个屏幕，尤其是要包含右上角的精确到秒的时间）** <br>    \n   <br> \n![报错图片1](/uploads/9af0fcc3eaab383f8043ef545c642d7b/报错图片1.jpg){width=450 height=600}\n\n\n![报错图片2](/uploads/8b3ca3f49098d6885e3cdb2493f13dc8/报错图片2.jpg){width=801 height=600}\n\n\n![视频](/uploads/715fed9e6b519e4dcff2eb24b16d99ed/视频.mp4)\n\n**日志（主页-日志-下载）** <br>     \n   <br> \n\n\n[cb_M50152_20261207094447.7z](/uploads/50bf84e200c6805443addfbf98adca76/cb_M50152_20261207094447.7z)\n\n\n[cb_M50159_20261207092840.7z](/uploads/cd29c0c8d2b1971a4b2498148c7b6808/cb_M50159_20261207092840.7z)\n\n\n\n**推测原因（非必填）** <br>\n   <br>",
+      "state": "opened",
+      "labels": [
+        "0-硬件故障"
+      ],
+      "created_at": "2026-12-07T13:47:19.386+08:00",
+      "updated_at": "2026-12-08T11:58:57.370+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20877",
+      "user_notes_count": 4
+    },
+    {
+      "iid": 20876,
+      "title": "<友博>校准屏幕后，触摸功能异常。",
+      "description": "1.客户反馈设备开机后无论点击哪里都会进入专家模式，排查过程中发现使用鼠标是正常的。\n2.异常出现在校准屏幕以后\n3.更换示教器无效，重新校准屏幕无效。\n4.视频与日志添加在附件",
+      "state": "opened",
+      "labels": [
+        "bug",
+        "客户反馈"
+      ],
+      "created_at": "2026-12-07T11:12:16.478+08:00",
+      "updated_at": "2026-12-07T13:54:45.763+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20876",
+      "user_notes_count": 2
+    },
+    {
+      "iid": 20875,
+      "title": "【lbh】其他",
+      "description": "用户标识: lbh\n\n事件时间: 2026-12-07 10:43:00.464\n\n事件类型: User Report\n\n事件描述: lllll\n\n事件来源: 用户\n\n[report_20261207_10_43_00.7z](/uploads/da8b33f609ec851b2114e87e6f82816e/report_20261207_10_43_00.7z)",
+      "state": "closed",
+      "labels": [
+        "bug"
+      ],
+      "created_at": "2026-12-07T10:54:34.539+08:00",
+      "updated_at": "2026-12-07T10:55:47.912+08:00",
+      "closed_at": "2026-12-07T10:55:29.275+08:00",
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20875",
+      "user_notes_count": 0
+    },
+    {
+      "iid": 20886,
+      "title": "app中途提示连接不上控制器，重启之后原来的焊缝路点坐标点有些偏移",
+      "description": "app:0.10.3-rc.14\n\narcs:0.32.1-rc.54\n\n时间：12/4 15:00-15:30\n\n**过程描述：\n客户焊接完一条焊缝后，app连接中断。重新连接成功后，出现第一张图片的报错信息，随后客户重启控制柜。再次选择上个焊缝工程后，反馈路点位置发生不同成度的偏移**\n\n[report_20261205_10_20_26_1-15.zip](/uploads/e0ebb058629a40ecabdbe30e9fcc6aec/report_20261205_10_20_26_1-15.zip)\n\n![0](/uploads/e83596b00cbc836cc34a90874fed8f44/0.jpg){width=798 height=600}\n\n![1](/uploads/41ee885ef705ee58dd05ca0a91bb6a12/1.jpg){width=801 height=600}\n\n![2](/uploads/7b8907baaced05f2627df11b634ad409/2.jpg){width=450 height=600}\n\n![2A0CF486-DF21-4bb7-A2CB-5A1CBFD99042](/uploads/499aed70739c05cca68d9b57c343755e/2A0CF486-DF21-4bb7-A2CB-5A1CBFD99042.png){width=362 height=466}",
+      "state": "opened",
+      "labels": [
+        "0-aubo_control",
+        "0-算法原因",
+        "bug",
+        "崩溃",
+        "焊接"
+      ],
+      "created_at": "2026-12-07T09:58:15.246+08:00",
+      "updated_at": "2026-12-08T09:10:12.037+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20886",
+      "user_notes_count": 15
+    },
+    {
+      "iid": 20874,
+      "title": "【arcs系统】【低频】IS20暂停/继续，报硬件错误（服务日志显示：存在欠压）",
+      "description": "**版本**   \n控制器：0.32.1-rc.79     \n专机：2.5.3-a3    \n\n**操作步骤**\n- 满载满速运行配方码垛\n- 回归验证**外部安全停止输入**，在暂停/继续时突然报：硬件错误\n- 日志初步分析，在报错后，专机日志有等待运动结束异常，控制器日志也有异常\n![image](/uploads/fce894dcaacdbd6638dc463474d6547b/image.png){width=900 height=548}   \n![image](/uploads/95a8039a1f8bc11047cd0cae3eb203c0/image.png){width=900 height=362}    \n![image](/uploads/84a5023bd232388eac45f6476fd7f5e5/image.png){width=900 height=362}   \n  \n\n[pallet_file_2026-12-04_17h36m.tar.gz](/uploads/998215dc2a41f086e4bc9dbaaab7b534/pallet_file_2026-12-04_17h36m.tar.gz)",
+      "state": "opened",
+      "labels": [
+        "P0-重要，紧急",
+        "bug"
+      ],
+      "created_at": "2026-12-07T09:51:32.353+08:00",
+      "updated_at": "2026-12-08T11:08:19.724+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20874",
+      "user_notes_count": 13
+    },
+    {
+      "iid": 20873,
+      "title": "【bug】【0.32.1-rc.79】出现已断开连接状态，无法上电情况。",
+      "description": "[report_20261205_18_19_56.zip](/uploads/f22d71e79035f76d0c830113bb867718/report_20261205_18_19_56.zip)  \n       \n问题视频演示：  \n![20261205_181810](/uploads/d51c12d754086b708e74db417e685161/20261205_181810.mp4){width=900 height=563}  \n现象描述:  \n控制柜初次上电后，进行机械臂上电操作无问题。  \n进行注销/切换无线模式等操作后，出现已断开连接现象。  \n无法上电操作机械臂。",
+      "state": "opened",
+      "labels": [
+        "bug",
+        "wireless"
+      ],
+      "created_at": "2026-12-05T18:22:48.497+08:00",
+      "updated_at": "2026-12-09T15:14:30.555+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20873",
+      "user_notes_count": 10
+    },
+    {
+      "iid": 20872,
+      "title": "【A3】EtherCAT高频伺服控制ARCS系统性能及稳定性优化",
+      "description": "**问题类型：** 用户需求 / 性能优化\n\n**涉及版本：** ARCS 5.0.0-alpha.31\n\n**建议优先级：** 高\n\n### 一、需求背景\n\n面向具身智能、遥操作、视觉伺服及 ROS2 实时轨迹控制等应用场景，需要进一步提升 A3 七轴机械臂的高频伺服控制能力及状态反馈实时性。\n\n### 二、当前问题\n\n- Servo Mode 1 连续轨迹控制仅能稳定运行在 100 Hz，高频下存在轨迹缓存积压、运动滞后及执行超时问题。\n- Servo Mode 5 连续轨迹控制最高稳定实测频率为 175 Hz，更高频率下存在队列满及超速保护触发问题。\n- Servo 指令实际接收频率及 RTDE 状态反馈频率存在性能瓶颈。\n\n详细测试环境、复现过程、测试数据及初步原因分析参见：\n\n[https://github.com/AuboRobot/aubo_ros2_driver/blob/jazzy/aubo_ros2_driver/docs/a3_servo_benchmarks.md](https://github.com/AuboRobot/aubo_ros2_driver/blob/jazzy/aubo_ros2_driver/docs/a3_servo_benchmarks.md)\n\n### 三、优化需求\n\n1. 优化 Servo 指令接收、队列处理及内部轨迹插补机制，解决高频控制下的缓存积压、运动滞后及队列满问题。\n2. 提升连续伺服控制频率及轨迹跟踪稳定性，在保证现有安全保护机制的前提下，实现稳定的高频运动控制。\n3. 提升 RTDE 关键状态数据反馈频率，满足高频闭环控制需求。\n4. 明确各 Servo 模式的性能边界、适用场景及推荐配置。\n\n### 四、预期目标\n\n- 稳定连续伺服控制频率不低于 200 Hz，并评估 500 Hz 支持可行性。\n- 高频连续运动过程中无队列满、缓存持续积压、轨迹执行超时及异常保护触发。\n- 实际轨迹执行时长与规划时长基本一致。\n- 评估 RTDE 反馈频率提升至 500 Hz 的可行性。\n\n### 五、研发跟踪要求\n\n请研发确认问题根因、优化可行性、性能目标及预计交付版本，并提供优化后的测试报告，由用户侧进行 ROS2 真机回归验证。\n\n其中 200 Hz 为建议近期优化目标，500 Hz 为技术可行性评估目标，具体指标由研发评审确认。",
+      "state": "opened",
+      "labels": [
+        "1-产品需求",
+        "High",
+        "enhancement",
+        "伺服性能",
+        "性能"
+      ],
+      "created_at": "2026-12-04T18:31:51.848+08:00",
+      "updated_at": "2026-12-04T18:32:46.040+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20872",
+      "user_notes_count": 0
+    },
+    {
+      "iid": 20871,
+      "title": "【BUG】【0.32.3rc28】【力控装配】调用 fc.fcDisable() 接口触发 Lua 调度器异常",
+      "description": "软件版本： 0.32.3-rc.28\n\n问题现象：\n\n调用原厂 fc.fcDisable() 接口时出现以下异常：\n\nscheduler.lua:224:\nattempt to index a nil value (local 't')\n\n异常指向 force_control.lua 第1222行。\n\n相关源码：\n\nM.fcDisable = function()\n    if sched.isAlive(handler_timer) then\n        sched.kill(monitor_thread)\n    end\n    current_fc_stage_ = 0\n    if isFcEnabled() then\n        stopJoint(1)\n        sched.sleep(0)\n        fcDisable()\n    end\nend\n\n问题分析：\n\n线程存活判断对象为 handler_timer，实际销毁对象为 monitor_thread，两者不一致。\n\nmonitor_thread 在 fcConstant() 函数内部被声明为局部变量，无法在上述退出函数中直接访问。\n\n线程销毁异常发生在实际关闭力控操作之前，可能导致后续力控关闭逻辑无法执行。\n\n\n[force_control.lua](/uploads/65a2106880afd22535c940feb8db5bf4/force_control.lua)[aubo_control_6_.log](/uploads/5485822dd131e8c6abbcc951e52ddf91/aubo_control_6_.log)",
+      "state": "closed",
+      "labels": [
+        "0-aubo_control",
+        "Fixed",
+        "bug",
+        "confirmed",
+        "力控功能",
+        "测试人：于佳月"
+      ],
+      "created_at": "2026-12-04T18:19:10.737+08:00",
+      "updated_at": "2026-12-07T19:10:31.973+08:00",
+      "closed_at": "2026-12-07T19:10:31.968+08:00",
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20871",
+      "user_notes_count": 7
+    },
+    {
+      "iid": 20870,
+      "title": "【BUG】【0.32.3rc28】【力控装配】力控螺旋搜孔过程中轴向运动速度过快，停止位移超出预期",
+      "description": "软件版本： 0.32.3-rc.28\n\n测试场景： 齿轮轴孔装配，调用原厂 fc.fcSearchHole() 接口执行力控螺旋搜孔，未修改原厂力控模块源码。\n\n问题现象：\n\n开启力控后，机械臂沿螺旋轨迹快速下降。\n\n搜孔深度设置为5 mm，但搜孔结束时基坐标系Z方向累计下降约33.69 mm。\n\n力控开启约164 ms后即判定搜孔成功，此时螺旋轨迹尚未完成规划。\n\n发出停止指令后，仍存在较大的轴向位移。\n\n初步分析：\n\nforce_control.lua 第897行将三个平移方向的力控速度限制固定为0.25 m/s，未提供外部传参接口。\n\nspeed_scale 仅作用于主动参考轨迹速度，无法直接限制力控附加运动速度。\n\n搜孔成功条件仅依据指定方向的位移，且优先于受力及范围超限判断。\n\n搜孔结束时先执行 stopJoint()，等待运动停止后再关闭力控，需确认此期间力控附加运动是否仍然有效。\n\n[aubo_control_6_.log](/uploads/db10baa8c7d0f70a513d1a3158fb3421/aubo_control_6_.log)[force_control.lua](/uploads/961d9f18f18b4e89a7a4186f31f23891/force_control.lua)",
+      "state": "opened",
+      "labels": [
+        "0-aubo_control",
+        "bug",
+        "力控功能"
+      ],
+      "created_at": "2026-12-04T18:14:51.296+08:00",
+      "updated_at": "2026-12-07T18:46:29.124+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20870",
+      "user_notes_count": 3
+    },
+    {
+      "iid": 20869,
+      "title": "【Bug】【5.0.0-alpha.32】大寰RGI系列，夹爪节点缺少“夹爪初始化” 和 “等待夹爪完成”复选框",
+      "description": "软件版本：5.0.0-alpha.32\n\n大寰RGI系列，夹爪节点缺少“夹爪初始化” 和 “等待夹爪完成”复选框，运行程序会报错。\n![image](/uploads/392b697e072564cc6010268ba5d38cda/image.png){width=900 height=515}\n![夹爪缺少框](/uploads/325acb4fede84fcc2ff23e57bcfc7bfc/夹爪缺少框.mp4){width=900 height=510}",
+      "state": "closed",
+      "labels": [
+        "Fixed",
+        "bug",
+        "confirmed",
+        "● Bugt-功能缺失",
+        "测试人：熊书勤"
+      ],
+      "created_at": "2026-12-04T17:25:49.618+08:00",
+      "updated_at": "2026-12-08T16:59:04.565+08:00",
+      "closed_at": "2026-12-08T16:59:04.560+08:00",
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20869",
+      "user_notes_count": 2
+    },
+    {
+      "iid": 20868,
+      "title": "【项目验收】【A3】【5.0.0-alpha.31】需要适配设置标准 DH 补偿到机器人和开启刚度补偿",
+      "description": "一、适配七轴的设置标准 DH 补偿到机器人对应接口**`setKinematicsCompensate()`**\n\n二、A系列机械臂都需要能够适配开启刚度补偿功能；\n\n1. 对应的刚度系数麻烦晶哥提交一下；  @zhangjing \n2. 对应的刚度补偿功能迁移适配麻烦雷雷哥安排一下； @zhangleilei",
+      "state": "opened",
+      "labels": [
+        "1-开发需求",
+        "P0-重要，紧急",
+        "开发任务",
+        "运动功能"
+      ],
+      "created_at": "2026-12-04T16:30:59.250+08:00",
+      "updated_at": "2026-12-04T18:09:40.577+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20868",
+      "user_notes_count": 4
+    },
+    {
+      "iid": 20867,
+      "title": "【bug】保存程序时，右上角星号位置未消失。",
+      "description": "用户标识: 李开\n\n事件时间: 2026-12-04 15:57:09.013\n\n事件类型: User Report\n\n事件描述: 保存程序时，右上角星号位置未消失,更新逻辑错误导致的\n\n事件来源: 用户\n\n[report_20261204_15_57_09.7z](/uploads/e8c8b5fc8d8c7df2a745338afbdae32c/report_20261204_15_57_09.7z)",
+      "state": "opened",
+      "labels": [
+        "Fixed",
+        "bug",
+        "测试人：李开"
+      ],
+      "created_at": "2026-12-04T15:57:32.908+08:00",
+      "updated_at": "2026-12-07T17:08:06.831+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20867",
+      "user_notes_count": 7
+    },
+    {
+      "iid": 20866,
+      "title": "【bug】【基本功能测试】【app 0.10.3-rc.28】【arcs 0.32.1-rc.79】【C控制柜】【C3_10】【固件1.1.15-rc.14】手柄拖动失败",
+      "description": "用户标识: lbh\n\n事件时间: 2026-12-04 15:37:12.533\n\n事件类型: User Report\n\n事件描述:在手柄~~遥控器~~使用自定义按钮，除了拖动以外的功能均正常，但设置拖动功能并应用后，长按按钮期间arcs平板界面不显示拖动示教，机械臂也无法拖动，需确认属硬件问题还是软件问题\n\n事件来源: 用户\n\n[report_20261204_15_37_12.7z](/uploads/5d1ce1f07508951b3b76e10ce2ff216d/report_20261204_15_37_12.7z)",
+      "state": "opened",
+      "labels": [
+        "bug",
+        "测试人：李博涵"
+      ],
+      "created_at": "2026-12-04T15:38:13.683+08:00",
+      "updated_at": "2026-12-05T16:00:52.597+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20866",
+      "user_notes_count": 9
+    },
+    {
+      "iid": 20865,
+      "title": "【运动学标定】【lleica_copilot】【优化】标定软件中的刚度补偿开启校验误弹版本过低弹窗",
+      "description": "![image.png](/uploads/5100e0bd0d8348b346e0fa9a5d53da41/image.png){width=868 height=600}\n\n![image.png](/uploads/accedfdc6ca1366a322e731e931f996b/image.png){width=801 height=600}",
+      "state": "closed",
+      "labels": [
+        "Fixed",
+        "confirmed",
+        "enhancement",
+        "● Reqt-功能改进"
+      ],
+      "created_at": "2026-12-04T15:10:28.681+08:00",
+      "updated_at": "2026-12-04T15:45:02.111+08:00",
+      "closed_at": "2026-12-04T15:45:01.907+08:00",
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20865",
+      "user_notes_count": 3
+    },
+    {
+      "iid": 20864,
+      "title": "【苏州倍思创】上电的时候报在断电时检测到机器人的大幅移动",
+      "description": "_软件bug使用此模板_\n\n**标题格式：【项目（如果有）】【BUG】【功能模块】问题描述**\n\n**版本及样机信息（此处可以直接上传关于界面图片和固件界面图片）**\n\n1. 软件版本：32.3-rc.26\n2. 固件版本：1.1.14-rc.34\n3. 机械臂类型：IS35_13\n4. 控制柜类型：IS(CE）\n\n**是否必现（如果偶现需标明出现次数）** \n\n断柜子电，给机器人上电的时候出现\n\n**使用场景描述：** \\\n\\\n\\\n**期望解决的时间（时间解决时间请参考里程碑）：** \n\n- [ ] 正常版本迭代\n- [ ] 0.28.5版本解决\n- [ ] 0.29.2版本解决\n- [ ] 0.31.0版本解决\n- [ ] 年 月 日之前解决\n\n**问题描述（具体情况）：** \n\n1. 问题发生的前置情况描述\n2. 预期效果（应该是什么样）\n3. 实际效果（实际是什么样）\n\n**操作步骤：** \n\n1. \n2. \n3. \n\n**图片或视频（弹窗照片和问题视频需要拍摄整个屏幕，尤其是要包含右上角的精确到秒的时间）** \n\n![22e983b5186282c5360568cf0de1a1e5.jpg](/uploads/50ab8e7ec92b9f247622aeaa1be1ba54/22e983b5186282c5360568cf0de1a1e5.jpg){width=800 height=600}\n\n\\\n**日志（主页-日志-下载）** \n\n[report_20261204_14_46_39.zip](/uploads/f0fd40846c695b2289e43053b13c5288/report_20261204_14_46_39.zip)\n\n\\\n\\\n**推测原因（非必填）**",
+      "state": "closed",
+      "labels": [
+        "正常现象"
+      ],
+      "created_at": "2026-12-04T15:06:55.559+08:00",
+      "updated_at": "2026-12-04T16:30:33.199+08:00",
+      "closed_at": "2026-12-04T16:30:33.194+08:00",
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20864",
+      "user_notes_count": 3
+    },
+    {
+      "iid": 20863,
+      "title": "【Bug】【5.0.0-alpha.31】is20机械臂更新至 5.0.0-alpha.31 版本，aubo_control起不来",
+      "description": "软件版本： 5.0.0-alpha.31\n\n机械臂类型：is20\n\nis20机械臂安装 5.0.0-alpha.31 版本后，aubo_control起不来。但是is7、is10安装该版本可以正常使用。\n\nis20切换版本至5.0.0-alpha.28可正常使用。[report_20261204_14_15_46.zip](/uploads/c9fe01db3bb5f6baa6bdbfb340e34538/report_20261204_14_15_46.zip)\n\n![image](/uploads/874838f72a9017b283e74b9d517ec5dd/image.png){width=817 height=600}\n![1796365086754_f5e2c91b38d8e904353b161722680c626aea8de003bf9c57424b2d6d800762fc](/uploads/61fa64d2fba0b9bb539b362a474aea1a/1796365086754_f5e2c91b38d8e904353b161722680c626aea8de003bf9c57424b2d6d800762fc.png){width=728 height=512}",
+      "state": "opened",
+      "labels": [
+        "0-aubo_control",
+        "bug"
+      ],
+      "created_at": "2026-12-04T14:45:34.476+08:00",
+      "updated_at": "2026-12-07T15:08:25.458+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20863",
+      "user_notes_count": 5
+    },
+    {
+      "iid": 20862,
+      "title": "【bug】【无线】4芯工具 RS485 图例错误",
+      "description": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20838#note_915299",
+      "state": "opened",
+      "labels": [
+        "9-待测试",
+        "Fixed",
+        "bug",
+        "wireless"
+      ],
+      "created_at": "2026-12-04T14:42:19.249+08:00",
+      "updated_at": "2026-12-08T10:47:43.115+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20862",
+      "user_notes_count": 1
+    },
+    {
+      "iid": 20861,
+      "title": "其他",
+      "description": "用户标识: lbh \n\n 事件时间: 2026-12-04 14:39:14.070 \n\n 事件类型: User Report \n\n 事件描述:  \n\n 事件来源: 用户\n\n[report_20261204_14_39_14.7z](/uploads/99717f80051cb19bfbd632ab3bd45058/report_20261204_14_39_14.7z)",
+      "state": "closed",
+      "labels": [
+        "bug"
+      ],
+      "created_at": "2026-12-04T14:40:09.058+08:00",
+      "updated_at": "2026-12-04T14:40:36.946+08:00",
+      "closed_at": "2026-12-04T14:40:36.818+08:00",
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20861",
+      "user_notes_count": 0
+    },
+    {
+      "iid": 20860,
+      "title": "【基本功能测试】【BUG】【profinet】【无线】pn文件内容空白",
+      "description": "1. 软件版本：0.32.1-rc.79 客户端0.10.3-rc.28\n2. 固件版本：1.1.15-rc.22\n3. 机械臂类型：i5H_B0\n4. 控制柜类型：iS控制柜（CE）\n\n**使用场景描述：** \\\n切换至该软件版本后，仅4s0网口在使用状态，确认进行eip连接功能正常。\n\n关闭eip功能后在profinet模块选择4s0网口，打开功能后无法在软件界面找到设备\n\n![image.png](/uploads/99a7854feb2b4c94758efcd573c5e3ee/image.png){width=\"900\" height=\"572\"}\n\n确认电脑机械臂plc处于同一网络，且硬件连接均正常，但plc的error灯置红且闪烁；能确认写入plc的信息：\n\n![image.png](/uploads/3aaaec80907d0cc49b89ea2fdcd8f82e/image.png){width=\"767\" height=\"198\"}\n\n软件端进行排查状态\n\n![image.png](/uploads/7565637f296ab1b9ec7cb39f22067c1d/image.png){width=\"900\" height=\"544\"}\n\n![image.png](/uploads/8bd2fd3c935be2a68f58fe2301c75e9b/image.png){width=\"900\" height=\"483\"}\n\n![image.png](/uploads/41e2bb36c667ff98df92fc0db6dd00fc/image.png){width=\"402\" height=\"106\"}\n\n后台排查网口和服务启动状态，服务启动正常但包括4s0在内的网口均显示error，且pn_server文件空白\n\n![image.png](/uploads/603ab4136c85bc1c914362a5a1b9f63f/image.png){width=\"787\" height=\"574\"}\n\n![image.png](/uploads/b77df3ed89e6cc66e8fa2e16aebe8b04/image.png){width=\"839\" height=\"335\"}\n\n\\\n**推测原因（非必填）** \\\n不确认刚重装过系统是否对此会产生影响",
+      "state": "opened",
+      "labels": [
+        "2-Profinet",
+        "bug",
+        "网络"
+      ],
+      "created_at": "2026-12-04T14:39:54.505+08:00",
+      "updated_at": "2026-12-07T09:43:05.109+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20860",
+      "user_notes_count": 4
+    },
+    {
+      "iid": 20859,
+      "title": "【商用】【灵动智能】重复运行轨迹过程中机械臂会出现咯噔一声",
+      "description": "出现问题以后拍急停的日志如下：\n\n[arcs_report_20261204112127.zip](/uploads/b063ef7b2bb8f0f36fcaefe3f309e2d9/arcs_report_20261204112127.zip)\n\n声音如下：\n\n[20261203_111128.m4a](/uploads/99b85c4ae7a17a4baa73504650b380f4/20261203_111128.m4a)\n\n定位问题如下：\n\n![image.png](/uploads/3c24e447303e02fc7abfe29ef12c0007/image.png){width=900 height=487}\n\n![image.png](/uploads/87ad38737fa33aad3a7639e89432e9e4/image.png){width=900 height=484}\n\n@zhangleilei 麻烦分析下具体是什么导致该现象的出现",
+      "state": "opened",
+      "labels": [
+        "bug",
+        "待确认",
+        "运动功能"
+      ],
+      "created_at": "2026-12-04T14:14:47.422+08:00",
+      "updated_at": "2026-12-09T15:07:20.476+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20859",
+      "user_notes_count": 20
+    },
+    {
+      "iid": 20858,
+      "title": "【苏州倍思创】手动模式下移动机械臂，触发光栅后机械臂一直移动恢复后仍然一直移动",
+      "description": "_软件bug使用此模板_\n\n**标题格式：【项目（如果有）】【BUG】【功能模块】问题描述**\n\n* \n  1. 软件版本：32.3-rc.26\n  2. 固件版本：1.1.14-rc.34\n  3. 机械臂类型：IS35_13\n  4. 控制柜类型：IS(CE\n\n  ：\n\n**是否必现（如果偶现需标明出现次数）** \n\n必现\n\n**使用场景描述：** \\\n\\\n\\\n**期望解决的时间（时间解决时间请参考里程碑）：** \n\n- [ ] 正常版本迭代\n- [ ] 0.28.5版本解决\n- [ ] 0.29.2版本解决\n- [ ] 0.31.0版本解决\n- [ ] 年 月 日之前解决\n\n**问题描述（具体情况）：** \n\n1. 问题发生的前置情况描述\n2. 预期效果（应该是什么样）\n3. 实际效果（实际是什么样）\n\n**操作步骤：** \n\n1. \n2. \n3. \n\n**图片或视频（弹窗照片和问题视频需要拍摄整个屏幕，尤其是要包含右上角的精确到秒的时间）** \n\n![微信视频2026-12-04_113554_027.mp4](/uploads/d99f8c18b74f1bd18b7a6b5f3fb2d1b9/%E5%BE%AE%E4%BF%A1%E8%A7%86%E9%A2%912026-12-04_113554_027.mp4)\n\n\\\n**日志（主页-日志-下载）** \n\n[report_20261204_11_32_39.zip](/uploads/3a849d5bd87fd3a6e3e62658a8f1e589/report_20261204_11_32_39.zip)\n\n\\\n**推测原因（非必填）** \\\n\\\n手动情况下，安全停止未停机械臂，保持了当前的运行状态",
+      "state": "opened",
+      "labels": [
+        "0-aubo_control",
+        "1-关键问题",
+        "Fixed",
+        "bug",
+        "测试人：李开"
+      ],
+      "created_at": "2026-12-04T11:40:29.506+08:00",
+      "updated_at": "2026-12-04T19:39:03.716+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20858",
+      "user_notes_count": 27
+    },
+    {
+      "iid": 20857,
+      "title": "【BUG】【iS7-EC】【0605】机械臂触发碰撞抱闸，解除防护停止后，机械臂断电",
+      "description": "软件版本：0.32.3-rc.29\n\n固件版本：1.0.0-alpha.50\n\n问题：机械臂触发碰撞抱闸，解除防护停止后，机械臂断电\n\n日志：\n\n[aubo_control.log](/uploads/27faef6863811d231a5a447648c7c772/aubo_control.log)\n\n[aubo_control.1.log](/uploads/46bab974d068d38686cab1dd230035a8/aubo_control.1.log)\n\n![lQDPKddvb4dDwEHNBLDNB4CwOJGksz8guLoK4VzpoxTLAA_1920_1200.jpg](/uploads/cdaa16752e9be02819524b6cace48912/lQDPKddvb4dDwEHNBLDNB4CwOJGksz8guLoK4VzpoxTLAA_1920_1200.jpg){width=900 height=563}\n\n![lQDPJxdLZ54SYEHNBLDNB4Cwpgu4yFDzmeMK4Vzqe7g8AA_1920_1200.jpg](/uploads/d6bd48a1f565ca27e04f3c2cf93580ec/lQDPJxdLZ54SYEHNBLDNB4Cwpgu4yFDzmeMK4Vzqe7g8AA_1920_1200.jpg){width=900 height=563}",
+      "state": "opened",
+      "labels": [
+        "bug",
+        "碰撞"
+      ],
+      "created_at": "2026-12-04T11:15:56.628+08:00",
+      "updated_at": "2026-12-07T13:05:51.240+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20857",
+      "user_notes_count": 12
+    },
+    {
+      "iid": 20856,
+      "title": "【bug】【arcs 0.32.1-rc.77】【iS控制柜（CE）】【i5H_B0】移动机械臂抖动有异响",
+      "description": "用户标识: lbh\n\n事件时间: 2026-12-04 11:08:12.605\n\n事件类型: ProtectiveStop\n\n事件描述:切换版本后移动机械臂位姿，机械臂触发碰撞，再重新上电移动机械臂抖动并有明显响声\n\n![normal_video.mp4](/uploads/99032492a10eeb747742e19e689d14ea/normal_video.mp4)\n\n事件来源: 控制器\n\n[report_20261204_11_08_12.7z](/uploads/4f8f3015b0769d43ac15188c28a87392/report_20261204_11_08_12.7z)",
+      "state": "closed",
+      "labels": [
+        "bug"
+      ],
+      "created_at": "2026-12-04T11:14:23.448+08:00",
+      "updated_at": "2026-12-04T11:28:15.617+08:00",
+      "closed_at": "2026-12-04T11:28:15.612+08:00",
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20856",
+      "user_notes_count": 1
+    },
+    {
+      "iid": 20855,
+      "title": "[李再帅][苏州朗安] 点击开始程序，12秒程序才成功启动；10秒时弹窗重连，待程序启动后自动恢复正常。",
+      "description": "APP版本：0.10.3-rc.14 控制器版本:0.32.3-rc.18\n代码量较大（2500行），在启动程序时加载编译时间较长，可能超过了前端的10秒等待阈值；正常编译完成后前端恢复连接。  \n使用的新插件\n![677cfffacc2a02402833853ddde39b62](/uploads/a90e89385b01717b84040ace348d65e5/677cfffacc2a02402833853ddde39b62.jpg){width=271 height=600}  \n![6c5aa115ecec123d4c31eb84cb16da10](/uploads/dad820b800c1e068012aec9968b4205a/6c5aa115ecec123d4c31eb84cb16da10.mp4){width=270 height=600}  \n日志文件太大，钉钉私发",
+      "state": "opened",
+      "labels": [
+        "9-待测试",
+        "Fixed",
+        "confirmed",
+        "性能",
+        "插件",
+        "测试人：张旭"
+      ],
+      "created_at": "2026-12-04T10:58:43.691+08:00",
+      "updated_at": "2026-12-04T19:41:09.546+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20855",
+      "user_notes_count": 2
+    },
+    {
+      "iid": 20854,
+      "title": "【BUG】【iS7-EC】【0605】机械臂触发碰撞浮动后，发生掉臂，拖动示教正常",
+      "description": "软件版本：0.32.3-rc.29\n\n固件版本：1.0.0-alpha.50\n\n问题：机械臂触发碰撞浮动后，发生掉臂，拖动示教正常\n\n日志：\n\n[aubo_control.log](/uploads/f169ce9d07ff9a33025272275adb1425/aubo_control.log)\n\n![碰撞浮动.mp4](/uploads/84f84e6de625b31a106f063ef4d7d176/%E7%A2%B0%E6%92%9E%E6%B5%AE%E5%8A%A8.mp4){width=340 height=600}",
+      "state": "opened",
+      "labels": [
+        "0-aubo_control",
+        "bug",
+        "碰撞"
+      ],
+      "created_at": "2026-12-04T10:49:29.973+08:00",
+      "updated_at": "2026-12-07T09:34:48.560+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20854",
+      "user_notes_count": 0
+    },
+    {
+      "iid": 20853,
+      "title": "【苏州倍思创】上电的时候报30430Robot powersafety",
+      "description": "_软件bug使用此模板_\n\n**标题格式：【项目（如果有）】【BUG】【功能模块】问题描述**\n\n**版本及样机信息（此处可以直接上传关于界面图片和固件界面图片）**\n\n1. 软件版本：32.3-rc.26\n2. 固件版本：1.1.14-rc.34\n3. 机械臂类型：IS35_13\n4. 控制柜类型：IS(CE)\n\n**是否必现（如果偶现需标明出现次数）** \\\n上电时出现\n\n出现 次\n\n**使用场景描述：** \\\n\\\n\\\n**期望解决的时间（时间解决时间请参考里程碑）：** \n\n- [ ] 正常版本迭代\n- [ ] 0.28.5版本解决\n- [ ] 0.29.2版本解决\n- [ ] 0.31.0版本解决\n- [ ] 年 月 日之前解决\n\n**问题描述（具体情况）：** \n\n1. 问题发生的前置情况描述\n2. 预期效果（应该是什么样）\n3. 实际效果（实际是什么样）\n\n**操作步骤：** \n\n1. \n2. \n3. \n\n**图片或视频（弹窗照片和问题视频需要拍摄整个屏幕，尤其是要包含右上角的精确到秒的时间）** \n\n![a5fb6d7cfaa67d927489e13453c33083.jpg](/uploads/311c88c96c9b4e234c4536a551a2cb1f/a5fb6d7cfaa67d927489e13453c33083.jpg){width=800 height=600}\n\n\\\n**日志（主页-日志-下载）** \n\n[report_20261204_08_47_51.zip](/uploads/5125a77e9c68649c7c5b10ce742ee80c/report_20261204_08_47_51.zip)\n\n\\\n\\\n**推测原因（非必填）**",
+      "state": "closed",
+      "labels": [
+        "Bugs-不是问题"
+      ],
+      "created_at": "2026-12-04T09:43:39.840+08:00",
+      "updated_at": "2026-12-04T10:52:45.089+08:00",
+      "closed_at": "2026-12-04T10:52:45.085+08:00",
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20853",
+      "user_notes_count": 4
+    },
+    {
+      "iid": 20852,
+      "title": "其他",
+      "description": "用户标识: lbh \n\n 事件时间: 2026-12-04 09:37:25.397 \n\n 事件类型: User Report \n\n 事件描述:  \n\n 事件来源: 用户\n\n[report_20261204_09_37_25.7z](/uploads/ae5fb57b6f65e6e65ad8bbc6e638a0c4/report_20261204_09_37_25.7z)",
+      "state": "closed",
+      "labels": [
+        "bug"
+      ],
+      "created_at": "2026-12-04T09:39:12.271+08:00",
+      "updated_at": "2026-12-04T09:40:16.649+08:00",
+      "closed_at": "2026-12-04T09:40:16.527+08:00",
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20852",
+      "user_notes_count": 0
+    },
+    {
+      "iid": 20850,
+      "title": "【需求】信捷PLC适配",
+      "description": "使用信捷PLC控制 CAN通讯的关节模组",
+      "state": "opened",
+      "labels": [
+        "1-产品需求"
+      ],
+      "created_at": "2026-12-04T08:57:01.883+08:00",
+      "updated_at": "2026-12-04T08:58:00.470+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20850",
+      "user_notes_count": 0
+    },
+    {
+      "iid": 20849,
+      "title": "【EIP】【I10】【EDS文件】加载EDS文件后与机器人无法适配",
+      "description": "# 测试需求提报模板\n\n> 请需求提报人按实际情况填写；不涉及的内容可填写\"不适用\"。测试方法及具体操作步骤由测试部评估后制定。\n\n## 标题格式\n\n`【测试需求】【项目/机型】【测试类型】需求简述`\n\n示例：`【测试需求】【G系列】【关节温升】G系列关节额定负载温升验证`\n\n## 一、基本信息\n\n1.  提报部门：售后服务部\n2.  提报人：叶新杰\n3.  期望完成时间：本月\n4.  紧急程度：P3\n- [ ] P0 紧急　\n- [ ] P1 高　\n- [ ]  P2 中　\n- [ ]  P3 低\n5.  需求来源：\n- [ ] 新品导入\n- [ ] 版本变更\n- [1] 客户问题\n- [ ] ECR/ECN\n- [ ] 质量改善\n- [ ] 其他：\n\n## 二、被测对象信息\n\n1.  测试对象：\n- [ ] 机械臂\n- [1] 控制柜　\n- [ ] 示教器\n- [ ] 关节模组\n- [ ] 传感器\n- [ ] 夹爪\n- [ ] 其他：*勾选后需要填写具体测试对象*\n2. 产品型号：\n\n3. 样机数量及SN/批次：\n\n4. 硬件版本：\n\n5. 软件/ARCS版本：\n\n6. 固件版本：\n\n7. 样机状态：\n\n- [ ] 新样机\n- [ ] 工程样机\n- [ ] 量产样机\n- [ ] 返修机\n- [ ] 其他：\n\n## 三、测试需求\n\n**测试目的 / 需求背景：客户反馈咱们的EIP通信1.0.0版本的EDS文件加载后无法与机器人适配使用\n\n*说明为什么需要测试，希望解决什么问题或确认什么内容。希望能知道EIP适配后的正常使用现象\n\n\n**测试内容 / 关注指标：**\n\n1.  \n2.  \n3.  \n\n**期望结果 / 判定标准：**\n\n*填写目标数值、允许范围或需要对比的数据；暂无明确标准时，请说明希望获取的数据。*\n\n\n\n**测试类型：**\n\n- [ ] 功能　\n- [ ] 性能　\n- [ ] 精度\n- [ ] 负载/力矩\n- [ ] 温升\n- [ ] 振动/噪声\n- [ ] 可靠性/寿命\n- [1] 通信/接口\n- [ ] 安全\n- [ ] 问题复现\n- [ ] 其他：\n\n## 四、测试条件（按需填写）\n\n1.  运行工况：\n- [1] 任意\n- [ ] 空载\n- [ ] 额定负载\n- [ ] 最大负载\n- [ ] 指定工况：*填写具体测试需求工况*\n2.  安装方式/姿态：\n- [1] 任意\n- [ ] 地装\n- [ ] 侧装\n- [ ] 吊装\n- [ ] 台架\n- [ ] 其他：*填写具体需求*\n3.  运行速度：\n- [1] 任意\n- [ ] 满速\n- [ ] 其他：*填写具体需求速度*\n4.  运行轨迹：\n- [1] 任意\n- [ ] 老化\n- [ ] 门型\n- [ ] 阈值轨迹\n- [ ] 其他：*填写具体轨迹需求*\n4.  环境条件：\n- [1] 常温：\n- [ ] 其他：温度          ℃； 湿度         %RH\n5.  供电条件：\n- [ ] AC110V\n- [1] AC220V　\n- [ ] AC380V　\n- [ ] DC24V\n- [ ] DC48V\n- [ ] 其他：*填写具体需求*\n6.  配套设备/工装/特殊要求：\n\n## 五、问题复现信息（问题复现类需求填写）\n\n1.  问题现象：\n2.  复现条件及操作步骤：\n    1.  \n    2.  \n    3.  \n3.  复现情况：\n- [ ] 必现 \n- [ ] 偶发（约           %）\n- [ ] 暂无法复现\n4.  预期效果：\n5.  实际效果：\n6.  日志/图片/视频/问题单链接：\n\n## 六、交付要求\n\n1.  是否需要测试报告：\n- [ ] 正式报告　\n- [ ] 内部简版结论\n- [1] 不需要\n2.  是否需要原始数据：\n- [ ] 是\n- [1] 否\n3.  报告用途：\n- [ ] 内部评审　\n- [ ] 版本发布　\n- [ ] ECR/ECN　\n- [1] 客户交付\n- [ ] 质量存档\n- [ ]  其他：\n## 七、测试部评审（测试部填写）\n\n1.  评审结论：\n- [ ] 接受　\n- [ ] 补充信息后接受　\n- [ ] 暂缓\n- [ ] 不接受  原因：\n2.  是否需要制定/更新测试方案：\n- [ ] 是 \n- [1] 否\n3.  测试资源：\n- [1] 现有资源满足　\n- [ ] 需要工装/设备　具体需求：      工装设备准备时间：\n- [ ] 需要外协  \n\t\t具体需求：  \n\t\t外协对接部门：   \n\t\t外协对接人员：\n\t\t预计完成时间：\n4.  需要其他部门配合\n- [1] 否\n- [ ] 需要  \n\t\t需求部门： \n\t\t协助人员：\n5.  测试负责人：\n6.  样机预计到位时间：\n7.  需求方需配合事项：\n8.  计划测试完成时间：\n9.  备注：\n\n## 八、测试结果（测试部填写）\n\n1.  测试结果：\n- [ ] 通过\n- [ ] 不通过\n- [ ] 部分通过（存在测试问题）\n- [ ] 仅输出数据/摸底结论\n2. 测试报告/记录：\n\n3. 遗留问题及责任人：\n\n   *问题描述+tr连接+@解决人*\n\n   \n\n4. 是否需要复测：\n- [ ] 是\n- [1] 否\n5.  需求状态：\n- [ ] 待评审　\n- [ ] 待补充　\n- [ ] 待样机/资源　\n- [ ] 测试中　\n- [ ] 待整改\n- [ ] 已完成\n- [ ] 暂缓\n\n------------------------------------------------------------------------\n\n## 填写说明\n\n-   需求方重点说明：**测什么、为什么测、希望达到什么结果、在什么条件下测**。\n-   不要求需求方编写完整测试方法和测试操作步骤，具体方案由测试部制定。\n-   力矩、温升、关节、控制柜、机械臂等专项测试，请填写与本次需求相关的测试条件和指标，不适用项可不填。\n-   P0/P1/P2/P3用于表达需求优先级，不代表测试完成承诺；最终排期以测试部评审确认为准。\n-   请尽量附上规格书、图纸、客户要求、问题单、日志、图片或视频，便于测试部快速评估。",
+      "state": "opened",
+      "labels": [
+        "1-测试需求",
+        "客户反馈"
+      ],
+      "created_at": "2026-12-04T08:18:26.732+08:00",
+      "updated_at": "2026-12-04T11:08:58.815+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20849",
+      "user_notes_count": 1
+    },
+    {
+      "iid": 20848,
+      "title": "【机械臂运行速度异常】【功能模块】机械臂运行正常，但速度缓慢",
+      "description": "_软件bug使用此模板_  \n\n**标题格式：【项目（如果有）】【BUG】【功能模块】问题描述**<br>    \n\n**版本及样机信息（此处可以直接上传关于界面图片和固件界面图片）**      \n\n1. 软件版本：![664bef975d79a98cfb4b7fc1963550b6](/uploads/c6aa50b1ef215f06a9143bb97a399fa3/664bef975d79a98cfb4b7fc1963550b6.jpg){width=450 height=600}        \n2. 固件版本：![d46751052e13911854502c4ead2e6cfe](/uploads/90309eaa61b45b1a46be36ea00e4d6b8/d46751052e13911854502c4ead2e6cfe.jpg){width=801 height=600}  \n3. 机械臂类型：    \n4. 控制柜类型： \n\n**是否必现（如果偶现需标明出现次数）** <br>否\n\n   出现  5 次  以上\n\n**使用场景描述：** <br>   \n   作业场景为取放料，机械臂偶发程序正常运行，但机械臂移动速度接近于零\n**期望解决的时间（时间解决时间请参考里程碑）：** <br>    \n- [ ] 正常版本迭代<br>  \n- [ ] 0.28.5版本解决<br> \n- [ ] 0.29.2版本解决<br> \n- [ ] 0.31.0版本解决<br> \n- [ ] 年 月 日之前解决<br> \n\n**问题描述（具体情况）：**  <br>  \n\n1. 问题发生的前置情况描述         \n2. 预期效果（应该是什么样）       \n3. 实际效果（实际是什么样）      \n \n**操作步骤：** <br>\n\n1.    \n2.    \n3.    \n\n\n**图片或视频（弹窗照片和问题视频需要拍摄整个屏幕，尤其是要包含右上角的精确到秒的时间）** <br>    \n   <br> ![97c5e86e666cf1384bf9e9bb5bce026e](/uploads/4f8280772f783eacde59683d3e1ab83c/97c5e86e666cf1384bf9e9bb5bce026e.mp4)\n**日志（主页-日志-下载）** <br>     \n   <br> [report_20261203_08_32_11.zip](/uploads/8f7fdd0df074526d3f0c94d2cd0b282c/report_20261203_08_32_11.zip)\n**推测原因（非必填）** <br>\n   <br>日志是我在复现后拍急停然后下载的，感觉像是内部的运动参数被限制了",
+      "state": "opened",
+      "labels": [
+        "bug",
+        "概率性出现",
+        "运动功能"
+      ],
+      "created_at": "2026-12-04T08:06:43.556+08:00",
+      "updated_at": "2026-12-08T16:02:06.513+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20848",
+      "user_notes_count": 4
+    },
+    {
+      "iid": 20847,
+      "title": "G35 0869 外置PHY底座丢帧",
+      "description": "![0C9EF7B5-7098-43d7-B576-C02825253BA1](/uploads/913068c7cac51486e47bb8202c60c4cc/0C9EF7B5-7098-43d7-B576-C02825253BA1.png){width=900 height=552}![A1527020-7B30-422b-A970-1037741268B8](/uploads/d95aef26fc7064ad5ccb24c778134c37/A1527020-7B30-422b-A970-1037741268B8.png){width=900 height=552}",
+      "state": "opened",
+      "labels": [
+        "bug",
+        "硬件模块",
+        "网络"
+      ],
+      "created_at": "2026-12-03T19:07:49.772+08:00",
+      "updated_at": "2026-12-03T19:16:31.329+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20847",
+      "user_notes_count": 2
+    },
+    {
+      "iid": 20846,
+      "title": "【BUG】aubo_control 内存泄漏",
+      "description": "**\\[Memory Leak\\] aubo_contro RSS 持续增长：空载约 0.38～0.42 GB/min**\n\n**版本及样机信息（此处可以直接上传关于界面图片和固件界面图片）**\n\n1. 固件版本：agx工控机\n2. 机械臂类型：无\n3. 控制柜类型：\n\n**是否必现（如果偶现需标明出现次数）**\n\n是\n\n**问题描述：**\n\naubo_control在空机（不接机械臂、不启动 AGVC）状态下 RSS 持续增长，约 0.38 GB/min。\n\n- 开机 3 分钟：2.19 GB；\n- 开机 5.5 分钟：2.9 GB；\n- 开机 20.8 分钟：8.93 GB。\n\n重启后不启动 AGVC，每 30 秒执行 ps -o rss= -C aubo_control 采样，RSS 单调上涨。\n\n【ps / after】 2026-12-02 06:19:13 1838 aubo_control 3.0 27.8 17923500 2026-12-02 06:20:53 1838 aubo_control 3.1 28.8 18578860\n\n【top】 2026-12-02 06:24:36 1838 root 20 0 19.2g 19.1g 67572 S 5.9 31.1 2:22.89 aubo_control 2026-12-02 06:25:54 1838 root 20 0 19.7g 19.6g 61428 S 6.9 31.9 2:28.13 aubo_control 2026-12-02 06:26:51 1838 root 20 0 20.0g 19.9g 61428 S 5.3 32.3 2:31.63 aubo_control\n\n【free -b】 FREE Mem: 65895903232 25044791296 28488445952 4945543168 12362665984 35203387392 FREE Mem: 65895903232 25622990848 27839913984 4945543168 12432998400 34624368640",
+      "state": "opened",
+      "labels": [
+        "硬件模块"
+      ],
+      "created_at": "2026-12-03T18:24:37.904+08:00",
+      "updated_at": "2026-12-04T10:49:01.983+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20846",
+      "user_notes_count": 4
+    },
+    {
+      "iid": 20845,
+      "title": "【BUG】【5.0.0-alpaha31】【力控装配】运行程序会节点卡住报错",
+      "description": "版本：5.0.0-alpaha31\n\n现象：运行程序会节点卡住报错\n\n![2faa5e600a9b6ed83c2e1df351a95dbe](/uploads/8c6dc81eeccc96392c1e74953d8c9e9c/2faa5e600a9b6ed83c2e1df351a95dbe.jpg){width=800 height=600}\n\n[cb_N10520_20261203181527.7z](/uploads/a6fe88fb078c9b2bdf89b2b569753e24/cb_N10520_20261203181527.7z)",
+      "state": "opened",
+      "labels": [
+        "bug",
+        "力控功能"
+      ],
+      "created_at": "2026-12-03T18:18:13.401+08:00",
+      "updated_at": "2026-12-03T22:10:55.784+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20845",
+      "user_notes_count": 2
+    },
+    {
+      "iid": 20844,
+      "title": "【洪腾】【长沙阿尔伯特】轨迹规划失败，目标速度超限",
+      "description": "软件版本：0.31.1-rc.56\n\n![34b944b9cbea533f3a00a67411bcf623.jpg](/uploads/8a7d78ffcc837149b00742909f813ac7/34b944b9cbea533f3a00a67411bcf623.jpg){width=338 height=600}\n\n日志：\n\n[report_20261203_17_20_33.zip](/uploads/a573bf3f0dbfcca8d97f80bd2435d1c8/report_20261203_17_20_33.zip)",
+      "state": "opened",
+      "labels": [
+        "0-算法原因",
+        "轨迹规划",
+        "问题_0.31.1"
+      ],
+      "created_at": "2026-12-03T17:35:55.335+08:00",
+      "updated_at": "2026-12-07T12:18:40.414+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20844",
+      "user_notes_count": 13
+    },
+    {
+      "iid": 20843,
+      "title": "【奥太】：摆动设置了方向角，然后把运行速度减慢以后设置的方向角好像不生效了",
+      "description": "",
+      "state": "opened",
+      "labels": [
+        "Fixed",
+        "bug",
+        "客户反馈",
+        "待确认"
+      ],
+      "created_at": "2026-12-03T16:19:16.134+08:00",
+      "updated_at": "2026-12-08T10:05:00.827+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20843",
+      "user_notes_count": 8
+    },
+    {
+      "iid": 20842,
+      "title": "A10双臂机械臂无法进入拖动示教模式",
+      "description": "arcs版本：5.0.0-alpha.31\n\n固件版本：1.1.15-rc.20\n\n设备类型：iS(CE)+A10\n\n问题：A10双臂机械臂无法进入拖动示教模式，无法进行拖动示教。\n\n@miaoqishan \n\n日志：\n\n[log_1203.zip](/uploads/29c0aa4db959f366681ab3f7761a562d/log_1203.zip)",
+      "state": "opened",
+      "labels": [
+        "bug",
+        "拖动",
+        "测试人：谈笑天"
+      ],
+      "created_at": "2026-12-03T15:07:05.283+08:00",
+      "updated_at": "2026-12-03T15:07:49.522+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20842",
+      "user_notes_count": 0
+    },
+    {
+      "iid": 20841,
+      "title": "【测试需求】测试不同jerk对节拍的影响",
+      "description": "",
+      "state": "closed",
+      "labels": [
+        "1-测试需求"
+      ],
+      "created_at": "2026-12-03T15:05:43.804+08:00",
+      "updated_at": "2026-12-04T17:10:59.008+08:00",
+      "closed_at": "2026-12-04T17:10:58.863+08:00",
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20841",
+      "user_notes_count": 1
+    },
+    {
+      "iid": 20840,
+      "title": "【bug】【外部轴】移动到此处、设置路点时，未包含外部轴数据",
+      "description": "",
+      "state": "closed",
+      "labels": [
+        "bug"
+      ],
+      "created_at": "2026-12-03T13:52:32.890+08:00",
+      "updated_at": "2026-12-03T15:35:33.969+08:00",
+      "closed_at": "2026-12-03T15:35:33.966+08:00",
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20840",
+      "user_notes_count": 1
+    },
+    {
+      "iid": 20839,
+      "title": "【工博士】算法崩溃，软件自动重启",
+      "description": "![image](/uploads/53d166146da7b4991279de64d6d2d5c6/image.png){width=900 height=403}\n![image](/uploads/f43b324d7998103be8c9fc52f1774e76/image.png){width=900 height=403}\n[report_20261128_15_42_04.7z](/uploads/ebdc2530b64de18e650853d01ca93619/report_20261128_15_42_04.7z)",
+      "state": "opened",
+      "labels": [
+        "0-算法原因",
+        "Fixed",
+        "崩溃",
+        "测试人：张旭"
+      ],
+      "created_at": "2026-12-03T13:43:04.481+08:00",
+      "updated_at": "2026-12-03T14:12:19.465+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20839",
+      "user_notes_count": 5
+    },
+    {
+      "iid": 20838,
+      "title": "末端485接口引脚定义，UI界面与手册引脚定义描述方式不同，容易引发误会，建议统一",
+      "description": "- 末端485接口引脚定义，软件UI界面与手册引脚定义描述方式不同\n- 手册描述目标为机械臂末端485引脚（公头），同时手册标注存在错误，2个通信引脚都描述为485A\n- 软件UI描述为母头的航插线\n- 可参考图片\n- ![021e5e2c714d6dbedb46ce8545f762ed](/uploads/03e14020be22815d6b66ba1baf020e5e/021e5e2c714d6dbedb46ce8545f762ed.png){width=900 height=434}",
+      "state": "opened",
+      "labels": [
+        "0-用户手册",
+        "Docs-待更新",
+        "● Reqa-通过"
+      ],
+      "created_at": "2026-12-03T13:42:48.489+08:00",
+      "updated_at": "2026-12-04T16:26:35.449+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20838",
+      "user_notes_count": 8
+    },
+    {
+      "iid": 20837,
+      "title": "【0.31.0-rc109】【RightHand Robotics 驱动程序与 AUBO 控制器之间的通信问题】",
+      "description": "_非常严重需要紧急解决的问题，使用此模板_ <br>  \n\n**标题格式：【紧急】【项目（如果有）】【BUG】【功能模块】问题描述**<br>   \n\n**严重/紧急程度说明:**<br>   \n\n<br>   \n\n**需要解决的时间:**<br>  \n\n  年  月  日上午/下午之前解决<br>  \n\n**版本及样机信息（此处可以直接上传关于界面图片和固件界面图片）**      \n\n1. 软件版本：0.31.0-rc109        \n2. 固件版本：   \n3. 机械臂类型：AUBO iS10    \n4. 控制柜类型： \n\n**是否必现（如果偶现需标明出现次数）**<br>\n\n出现  次\n\n**问题描述（具体情况）：** <br>  \n\n1. [AUBO_RH_Robotics_通信记录_中文版.html](/uploads/a6cf1b2754313e3587b927bfac9197a5/AUBO_RH_Robotics_通信记录_中文版.html)    \n 客户的详细配置以及测试的过程以及相关问题，均整理在html文件中\n**操作步骤：** <br>\n\n1.    \n2.    \n3.    \n\n\n**图片或视频（弹窗照片和问题视频需要拍摄整个屏幕，尤其是要包含右上角的精确到秒的时间）**<br>    \n   \n**日志（主页-日志-下载）** <br>     \n[ENG-1529_aubo_traffic_20261202.tar.gz](/uploads/594f3c1a01b2a58fc9a1f557254d8f3a/ENG-1529_aubo_traffic_20261202.tar.gz)\n日志以及相关视频请查收\n**推测原因（非必填）**<br>\n客户想要确认的核心问题：\n1. 关于伺服模式 3 的参数配置\n对于在伺服模式 3 下，以 200 Hz 频率发送预先规划好的关节目标位置数据流（Pre-planned Joint Targets），贵方是否有推荐的控制器参数设置，或者 servoJoint 接口的其他参数配置建议？\n\n2. 关于 lookahead_time 和 gain 参数的作用\n在当前软件版本的伺服模式 3 下，lookahead_time 和 gain 参数是否实际生效？\n\n在伺服模式 2 下，我方曾针对相同的运动分别测试以下参数组合：gain：200、500、1000；lookahead_time：0.1 s、0.03 s。\n\n希望贵方确认上述两个参数在当前伺服模式 3 下的具体作用及其对运动性能的影响。\n\n3. 关于伺服模式 3 的缓冲区机制及控制延迟\n伺服模式 3 的缓冲区具体如何处理接收到的目标位置数据？该缓冲区仅用于引入延迟，还是也会对目标数据进行滤波处理？\n\n另外，目前测得的约 45 ms 控制延迟是否属于固定延迟？该延迟是否可以通过参数进行调整？\n\n4. 关于 iS10 的关节加速度和 Jerk 推荐值\n在负载为 2 kg 的情况下，对于 iS10 机器人连续运行，贵方建议将关节加速度和 Jerk 分别限制在什么范围内？\n\n目前，通过 getLimitJointMaxAccelerations 接口读取到的关节最大加速度为：\n\n20.9, 20.9, 20.0, 22.7, 20.0, 20.0 rad/s²\n但我方在现有技术文档中没有找到关于 Jerk（加加速度）的限制参数或相关说明。因此，希望贵方提供适用于该负载条件下的关节加速度和 Jerk 规划建议，以确保机器人能够长期、稳定地连续运行。\n\n5. 关于 ARCS 软件版本\n目前使用的 ARCS 版本为 0.31.0-rc.109。请问该版本是否适合上述应用场景？贵方是否建议升级至其他版本，以获得更好的运动控制性能或稳定性？\n/label ~\"critical\"",
+      "state": "closed",
+      "labels": [
+        "1-idea/question",
+        "1-关键问题",
+        "伺服问题",
+        "客户反馈",
+        "性能",
+        "正常现象",
+        "问题_0.31.0"
+      ],
+      "created_at": "2026-12-03T13:11:25.202+08:00",
+      "updated_at": "2026-12-03T14:05:39.232+08:00",
+      "closed_at": "2026-12-03T14:05:39.071+08:00",
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20837",
+      "user_notes_count": 6
+    },
+    {
+      "iid": 20836,
+      "title": "加载大工程文件-会报timeout of 30000ms",
+      "description": "app：1.0.0 alpha.15\n\narcs版本：5.0.0 alpha.31\n\n[report_20261203_11_26_31.zip](/uploads/53c56fc2c941b6d5dee8ab832c9fac61/report_20261203_11_26_31.zip)\n\n[program.zip](/uploads/442a075782f7d2ff9ed34e65cb909b23/program.zip)\n\n[agvc-plugin-0.1.1.zip](/uploads/d30de82ea51d712a6ff450d56737c686/agvc-plugin-0.1.1.zip) 加载的插件\n\n![张旭分享的视频7.mp4](/uploads/19146e0fa99d53f2e817eef583c5fb24/%E5%BC%A0%E6%97%AD%E5%88%86%E4%BA%AB%E7%9A%84%E8%A7%86%E9%A2%917.mp4){width=\"864\" height=\"544\"}",
+      "state": "opened",
+      "labels": [
+        "0-web_scope",
+        "bug",
+        "性能"
+      ],
+      "created_at": "2026-12-03T11:34:52.251+08:00",
+      "updated_at": "2026-12-03T20:01:34.117+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20836",
+      "user_notes_count": 9
+    },
+    {
+      "iid": 20835,
+      "title": "大工程文件加载卡顿",
+      "description": "app版本：1.0.0 alpha.15 \n\narcs版本：5.0.0 alpha.31\n\n[aubostudio_20261203.log](/uploads/572e83c76aaf94e47fdd0118caf17586/aubostudio_20261203.log)\n\n[program.zip](/uploads/5621e85674e9b6e6ffac7c5677133e42/program.zip)\n\nprogram里的main文件\n\n1、往下滑动的时候因文件过大会产生卡顿情况\n\n2、大工程文件加载好以后，清除App后台重新链接控制柜进入的时候特别卡，点击编程是一直卡顿状态，有时候还会把加载好的工程文件丢失（偶现一次）\n\n![张旭分享的视频6.mp4](/uploads/99f61de592487436d9cedeba4593cb50/%E5%BC%A0%E6%97%AD%E5%88%86%E4%BA%AB%E7%9A%84%E8%A7%86%E9%A2%916.mp4){width=864 height=544}",
+      "state": "opened",
+      "labels": [
+        "0-web_scope",
+        "bug",
+        "性能"
+      ],
+      "created_at": "2026-12-03T10:50:17.243+08:00",
+      "updated_at": "2026-12-08T16:04:55.003+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20835",
+      "user_notes_count": 0
+    },
+    {
+      "iid": 20834,
+      "title": "【南通通机】【BUG】【0.32.3-rc.28】切换版本后program内文件夹工程的脚本打开失败",
+      "description": "arcs版本：0.32.3-rc.28\n\n问题：切换版本后program内文件夹工程的脚本打开失败，\n\n![image.png](/uploads/dcc3db68afb638a1eb0a64783bf56c62/image.png){width=772 height=600}\n\n日志：\n\nhttp://git.aubo-robotics.cn:8001/-/project/602/uploads/94d4067288acecb657d4df7ba7e461c5/report_20261129_11_45_52.zip",
+      "state": "opened",
+      "labels": [
+        "bug",
+        "版本问题",
+        "编程"
+      ],
+      "created_at": "2026-12-03T10:46:17.782+08:00",
+      "updated_at": "2026-12-09T10:57:20.296+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20834",
+      "user_notes_count": 5
+    },
+    {
+      "iid": 20833,
+      "title": "【bug】【无线】主页界面程序状态更新滞后",
+      "description": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20642#note_914036",
+      "state": "opened",
+      "labels": [
+        "Fixed",
+        "bug",
+        "confirmed",
+        "wireless",
+        "主页",
+        "测试人：李博涵"
+      ],
+      "created_at": "2026-12-03T10:23:47.213+08:00",
+      "updated_at": "2026-12-09T09:57:41.416+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20833",
+      "user_notes_count": 7
+    },
+    {
+      "iid": 20832,
+      "title": "【硬件适配】新C控制柜（防油污版）| CB-C(IPX4)",
+      "description": "新硬件适配（机械臂、控制器）使用此模板\n\n**标题: 【硬件适配】设备型号及名称**\n\n@lw @gaoshiqi @haoshuai @liuqilin @wangyu @zhangjing @liuke @jiawen @zhanghb @liuke \n\n---\n填写和更新内容时，需提供数据或截图，并附源文件链接\n\n【产品信息】\n\n1. 型号：CB-C(IPX4) \n\n2. 产品特点：\n\n    1. 基于C控制柜改制，外置风扇与散热片，防护等级：IPX4 \n    2. 无线版本与有线版本共用一个型号CB-C(IPX4) ，通过序列号和版本区分 \n  \n\n3. 序列号规格、规格书\n   ![image](/uploads/7737eb3c4f2e1b42f6fca33f3080a0ca/image.png){width=900 height=279}\n  \n【产品规格书】填写连接或截图\n   https://alidocs.dingtalk.com/i/nodes/YQBnd5ExVEwL2p4dF0R3rbBQ8yeZqMmz?utm_scene=team_space&iframeQuery=sheet_range%3Ds2_0_10_0_1\n\n【描述文件】填写链接 @luxin \n\n【软件适配】 @luxin \n\n- [ ] 软件更新序列号适配规则\n- [ ] 软件支持版本：填写发布版本号\n- [ ] 固件支持版本：填写固件发布版本号\n\n【测试情况】填写测试验收情况 @liuke \n\n* [ ] 型号及名称确认\n* [ ] 测试基本硬件功能（固件升级、IO、按键等）",
+      "state": "closed",
+      "labels": [
+        "0-new_hardware",
+        "新C柜",
+        "软件无需处理"
+      ],
+      "created_at": "2026-12-02T18:58:57.504+08:00",
+      "updated_at": "2026-12-03T23:39:15.208+08:00",
+      "closed_at": "2026-12-03T23:39:15.205+08:00",
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20832",
+      "user_notes_count": 2
+    },
+    {
+      "iid": 20831,
+      "title": "【天玛】现场上位机0.32.3-rc.29脚本里面对配置位置变量赋值后执行移动报错",
+      "description": "客户现场更新版本到0.32.3-rc.29版本，测试增加脚本判断当前位置并根据z方向范围对配置位置变量赋值，之后执行移动指令，发现坐标值赋值正常，坐标范围也合理，执行移动指令会报错，时间在下午16：59左右，后面更改上位机版本到0.31.1-rc.77版本程序没有改动，执行运行正常，附件是日志和报错信息，有时间受累看下情况，谢谢[report_20261202_17_12_51.zip](/uploads/0a8aebf758b517e14f950175147f25b9/report_20261202_17_12_51.zip)\n\n![报错照片](/uploads/44f3e21c414f5795937e3ee75898a93e/报错照片.jpg){width=451 height=600}\n\n![视频情况](/uploads/5701721dfebd91c277ac55e8b4c30548/视频情况.mp4){width=338 height=600}",
+      "state": "opened",
+      "labels": [
+        "bug",
+        "客户反馈",
+        "版本问题"
+      ],
+      "created_at": "2026-12-02T18:37:40.333+08:00",
+      "updated_at": "2026-12-02T18:38:25.132+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20831",
+      "user_notes_count": 0
+    },
+    {
+      "iid": 20830,
+      "title": "arcs编程-更改了方法名称，在调用节点中，名字没有正常进行变更。",
+      "description": "app版本：1.0.0 alpha.15\n\narcs版本：5.0.0 alpha.31\n\n[aubostudio_20261202.log](/uploads/b4d0b52cf8644046ff4d63c8db4f5b3d/aubostudio_20261202.log)\n\n![张旭分享的视频5.mp4](/uploads/6f564d019b36a5faed04306412048171/%E5%BC%A0%E6%97%AD%E5%88%86%E4%BA%AB%E7%9A%84%E8%A7%86%E9%A2%915.mp4){width=864 height=544}",
+      "state": "opened",
+      "labels": [
+        "0-web_scope",
+        "bug",
+        "编程"
+      ],
+      "created_at": "2026-12-02T18:29:40.720+08:00",
+      "updated_at": "2026-12-03T16:40:00.047+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20830",
+      "user_notes_count": 0
+    },
+    {
+      "iid": 20829,
+      "title": "arcs编程-模块跟方法到达了99个以后，还能再添加。没有做限制。",
+      "description": "app版本：1.0.0 alpha.15\n\narcs版本：5.0.0 alpha.31\n\n[default_2\\_模块 1.mod](/uploads/2964180033dc83d2a1265a2bfc7ebe16/default_2_%E6%A8%A1%E5%9D%97_1.mod)\n\n[default_2.ins](/uploads/512ed7f81324711bc0cef1d8cf9a18be/default_2.ins)\n\n![张旭分享的视频4.mp4](/uploads/386a2c3f2decba5df9a69b607f7f6438/%E5%BC%A0%E6%97%AD%E5%88%86%E4%BA%AB%E7%9A%84%E8%A7%86%E9%A2%914.mp4)\n\n![image.png](/uploads/acfb6494166a66d91de2e0ea1129421b/image.png){width=900 height=443}",
+      "state": "opened",
+      "labels": [
+        "0-web_scope",
+        "bug",
+        "编程"
+      ],
+      "created_at": "2026-12-02T18:27:02.238+08:00",
+      "updated_at": "2026-12-03T16:46:16.556+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20829",
+      "user_notes_count": 5
+    },
+    {
+      "iid": 20828,
+      "title": "arcs编程-文件夹节点更改为进入，目前还是下拉",
+      "description": "app版本：1.0.0 alpha.15\n\narcs版本：5.0.0 alpha.31\n\n图1现状：\n\n![image.png](/uploads/820f894978ce8e8a1b1f0aba7962099b/image.png){width=900 height=558}\n\n图2：原型\n\n![image.png](/uploads/f7b4b4e603b592aa61e9de126fcbaa2c/image.png){width=900 height=443}\n\n两个问题：\n\n1、点击文件夹节点-右侧应出现进入文件夹、进入文件夹后-右侧展示 返回主程序\n\n2、目前还是展示为编程、应改为程序",
+      "state": "opened",
+      "labels": [
+        "0-web_scope",
+        "bug",
+        "界面优化",
+        "编程"
+      ],
+      "created_at": "2026-12-02T18:19:49.413+08:00",
+      "updated_at": "2026-12-07T14:09:08.722+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20828",
+      "user_notes_count": 1
+    },
+    {
+      "iid": 20827,
+      "title": "arcs编程-调用子程序跟模块页面-排列展示错误",
+      "description": "app版本：1.0.0 alpha.15\n\narcs版本：5.0.0 alpha.31\n\n图1图2是现状\n\n![image.png](/uploads/bc38912d4768aad668ade0de1cfc00c8/image.png){width=900 height=565}\n\n![image.png](/uploads/35a55fc4864ad4f9dd8eada687198e78/image.png){width=900 height=568}\n\n两个问题：\n\n1、调用子程序跟模块页面-ui错误 需左右展示，目前是上下展示。\n\n2、模块\\>方法 ui展示错误。联级选择器需更改为分组下拉选择器\n\n原型：\n\n![image.png](/uploads/3a9419d445091b25ef1df7c528ad848a/image.png){width=900 height=443}",
+      "state": "opened",
+      "labels": [
+        "0-web_scope",
+        "bug"
+      ],
+      "created_at": "2026-12-02T18:15:06.314+08:00",
+      "updated_at": "2026-12-02T18:15:06.314+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20827",
+      "user_notes_count": 0
+    },
+    {
+      "iid": 20826,
+      "title": "arcs编程-使用半径交融ui应左侧展示",
+      "description": "app版本：1.0.0 alpha.15\n\narcs版本：5.0.0 alpha.31\n\n![image.png](/uploads/445407df96a809e8ab052f441f482f48/image.png){width=900 height=525}\n\n三个问题：\n\n1、在坐标系下方展示 使用半径交融\n\n2、使用关节角需要在底部抑制栏右侧展示\n\n3、重置按钮不存在\n\n原型：\n\n![image.png](/uploads/550c2ba5395ae73481296f01ff0cc6e1/image.png){width=900 height=567}",
+      "state": "opened",
+      "labels": [
+        "0-web_scope",
+        "bug",
+        "界面优化"
+      ],
+      "created_at": "2026-12-02T18:08:48.627+08:00",
+      "updated_at": "2026-12-02T18:09:34.874+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20826",
+      "user_notes_count": 0
+    },
+    {
+      "iid": 20825,
+      "title": "arcs编程-在搜索栏中进行搜索，底部操作栏弹窗被抬起",
+      "description": "app版本：1.0.0 alpha.15\n\narcs版本：5.0.0 alpha.31\n\n![cd1dbed1a5b3822dab9960752ffceee7.png](/uploads/adf9af2f2bebc396157d3583dda2b42b/cd1dbed1a5b3822dab9960752ffceee7.png){width=900 height=506}",
+      "state": "opened",
+      "labels": [
+        "0-web_scope",
+        "bug"
+      ],
+      "created_at": "2026-12-02T18:05:07.006+08:00",
+      "updated_at": "2026-12-04T09:33:23.778+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20825",
+      "user_notes_count": 1
+    },
+    {
+      "iid": 20824,
+      "title": "Arcs编程-配置文件里机器人序列号没有写入",
+      "description": "app版本：1.0.0 alpha.15\n\narcs版本：5.0.0 alpha.31\n\n[aubostudio_20261202.log](/uploads/a1c145a0d73665eaa6960de81d7fecea/aubostudio_20261202.log)\n\nreport_20261202_17_39_18.zip\n\n操作步骤：未上电时去编程文件 保存一个文件；然后点击编程文件，机器人序列号没有写入（未上电的时候我看机器人的信息-序列号也是不展示的、所以我重新上电后、序列号出来了，但是没有写入配置文件。后续再次进行保存文件、也没有同步展示出来）\n\n![张旭分享的视频3.mp4](/uploads/58d45d7f5416ea73d1323b54780f4aad/%E5%BC%A0%E6%97%AD%E5%88%86%E4%BA%AB%E7%9A%84%E8%A7%86%E9%A2%913.mp4){width=864 height=544}",
+      "state": "opened",
+      "labels": [
+        "0-web_scope",
+        "bug",
+        "编程"
+      ],
+      "created_at": "2026-12-02T18:01:31.813+08:00",
+      "updated_at": "2026-12-02T18:02:27.858+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20824",
+      "user_notes_count": 0
+    },
+    {
+      "iid": 20823,
+      "title": "Arcs编程-保存文件成功后顶部未出现 “保存成功”吐司",
+      "description": "app版本：1.0.0 alpha.15\n\narcs版本：5.0.0 alpha.31\n\n![张旭分享的视频2.mp4](/uploads/a4335bc0a020742e54e16adfe07b5d8a/%E5%BC%A0%E6%97%AD%E5%88%86%E4%BA%AB%E7%9A%84%E8%A7%86%E9%A2%912.mp4){width=864 height=544}\n\n原型：\n\n![image.png](/uploads/e70f6f27f99639fc79dc85b1ba53e1fb/image.png){width=508 height=600}",
+      "state": "opened",
+      "labels": [
+        "0-web_scope",
+        "bug"
+      ],
+      "created_at": "2026-12-02T17:57:29.138+08:00",
+      "updated_at": "2026-12-02T17:57:29.138+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20823",
+      "user_notes_count": 0
+    },
+    {
+      "iid": 20822,
+      "title": "arcs编程-模板栏-节点名称显示不全",
+      "description": "app版本：1.0.0 alpha.15\n\narcs版本：5.0.0 alpha.31\n\n![image.png](/uploads/12a2d30b308916933575d8d0ade20026/image.png){width=900 height=559}",
+      "state": "opened",
+      "labels": [
+        "0-web_scope",
+        "Fixed",
+        "bug",
+        "编程"
+      ],
+      "created_at": "2026-12-02T17:52:59.237+08:00",
+      "updated_at": "2026-12-04T16:25:08.123+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20822",
+      "user_notes_count": 1
+    },
+    {
+      "iid": 20821,
+      "title": "Arcs编程页面-基础栏特别紧凑，与原型不符",
+      "description": "app版本：1.0.0 alpha.15\n\narcs版本：5.0.0 alpha.31\n\n图1：现状\n\n![519718c0a83af50296dac632f4b7c3f5.png](/uploads/1149ce5d8c67105bfd96e7e801fcba51/519718c0a83af50296dac632f4b7c3f5.png){width=900 height=571}\n\n图2：原型\n\n![image.png](/uploads/95d8993dac5c71c5d871e34261f552c4/image.png){width=842 height=583}",
+      "state": "opened",
+      "labels": [
+        "0-web_scope",
+        "Fixed",
+        "bug"
+      ],
+      "created_at": "2026-12-02T17:48:49.195+08:00",
+      "updated_at": "2026-12-07T13:55:45.576+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20821",
+      "user_notes_count": 1
+    },
+    {
+      "iid": 20820,
+      "title": "Arcs编程页面-保存文件展示错误；页面中没有Untitled_1文件，保存的时候展示会覆盖",
+      "description": "app版本：1.0.0 alpha.15\n\narcs版本：5.0.0 alpha.31\n\n[aubostudio_20261202.log](/uploads/7b533a0ae0822cebeef947ad91abafb0/aubostudio_20261202.log)\n\nreport_20261202_17_39_18.zip\n\n![张旭分享的视频1.mp4](/uploads/3223db145a2d79396e546f5e98be89aa/%E5%BC%A0%E6%97%AD%E5%88%86%E4%BA%AB%E7%9A%84%E8%A7%86%E9%A2%911.mp4){width=864 height=544}",
+      "state": "opened",
+      "labels": [
+        "0-web_scope",
+        "bug"
+      ],
+      "created_at": "2026-12-02T17:43:55.850+08:00",
+      "updated_at": "2026-12-02T17:45:31.446+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20820",
+      "user_notes_count": 0
+    },
+    {
+      "iid": 20819,
+      "title": "【南通通机】【安全立方体】设置安全立方体速度出现异常",
+      "description": "现场版本0.31.1-rc63\n设置安全立方体后，实际运行速度与安全立方体设置的速度不符合\n\n![eac20437712a040fa899d61b9a8d8ad9](/uploads/302120bdf16f8aaadf9ce491eac83353/eac20437712a040fa899d61b9a8d8ad9.mp4){width=338 height=600}![37d8e494eebb7791456587f800b6212c](/uploads/cbb6ae1686f535d3f5ad7d38a877c9a3/37d8e494eebb7791456587f800b6212c.mp4){width=338 height=600}",
+      "state": "opened",
+      "labels": [
+        "bug",
+        "客户反馈",
+        "问题_0.31.1"
+      ],
+      "created_at": "2026-12-02T17:32:43.384+08:00",
+      "updated_at": "2026-12-03T18:15:18.767+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20819",
+      "user_notes_count": 4
+    },
+    {
+      "iid": 20818,
+      "title": "夹爪节点与夹爪插件差异化",
+      "description": "[report_20261201_16_10_19.7z](/uploads/0a5509ef36b42ba013680608b9227e35/report_20261201_16_10_19.7z)\n图1为夹爪插件：夹爪不会初始化，不会重新上使能。\n![mmexport1796197738492](/uploads/2a58ad3a398f70254f08d2201cd5f4ac/mmexport1796197738492.jpg){width=338 height=600}\n图2为夹爪节点：夹爪每次启动程序都会给夹爪重新上使能，夹爪之前夹的物料会因重新上使能而掉落。\n![7B034E62-C08C-460b-9C53-E9171FB85040](/uploads/94c35319c8fc7519ab0df4a87dde469a/7B034E62-C08C-460b-9C53-E9171FB85040.png){width=900 height=466}\n钧舵夹爪在使用夹爪节点与夹爪插件控制时存在差异化，因之前夹爪插件存在通讯异常中断的情况，苏彦业苏工让改为使用夹爪节点，现改为夹爪节点后无法满足客户使用实际情况。",
+      "state": "opened",
+      "labels": [
+        "bug"
+      ],
+      "created_at": "2026-12-02T16:02:27.912+08:00",
+      "updated_at": "2026-12-03T15:10:34.470+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20818",
+      "user_notes_count": 5
+    },
+    {
+      "iid": 20817,
+      "title": "上海思来设备 每次重新加载程序 相对于变量点偏移指令反复高亮提示无效 需人工点击后恢复",
+      "description": "![64a9c3cfe15a5a17cae94798b2340210](/uploads/210d9f74388088a93fa1539c0434f42d/64a9c3cfe15a5a17cae94798b2340210.jpg){width=451 height=600}![4cb673d63989971bc4fa4da5a8f10253](/uploads/6591b6d20d31361092299097ec816303/4cb673d63989971bc4fa4da5a8f10253.mp4){width=338 height=600}![d19eedacffb05aa1dcfeda16ccea898a](/uploads/7392e9ee4ab4ccd1b434303c261c6b8f/d19eedacffb05aa1dcfeda16ccea898a.jpg){width=800 height=600}![698be1c7d83c42e0410516185bc64a1b](/uploads/3df02cf5487d55ed75e77268bffcb1c5/698be1c7d83c42e0410516185bc64a1b.jpg){width=451 height=600}[report_20261202_11_25_38.zip](/uploads/509ee292d6a5e95698dfe1117f3aefa8/report_20261202_11_25_38.zip)\n如图片 客户说未进行修改变量点前后显示格式发生变化 是否是这个原因导致",
+      "state": "opened",
+      "labels": [
+        "客户反馈",
+        "待确认",
+        "编程"
+      ],
+      "created_at": "2026-12-02T12:51:02.213+08:00",
+      "updated_at": "2026-12-04T15:49:59.540+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20817",
+      "user_notes_count": 6
+    },
+    {
+      "iid": 20816,
+      "title": "鑫精诚力控插件增配量程需求",
+      "description": "1、现场需求：客户现场原本使用的是XJC-6F-H28-Q-1000N-20N型号的鑫精诚外置力控传感器，后续由于客户现场力控应用条件变更委托鑫精诚力控厂商将该型号的量程由-1000N~20N调整至-1000N~+1000N，而力控插件上显示的该型号的量程仍为-25N~+25N，客户方面提出需求，可以提供现场同款力控传感器，要求将插件的量程也跟随硬件变更-1000N~+1000N。\n2、现场上位机版本：![c7d33c1ed671d268816b2299d447d135](/uploads/64843141a7c401687ccc2d4c6cc3a54e/c7d33c1ed671d268816b2299d447d135.jpg){width=338 height=600}\n3、现场力控插件版本：![591598ce779ea083fce0cfd7f12b5b6c](/uploads/da8f6c18827c10e7b50fa2b6ed16b9ff/591598ce779ea083fce0cfd7f12b5b6c.jpg){width=338 height=600}",
+      "state": "closed",
+      "labels": [
+        "1-产品需求",
+        "● Reqt-功能改进",
+        "力控功能",
+        "客户反馈"
+      ],
+      "created_at": "2026-12-02T12:04:11.214+08:00",
+      "updated_at": "2026-12-03T10:18:10.887+08:00",
+      "closed_at": "2026-12-03T10:18:10.648+08:00",
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20816",
+      "user_notes_count": 13
+    },
+    {
+      "iid": 20815,
+      "title": "【无线】配置加载时需要校验安全参数是否发生变化后再决定是否下电",
+      "description": "- 现有逻辑：加载配置文件时，不管安全参数是否发生变化都会下电\n- 优化逻辑：校验当前得配置文件中得安全参数对比上个配置文件得安装参数是否发生改变，改变了才提示用户下电\n\n![image](/uploads/d6f27217f589155b45df332af11a50d7/image.png){width=900 height=464}",
+      "state": "opened",
+      "labels": [
+        "0-web_scope",
+        "wireless",
+        "● Reqt-功能改进",
+        "待优化"
+      ],
+      "created_at": "2026-12-02T11:02:47.968+08:00",
+      "updated_at": "2026-12-02T11:03:30.297+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20815",
+      "user_notes_count": 0
+    },
+    {
+      "iid": 20814,
+      "title": "【G50】【0002】测试问题汇总",
+      "description": "",
+      "state": "opened",
+      "labels": [],
+      "created_at": "2026-12-02T10:49:14.192+08:00",
+      "updated_at": "2026-12-08T15:28:30.968+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20814",
+      "user_notes_count": 14
+    },
+    {
+      "iid": 20813,
+      "title": "【BUG】【1.1.16-rc.18】机械臂运行自动上下电+老化58次后，偶现报没有找到网卡，接口板断连",
+      "description": "arcs版本：0.32.1-rc.49\n\n固件版本：1.1.16-rc.18\n\n设备类型：iS控制柜+iS10\n\n问题：机械臂运行自动上下电+老化58次后，偶现报没有找到网卡，接口板断连\n\n日志：\n\n[report_20261130_13_46_02.zip](/uploads/234d16b9b1b99393f061c2ffcfb3e1d7/report_20261130_13_46_02.zip)\n\n![image.png](/uploads/98ebb5e75059f6703ed3f6c696127d5b/image.png){width=900 height=588}",
+      "state": "opened",
+      "labels": [
+        "bug",
+        "日志",
+        "概率性出现",
+        "网络"
+      ],
+      "created_at": "2026-12-02T10:48:08.196+08:00",
+      "updated_at": "2026-12-02T21:00:58.569+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20813",
+      "user_notes_count": 1
+    },
+    {
+      "iid": 20812,
+      "title": "【天玛】现场更新版本到0.32.3-rc.29版本运行程序力控节点报错",
+      "description": "客户现场使用0.32.3-rc.22版本测试力控功能运行程序节点正常，但是有程序修改后自动保存情况以及子程序调用有未定义的情况，也提交过问题说明，可以更新版本解决，更新到0.32.3-rc.29后在运行程序力控节点会报错，切回原来版本运行正常，附件是日志和提示截图，时间在12月01号下午15：35左右。有时间受累看下情况，谢谢[report_20261202_09_27_34.zip](/uploads/61e804a9540d48f9027516cb7fa54a65/report_20261202_09_27_34.zip)\n\n![报错截图](/uploads/ddcde7c5cfee8706cd68fe7961d2d527/报错截图.png){width=900 height=359}",
+      "state": "opened",
+      "labels": [
+        "bug",
+        "力控功能",
+        "客户反馈",
+        "版本问题"
+      ],
+      "created_at": "2026-12-02T10:14:44.465+08:00",
+      "updated_at": "2026-12-02T10:17:05.206+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20812",
+      "user_notes_count": 1
+    },
+    {
+      "iid": 20811,
+      "title": "【需求】iS控制柜一柜双臂控制适配",
+      "description": "iS控制柜增加两路机械臂电源，控制柜上下电机械臂时需分别控制两路电源",
+      "state": "opened",
+      "labels": [
+        "0-new_hardware",
+        "1-产品需求",
+        "● Reqt-新增功能"
+      ],
+      "created_at": "2026-12-02T10:06:10.482+08:00",
+      "updated_at": "2026-12-02T10:07:14.079+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20811",
+      "user_notes_count": 0
+    },
+    {
+      "iid": 20810,
+      "title": "【BUG】【1.1.16-rc.18】【iS10】机械臂自动上电时报减速器端绝对编码器异常",
+      "description": "arcs版本：0.32.1-rc.49\n\n固件版本：1.1.16-rc.18\n\n设备类型：iS控制柜+iS10\n\n问题：自动上下电跑完 184 次，第 185 次上电时 Joint2 报减速器端绝对编码器异常（+多圈数据错误），机械臂上电失败；重启控制器后再跑，Joint2 又报一次多圈数据错误，脚本重启后跑 6 次，第 7 次上电时 Joint1 报减速器端绝对编码器异常，再次上电失败；版本使用1.1.15-rc.22运行一万次未出现此问题\n\n日志：\n\n[aubo_control.log](/uploads/f21f5ac8efee0a1ada5c1c4824e180e1/aubo_control.log)\n\n![8eaa669d86e1c610dde9d6903b629f41bd0a27e8bbb659aeda97be40e30aa250.png](/uploads/f9c33ce4ea80ef0cd9018b9719156d5f/8eaa669d86e1c610dde9d6903b629f41bd0a27e8bbb659aeda97be40e30aa250.png){width=\"900\" height=\"416\"}\n\n![3cb3c766a22e82ef0238d2f194a78999f5a803ef6684682aae139a362c795c9a.png](/uploads/6cb413051395027afc35eaad630ea9df/3cb3c766a22e82ef0238d2f194a78999f5a803ef6684682aae139a362c795c9a.png){width=\"900\" height=\"416\"}",
+      "state": "opened",
+      "labels": [
+        "0-aubo_control",
+        "bug",
+        "● Bugs-待开发确认"
+      ],
+      "created_at": "2026-12-02T09:45:02.103+08:00",
+      "updated_at": "2026-12-09T14:55:26.194+08:00",
+      "closed_at": null,
+      "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20810",
+      "user_notes_count": 8
+    }
+  ]
+}

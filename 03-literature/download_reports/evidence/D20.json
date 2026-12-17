@@ -1,0 +1,213 @@
+{
+ "id": "D20",
+ "checked": "2026-12-07T02:33:09+00:00",
+ "events": [
+  [
+   "https://doi.org/10.15607/rss.2021.xvii.015",
+   "首页题名或作者未自动匹配 Robotics: Science and Systems 2021\nHeld Virtually, July 12–16, 2021 \u0000\u0000\u0000\nII. RELATED WORK\nAs trajectory generation i"
+  ],
+  [
+   "https://arxiv.org/pdf/2105.04830",
+   "OK"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Jerk-limited Real-time Trajectory Generation with Arbitrary Target States"
+  ],
+  "author": [
+   {
+    "given": "Lars",
+    "family": "Berscheid",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Torsten",
+    "family": "Kroeger",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.15607/rss.2021.xvii.015",
+  "published-online": {
+   "date-parts": [
+    [
+     2021,
+     7,
+     12
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2021,
+     7,
+     12
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     7,
+     12
+    ]
+   ]
+  },
+  "container-title": [
+   "Robotics: Science and Systems XVII"
+  ],
+  "type": "proceedings-article",
+  "publisher": "Robotics: Science and Systems Foundation",
+  "URL": "https://doi.org/10.15607/rss.2021.xvii.015"
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W3161094920",
+  "title": "Jerk-limited Real-time Trajectory Generation with Arbitrary Target States",
+  "publication_year": 2021,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5017931343",
+     "display_name": "Lars Berscheid",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1129-8407",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1129-8407"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Lars Berscheid",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5018921223",
+     "display_name": "Torsten Kröger",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9831-3384",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9831-3384"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I102335020",
+      "display_name": "Karlsruhe Institute of Technology",
+      "ror": "https://ror.org/04t3en479",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I102335020",
+       "https://openalex.org/I1305996414"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Torsten Kroeger",
+    "raw_affiliation_strings": [
+     "Karlsruhe Institute of Technology"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Karlsruhe Institute of Technology",
+      "institution_ids": [
+       "https://openalex.org/I102335020"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.15607/rss.2021.xvii.015",
+   "doi": "https://doi.org/10.15607/rss.2021.xvii.015",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.15607/rss.2021.xvii.015",
+   "pdf_url": "https://doi.org/10.15607/rss.2021.xvii.015",
+   "source": {
+    "id": "https://openalex.org/S4306420803",
+    "display_name": "Robotics: Science and Systems",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Robotics: Science and Systems XVII",
+   "raw_type": "proceedings-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://doi.org/10.15607/rss.2021.xvii.015",
+   "publishedVersion"
+  ],
+  [
+   "https://arxiv.org/pdf/2105.04830",
+   "submittedVersion"
+  ],
+  [
+   "https://arxiv.org/pdf/2105.04830",
+   "版本待核"
+  ],
+  [
+   "https://arxiv.org/pdf/2105.04830",
+   "版本待核"
+  ],
+  [
+   "https://arxiv.org/pdf/2105.04830",
+   "版本待核"
+  ]
+ ],
+ "path": "papers/D-dynamics/D20_2021_berscheid_JerkLimitedRealTimeTrajectoryGeneration_6a91d1f5.pdf",
+ "sha256": "6a91d1f505e7b842ca25f50df3f54e0ff6c8a43525a2ae4800a6b74cd62d3cff",
+ "size": 241901,
+ "pages": 9,
+ "downloaded": "2026-12-07T02:33:49+00:00",
+ "version": "arXiv",
+ "url": "https://arxiv.org/pdf/2105.04830",
+ "source": "https://arxiv.org/pdf/2105.04830"
+}

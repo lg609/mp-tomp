@@ -1,0 +1,272 @@
+{
+ "id": "E07",
+ "checked": "2026-12-07T02:43:57+00:00",
+ "events": [
+  [
+   "https://www.mdpi.com/2075-1702/13/7/542/pdf?version=1750665853",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://doi.org/10.3390/machines13070542",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "A Scoping Review of Energy Consumption in Industrial Robotics"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0009-0002-0990-7509",
+    "authenticated-orcid": false,
+    "given": "Johannes",
+    "family": "Muru",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Electrical Power Engineering and Mechatronics, Tallinn University of Technology, 19086 Tallinn, Estonia"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-8035-3970",
+    "authenticated-orcid": false,
+    "given": "Anton",
+    "family": "Rassõlkin",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Electrical Power Engineering and Mechatronics, Tallinn University of Technology, 19086 Tallinn, Estonia"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.3390/machines13070542",
+  "published-online": {
+   "date-parts": [
+    [
+     2025,
+     6,
+     23
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     6,
+     23
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     6,
+     23
+    ]
+   ]
+  },
+  "container-title": [
+   "Machines"
+  ],
+  "volume": "13",
+  "issue": "7",
+  "page": "542",
+  "type": "journal-article",
+  "publisher": "MDPI AG",
+  "URL": "https://doi.org/10.3390/machines13070542",
+  "link": [
+   {
+    "URL": "https://www.mdpi.com/2075-1702/13/7/542/pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W4411558044",
+  "title": "A Scoping Review of Energy Consumption in Industrial Robotics",
+  "publication_year": 2025,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5118598351",
+     "display_name": "Johannes Muru",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0002-0990-7509",
+     "observed_orcids": [
+      "https://orcid.org/0009-0002-0990-7509"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I111112146",
+      "display_name": "Tallinn University of Technology",
+      "ror": "https://ror.org/0443cwa12",
+      "country_code": "EE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I111112146"
+      ]
+     }
+    ],
+    "countries": [
+     "EE"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/visualization",
+      "display_name": "Visualization"
+     }
+    ],
+    "raw_author_name": "Johannes Muru",
+    "raw_affiliation_strings": [
+     "Department of Electrical Power Engineering and Mechatronics, Tallinn University of Technology, 19086 Tallinn, Estonia"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0002-0990-7509",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electrical Power Engineering and Mechatronics, Tallinn University of Technology, 19086 Tallinn, Estonia",
+      "institution_ids": [
+       "https://openalex.org/I111112146"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5083774037",
+     "display_name": "Anton Rassõlkin",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-8035-3970",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-8035-3970"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I111112146",
+      "display_name": "Tallinn University of Technology",
+      "ror": "https://ror.org/0443cwa12",
+      "country_code": "EE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I111112146"
+      ]
+     }
+    ],
+    "countries": [
+     "EE"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/supervision",
+      "display_name": "Supervision"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Anton Rassõlkin",
+    "raw_affiliation_strings": [
+     "Department of Electrical Power Engineering and Mechatronics, Tallinn University of Technology, 19086 Tallinn, Estonia"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-8035-3970",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electrical Power Engineering and Mechatronics, Tallinn University of Technology, 19086 Tallinn, Estonia",
+      "institution_ids": [
+       "https://openalex.org/I111112146"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.3390/machines13070542",
+   "doi": "https://doi.org/10.3390/machines13070542",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/machines13070542",
+   "pdf_url": "https://www.mdpi.com/2075-1702/13/7/542/pdf?version=1750665853",
+   "source": {
+    "id": "https://openalex.org/S4210219839",
+    "display_name": "Machines",
+    "issn_l": "2075-1702",
+    "issn": [
+     "2075-1702"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "norway-1",
+     "poland-20",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Machines",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://www.mdpi.com/2075-1702/13/7/542/pdf?version=1750665853",
+   "publishedVersion"
+  ]
+ ]
+}

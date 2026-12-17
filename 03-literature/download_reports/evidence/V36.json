@@ -1,0 +1,433 @@
+{
+ "id": "V36",
+ "checked": "2026-12-07T02:41:50+00:00",
+ "events": [
+  [
+   "https://downloads.hindawi.com/journals/sv/2015/952708.pdf",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://doi.org/10.1155/2015/952708",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=Optimal+trajectory+planning+and+linear+velocity+feedback+control+of+a+flexible+piezoelectric+manipulator+for+vibration+suppression&rows=5",
+ "record": {
+  "title": [
+   "Optimal Trajectory Planning and Linear Velocity Feedback Control of a Flexible Piezoelectric Manipulator for Vibration Suppression"
+  ],
+  "author": [
+   {
+    "given": "Junqiang",
+    "family": "Lou",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Zhejiang Provincial Key Lab of Part Rolling Technology, College of Mechanical Engineering and Mechanics, Ningbo University, Ningbo 315211, China"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Yanding",
+    "family": "Wei",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "China Key Laboratory of Advanced Manufacturing Technology of Zhejiang Province, School of Mechanical Engineering, Zhejiang University, Hangzhou 310027, China"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Guoping",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Zhejiang Provincial Key Lab of Part Rolling Technology, College of Mechanical Engineering and Mechanics, Ningbo University, Ningbo 315211, China"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Yiling",
+    "family": "Yang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "China Key Laboratory of Advanced Manufacturing Technology of Zhejiang Province, School of Mechanical Engineering, Zhejiang University, Hangzhou 310027, China"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Fengran",
+    "family": "Xie",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "China Key Laboratory of Advanced Manufacturing Technology of Zhejiang Province, School of Mechanical Engineering, Zhejiang University, Hangzhou 310027, China"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1155/2015/952708",
+  "published-print": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "container-title": [
+   "Shock and Vibration"
+  ],
+  "volume": "2015",
+  "page": "1-11",
+  "type": "journal-article",
+  "publisher": "Wiley",
+  "URL": "https://doi.org/10.1155/2015/952708",
+  "link": [
+   {
+    "URL": "http://downloads.hindawi.com/journals/sv/2015/952708.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "http://downloads.hindawi.com/journals/sv/2015/952708.xml",
+    "content-type": "application/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "http://downloads.hindawi.com/journals/sv/2015/952708.pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W1768130450",
+  "title": "Optimal Trajectory Planning and Linear Velocity Feedback Control of a Flexible Piezoelectric Manipulator for Vibration Suppression",
+  "publication_year": 2015,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5055321805",
+     "display_name": "Junqiang Lou",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-8970-8472",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-8970-8472"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I109935558",
+      "display_name": "Ningbo University",
+      "ror": "https://ror.org/03et85d35",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I109935558"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Junqiang Lou",
+    "raw_affiliation_strings": [
+     "Zhejiang Provincial Key Lab of Part Rolling Technology, College of Mechanical Engineering and Mechanics, Ningbo University, Ningbo 315211, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Zhejiang Provincial Key Lab of Part Rolling Technology, College of Mechanical Engineering and Mechanics, Ningbo University, Ningbo 315211, China",
+      "institution_ids": [
+       "https://openalex.org/I109935558"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5071924677",
+     "display_name": "Yanding Wei",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7792-870X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7792-870X",
+      "https://orcid.org/0009-0004-0510-1502"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I76130692",
+      "display_name": "Zhejiang University",
+      "ror": "https://ror.org/00a2xv884",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I76130692"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yanding Wei",
+    "raw_affiliation_strings": [
+     "China Key Laboratory of Advanced Manufacturing Technology of Zhejiang Province, School of Mechanical Engineering, Zhejiang University, Hangzhou 310027, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "China Key Laboratory of Advanced Manufacturing Technology of Zhejiang Province, School of Mechanical Engineering, Zhejiang University, Hangzhou 310027, China",
+      "institution_ids": [
+       "https://openalex.org/I76130692"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Guoping Li",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I109935558",
+      "display_name": "Ningbo University",
+      "ror": "https://ror.org/03et85d35",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I109935558"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Guoping Li",
+    "raw_affiliation_strings": [
+     "Zhejiang Provincial Key Lab of Part Rolling Technology, College of Mechanical Engineering and Mechanics, Ningbo University, Ningbo 315211, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Zhejiang Provincial Key Lab of Part Rolling Technology, College of Mechanical Engineering and Mechanics, Ningbo University, Ningbo 315211, China",
+      "institution_ids": [
+       "https://openalex.org/I109935558"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5028003079",
+     "display_name": "Yiling Yang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9771-850X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9771-850X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I76130692",
+      "display_name": "Zhejiang University",
+      "ror": "https://ror.org/00a2xv884",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I76130692"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yiling Yang",
+    "raw_affiliation_strings": [
+     "China Key Laboratory of Advanced Manufacturing Technology of Zhejiang Province, School of Mechanical Engineering, Zhejiang University, Hangzhou 310027, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "China Key Laboratory of Advanced Manufacturing Technology of Zhejiang Province, School of Mechanical Engineering, Zhejiang University, Hangzhou 310027, China",
+      "institution_ids": [
+       "https://openalex.org/I76130692"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5088882068",
+     "display_name": "Fengran Xie",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3947-2916",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3947-2916"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I76130692",
+      "display_name": "Zhejiang University",
+      "ror": "https://ror.org/00a2xv884",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I76130692"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Fengran Xie",
+    "raw_affiliation_strings": [
+     "China Key Laboratory of Advanced Manufacturing Technology of Zhejiang Province, School of Mechanical Engineering, Zhejiang University, Hangzhou 310027, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "China Key Laboratory of Advanced Manufacturing Technology of Zhejiang Province, School of Mechanical Engineering, Zhejiang University, Hangzhou 310027, China",
+      "institution_ids": [
+       "https://openalex.org/I76130692"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1155/2015/952708",
+   "doi": "https://doi.org/10.1155/2015/952708",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1155/2015/952708",
+   "pdf_url": "https://downloads.hindawi.com/journals/sv/2015/952708.pdf",
+   "source": {
+    "id": "https://openalex.org/S153381426",
+    "display_name": "Shock and Vibration",
+    "issn_l": "1070-9622",
+    "issn": [
+     "1070-9622",
+     "1875-9203"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-c",
+     "jufo-1",
+     "ki-jl-1",
+     "norway-1",
+     "poland-70",
+     "russia-white-list-2"
+    ],
+    "host_organization": "https://openalex.org/P4310319869",
+    "host_organization_name": "Hindawi Publishing Corporation",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319869",
+     "https://openalex.org/P4310320595"
+    ],
+    "host_organization_lineage_names": [
+     "Hindawi Publishing Corporation",
+     "Wiley"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Shock and Vibration",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://downloads.hindawi.com/journals/sv/2015/952708.pdf",
+   "publishedVersion"
+  ]
+ ]
+}

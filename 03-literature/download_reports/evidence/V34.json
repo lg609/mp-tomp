@@ -1,0 +1,392 @@
+{
+ "id": "V34",
+ "checked": "2026-12-07T02:41:44+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1109/tmech.2018.2835830",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=Time-optimal+freeform+S-curve+profile+under+positioning+error+and+robustness+constraints&rows=5",
+ "record": {
+  "title": [
+   "Time-Optimal Freeform S-Curve Profile Under Positioning Error and Robustness Constraints"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-9638-9636",
+    "authenticated-orcid": false,
+    "given": "Youdun",
+    "family": "Bai",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xin",
+    "family": "Chen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-7141-7968",
+    "authenticated-orcid": false,
+    "given": "Han",
+    "family": "Sun",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-1927-1209",
+    "authenticated-orcid": false,
+    "given": "Zhijun",
+    "family": "Yang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/tmech.2018.2835830",
+  "published-print": {
+   "date-parts": [
+    [
+     2018,
+     8
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2018,
+     8
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     8
+    ]
+   ]
+  },
+  "container-title": [
+   "IEEE/ASME Transactions on Mechatronics"
+  ],
+  "volume": "23",
+  "issue": "4",
+  "page": "1993-2003",
+  "type": "journal-article",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "URL": "https://doi.org/10.1109/tmech.2018.2835830",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/3516/8436089/08359076.pdf?arnumber=8359076",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2803994153",
+  "title": "Time-Optimal Freeform S-Curve Profile Under Positioning Error and Robustness Constraints",
+  "publication_year": 2018,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5073696710",
+     "display_name": "Youdun Bai",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9638-9636",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9638-9636"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I139024713",
+      "display_name": "Guangdong University of Technology",
+      "ror": "https://ror.org/04azbjn80",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I139024713"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210098034",
+      "display_name": "Key Laboratory of Guangdong Province",
+      "ror": "https://ror.org/00swtqp09",
+      "country_code": "CN",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I4210098034"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Youdun Bai",
+    "raw_affiliation_strings": [
+     "Guangdong Provincial Key Laboratory of Micro-Nano manufacturing Technology and Equipment, Guangdong University of Technology, Guangzhou, China"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-9638-9636",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Guangdong Provincial Key Laboratory of Micro-Nano manufacturing Technology and Equipment, Guangdong University of Technology, Guangzhou, China",
+      "institution_ids": [
+       "https://openalex.org/I139024713",
+       "https://openalex.org/I4210098034"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5100363117",
+     "display_name": "Xin Chen",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1990-2058",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1990-2058",
+      "https://orcid.org/0009-0000-3196-0918",
+      "https://orcid.org/0009-0004-9472-4970",
+      "https://orcid.org/0009-0003-5485-2903"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I139024713",
+      "display_name": "Guangdong University of Technology",
+      "ror": "https://ror.org/04azbjn80",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I139024713"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210098034",
+      "display_name": "Key Laboratory of Guangdong Province",
+      "ror": "https://ror.org/00swtqp09",
+      "country_code": "CN",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I4210098034"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Xin Chen",
+    "raw_affiliation_strings": [
+     "Guangdong Provincial Key Laboratory of Micro-Nano manufacturing Technology and Equipment, Guangdong University of Technology, Guangzhou, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Guangdong Provincial Key Laboratory of Micro-Nano manufacturing Technology and Equipment, Guangdong University of Technology, Guangzhou, China",
+      "institution_ids": [
+       "https://openalex.org/I139024713",
+       "https://openalex.org/I4210098034"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5064109200",
+     "display_name": "Han Sun",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7141-7968",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7141-7968"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I139024713",
+      "display_name": "Guangdong University of Technology",
+      "ror": "https://ror.org/04azbjn80",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I139024713"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210098034",
+      "display_name": "Key Laboratory of Guangdong Province",
+      "ror": "https://ror.org/00swtqp09",
+      "country_code": "CN",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I4210098034"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Han Sun",
+    "raw_affiliation_strings": [
+     "Guangdong Provincial Key Laboratory of Micro-Nano manufacturing Technology and Equipment, Guangdong University of Technology, Guangzhou, China"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-7141-7968",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Guangdong Provincial Key Laboratory of Micro-Nano manufacturing Technology and Equipment, Guangdong University of Technology, Guangzhou, China",
+      "institution_ids": [
+       "https://openalex.org/I139024713",
+       "https://openalex.org/I4210098034"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5066914548",
+     "display_name": "Zhijun Yang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1927-1209",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1927-1209"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I139024713",
+      "display_name": "Guangdong University of Technology",
+      "ror": "https://ror.org/04azbjn80",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I139024713"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210098034",
+      "display_name": "Key Laboratory of Guangdong Province",
+      "ror": "https://ror.org/00swtqp09",
+      "country_code": "CN",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I4210098034"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Zhijun Yang",
+    "raw_affiliation_strings": [
+     "Guangdong Provincial Key Laboratory of Micro-Nano manufacturing Technology and Equipment, Guangdong University of Technology, Guangzhou, China"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-1927-1209",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Guangdong Provincial Key Laboratory of Micro-Nano manufacturing Technology and Equipment, Guangdong University of Technology, Guangzhou, China",
+      "institution_ids": [
+       "https://openalex.org/I139024713",
+       "https://openalex.org/I4210098034"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/tmech.2018.2835830",
+   "doi": "https://doi.org/10.1109/tmech.2018.2835830",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/tmech.2018.2835830",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S13961689",
+    "display_name": "IEEE/ASME Transactions on Mechatronics",
+    "issn_l": "1083-4435",
+    "issn": [
+     "1083-4435",
+     "1941-014X"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "jufo-3",
+     "norway-2",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE/ASME Transactions on Mechatronics",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

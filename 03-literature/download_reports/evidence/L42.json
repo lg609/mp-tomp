@@ -1,0 +1,199 @@
+{
+ "id": "L42",
+ "checked": "2026-12-07T02:51:11+00:00",
+ "events": [
+  [
+   "Crossref",
+   "题名或著录不确定，停止自动映射"
+  ],
+  [
+   "https://doi.org/10.1002/rob.4620080405",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1002/rob.4620080405?fields=title,openAccessPdf",
+   "HTTP Error 404: Not Found"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 1,
+ "search": "https://api.crossref.org/works?query.title=Numerical+calculation+of+the+base+inertial+parameters+of+robots&rows=5",
+ "record": {
+  "title": [
+   "Numerical calculation of the base inertial parameters of robots"
+  ],
+  "author": [
+   {
+    "given": "M.",
+    "family": "Gautier",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1002/rob.4620080405",
+  "published-print": {
+   "date-parts": [
+    [
+     1991,
+     8
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2007,
+     3,
+     13
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     1991,
+     8
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     1991,
+     8
+    ]
+   ]
+  },
+  "container-title": [
+   "Journal of Robotic Systems"
+  ],
+  "volume": "8",
+  "issue": "4",
+  "page": "485-506",
+  "type": "journal-article",
+  "publisher": "Wiley",
+  "URL": "https://doi.org/10.1002/rob.4620080405",
+  "link": [
+   {
+    "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1002%2Frob.4620080405",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/rob.4620080405",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "manual": "按原线索的作者、年度或出版入口消歧，采用完整出版题名。",
+ "openalex": {
+  "id": "https://openalex.org/W2169017219",
+  "title": "Numerical calculation of the base inertial parameters of robots",
+  "publication_year": 1991,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5101665387",
+     "display_name": "Maxime Gautier",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3927-0054",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3927-0054"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1294671590",
+      "display_name": "Centre National de la Recherche Scientifique",
+      "ror": "https://ror.org/02feahw73",
+      "country_code": "FR",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I1294671590"
+      ]
+     }
+    ],
+    "countries": [
+     "FR"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "M. Gautier",
+    "raw_affiliation_strings": [
+     "Laboratoire d'Automatique de Nantes URA C.N.R.S. 823 E.N.S.M. 1 Rue de la Noë, 44072 Nantes CEDEX, France",
+     "Laboratoire d'Automatique de Nantes URA C.N.R.S. 823 E.N.S.M. 1 Rue de la Noë, 44072 Nantes CEDEX, France"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Laboratoire d'Automatique de Nantes URA C.N.R.S. 823 E.N.S.M. 1 Rue de la Noë, 44072 Nantes CEDEX, France",
+      "institution_ids": [
+       "https://openalex.org/I1294671590"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Laboratoire d'Automatique de Nantes URA C.N.R.S. 823 E.N.S.M. 1 Rue de la Noë, 44072 Nantes CEDEX, France",
+      "institution_ids": [
+       "https://openalex.org/I1294671590"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1002/rob.4620080405",
+   "doi": "https://doi.org/10.1002/rob.4620080405",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1002/rob.4620080405",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S6068926",
+    "display_name": "Journal of Robotic Systems",
+    "issn_l": "0741-2223",
+    "issn": [
+     "0741-2223",
+     "1097-4563"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core"
+    ],
+    "host_organization": "https://openalex.org/P4310320595",
+    "host_organization_name": "Wiley",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320595"
+    ],
+    "host_organization_lineage_names": [
+     "Wiley"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of Robotic Systems",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

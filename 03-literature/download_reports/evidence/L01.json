@@ -1,0 +1,364 @@
+{
+ "id": "L01",
+ "checked": "2026-12-07T02:35:27+00:00",
+ "events": [
+  [
+   "https://www.annualreviews.org/content/journals/10.1146/annurev-control-061523-102310?crawler=true&mimetype=application/pdf",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://doi.org/10.1146/annurev-control-061523-102310",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Robot Model Identification and Learning: A Modern Perspective"
+  ],
+  "author": [
+   {
+    "given": "Taeyoon",
+    "family": "Lee",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "1Naver Labs, Seongnam, South Korea; email: ty-lee@naverlabs.com, jaewoon.kwon@naverlabs.com"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jaewoon",
+    "family": "Kwon",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "1Naver Labs, Seongnam, South Korea; email: ty-lee@naverlabs.com, jaewoon.kwon@naverlabs.com"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Patrick M.",
+    "family": "Wensing",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "2Department of Aerospace and Mechanical Engineering, University of Notre Dame, Notre Dame, Indiana, USA; email: pwensing@nd.edu"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Frank C.",
+    "family": "Park",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "3Department of Mechanical Engineering, Seoul National University, Seoul, South Korea; email: fcp@snu.ac.kr"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1146/annurev-control-061523-102310",
+  "published-print": {
+   "date-parts": [
+    [
+     2024,
+     7,
+     10
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     7,
+     10
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     7,
+     10
+    ]
+   ]
+  },
+  "container-title": [
+   "Annual Review of Control, Robotics, and Autonomous Systems"
+  ],
+  "volume": "7",
+  "issue": "1",
+  "page": "311-334",
+  "type": "journal-article",
+  "publisher": "Annual Reviews",
+  "URL": "https://doi.org/10.1146/annurev-control-061523-102310",
+  "link": [
+   {
+    "URL": "https://www.annualreviews.org/content/journals/10.1146/annurev-control-061523-102310?crawler=true&mimetype=application/pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W4387802985",
+  "title": "Robot Model Identification and Learning: A Modern Perspective",
+  "publication_year": 2023,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5102867268",
+     "display_name": "Taeyoon Lee",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4240-2767",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4240-2767"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I60922564",
+      "display_name": "Naver (South Korea)",
+      "ror": "https://ror.org/04nzrnx83",
+      "country_code": "KR",
+      "type": "company",
+      "lineage": [
+       "https://openalex.org/I60922564"
+      ]
+     }
+    ],
+    "countries": [
+     "KR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Taeyoon Lee",
+    "raw_affiliation_strings": [
+     "1Naver Labs, Seongnam, South Korea; email: ty-lee@naverlabs.com, jaewoon.kwon@naverlabs.com"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "1Naver Labs, Seongnam, South Korea; email: ty-lee@naverlabs.com, jaewoon.kwon@naverlabs.com",
+      "institution_ids": [
+       "https://openalex.org/I60922564"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5024959229",
+     "display_name": "Jaewoon Kwon",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9210-2543",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9210-2543"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I60922564",
+      "display_name": "Naver (South Korea)",
+      "ror": "https://ror.org/04nzrnx83",
+      "country_code": "KR",
+      "type": "company",
+      "lineage": [
+       "https://openalex.org/I60922564"
+      ]
+     }
+    ],
+    "countries": [
+     "KR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Jaewoon Kwon",
+    "raw_affiliation_strings": [
+     "1Naver Labs, Seongnam, South Korea; email: ty-lee@naverlabs.com, jaewoon.kwon@naverlabs.com"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "1Naver Labs, Seongnam, South Korea; email: ty-lee@naverlabs.com, jaewoon.kwon@naverlabs.com",
+      "institution_ids": [
+       "https://openalex.org/I60922564"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5029126529",
+     "display_name": "Patrick M. Wensing",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9041-5175",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9041-5175"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I107639228",
+      "display_name": "University of Notre Dame",
+      "ror": "https://ror.org/00mkhxb43",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I107639228"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Patrick M. Wensing",
+    "raw_affiliation_strings": [
+     "2Department of Aerospace and Mechanical Engineering, University of Notre Dame, Notre Dame, Indiana, USA; email: pwensing@nd.edu"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "2Department of Aerospace and Mechanical Engineering, University of Notre Dame, Notre Dame, Indiana, USA; email: pwensing@nd.edu",
+      "institution_ids": [
+       "https://openalex.org/I107639228"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5009036246",
+     "display_name": "Frank C. Park",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0293-6975",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0293-6975"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I139264467",
+      "display_name": "Seoul National University",
+      "ror": "https://ror.org/04h9pn542",
+      "country_code": "KR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I139264467"
+      ]
+     }
+    ],
+    "countries": [
+     "KR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Frank C. Park",
+    "raw_affiliation_strings": [
+     "3Department of Mechanical Engineering, Seoul National University, Seoul, South Korea; email: fcp@snu.ac.kr"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "3Department of Mechanical Engineering, Seoul National University, Seoul, South Korea; email: fcp@snu.ac.kr",
+      "institution_ids": [
+       "https://openalex.org/I139264467"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1146/annurev-control-061523-102310",
+   "doi": "https://doi.org/10.1146/annurev-control-061523-102310",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1146/annurev-control-061523-102310",
+   "pdf_url": "https://www.annualreviews.org/content/journals/10.1146/annurev-control-061523-102310?crawler=true&mimetype=application/pdf",
+   "source": {
+    "id": "https://openalex.org/S4210191328",
+    "display_name": "Annual Review of Control Robotics and Autonomous Systems",
+    "issn_l": "2573-5144",
+    "issn": [
+     "2573-5144"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "jufo-1",
+     "norway-1",
+     "poland-200",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310320373",
+    "host_organization_name": "Annual Reviews",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320373"
+    ],
+    "host_organization_lineage_names": [
+     "Annual Reviews"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Annual Review of Control, Robotics, and Autonomous Systems",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://www.annualreviews.org/content/journals/10.1146/annurev-control-061523-102310?crawler=true&mimetype=application/pdf",
+   "publishedVersion"
+  ]
+ ]
+}

@@ -1,0 +1,409 @@
+{
+ "id": "E21",
+ "checked": "2026-12-07T02:44:33+00:00",
+ "events": [
+  [
+   "https://doi.org/10.31763/ijrcs.v6i1.2304",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Energy-Conscious Trajectory Methods for Robotic Manipulators: A Systematic Review"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-6832-0815",
+    "authenticated-orcid": false,
+    "given": "Giri Wahyu",
+    "family": "Wiriasto",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-8681-7024",
+    "authenticated-orcid": false,
+    "given": "Siti",
+    "family": "Sendari",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Dyah",
+    "family": "Lestari",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-1436-2745",
+    "authenticated-orcid": false,
+    "given": "Muhamad Syamsu",
+    "family": "Iqbal",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Norrima",
+    "family": "Mochtar",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.31763/ijrcs.v6i1.2304",
+  "published-online": {
+   "date-parts": [
+    [
+     2025,
+     12,
+     23
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     12,
+     23
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     12,
+     23
+    ]
+   ]
+  },
+  "container-title": [
+   "International Journal of Robotics and Control Systems"
+  ],
+  "volume": "6",
+  "issue": "1",
+  "page": "54-78",
+  "type": "journal-article",
+  "publisher": "ASCEE Publications",
+  "URL": "https://doi.org/10.31763/ijrcs.v6i1.2304",
+  "link": [
+   {
+    "URL": "https://pubs2.ascee.org/index.php/IJRCS/article/viewFile/2304/pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://pubs2.ascee.org/index.php/IJRCS/article/viewFile/2304/pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W7155361168",
+  "title": "Energy-Conscious Trajectory Methods for Robotic Manipulators: A Systematic Review",
+  "publication_year": 2025,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5081443827",
+     "display_name": "Giri Wahyu Wiriasto",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-6832-0815",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-6832-0815"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I102893293",
+      "display_name": "State University of Malang",
+      "ror": "https://ror.org/00ypgyy34",
+      "country_code": "ID",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I102893293"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I168180000",
+      "display_name": "University of Mataram",
+      "ror": "https://ror.org/00fq07k50",
+      "country_code": "ID",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I168180000"
+      ]
+     }
+    ],
+    "countries": [
+     "ID"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Giri Wahyu Wiriasto",
+    "raw_affiliation_strings": [
+     "Departement of Electrical Engineering and Informatics, Universitas Negeri Malang, Malang 65145, Indonesia; Departement of Electrical Engineering, Universitas Mataram, Mataram 63115, Indonesia"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-6832-0815",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Departement of Electrical Engineering and Informatics, Universitas Negeri Malang, Malang 65145, Indonesia; Departement of Electrical Engineering, Universitas Mataram, Mataram 63115, Indonesia",
+      "institution_ids": [
+       "https://openalex.org/I102893293",
+       "https://openalex.org/I168180000"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5079911427",
+     "display_name": "Siti Sendari",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-8681-7024",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-8681-7024"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I102893293",
+      "display_name": "State University of Malang",
+      "ror": "https://ror.org/00ypgyy34",
+      "country_code": "ID",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I102893293"
+      ]
+     }
+    ],
+    "countries": [
+     "ID"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Siti Sendari",
+    "raw_affiliation_strings": [
+     "Departement of Electrical Engineering and Informatics, Universitas Negeri Malang, Malang 65145, Indonesia"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-8681-7024",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Departement of Electrical Engineering and Informatics, Universitas Negeri Malang, Malang 65145, Indonesia",
+      "institution_ids": [
+       "https://openalex.org/I102893293"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5082323323",
+     "display_name": "Dyah Lestari",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-8488-5146",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-8488-5146"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I102893293",
+      "display_name": "State University of Malang",
+      "ror": "https://ror.org/00ypgyy34",
+      "country_code": "ID",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I102893293"
+      ]
+     }
+    ],
+    "countries": [
+     "ID"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Dyah Lestari",
+    "raw_affiliation_strings": [
+     "Departement of Electrical Engineering and Informatics, Universitas Negeri Malang, Malang 65145, Indonesia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Departement of Electrical Engineering and Informatics, Universitas Negeri Malang, Malang 65145, Indonesia",
+      "institution_ids": [
+       "https://openalex.org/I102893293"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5005578053",
+     "display_name": "Muhamad Syamsu Iqbal",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-1436-2745",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-1436-2745"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I168180000",
+      "display_name": "University of Mataram",
+      "ror": "https://ror.org/00fq07k50",
+      "country_code": "ID",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I168180000"
+      ]
+     }
+    ],
+    "countries": [
+     "ID"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Muhamad Syamsu Iqbal",
+    "raw_affiliation_strings": [
+     "Departement of Electrical Engineering, Universitas Mataram, Mataram 63115, Indonesia"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-1436-2745",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Departement of Electrical Engineering, Universitas Mataram, Mataram 63115, Indonesia",
+      "institution_ids": [
+       "https://openalex.org/I168180000"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5134376295",
+     "display_name": "Norrima Mochtar",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I33849332",
+      "display_name": "University of Malaya",
+      "ror": "https://ror.org/00rzspn62",
+      "country_code": "MY",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I33849332"
+      ]
+     }
+    ],
+    "countries": [
+     "MY"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Norrima Mochtar",
+    "raw_affiliation_strings": [
+     "Faculty of Engineering, University of Malaya, 50603 Kuala Lumpur, Malaysia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Faculty of Engineering, University of Malaya, 50603 Kuala Lumpur, Malaysia",
+      "institution_ids": [
+       "https://openalex.org/I33849332"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.31763/ijrcs.v6i1.2304",
+   "doi": "https://doi.org/10.31763/ijrcs.v6i1.2304",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.31763/ijrcs.v6i1.2304",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210227436",
+    "display_name": "International Journal of Robotics and Control Systems",
+    "issn_l": "2775-2658",
+    "issn": [
+     "2775-2658"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "jufo-1",
+     "norway-1",
+     "sinta-s2"
+    ],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "journal"
+   },
+   "license": "cc-by-sa",
+   "license_id": "https://openalex.org/licenses/cc-by-sa",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "International Journal of Robotics and Control Systems",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

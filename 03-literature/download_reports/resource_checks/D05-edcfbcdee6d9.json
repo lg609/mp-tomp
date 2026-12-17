@@ -1,0 +1,18 @@
+{
+ "id": "D05",
+ "label": "官方 Python/C++ 代码",
+ "url": "https://github.com/hungpham2511/toppra",
+ "checked": "2026-12-07T02:36:08+00:00",
+ "status": "远端提交已核",
+ "title": "",
+ "local": "study_packages/D05-TOPPRA/code/D05_toppra_8a2a9252e4.zip",
+ "sha256": "d488a139d93cef16a40335e4ef0b5b4f29e9d9703025912c9cbd86255224bc5f",
+ "license": "MIT",
+ "commit": "8a2a9252e42089f1082d8d5d69b9852f32d0b338",
+ "version": "develop",
+ "speaker": "",
+ "duration": "",
+ "date": "",
+ "summary": "",
+ "detail": "git ls-remote HEAD"
+}

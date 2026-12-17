@@ -1,0 +1,185 @@
+record:
+  id: handoff-v1.1-L15
+  title: A predictive safety filter for learning-based control of constrained nonlinear
+    dynamical systems
+  author: Kim Peter Wabersich; Melanie N. Zeilinger
+  year: '2021'
+  doi: 10.1016/j.automatica.2021.109597
+  source_file: 03-literature/pending/canonical_candidates.csv
+  chapter: '6'
+  verified: 著录交叉核对，引用前核原文
+  notes: Crossref题名匹配，待人工与全文核验；全文未审读
+  original_record: '{"id": "handoff-v1.1-L15", "title": "A predictive safety filter
+    for learning-based control of constrained nonlinear dynamical systems", "author":
+    "Kim Peter Wabersich; Melanie N. Zeilinger", "year": "2021", "doi": "10.1016/j.automatica.2021.109597",
+    "source_file": "03-literature/pending/canonical_candidates.csv", "chapter": "6",
+    "verified": "待核验，禁直接作为正式引文", "notes": "Crossref题名匹配，待人工与全文核验；全文未审读"}'
+  ref_id: L15
+  priority: P0
+  topic: 学习控制
+  section: 第六章 6.4.3–6.4.4 / 6.5.4–6.5.5
+  plan_title: A predictive safety filter for learning-based control of constrained
+    nonlinear dynamical systems
+  plan_link: https://www.sciencedirect.com/science/article/pii/S0005109821001175
+  week: '10'
+  deliverable: 按PPT完成推导、边界、对照矩阵及复现任务
+  resources: https://www.research-collection.ethz.ch/items/92add7de-83ea-4800-bf7c-da72f3f7f9f0
+    | https://l4dc.site.ox.ac.uk/tutorials | https://www.youtube.com/watch?v=myqd3Ggmemk
+    | https://www.research-collection.ethz.ch/server/api/core/items/92add7de-83ea-4800-bf7c-da72f3f7f9f0/bundles
+    | https://www.kimpeter.de/ | https://ethz.ch/content/dam/ethz/special-interest/mavt/dynamic-systems-n-control/idsc-dam/Research_Frazzoli/TuesdayTalks/wabersich.pdf
+    | https://www.research-collection.ethz.ch/server/api/core/bitstreams/e24c93eb-7ccc-43d6-b4e0-016c65f60c55/content
+  code: ''
+  reading_status: 待阅读
+  fulltext_review: 未登记
+  cited: 未登记
+  venue: Automatica
+  publisher_url: https://doi.org/10.1016/j.automatica.2021.109597
+  metadata_status: 著录交叉核对
+  bib_key: MPTOMPL15
+  download_status: 已获取
+  oa_url: https://arxiv.org/pdf/1812.05506
+  pdf_path: papers/L-learning/L15_2021_wabersich_APredictiveSafetyFilterForLearning_f1604802.pdf
+  pdf_version: arXiv
+  source_type: arxiv.org
+  sha256: f1604802bf91f0eb672ca04b7772eee536dfccebd4a42072456130ba74fe8f52
+  bytes: 3500753
+  downloaded: '2026-12-07T02:32:11+00:00'
+  failure: ''
+  next_step: 核版本、逐式精读并登记引用
+  note_path: study_packages/L15-PredictiveSafetyFilter/reading_note.md
+  evidence: download_reports/evidence/L15.json
+  package: study_packages/L15-PredictiveSafetyFilter/README.md
+  metadata_basis: Crossref + OpenAlex
+  online_year: ''
+  access_checked: '2026-12-07T02:31:19+00:00'
+  file_status: 可打开并逐页渲染
+resources:
+- id: L15
+  label: 作者博士论文：Predictive Mechanisms for Safe Learning in Control Systems
+  url: https://www.research-collection.ethz.ch/items/92add7de-83ea-4800-bf7c-da72f3f7f9f0
+  checked: '2026-12-07T02:33:03+00:00'
+  status: 落地页访问失败，已由 ETH 公开附件取得学位论文
+  title: ''
+  local: ''
+  sha256: ''
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: 'HTTP Error 500: Internal Server Error'
+  kind: 其他
+  origin: 作者或团队相关，归属见说明
+- id: L15
+  label: L4DC 2024 安全过滤 Tutorial（含作者）
+  url: https://l4dc.site.ox.ac.uk/tutorials
+  checked: '2026-12-07T02:33:03+00:00'
+  status: 可访问
+  title: Tutorials | L4DC 2024 Conference
+  local: ''
+  sha256: ''
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: https://l4dc.site.ox.ac.uk/tutorials
+  kind: 其他
+  origin: 作者或团队相关，归属见说明
+- id: L15
+  label: 作者 Autonomy Talks 安全过滤讲座
+  url: https://www.youtube.com/watch?v=myqd3Ggmemk
+  checked: '2026-12-07T02:33:02+00:00'
+  status: 平台题名、报告人与日期已核
+  title: Autonomy Talks – A safety filter for learning-based control of constrained
+    systems
+  local: ''
+  sha256: ''
+  license: ''
+  commit: ''
+  version: ''
+  speaker: Kim Wabersich
+  duration: ''
+  date: '2021-01-18'
+  summary: 介绍约束系统中的预测安全过滤。
+  detail: https://www.youtube.com/watch
+  channel: Autonomy Talks
+  kind: 视频
+  origin: 作者或团队相关，归属见说明
+- id: L15
+  label: ETH 学位论文公开附件查询
+  url: https://www.research-collection.ethz.ch/server/api/core/items/92add7de-83ea-4800-bf7c-da72f3f7f9f0/bundles
+  checked: '2026-12-07T02:39:21+00:00'
+  status: 仅响应，内容待核
+  title: ''
+  local: ''
+  sha256: ''
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: https://www.research-collection.ethz.ch/server/api/core/items/92add7de-83ea-4800-bf7c-da72f3f7f9f0/bundles
+  kind: 学位论文
+  origin: 作者或团队相关，归属见说明
+- id: L15
+  label: 作者主页
+  url: https://www.kimpeter.de/
+  checked: '2026-12-07T02:33:20+00:00'
+  status: 可访问
+  title: Highlights - Kim Peter Wabersich
+  local: ''
+  sha256: ''
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: https://www.kimpeter.de/
+  kind: 其他
+  origin: 作者主页
+- id: L15
+  label: ETH 报告资料，核对内容
+  url: https://ethz.ch/content/dam/ethz/special-interest/mavt/dynamic-systems-n-control/idsc-dam/Research_Frazzoli/TuesdayTalks/wabersich.pdf
+  checked: '2026-12-07T02:33:20+00:00'
+  status: 待核
+  title: ''
+  local: ''
+  sha256: ''
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: 单页或加密，待人工核对
+  kind: 其他
+  origin: 作者或团队相关，归属见说明
+- id: L15
+  label: 作者博士学位论文全文
+  url: https://www.research-collection.ethz.ch/server/api/core/bitstreams/e24c93eb-7ccc-43d6-b4e0-016c65f60c55/content
+  checked: '2026-12-07T02:40:22+00:00'
+  status: 可访问
+  title: 'ETH Library Predictive Mechanisms for Safe Learning in Control Systems Doctoral
+    Thesis Author(s): Wabersich, Kim P. Publication date: 2021 Permanent link: https://doi.org/https://doi.org/10.3929/ethz-b-00053491'
+  local: study_packages/L15-PredictiveSafetyFilter/thesis/L15_content_1b4479e9.pdf
+  sha256: 1b4479e9b085ada01db3c1fb288b51204cea7a10ddaeba9fa34482e1fd75420d
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: ''
+  kind: 学位论文
+  origin: 作者或团队相关，归属见说明

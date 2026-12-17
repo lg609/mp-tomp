@@ -1,0 +1,258 @@
+{
+ "id": "L31",
+ "checked": "2026-12-07T02:48:42+00:00",
+ "events": [
+  [
+   "Crossref",
+   "题名或著录不确定，停止自动映射"
+  ],
+  [
+   "https://arxiv.org/pdf/1702.07064",
+   "OK"
+  ]
+ ],
+ "start": 1,
+ "search": "https://api.crossref.org/works?query.title=Learning+MPC+for+iterative+tasks%3A+computationally+efficient+linear-system+formulation&rows=5",
+ "record": {
+  "title": [
+   "Learning Model Predictive Control for Iterative Tasks: A Computationally Efficient Approach for Linear System"
+  ],
+  "author": [
+   {
+    "given": "Ugo",
+    "family": "Rosolia",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Francesco",
+    "family": "Borrelli",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1016/j.ifacol.2017.08.324",
+  "published-print": {
+   "date-parts": [
+    [
+     2017,
+     7
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2017,
+     7
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     7
+    ]
+   ]
+  },
+  "container-title": [
+   "IFAC-PapersOnLine"
+  ],
+  "volume": "50",
+  "issue": "1",
+  "page": "3142-3147",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "URL": "https://doi.org/10.1016/j.ifacol.2017.08.324",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S2405896317306523?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S2405896317306523?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ]
+ },
+ "score": 0.7529411764705882,
+ "manual": "按原入口和主题核对完整题名，保留计划简称。",
+ "openalex": {
+  "id": "https://openalex.org/W2591612324",
+  "title": "Learning Model Predictive Control for Iterative Tasks: A Computationally Efficient Approach for Linear System",
+  "publication_year": 2017,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5026281392",
+     "display_name": "Ugo Rosolia",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-1682-0551",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-1682-0551"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I95457486",
+      "display_name": "University of California, Berkeley",
+      "ror": "https://ror.org/01an7q238",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I95457486"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ugo Rosolia",
+    "raw_affiliation_strings": [
+     "University of California at Berkeley, Berkeley, CA 94701, USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of California at Berkeley, Berkeley, CA 94701, USA",
+      "institution_ids": [
+       "https://openalex.org/I95457486"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5025067440",
+     "display_name": "Francesco Borrelli",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-8919-6430",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-8919-6430"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I95457486",
+      "display_name": "University of California, Berkeley",
+      "ror": "https://ror.org/01an7q238",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I95457486"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Francesco Borrelli",
+    "raw_affiliation_strings": [
+     "University of California at Berkeley, Berkeley, CA 94701, USA",
+     "University of California–Berkeley"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of California at Berkeley, Berkeley, CA 94701, USA",
+      "institution_ids": [
+       "https://openalex.org/I95457486"
+      ]
+     },
+     {
+      "raw_affiliation_string": "University of California–Berkeley",
+      "institution_ids": [
+       "https://openalex.org/I95457486"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1016/j.ifacol.2017.08.324",
+   "doi": "https://doi.org/10.1016/j.ifacol.2017.08.324",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.ifacol.2017.08.324",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S2898405271",
+    "display_name": "IFAC-PapersOnLine",
+    "issn_l": "2405-8963",
+    "issn": [
+     "2405-8963",
+     "2405-8971"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "jufo-1",
+     "norway-1",
+     "poland-20",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IFAC-PapersOnLine",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://arxiv.org/pdf/1702.07064",
+   "submittedVersion"
+  ],
+  [
+   "https://arxiv.org/pdf/1702.07064",
+   "版本待核"
+  ]
+ ],
+ "path": "papers/L-learning/L31_2017_rosolia_LearningModelPredictiveControlForIterative_e444df04.pdf",
+ "sha256": "e444df0430769fbc51195fe626986d91693503bb69838b5a4c649f2be3d26cc8",
+ "size": 129818,
+ "pages": 6,
+ "downloaded": "2026-12-07T02:48:55+00:00",
+ "version": "arXiv",
+ "url": "https://arxiv.org/pdf/1702.07064",
+ "source": "https://arxiv.org/pdf/1702.07064"
+}

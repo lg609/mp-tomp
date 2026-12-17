@@ -229,6 +229,15 @@
       "end_line": 176,
       "sha256": "b81a385ec575ad3d916c0e745d6d58960aee9f52fbbcf547263102ea797b1a66",
       "finding": "H以零加速度逆动力学计算，包含重力；依赖工作树未单独Git核验"
+    },
+    {
+      "id": "S26",
+      "path": "D:/WorkSpace/aral/core/plan/doc/轨迹规划/TOPP/TOPP.md",
+      "relative_path": "doc/轨迹规划/TOPP/TOPP.md",
+      "start_line": 32,
+      "end_line": 271,
+      "sha256": "fb204aff4e3ebe2fe21c75e577423e1bd76e5a046103566d0cf9d3a3f483275f",
+      "finding": "设计文档区分 TOPP-RA 与 TOPP-IRA。第35行可控集方向与第101行不一致，按后者和实际递推解释。"
     }
   ],
   "source_uploaded": false

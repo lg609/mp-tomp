@@ -1,0 +1,332 @@
+{
+ "id": "D13",
+ "checked": "2026-12-07T02:32:40+00:00",
+ "events": [
+  [
+   "https://arxiv.org/pdf/2404.07889",
+   "OK"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "On the Performance of Jerk-Constrained Time-Optimal Trajectory Planning for Industrial Manipulators"
+  ],
+  "author": [
+   {
+    "given": "Jee-Eun",
+    "family": "Lee",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "The University of Texas at Austin,Austin,TX,USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Andrew",
+    "family": "Bylard",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Dexterity, Inc.,Redwood City,CA,USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Robert",
+    "family": "Sun",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Dexterity, Inc.,Redwood City,CA,USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Luis",
+    "family": "Sentis",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "The University of Texas at Austin,Austin,TX,USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/icra57147.2024.10610437",
+  "published-print": {
+   "date-parts": [
+    [
+     2024,
+     5,
+     13
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     5,
+     13
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     5,
+     13
+    ]
+   ]
+  },
+  "container-title": [
+   "2024 IEEE International Conference on Robotics and Automation (ICRA)"
+  ],
+  "page": "9772-9778",
+  "type": "proceedings-article",
+  "publisher": "IEEE",
+  "URL": "https://doi.org/10.1109/icra57147.2024.10610437",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx8/10609961/10609862/10610437.pdf?arnumber=10610437",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W4401414588",
+  "title": "On the Performance of Jerk-Constrained Time-Optimal Trajectory Planning for Industrial Manipulators",
+  "publication_year": 2024,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5020886300",
+     "display_name": "Jee-Eun Lee",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I86519309",
+      "display_name": "The University of Texas at Austin",
+      "ror": "https://ror.org/00hj54h04",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I86519309"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Jee-Eun Lee",
+    "raw_affiliation_strings": [
+     "The University of Texas at Austin,Austin,TX,USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "The University of Texas at Austin,Austin,TX,USA",
+      "institution_ids": [
+       "https://openalex.org/I86519309"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5039019991",
+     "display_name": "Andrew Bylard",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0001-1908-5556",
+     "observed_orcids": [
+      "https://orcid.org/0009-0001-1908-5556"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Andrew Bylard",
+    "raw_affiliation_strings": [
+     "Dexterity, Inc.,Redwood City,CA,USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Dexterity, Inc.,Redwood City,CA,USA",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5112697339",
+     "display_name": "Robert Sun",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Robert Sun",
+    "raw_affiliation_strings": [
+     "Dexterity, Inc.,Redwood City,CA,USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Dexterity, Inc.,Redwood City,CA,USA",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5079374033",
+     "display_name": "Luis Sentis",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2856-4863",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2856-4863"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I86519309",
+      "display_name": "The University of Texas at Austin",
+      "ror": "https://ror.org/00hj54h04",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I86519309"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Luis Sentis",
+    "raw_affiliation_strings": [
+     "The University of Texas at Austin,Austin,TX,USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "The University of Texas at Austin,Austin,TX,USA",
+      "institution_ids": [
+       "https://openalex.org/I86519309"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/icra57147.2024.10610437",
+   "doi": "https://doi.org/10.1109/icra57147.2024.10610437",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/icra57147.2024.10610437",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210217939",
+    "display_name": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+    "issn_l": "1050-4729",
+    "issn": [
+     "1050-4729",
+     "2577-087X"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "norway-1"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "2024 IEEE International Conference on Robotics and Automation (ICRA)",
+   "raw_type": "proceedings-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://arxiv.org/pdf/2404.07889",
+   "submittedVersion"
+  ],
+  [
+   "https://arxiv.org/pdf/2404.07889",
+   "版本待核"
+  ],
+  [
+   "https://arxiv.org/pdf/2404.07889",
+   "版本待核"
+  ]
+ ],
+ "path": "papers/D-dynamics/D13_2024_lee_OnThePerformanceOfJerkConstrained_032eada7.pdf",
+ "sha256": "032eada7ac8d139016ee165152d7ba6cf6832afcc3469a8a9803b27e57c39f3e",
+ "size": 1224799,
+ "pages": 7,
+ "downloaded": "2026-12-07T02:33:09+00:00",
+ "version": "arXiv",
+ "url": "https://arxiv.org/pdf/2404.07889",
+ "source": "https://arxiv.org/pdf/2404.07889"
+}

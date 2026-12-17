@@ -1,0 +1,424 @@
+{
+ "id": "V10",
+ "checked": "2026-12-07T02:47:49+00:00",
+ "events": [
+  [
+   "Crossref",
+   "题名或著录不确定，停止自动映射"
+  ],
+  [
+   "https://doi.org/10.1177/17298806261431130",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 1,
+ "search": "https://api.crossref.org/works?query.title=Improved+S-curve+trajectory+and+local+input+shaping+for+vibration+suppression&rows=5",
+ "record": {
+  "title": [
+   "An improved S-curve motion profile with local input shaping for vibration suppression in robotic systems"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-5244-8830",
+    "authenticated-orcid": false,
+    "given": "Zhengyong",
+    "family": "Liu",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "School of Mechanical Engineering and Automation"
+     },
+     {
+      "name": "Beihang University"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0009-0001-9682-4359",
+    "authenticated-orcid": false,
+    "given": "Weiming",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Mechanical Engineering and Automation"
+     },
+     {
+      "name": "Beihang University"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-4540-3463",
+    "authenticated-orcid": false,
+    "given": "Ziping",
+    "family": "Yang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Mechanical Engineering and Automation"
+     },
+     {
+      "name": "Beihang University"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-1388-9297",
+    "authenticated-orcid": false,
+    "given": "Youdong",
+    "family": "Chen",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Mechanical Engineering and Automation"
+     },
+     {
+      "name": "Beihang University"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1177/17298806261431130",
+  "published-print": {
+   "date-parts": [
+    [
+     2026,
+     3
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2026,
+     4,
+     4
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     3
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     3
+    ]
+   ]
+  },
+  "container-title": [
+   "International Journal of Advanced Robotic Systems"
+  ],
+  "volume": "23",
+  "issue": "2",
+  "article-number": "17298806261431130",
+  "type": "journal-article",
+  "publisher": "SAGE Publications",
+  "URL": "https://doi.org/10.1177/17298806261431130",
+  "link": [
+   {
+    "URL": "https://journals.sagepub.com/doi/pdf/10.1177/17298806261431130",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://journals.sagepub.com/doi/full-xml/10.1177/17298806261431130",
+    "content-type": "application/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://journals.sagepub.com/doi/pdf/10.1177/17298806261431130",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 0.7435897435897436,
+ "manual": "原表 DOI 与主题对应，原题名为简写。采用出版社登记全题。",
+ "openalex": {
+  "id": "https://openalex.org/W7149355311",
+  "title": "An improved S-curve motion profile with local input shaping for vibration suppression in robotic systems",
+  "publication_year": 2026,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5035605307",
+     "display_name": "Zhengyong Liu",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-5244-8830",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-5244-8830"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I82880672",
+      "display_name": "Beihang University",
+      "ror": "https://ror.org/00wk2mp56",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I82880672"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Zhengyong Liu",
+    "raw_affiliation_strings": [
+     "Beihang University",
+     "School of Mechanical Engineering and Automation"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-5244-8830",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Beihang University",
+      "institution_ids": [
+       "https://openalex.org/I82880672"
+      ]
+     },
+     {
+      "raw_affiliation_string": "School of Mechanical Engineering and Automation",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Weiming Li",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0001-9682-4359",
+     "observed_orcids": [
+      "https://orcid.org/0009-0001-9682-4359"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I82880672",
+      "display_name": "Beihang University",
+      "ror": "https://ror.org/00wk2mp56",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I82880672"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Weiming Li",
+    "raw_affiliation_strings": [
+     "Beihang University",
+     "School of Mechanical Engineering and Automation"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0001-9682-4359",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Beihang University",
+      "institution_ids": [
+       "https://openalex.org/I82880672"
+      ]
+     },
+     {
+      "raw_affiliation_string": "School of Mechanical Engineering and Automation",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5101198749",
+     "display_name": "Ziping Yang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-4540-3463",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-4540-3463"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I82880672",
+      "display_name": "Beihang University",
+      "ror": "https://ror.org/00wk2mp56",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I82880672"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ziping Yang",
+    "raw_affiliation_strings": [
+     "Beihang University",
+     "School of Mechanical Engineering and Automation"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-4540-3463",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Beihang University",
+      "institution_ids": [
+       "https://openalex.org/I82880672"
+      ]
+     },
+     {
+      "raw_affiliation_string": "School of Mechanical Engineering and Automation",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5066647318",
+     "display_name": "Youdong Chen",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-1388-9297",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-1388-9297"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I82880672",
+      "display_name": "Beihang University",
+      "ror": "https://ror.org/00wk2mp56",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I82880672"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Youdong Chen",
+    "raw_affiliation_strings": [
+     "Beihang University",
+     "School of Mechanical Engineering and Automation"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-1388-9297",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Beihang University",
+      "institution_ids": [
+       "https://openalex.org/I82880672"
+      ]
+     },
+     {
+      "raw_affiliation_string": "School of Mechanical Engineering and Automation",
+      "institution_ids": []
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1177/17298806261431130",
+   "doi": "https://doi.org/10.1177/17298806261431130",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1177/17298806261431130",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S169266912",
+    "display_name": "International Journal of Advanced Robotic Systems",
+    "issn_l": "1729-8806",
+    "issn": [
+     "1729-8806",
+     "1729-8814"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "dongbi-b",
+     "norway-1",
+     "oarl",
+     "poland-40",
+     "russia-white-list-2",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320017",
+    "host_organization_name": "SAGE Publishing",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320017"
+    ],
+    "host_organization_lineage_names": [
+     "SAGE Publishing"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc",
+   "license_id": "https://openalex.org/licenses/cc-by-nc",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "International Journal of Advanced Robotic Systems",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

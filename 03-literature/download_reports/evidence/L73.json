@@ -1,0 +1,298 @@
+{
+ "id": "L73",
+ "checked": "2026-12-07T02:48:47+00:00",
+ "events": [
+  [
+   "https://doi.org/10.3182/20110828-6-it-1002.02541",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=Robust+design+of+predictive+controllers+using+set+membership+identified+models&rows=5",
+ "record": {
+  "title": [
+   "Robust design of predictive controllers using Set Membership identified models*"
+  ],
+  "author": [
+   {
+    "given": "Massimo",
+    "family": "Canale",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Lorenzo",
+    "family": "Fagiano",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Maria C.",
+    "family": "Signorile",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.3182/20110828-6-it-1002.02541",
+  "published-print": {
+   "date-parts": [
+    [
+     2011,
+     1
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2011,
+     1
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2011,
+     1
+    ]
+   ]
+  },
+  "container-title": [
+   "IFAC Proceedings Volumes"
+  ],
+  "volume": "44",
+  "issue": "1",
+  "page": "13414-13419",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "URL": "https://doi.org/10.3182/20110828-6-it-1002.02541",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S1474667016457782?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S1474667016457782?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2013437526",
+  "title": "Robust design of predictive controllers using Set Membership identified models*",
+  "publication_year": 2011,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5045021527",
+     "display_name": "M. Canale",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-6836-2516",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-6836-2516"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I177477856",
+      "display_name": "Politecnico di Torino",
+      "ror": "https://ror.org/00bgk9508",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I177477856"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Massimo Canale",
+    "raw_affiliation_strings": [
+     "Dipartimento di Automatica e Informatica, Politecnico di Torino, Corso Duca degli Abruzzi 24, 10129 Torino, Italy"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Dipartimento di Automatica e Informatica, Politecnico di Torino, Corso Duca degli Abruzzi 24, 10129 Torino, Italy",
+      "institution_ids": [
+       "https://openalex.org/I177477856"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5083174589",
+     "display_name": "Lorenzo Fagiano",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0109-6484",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0109-6484"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I154570441",
+      "display_name": "University of California, Santa Barbara",
+      "ror": "https://ror.org/02t274463",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I154570441"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I177477856",
+      "display_name": "Politecnico di Torino",
+      "ror": "https://ror.org/00bgk9508",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I177477856"
+      ]
+     }
+    ],
+    "countries": [
+     "IT",
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Lorenzo Fagiano",
+    "raw_affiliation_strings": [
+     "Department of Mechanical Engineering, University of California, Santa Barbara, Santa Barbara, CA",
+     "Dipartimento di Automatica e Informatica, Politecnico di Torino, Corso Duca degli Abruzzi 24 – 10129 Torino – Italy"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mechanical Engineering, University of California, Santa Barbara, Santa Barbara, CA",
+      "institution_ids": [
+       "https://openalex.org/I154570441"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Dipartimento di Automatica e Informatica, Politecnico di Torino, Corso Duca degli Abruzzi 24 – 10129 Torino – Italy",
+      "institution_ids": [
+       "https://openalex.org/I177477856"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5001152263",
+     "display_name": "M. C. Signorile",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I177477856",
+      "display_name": "Politecnico di Torino",
+      "ror": "https://ror.org/00bgk9508",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I177477856"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Maria C. Signorile",
+    "raw_affiliation_strings": [
+     "Dipartimento di Automatica e Informatica, Politecnico di Torino, Corso Duca degli Abruzzi 24, 10129 Torino, Italy"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Dipartimento di Automatica e Informatica, Politecnico di Torino, Corso Duca degli Abruzzi 24, 10129 Torino, Italy",
+      "institution_ids": [
+       "https://openalex.org/I177477856"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.3182/20110828-6-it-1002.02541",
+   "doi": "https://doi.org/10.3182/20110828-6-it-1002.02541",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.3182/20110828-6-it-1002.02541",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S2898246533",
+    "display_name": "IFAC Proceedings Volumes",
+    "issn_l": "1474-6670",
+    "issn": [
+     "1474-6670",
+     "2589-3653"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IFAC Proceedings Volumes",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

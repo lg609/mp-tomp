@@ -1,0 +1,27 @@
+{
+ "id": "L14",
+ "label": "作者软件及代码（LMPC / RacingLMPC，非本篇专属复现）",
+ "url": "https://urosolia.github.io/software/",
+ "checked": "2026-12-07T02:33:00+00:00",
+ "status": "可访问",
+ "title": "Software | Ugo Rosolia",
+ "local": "",
+ "sha256": "",
+ "license": "",
+ "commit": "",
+ "version": "",
+ "speaker": "",
+ "duration": "",
+ "date": "",
+ "summary": "",
+ "detail": "https://urosolia.github.io/software/",
+ "outgoing": [
+  "https://github.com/urosolia/LMPC",
+  "https://github.com/urosolia/LMPC/tree/master/LinearLMPC",
+  "https://github.com/urosolia/LMPC/tree/master/NonlinearLMPC/DubinsRacing_ConvexSafeSet",
+  "https://github.com/urosolia/LMPC_SimpleExample/raw/master/PDF_README.pdf",
+  "https://github.com/urosolia/LMPC_SimpleExample",
+  "https://github.com/urosolia/RacingLMPC/tree/master",
+  "https://github.com/urosolia"
+ ]
+}

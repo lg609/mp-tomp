@@ -1,0 +1,375 @@
+{
+ "id": "L24",
+ "checked": "2026-12-07T02:45:17+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1049/cth2.12764",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1049/cth2.12764?fields=title,openAccessPdf",
+   "HTTP Error 404: Not Found"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Robust learning‐based iterative model predictive control for unknown non‐linear systems"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-8473-0593",
+    "authenticated-orcid": false,
+    "given": "Wataru",
+    "family": "Hashimoto",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Graduate School of Engineering Osaka University Suita Japan"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Kazumune",
+    "family": "Hashimoto",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Graduate School of Engineering Osaka University Suita Japan"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-7958-1001",
+    "authenticated-orcid": false,
+    "given": "Masako",
+    "family": "Kishida",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Principles of Informatics Research Division National Institute of Informatics Tokyo Japan"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Shigemasa",
+    "family": "Takai",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Graduate School of Engineering Osaka University Suita Japan"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1049/cth2.12764",
+  "published-print": {
+   "date-parts": [
+    [
+     2024,
+     12
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2024,
+     12,
+     3
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     12
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     12
+    ]
+   ]
+  },
+  "container-title": [
+   "IET Control Theory &amp; Applications"
+  ],
+  "volume": "18",
+  "issue": "18",
+  "page": "2540-2554",
+  "type": "journal-article",
+  "publisher": "Institution of Engineering and Technology (IET)",
+  "URL": "https://doi.org/10.1049/cth2.12764",
+  "link": [
+   {
+    "URL": "https://ietresearch.onlinelibrary.wiley.com/doi/pdf/10.1049/cth2.12764",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W4405017227",
+  "title": "Robust learning‐based iterative model predictive control for unknown non‐linear systems",
+  "publication_year": 2024,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5102849773",
+     "display_name": "Wataru Hashimoto",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-8473-0593",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-8473-0593"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I98285908",
+      "display_name": "The University of Osaka",
+      "ror": "https://ror.org/035t8zc32",
+      "country_code": "JP",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I98285908"
+      ]
+     }
+    ],
+    "countries": [
+     "JP"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Wataru Hashimoto",
+    "raw_affiliation_strings": [
+     "Graduate School of Engineering Osaka University Suita Japan"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-8473-0593",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Graduate School of Engineering Osaka University Suita Japan",
+      "institution_ids": [
+       "https://openalex.org/I98285908"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5025704398",
+     "display_name": "Kazumune Hashimoto",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9376-5760",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9376-5760"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I98285908",
+      "display_name": "The University of Osaka",
+      "ror": "https://ror.org/035t8zc32",
+      "country_code": "JP",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I98285908"
+      ]
+     }
+    ],
+    "countries": [
+     "JP"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Kazumune Hashimoto",
+    "raw_affiliation_strings": [
+     "Graduate School of Engineering Osaka University Suita Japan"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Graduate School of Engineering Osaka University Suita Japan",
+      "institution_ids": [
+       "https://openalex.org/I98285908"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5063096526",
+     "display_name": "Masako Kishida",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-7958-1001",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-7958-1001"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I184597095",
+      "display_name": "National Institute of Informatics",
+      "ror": "https://ror.org/04ksd4g47",
+      "country_code": "JP",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I1319490839",
+       "https://openalex.org/I184597095",
+       "https://openalex.org/I4210158934"
+      ]
+     }
+    ],
+    "countries": [
+     "JP"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Masako Kishida",
+    "raw_affiliation_strings": [
+     "Principles of Informatics Research Division National Institute of Informatics Tokyo Japan"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-7958-1001",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Principles of Informatics Research Division National Institute of Informatics Tokyo Japan",
+      "institution_ids": [
+       "https://openalex.org/I184597095"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5005789258",
+     "display_name": "Shigemasa Takai",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-0165-4623",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-0165-4623"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I98285908",
+      "display_name": "The University of Osaka",
+      "ror": "https://ror.org/035t8zc32",
+      "country_code": "JP",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I98285908"
+      ]
+     }
+    ],
+    "countries": [
+     "JP"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Shigemasa Takai",
+    "raw_affiliation_strings": [
+     "Graduate School of Engineering Osaka University Suita Japan"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Graduate School of Engineering Osaka University Suita Japan",
+      "institution_ids": [
+       "https://openalex.org/I98285908"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1049/cth2.12764",
+   "doi": "https://doi.org/10.1049/cth2.12764",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1049/cth2.12764",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S46640599",
+    "display_name": "IET Control Theory and Applications",
+    "issn_l": "1751-8644",
+    "issn": [
+     "1751-8644",
+     "1751-8652"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-c",
+     "jufo-1",
+     "norway-1",
+     "oarl",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310311714",
+    "host_organization_name": "Institution of Engineering and Technology",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310311714"
+    ],
+    "host_organization_lineage_names": [
+     "Institution of Engineering and Technology"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IET Control Theory &amp; Applications",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

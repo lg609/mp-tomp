@@ -1,0 +1,11 @@
+analytic coarse: OK T=1.56118146 solve_s=0.213320239 states=588041 edges=4722771 sample-validated discrete optimum; not continuous-domain certificate
+  max_sd=1.25 max_acc_ratio=0.555555556 max_jerk_ratio=0.925925926 max_torque_ratio=0 max_torque_rate_ratio=0 inverse_error_s=8.93951579e-12
+  analytic_T=1.4736126 relative_gap=0.0594246128
+analytic refined: OK T=1.58525486 solve_s=1.16202013 states=2935296 edges=28819378 sample-validated discrete optimum; not continuous-domain certificate
+  max_sd=1.19351547 max_acc_ratio=0.583193833 max_jerk_ratio=0.994596165 max_torque_ratio=0 max_torque_rate_ratio=0 inverse_error_s=5.40856249e-12
+  analytic_T=1.4736126 relative_gap=0.0757609314
+curved dynamics: OK T=1.87664631 solve_s=0.388939977 states=697410 edges=3307661 sample-validated discrete optimum; not continuous-domain certificate
+  max_sd=0.836660027 max_acc_ratio=0.994606888 max_jerk_ratio=0.990501741 max_torque_ratio=0.630137727 max_torque_rate_ratio=0.865219127 inverse_error_s=3.13593596e-12
+moving boundaries: OK T=1.34195621 solve_s=0.4769185 states=697410 edges=9665424 sample-validated discrete optimum; not continuous-domain certificate
+  max_sd=1.1003244 max_acc_ratio=0.439914258 max_jerk_ratio=0.976064154 max_torque_ratio=0 max_torque_rate_ratio=0 inverse_error_s=2.22044605e-16
+All tests passed.

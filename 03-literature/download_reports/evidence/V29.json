@@ -1,0 +1,239 @@
+{
+ "id": "V29",
+ "checked": "2026-12-07T02:41:20+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1109/tcst.2020.2998094",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=Optimization+process+for+polynomial+motion+profiles+to+achieve+fast+movement+with+low+vibration&rows=5",
+ "record": {
+  "title": [
+   "Optimization Process for Polynomial Motion Profiles to Achieve Fast Movement With Low Vibration"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-8061-1025",
+    "authenticated-orcid": false,
+    "given": "Dongwook",
+    "family": "Lee",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-9504-9963",
+    "authenticated-orcid": false,
+    "given": "Chang-Wan",
+    "family": "Ha",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/tcst.2020.2998094",
+  "published-print": {
+   "date-parts": [
+    [
+     2020,
+     9
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2020,
+     9
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     9
+    ]
+   ]
+  },
+  "container-title": [
+   "IEEE Transactions on Control Systems Technology"
+  ],
+  "volume": "28",
+  "issue": "5",
+  "page": "1892-1901",
+  "type": "journal-article",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "URL": "https://doi.org/10.1109/tcst.2020.2998094",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/87/9159953/09110713.pdf?arnumber=9110713",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W3035046128",
+  "title": "Optimization Process for Polynomial Motion Profiles to Achieve Fast Movement With Low Vibration",
+  "publication_year": 2020,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5100363865",
+     "display_name": "Dong‐Wook Lee",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-8061-1025",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-8061-1025"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210111434",
+      "display_name": "Korea Institute of Machinery & Materials",
+      "ror": "https://ror.org/01qcq9d74",
+      "country_code": "KR",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I2801339556",
+       "https://openalex.org/I4210111434",
+       "https://openalex.org/I4210144908",
+       "https://openalex.org/I4387152098"
+      ]
+     }
+    ],
+    "countries": [
+     "KR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Dongwook Lee",
+    "raw_affiliation_strings": [
+     "Department of Smart Industrial Machine Technologies, Korea Institute of Machinery and Materials, Daejeon, South Korea"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-8061-1025",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Smart Industrial Machine Technologies, Korea Institute of Machinery and Materials, Daejeon, South Korea",
+      "institution_ids": [
+       "https://openalex.org/I4210111434"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5023297568",
+     "display_name": "Chang-Wan Ha",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9504-9963",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9504-9963"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210111434",
+      "display_name": "Korea Institute of Machinery & Materials",
+      "ror": "https://ror.org/01qcq9d74",
+      "country_code": "KR",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I2801339556",
+       "https://openalex.org/I4210111434",
+       "https://openalex.org/I4210144908",
+       "https://openalex.org/I4387152098"
+      ]
+     }
+    ],
+    "countries": [
+     "KR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Chang-Wan Ha",
+    "raw_affiliation_strings": [
+     "Department of AI machinery, Korea Institute of Machinery and Materials, Daejeon, South Korea"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-9504-9963",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of AI machinery, Korea Institute of Machinery and Materials, Daejeon, South Korea",
+      "institution_ids": [
+       "https://openalex.org/I4210111434"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/tcst.2020.2998094",
+   "doi": "https://doi.org/10.1109/tcst.2020.2998094",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/tcst.2020.2998094",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S133363738",
+    "display_name": "IEEE Transactions on Control Systems Technology",
+    "issn_l": "1063-6536",
+    "issn": [
+     "1063-6536",
+     "1558-0865",
+     "2374-0159"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "jufo-2",
+     "norway-2",
+     "poland-140",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE Transactions on Control Systems Technology",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

@@ -1,0 +1,610 @@
+{
+ "id": "L46",
+ "checked": "2026-12-07T02:46:45+00:00",
+ "events": [
+  [
+   "https://hal-lirmm.ccsd.cnrs.fr/lirmm-01348410v1/document",
+   "OK"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=Humanoid+and+human+inertia+parameter+identification+using+hierarchical+optimization&rows=5",
+ "record": {
+  "title": [
+   "Humanoid and Human Inertia Parameter Identification Using Hierarchical Optimization"
+  ],
+  "author": [
+   {
+    "given": "Jovana",
+    "family": "Jovic",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Adrien",
+    "family": "Escande",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ko",
+    "family": "Ayusawa",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Eiichi",
+    "family": "Yoshida",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Abderrahmane",
+    "family": "Kheddar",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Gentiane",
+    "family": "Venture",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/tro.2016.2558190",
+  "published-print": {
+   "date-parts": [
+    [
+     2016,
+     6
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2016,
+     6
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2016,
+     6
+    ]
+   ]
+  },
+  "container-title": [
+   "IEEE Transactions on Robotics"
+  ],
+  "volume": "32",
+  "issue": "3",
+  "page": "726-735",
+  "type": "journal-article",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "URL": "https://doi.org/10.1109/tro.2016.2558190",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/8860/7484799/07484938.pdf?arnumber=7484938",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2419095482",
+  "title": "Humanoid and Human Inertia Parameter Identification Using Hierarchical Optimization",
+  "publication_year": 2016,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5040440973",
+     "display_name": "Jovana Jović",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4204-0233",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4204-0233",
+      "https://orcid.org/0000-0002-0708-1136"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1294671590",
+      "display_name": "Centre National de la Recherche Scientifique",
+      "ror": "https://ror.org/02feahw73",
+      "country_code": "FR",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I1294671590"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4405277011",
+      "display_name": "CNRS-AIST JRL (Joint Robotics Laboratory)",
+      "ror": "https://ror.org/014tfys28",
+      "country_code": "JP",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I1294671590",
+       "https://openalex.org/I4405277011",
+       "https://openalex.org/I73613424"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I73613424",
+      "display_name": "National Institute of Advanced Industrial Science and Technology",
+      "ror": "https://ror.org/01703db54",
+      "country_code": "JP",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I73613424"
+      ]
+     }
+    ],
+    "countries": [
+     "FR",
+     "JP"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Jovana Jovic",
+    "raw_affiliation_strings": [
+     "CNRS-AIST Joint Robotics Laboratory, UMI3218/CRT, Tsukuba, Japan"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "CNRS-AIST Joint Robotics Laboratory, UMI3218/CRT, Tsukuba, Japan",
+      "institution_ids": [
+       "https://openalex.org/I1294671590",
+       "https://openalex.org/I4405277011",
+       "https://openalex.org/I73613424"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5006252575",
+     "display_name": "Adrien Escande",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-3844-7986",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-3844-7986"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1294671590",
+      "display_name": "Centre National de la Recherche Scientifique",
+      "ror": "https://ror.org/02feahw73",
+      "country_code": "FR",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I1294671590"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4405277011",
+      "display_name": "CNRS-AIST JRL (Joint Robotics Laboratory)",
+      "ror": "https://ror.org/014tfys28",
+      "country_code": "JP",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I1294671590",
+       "https://openalex.org/I4405277011",
+       "https://openalex.org/I73613424"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I73613424",
+      "display_name": "National Institute of Advanced Industrial Science and Technology",
+      "ror": "https://ror.org/01703db54",
+      "country_code": "JP",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I73613424"
+      ]
+     }
+    ],
+    "countries": [
+     "FR",
+     "JP"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Adrien Escande",
+    "raw_affiliation_strings": [
+     "CNRS-AIST Joint Robotics Laboratory, UMI3218/CRT, Tsukuba, Japan"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "CNRS-AIST Joint Robotics Laboratory, UMI3218/CRT, Tsukuba, Japan",
+      "institution_ids": [
+       "https://openalex.org/I1294671590",
+       "https://openalex.org/I4405277011",
+       "https://openalex.org/I73613424"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5081057425",
+     "display_name": "Ko Ayusawa",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-8188-4204",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-8188-4204"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1294671590",
+      "display_name": "Centre National de la Recherche Scientifique",
+      "ror": "https://ror.org/02feahw73",
+      "country_code": "FR",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I1294671590"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4405277011",
+      "display_name": "CNRS-AIST JRL (Joint Robotics Laboratory)",
+      "ror": "https://ror.org/014tfys28",
+      "country_code": "JP",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I1294671590",
+       "https://openalex.org/I4405277011",
+       "https://openalex.org/I73613424"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I73613424",
+      "display_name": "National Institute of Advanced Industrial Science and Technology",
+      "ror": "https://ror.org/01703db54",
+      "country_code": "JP",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I73613424"
+      ]
+     }
+    ],
+    "countries": [
+     "FR",
+     "JP"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ko Ayusawa",
+    "raw_affiliation_strings": [
+     "CNRS-AIST Joint Robotics Laboratory, UMI3218/CRT, Tsukuba, Japan"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "CNRS-AIST Joint Robotics Laboratory, UMI3218/CRT, Tsukuba, Japan",
+      "institution_ids": [
+       "https://openalex.org/I1294671590",
+       "https://openalex.org/I4405277011",
+       "https://openalex.org/I73613424"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5080826821",
+     "display_name": "Eiichi Yoshida",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3077-6964",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3077-6964"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1294671590",
+      "display_name": "Centre National de la Recherche Scientifique",
+      "ror": "https://ror.org/02feahw73",
+      "country_code": "FR",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I1294671590"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4405277011",
+      "display_name": "CNRS-AIST JRL (Joint Robotics Laboratory)",
+      "ror": "https://ror.org/014tfys28",
+      "country_code": "JP",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I1294671590",
+       "https://openalex.org/I4405277011",
+       "https://openalex.org/I73613424"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I73613424",
+      "display_name": "National Institute of Advanced Industrial Science and Technology",
+      "ror": "https://ror.org/01703db54",
+      "country_code": "JP",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I73613424"
+      ]
+     }
+    ],
+    "countries": [
+     "FR",
+     "JP"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Eiichi Yoshida",
+    "raw_affiliation_strings": [
+     "CNRS-AIST Joint Robotics Laboratory, UMI3218/CRT, Tsukuba, Japan"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "CNRS-AIST Joint Robotics Laboratory, UMI3218/CRT, Tsukuba, Japan",
+      "institution_ids": [
+       "https://openalex.org/I1294671590",
+       "https://openalex.org/I4405277011",
+       "https://openalex.org/I73613424"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5067136188",
+     "display_name": "Abderrahmane Kheddar",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9033-9742",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9033-9742"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1294671590",
+      "display_name": "Centre National de la Recherche Scientifique",
+      "ror": "https://ror.org/02feahw73",
+      "country_code": "FR",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I1294671590"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210101743",
+      "display_name": "Laboratoire d'Informatique, de Robotique et de Microélectronique de Montpellier",
+      "ror": "https://ror.org/013yean28",
+      "country_code": "FR",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I1294671590",
+       "https://openalex.org/I1326498283",
+       "https://openalex.org/I151295451",
+       "https://openalex.org/I19894307",
+       "https://openalex.org/I4210101743",
+       "https://openalex.org/I4210159245",
+       "https://openalex.org/I4405261681"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4405277011",
+      "display_name": "CNRS-AIST JRL (Joint Robotics Laboratory)",
+      "ror": "https://ror.org/014tfys28",
+      "country_code": "JP",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I1294671590",
+       "https://openalex.org/I4405277011",
+       "https://openalex.org/I73613424"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I73613424",
+      "display_name": "National Institute of Advanced Industrial Science and Technology",
+      "ror": "https://ror.org/01703db54",
+      "country_code": "JP",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I73613424"
+      ]
+     }
+    ],
+    "countries": [
+     "FR",
+     "JP"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Abderrahmane Kheddar",
+    "raw_affiliation_strings": [
+     "CNRS-AIST Joint Robotics Laboratory, UMI3218/CRT, Tsukuba, Japan",
+     "CNRS-UM2 LIRMM, UMR 5506, Interactive Digital Human Group, Montpellier, France"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "CNRS-AIST Joint Robotics Laboratory, UMI3218/CRT, Tsukuba, Japan",
+      "institution_ids": [
+       "https://openalex.org/I1294671590",
+       "https://openalex.org/I4405277011",
+       "https://openalex.org/I73613424"
+      ]
+     },
+     {
+      "raw_affiliation_string": "CNRS-UM2 LIRMM, UMR 5506, Interactive Digital Human Group, Montpellier, France",
+      "institution_ids": [
+       "https://openalex.org/I1294671590",
+       "https://openalex.org/I4210101743"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5076587308",
+     "display_name": "Gentiane Venture",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-7767-4765",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-7767-4765"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I92614990",
+      "display_name": "Tokyo University of Agriculture and Technology",
+      "ror": "https://ror.org/00qg0kr10",
+      "country_code": "JP",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I92614990"
+      ]
+     }
+    ],
+    "countries": [
+     "JP"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Gentiane Venture",
+    "raw_affiliation_strings": [
+     "Department of Mechanical Systems Engineering, Tokyo University of Agriculture and Technology, Tokyo, Japan"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mechanical Systems Engineering, Tokyo University of Agriculture and Technology, Tokyo, Japan",
+      "institution_ids": [
+       "https://openalex.org/I92614990"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/tro.2016.2558190",
+   "doi": "https://doi.org/10.1109/tro.2016.2558190",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/tro.2016.2558190",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S144620930",
+    "display_name": "IEEE Transactions on Robotics",
+    "issn_l": "1552-3098",
+    "issn": [
+     "1552-3098",
+     "1546-1904",
+     "1941-0468"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "ccf-b",
+     "cwts-core",
+     "dongbi-a",
+     "jufo-3",
+     "norway-2",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE Transactions on Robotics",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://hal-lirmm.ccsd.cnrs.fr/lirmm-01348410v1/document",
+   "submittedVersion"
+  ]
+ ],
+ "path": "papers/L-learning/L46_2016_jovic_HumanoidAndHumanInertiaParameterIdentification_fb9e7dec.pdf",
+ "sha256": "fb9e7dec62e91569a10c0a565c2e1dc93494efe51b6ce1ebac05174768518764",
+ "size": 1044368,
+ "pages": 11,
+ "downloaded": "2026-12-07T02:47:11+00:00",
+ "version": "submittedVersion",
+ "url": "https://hal-lirmm.ccsd.cnrs.fr/lirmm-01348410v1/document",
+ "source": "https://hal-lirmm.ccsd.cnrs.fr/lirmm-01348410v1/document"
+}

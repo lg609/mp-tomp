@@ -1,0 +1,290 @@
+{
+ "id": "D22",
+ "checked": "2026-12-07T02:39:49+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1109/tmech.2018.2810828",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=Complete+and+time-optimal+path-constrained+trajectory+planning+with+torque+and+velocity+constraints%3A+theory+and+applications&rows=5",
+ "record": {
+  "title": [
+   "Complete and Time-Optimal Path-Constrained Trajectory Planning With Torque and Velocity Constraints: Theory and Applications"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0003-1413-1901",
+    "authenticated-orcid": false,
+    "given": "Peiyao",
+    "family": "Shen",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-5308-6539",
+    "authenticated-orcid": false,
+    "given": "Xuebo",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-3061-2708",
+    "authenticated-orcid": false,
+    "given": "Yongchun",
+    "family": "Fang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/tmech.2018.2810828",
+  "published-print": {
+   "date-parts": [
+    [
+     2018,
+     4
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2018,
+     4
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     4
+    ]
+   ]
+  },
+  "container-title": [
+   "IEEE/ASME Transactions on Mechatronics"
+  ],
+  "volume": "23",
+  "issue": "2",
+  "page": "735-746",
+  "type": "journal-article",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "URL": "https://doi.org/10.1109/tmech.2018.2810828",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/3516/8337016/08304788.pdf?arnumber=8304788",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2793826897",
+  "title": "Complete and Time-Optimal Path-Constrained Trajectory Planning With Torque and Velocity Constraints: Theory and Applications",
+  "publication_year": 2018,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5011455620",
+     "display_name": "Peiyao Shen",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1413-1901",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1413-1901"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I205237279",
+      "display_name": "Nankai University",
+      "ror": "https://ror.org/01y1kjr75",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I205237279"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Peiyao Shen",
+    "raw_affiliation_strings": [
+     "Tianjin Key Laboratory of Intelligent Robotics, Nankai University, China"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-1413-1901",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Tianjin Key Laboratory of Intelligent Robotics, Nankai University, China",
+      "institution_ids": [
+       "https://openalex.org/I205237279"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5025392915",
+     "display_name": "Xuebo Zhang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-5308-6539",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-5308-6539"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I205237279",
+      "display_name": "Nankai University",
+      "ror": "https://ror.org/01y1kjr75",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I205237279"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Xuebo Zhang",
+    "raw_affiliation_strings": [
+     "Tianjin Key Laboratory of Intelligent Robotics, Nankai University, China"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-5308-6539",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Tianjin Key Laboratory of Intelligent Robotics, Nankai University, China",
+      "institution_ids": [
+       "https://openalex.org/I205237279"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5058644546",
+     "display_name": "Yongchun Fang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3061-2708",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3061-2708"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I205237279",
+      "display_name": "Nankai University",
+      "ror": "https://ror.org/01y1kjr75",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I205237279"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yongchun Fang",
+    "raw_affiliation_strings": [
+     "Tianjin Key Laboratory of Intelligent Robotics, Nankai University, China"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-3061-2708",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Tianjin Key Laboratory of Intelligent Robotics, Nankai University, China",
+      "institution_ids": [
+       "https://openalex.org/I205237279"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/tmech.2018.2810828",
+   "doi": "https://doi.org/10.1109/tmech.2018.2810828",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/tmech.2018.2810828",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S13961689",
+    "display_name": "IEEE/ASME Transactions on Mechatronics",
+    "issn_l": "1083-4435",
+    "issn": [
+     "1083-4435",
+     "1941-014X"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "jufo-3",
+     "norway-2",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE/ASME Transactions on Mechatronics",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

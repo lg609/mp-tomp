@@ -1,0 +1,228 @@
+{
+ "id": "L39",
+ "checked": "2026-12-07T02:50:58+00:00",
+ "events": [
+  [
+   "Crossref",
+   "题名或著录不确定，停止自动映射"
+  ],
+  [
+   "https://doi.org/10.1109/robot.1988.12308",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 1,
+ "search": "https://api.crossref.org/works?query.title=A+direct+determination+of+minimum+inertial+parameters+of+robots&rows=5",
+ "record": {
+  "title": [
+   "A direct determination of minimum inertial parameters of robots"
+  ],
+  "author": [
+   {
+    "given": "M.",
+    "family": "Gautier",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "W.",
+    "family": "Khalil",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/robot.1988.12308",
+  "published": {
+   "date-parts": [
+    [
+     1988
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     null
+    ]
+   ]
+  },
+  "container-title": [
+   "Proceedings. 1988 IEEE International Conference on Robotics and Automation"
+  ],
+  "page": "1682-1687",
+  "type": "proceedings-article",
+  "publisher": "IEEE Comput. Soc. Press",
+  "URL": "https://doi.org/10.1109/robot.1988.12308",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx4/202/541/00012308.pdf?arnumber=12308",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "manual": "会议名称或原始年份线索补年，引用前复核",
+ "openalex": {
+  "id": "https://openalex.org/W2132965727",
+  "title": "A direct determination of minimum inertial parameters of robots",
+  "publication_year": 2003,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5101665387",
+     "display_name": "Maxime Gautier",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3927-0054",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3927-0054"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1294671590",
+      "display_name": "Centre National de la Recherche Scientifique",
+      "ror": "https://ror.org/02feahw73",
+      "country_code": "FR",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I1294671590"
+      ]
+     }
+    ],
+    "countries": [
+     "FR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "M. Gautier",
+    "raw_affiliation_strings": [
+     "Laboratoire d'Automatique de Nantes UA C.N.R.S 4.823, ENSM, Nantes, France",
+     "CNRS, Nantes, France"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Laboratoire d'Automatique de Nantes UA C.N.R.S 4.823, ENSM, Nantes, France",
+      "institution_ids": [
+       "https://openalex.org/I1294671590"
+      ]
+     },
+     {
+      "raw_affiliation_string": "CNRS, Nantes, France",
+      "institution_ids": [
+       "https://openalex.org/I1294671590"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5109833895",
+     "display_name": "Wisama Khalil",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1294671590",
+      "display_name": "Centre National de la Recherche Scientifique",
+      "ror": "https://ror.org/02feahw73",
+      "country_code": "FR",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I1294671590"
+      ]
+     }
+    ],
+    "countries": [
+     "FR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "W. Khalil",
+    "raw_affiliation_strings": [
+     "Laboratoire d'Automatique de Nantes UA C.N.R.S 4.823, ENSM, Nantes, France",
+     "CNRS, Nantes, France"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Laboratoire d'Automatique de Nantes UA C.N.R.S 4.823, ENSM, Nantes, France",
+      "institution_ids": [
+       "https://openalex.org/I1294671590"
+      ]
+     },
+     {
+      "raw_affiliation_string": "CNRS, Nantes, France",
+      "institution_ids": [
+       "https://openalex.org/I1294671590"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/robot.1988.12308",
+   "doi": "https://doi.org/10.1109/robot.1988.12308",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/robot.1988.12308",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210217939",
+    "display_name": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+    "issn_l": "1050-4729",
+    "issn": [
+     "1050-4729",
+     "2577-087X"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "norway-1"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Proceedings. 1988 IEEE International Conference on Robotics and Automation",
+   "raw_type": "proceedings-article"
+  }
+ },
+ "oa_candidates": []
+}

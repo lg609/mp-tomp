@@ -1,0 +1,456 @@
+{
+ "id": "L10",
+ "checked": "2026-12-07T02:36:15+00:00",
+ "events": [
+  [
+   "https://arxiv.org/pdf/1911.02899",
+   "OK"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "A robust adaptive model predictive control framework for nonlinear uncertain systems"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-5556-604X",
+    "authenticated-orcid": false,
+    "given": "Johannes",
+    "family": "Köhler",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Institute for Systems Theory and Automatic Control University of Stuttgart  Stuttgart Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Peter",
+    "family": "Kötting",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Institute of Automatic Control Leibniz University Hannover  Hannover Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-3768-5552",
+    "authenticated-orcid": false,
+    "given": "Raffaele",
+    "family": "Soloperto",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Institute for Systems Theory and Automatic Control University of Stuttgart  Stuttgart Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-3702-3658",
+    "authenticated-orcid": false,
+    "given": "Frank",
+    "family": "Allgöwer",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Institute for Systems Theory and Automatic Control University of Stuttgart  Stuttgart Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-4911-9526",
+    "authenticated-orcid": false,
+    "given": "Matthias A.",
+    "family": "Müller",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Institute of Automatic Control Leibniz University Hannover  Hannover Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1002/rnc.5147",
+  "published-print": {
+   "date-parts": [
+    [
+     2021,
+     12
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2020,
+     8,
+     24
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2020,
+     8,
+     24
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     8,
+     24
+    ]
+   ]
+  },
+  "container-title": [
+   "International Journal of Robust and Nonlinear Control"
+  ],
+  "volume": "31",
+  "issue": "18",
+  "page": "8725-8749",
+  "type": "journal-article",
+  "publisher": "Wiley",
+  "URL": "https://doi.org/10.1002/rnc.5147",
+  "link": [
+   {
+    "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/rnc.5147",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://onlinelibrary.wiley.com/doi/full-xml/10.1002/rnc.5147",
+    "content-type": "application/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/rnc.5147",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2983431491",
+  "title": "A robust adaptive model predictive control framework for nonlinear uncertain systems",
+  "publication_year": 2020,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5054219974",
+     "display_name": "Johannes Köhler",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-5556-604X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-5556-604X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I100066346",
+      "display_name": "University of Stuttgart",
+      "ror": "https://ror.org/04vnq7t77",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I100066346"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Johannes Köhler",
+    "raw_affiliation_strings": [
+     "Institute for Systems Theory and Automatic Control, University of Stuttgart, Stuttgart, Germany"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-5556-604X",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute for Systems Theory and Automatic Control, University of Stuttgart, Stuttgart, Germany",
+      "institution_ids": [
+       "https://openalex.org/I100066346"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5059179652",
+     "display_name": "Peter Kötting",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I114112103",
+      "display_name": "Leibniz University Hannover",
+      "ror": "https://ror.org/0304hq317",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I114112103"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Peter Kötting",
+    "raw_affiliation_strings": [
+     "Institute of Automatic Control, Leibniz University Hannover, Hannover, Germany"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute of Automatic Control, Leibniz University Hannover, Hannover, Germany",
+      "institution_ids": [
+       "https://openalex.org/I114112103"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5000143588",
+     "display_name": "Raffaele Soloperto",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-3768-5552",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-3768-5552"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I100066346",
+      "display_name": "University of Stuttgart",
+      "ror": "https://ror.org/04vnq7t77",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I100066346"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Raffaele Soloperto",
+    "raw_affiliation_strings": [
+     "Institute for Systems Theory and Automatic Control, University of Stuttgart, Stuttgart, Germany"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-3768-5552",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute for Systems Theory and Automatic Control, University of Stuttgart, Stuttgart, Germany",
+      "institution_ids": [
+       "https://openalex.org/I100066346"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5001090900",
+     "display_name": "Frank Allgöwer",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3702-3658",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3702-3658"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I100066346",
+      "display_name": "University of Stuttgart",
+      "ror": "https://ror.org/04vnq7t77",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I100066346"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Frank Allgöwer",
+    "raw_affiliation_strings": [
+     "Institute for Systems Theory and Automatic Control, University of Stuttgart, Stuttgart, Germany"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-3702-3658",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute for Systems Theory and Automatic Control, University of Stuttgart, Stuttgart, Germany",
+      "institution_ids": [
+       "https://openalex.org/I100066346"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5057092836",
+     "display_name": "Matthias A. Müller",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4911-9526",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4911-9526"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I114112103",
+      "display_name": "Leibniz University Hannover",
+      "ror": "https://ror.org/0304hq317",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I114112103"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Matthias A. Müller",
+    "raw_affiliation_strings": [
+     "Institute of Automatic Control, Leibniz University Hannover, Hannover, Germany"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-4911-9526",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute of Automatic Control, Leibniz University Hannover, Hannover, Germany",
+      "institution_ids": [
+       "https://openalex.org/I114112103"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1002/rnc.5147",
+   "doi": "https://doi.org/10.1002/rnc.5147",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1002/rnc.5147",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S156578089",
+    "display_name": "International Journal of Robust and Nonlinear Control",
+    "issn_l": "1049-8923",
+    "issn": [
+     "1049-8923",
+     "1099-1239"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-c",
+     "jufo-2",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320595",
+    "host_organization_name": "Wiley",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320595"
+    ],
+    "host_organization_lineage_names": [
+     "Wiley"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "International Journal of Robust and Nonlinear Control",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://arxiv.org/pdf/1911.02899",
+   "submittedVersion"
+  ],
+  [
+   "https://arxiv.org/pdf/1911.02899",
+   "版本待核"
+  ]
+ ],
+ "path": "papers/L-learning/L10_2021_kohler_ARobustAdaptiveModelPredictiveControl_cc645796.pdf",
+ "sha256": "cc645796a94450b1bb58fa95903b85fe66ce2897ca1f9a8b8a243f38afe87b2f",
+ "size": 1083578,
+ "pages": 19,
+ "downloaded": "2026-12-07T02:36:27+00:00",
+ "version": "arXiv",
+ "url": "https://arxiv.org/pdf/1911.02899",
+ "source": "https://arxiv.org/pdf/1911.02899"
+}

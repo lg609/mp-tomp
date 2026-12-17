@@ -1,0 +1,332 @@
+{
+ "id": "V20",
+ "checked": "2026-12-07T02:40:46+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1109/tie.2012.2188869",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=Polynomial-method-based+design+of+low-order+controllers+for+two-mass+systems&rows=5",
+ "record": {
+  "title": [
+   "Polynomial-Method-Based Design of Low-Order Controllers for Two-Mass Systems"
+  ],
+  "author": [
+   {
+    "given": "Chengbin",
+    "family": "Ma",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Junyi",
+    "family": "Cao",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yue",
+    "family": "Qiao",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/tie.2012.2188869",
+  "published-print": {
+   "date-parts": [
+    [
+     2013,
+     3
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2013,
+     3
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2013,
+     3
+    ]
+   ]
+  },
+  "container-title": [
+   "IEEE Transactions on Industrial Electronics"
+  ],
+  "volume": "60",
+  "issue": "3",
+  "page": "969-978",
+  "type": "journal-article",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "URL": "https://doi.org/10.1109/tie.2012.2188869",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx5/41/6331663/06157613.pdf?arnumber=6157613",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2098361896",
+  "title": "Polynomial-Method-Based Design of Low-Order Controllers for Two-Mass Systems",
+  "publication_year": 2012,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5100625824",
+     "display_name": "Chengbin Ma",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0221-8084",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0221-8084"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I183067930",
+      "display_name": "Shanghai Jiao Tong University",
+      "ror": "https://ror.org/0220qvk04",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I183067930"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I27837315",
+      "display_name": "University of Michigan",
+      "ror": "https://ror.org/00jmfr291",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I27837315"
+      ]
+     }
+    ],
+    "countries": [
+     "CN",
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Chengbin Ma",
+    "raw_affiliation_strings": [
+     "University of Michigan, Shanghai Jiaotong University Joint Institute, Shanghai, China",
+     "University of Michigan¿SJTU Joint Institute, Shanghai Jiao Tong University, Shanghai, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Michigan, Shanghai Jiaotong University Joint Institute, Shanghai, China",
+      "institution_ids": [
+       "https://openalex.org/I183067930",
+       "https://openalex.org/I27837315"
+      ]
+     },
+     {
+      "raw_affiliation_string": "University of Michigan¿SJTU Joint Institute, Shanghai Jiao Tong University, Shanghai, China",
+      "institution_ids": [
+       "https://openalex.org/I183067930",
+       "https://openalex.org/I27837315"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5089773619",
+     "display_name": "Junyi Cao",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-5025-7838",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-5025-7838"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I87445476",
+      "display_name": "Xi'an Jiaotong University",
+      "ror": "https://ror.org/017zhmm22",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I87445476"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Junyi Cao",
+    "raw_affiliation_strings": [
+     "School of Mechanical Engineering, Xi'an Jiaotong University, Xi'an, China",
+     "Sch. of Mech. Eng., Xi'an Jiaotong Univ., Xi'an, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Mechanical Engineering, Xi'an Jiaotong University, Xi'an, China",
+      "institution_ids": [
+       "https://openalex.org/I87445476"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Sch. of Mech. Eng., Xi'an Jiaotong Univ., Xi'an, China",
+      "institution_ids": [
+       "https://openalex.org/I87445476"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5019148874",
+     "display_name": "Yue Qiao",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-5948-0913",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-5948-0913"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I183067930",
+      "display_name": "Shanghai Jiao Tong University",
+      "ror": "https://ror.org/0220qvk04",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I183067930"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I27837315",
+      "display_name": "University of Michigan",
+      "ror": "https://ror.org/00jmfr291",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I27837315"
+      ]
+     }
+    ],
+    "countries": [
+     "CN",
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yue Qiao",
+    "raw_affiliation_strings": [
+     "University of Michigan, Shanghai Jiaotong University Joint Institute, Shanghai, China",
+     "University of Michigan¿SJTU Joint Institute, Shanghai Jiao Tong University, Shanghai, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Michigan, Shanghai Jiaotong University Joint Institute, Shanghai, China",
+      "institution_ids": [
+       "https://openalex.org/I183067930",
+       "https://openalex.org/I27837315"
+      ]
+     },
+     {
+      "raw_affiliation_string": "University of Michigan¿SJTU Joint Institute, Shanghai Jiao Tong University, Shanghai, China",
+      "institution_ids": [
+       "https://openalex.org/I183067930",
+       "https://openalex.org/I27837315"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/tie.2012.2188869",
+   "doi": "https://doi.org/10.1109/tie.2012.2188869",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/tie.2012.2188869",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S58031724",
+    "display_name": "IEEE Transactions on Industrial Electronics",
+    "issn_l": "0278-0046",
+    "issn": [
+     "0278-0046",
+     "1557-9948"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-a",
+     "jufo-3",
+     "ki-jl-1",
+     "norway-2",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE Transactions on Industrial Electronics",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

@@ -1,0 +1,130 @@
+{
+ "id": "V26",
+ "checked": "2026-12-07T02:41:04+00:00",
+ "events": [
+  [
+   "https://doi.org/10.3901/jme.2012.01.013",
+   "HTTP Error 502: Bad Gateway"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=Trajectory+optimization+method+of+special+operation+redundant+robot+for+vibration+suppression&rows=5",
+ "record": {
+  "title": [
+   "Trajectory Optimization Method of Special Operation Redundant Robot for Vibration Suppression"
+  ],
+  "author": [
+   {
+    "given": "Junyi",
+    "family": "SHAO",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.3901/jme.2012.01.013",
+  "published-print": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "container-title": [
+   "Journal of Mechanical Engineering"
+  ],
+  "volume": "48",
+  "issue": "01",
+  "page": "13",
+  "type": "journal-article",
+  "publisher": "Chinese Journal of Mechanical Engineering",
+  "URL": "https://doi.org/10.3901/jme.2012.01.013"
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2325559182",
+  "title": "Trajectory Optimization Method of Special Operation Redundant Robot for Vibration Suppression",
+  "publication_year": 2012,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5086837693",
+     "display_name": "Junyi Shao",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Junyi SHAO",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.3901/jme.2012.01.013",
+   "doi": "https://doi.org/10.3901/jme.2012.01.013",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.3901/jme.2012.01.013",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210240396",
+    "display_name": "Journal of Mechanical Engineering",
+    "issn_l": "0577-6686",
+    "issn": [
+     "0577-6686"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "poland-70",
+     "russia-white-list-1"
+    ],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of Mechanical Engineering",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

@@ -1,0 +1,186 @@
+---
+title: "分级阅读索引"
+created: 2026-12-07
+updated: 2026-12-07
+type: dashboard
+tags: [phd, literature]
+sources: [03-literature/reference_index.csv]
+---
+
+# 分级阅读索引
+
+- P0 D05 · A New Approach to Time-Optimal Path Parameterization Based on Reachability Analysis · 第三章 3.3.4 / 3.4.2 / 3.4.5 [专题](../study_packages/D05-TOPPRA/README.md) [笔记](../study_packages/D05-TOPPRA/reading_note.md) [原文](../papers/D-dynamics/D05_2018_pham_ANewApproachToTimeOptimal_d6042acf.pdf)
+- P0 D07 · On the structure of the time-optimal path parameterization problem with third-order constraints · 第三章 3.3.2–3.3.4 / 3.4.3 [专题](../study_packages/D07-ThirdOrderTOPP/README.md) [笔记](../study_packages/D07-ThirdOrderTOPP/reading_note.md) [原文](../papers/D-dynamics/D07_2017_pham_OnTheStructureOfTheTime_3d8f5a30.pdf)
+- P0 D10 · Path-Accurate Online Trajectory Generation for Jerk-Limited Industrial Robots · 第三章 3.4.4 / 第四章 4.5.2 / 第七章 7.2.4 [专题](../study_packages/D10-PathAccurateOTG/README.md) [笔记](../study_packages/D10-PathAccurateOTG/reading_note.md) [原文](../papers/D-dynamics/D10_2016_lange_PathAccurateOnlineTrajectoryGenerationFor_1affac8d.pdf)
+- P0 E01 · Trajectory Optimization of Robots With Regenerative Drive Systems: Numerical and Experimental Results · 第五章 5.2.1–5.2.2 / 5.3.1 / 5.5.3 [专题](../study_packages/E01-RegenerativeDrive/README.md) [笔记](../study_packages/E01-RegenerativeDrive/reading_note.md) [原文](../papers/E-electromechanical/E01_2020_khalaf_TrajectoryOptimizationOfRobotsWithRegenerative_6a6ba972.pdf)
+- P0 E10 · Constant power loads and their effects in DC distributed power systems: A review · 第五章 5.2.3–5.2.5 / 5.3.2 / 5.4.3 [专题](../study_packages/E10-ConstantPowerLoad/README.md) [笔记](../study_packages/E10-ConstantPowerLoad/reading_note.md)
+- P0 L14 · Minimum time learning model predictive control · 第六章 6.5.3 / 6.5.5 / 6.6.5 [专题](../study_packages/L14-MinimumTimeLMPC/README.md) [笔记](../study_packages/L14-MinimumTimeLMPC/reading_note.md) [原文](../papers/L-learning/L14_2021_rosolia_MinimumTimeLearningModelPredictiveControl_071ac057.pdf)
+- P0 L15 · A predictive safety filter for learning-based control of constrained nonlinear dynamical systems · 第六章 6.4.3–6.4.4 / 6.5.4–6.5.5 [专题](../study_packages/L15-PredictiveSafetyFilter/README.md) [笔记](../study_packages/L15-PredictiveSafetyFilter/reading_note.md) [原文](../papers/L-learning/L15_2021_wabersich_APredictiveSafetyFilterForLearning_f1604802.pdf)
+- P0 V05 · Time-optimal and Smooth Trajectory Planning for Robot Manipulators · 第四章 4.5.1–4.5.5 / 4.6.5 [专题](../study_packages/V05-TimeOptimalSmooth/README.md) [笔记](../study_packages/V05-TimeOptimalSmooth/reading_note.md)
+- P0 V06 · Vibration control of industrial robot arms by multi-mode time-varying input shaping · 第四章 4.2.3 / 4.3.3–4.3.4 / 4.5.3 [专题](../study_packages/V06-TimeVaryingShaping/README.md) [笔记](../study_packages/V06-TimeVaryingShaping/reading_note.md)
+- P0 V11 · Trajectory generation for NURBS toolpath via reparameterization function with low residual vibration · 第四章 4.4.1 / 4.5.2 / 4.6.5 [专题](../study_packages/V11-PathReparameterization/README.md) [笔记](../study_packages/V11-PathReparameterization/reading_note.md)
+- P1 D01 · Time-Optimal Control of Robotic Manipulators Along Specified Paths · 第2/3章 [笔记](../reading_notes/D01.md) [原文](../papers/D-dynamics/D01_1985_Bobrow_TimeOptimalControl_d84a5d4b.pdf)
+- P1 D02 · Minimum-time control of robotic manipulators with geometric path constraints · 第2/3章 [笔记](../reading_notes/D02.md)
+- P1 D03 · Time-Optimal Path Tracking for Robots: A Convex Optimization Approach · 第2/3章 [笔记](../reading_notes/D03.md)
+- P1 D04 · Minimum-time speed optimisation over a fixed path · 第2/3章 [笔记](../reading_notes/D04.md) [原文](../papers/D-dynamics/D04_2014_lipp_MinimumTimeSpeedOptimisationOverA_b92e9469.pdf)
+- P1 D06 · Time-Optimal Path Following for Robots With Convex–Concave Constraints Using Sequential Convex Programming · 第2/3章 [笔记](../reading_notes/D06.md) [原文](../papers/D-dynamics/D06_2013_debrouwere_TimeOptimalPathFollowingForRobots_1e0a0a4e.pdf)
+- P1 D08 · Online Trajectory Scaling for Manipulators Subject to High-Order Kinematic and Dynamic Constraints · 第2/3章 [笔记](../reading_notes/D08.md)
+- P1 D09 · A Predictive Technique for the Real-Time Trajectory Scaling Under High-Order Constraints · 第2/3章 [笔记](../reading_notes/D09.md) [原文](../papers/D-dynamics/D09_2022_guarinolobianco_APredictiveTechniqueForTheReal_e0a9ce8d.pdf)
+- P1 D11 · Predictive joint trajectory scaling for manipulators with kinodynamic constraints · 第2/3章 [笔记](../reading_notes/D11.md) [原文](../papers/D-dynamics/D11_2020_faroni_PredictiveJointTrajectoryScalingForManipulators_0e361ef6.pdf)
+- P1 D12 · Sampling-based time-optimal path parameterization with jerk constraints for robotic manipulation · 第2/3章 [笔记](../reading_notes/D12.md)
+- P1 D13 · On the Performance of Jerk-Constrained Time-Optimal Trajectory Planning for Industrial Manipulators · 第2/3章 [笔记](../reading_notes/D13.md) [原文](../papers/D-dynamics/D13_2024_lee_OnThePerformanceOfJerkConstrained_032eada7.pdf)
+- P1 D14 · Time-Optimal Path Tracking via Reachability Analysis · 第2/3章 [笔记](../reading_notes/D14.md) [原文](../papers/D-dynamics/D14_2018_pham_TimeOptimalPathTrackingViaReachability_56d6d33b.pdf)
+- P1 D17 · Optimal time trajectories for industrial robots with torque, power, jerk and energy consumed constraints · 第2/3章 [笔记](../reading_notes/D17.md)
+- P1 D20 · Jerk-limited Real-time Trajectory Generation with Arbitrary Target States · 第2/3章 [笔记](../reading_notes/D20.md) [原文](../papers/D-dynamics/D20_2021_berscheid_JerkLimitedRealTimeTrajectoryGeneration_6a91d1f5.pdf)
+- P1 D21 · A General, Fast, and Robust Implementation of the Time-Optimal Path Parameterization Algorithm · 第2/3章 [笔记](../reading_notes/D21.md) [原文](../papers/D-dynamics/D21_2014_pham_AGeneralFastAndRobustImplementation_07137ba6.pdf)
+- P1 D23 · Inertial Parameter Identification in Robotics: A Survey · 第2/3章 [笔记](../reading_notes/D23.md) [原文](../papers/D-dynamics/D23_2021_leboutet_InertialParameterIdentificationInRoboticsA_1ad6f748.pdf)
+- P1 E02 · Time‐optimal motion planning along prescribed paths with friction and power constraints · 第5章 [笔记](../reading_notes/E02.md)
+- P1 E03 · Time-optimal path tracking for robots under dynamics constraints based on convex optimization · 第5章 [笔记](../reading_notes/E03.md)
+- P1 E04 · Convex Optimization approach for Time-Optimal Path Tracking of Robots with Speed Dependent Constraints · 第5章 [笔记](../reading_notes/E04.md)
+- P1 E05 · Minimization of the Energy Consumption in Industrial Robots through Regenerative Drives and Optimally Designed Compliant Elements · 第5章 [笔记](../reading_notes/E05.md)
+- P1 E09 · On the Trajectory Planning for Energy Efficiency in Industrial Robotic Systems † · 第5章 [笔记](../reading_notes/E09.md)
+- P1 E11 · Constant Power Loads (CPL) with Microgrids: Problem Definition, Stability Analysis and Compensation Techniques · 第5章 [笔记](../reading_notes/E11.md) [原文](../papers/E-electromechanical/E11_2017_alnussairi_ConstantPowerLoadsCplWithMicrogrids_4e2d9012.pdf)
+- P1 E12 · Comparative Study of Control Strategies for Stabilization and Performance Improvement of DC Microgrids with a CPL Connected · 第5章 [笔记](../reading_notes/E12.md)
+- P1 E13 · Active stabilization methods of electric power systems with constant power loads: a review · 第5章 [笔记](../reading_notes/E13.md) [原文](../papers/E-electromechanical/E13_2014_wu_ActiveStabilizationMethodsOfElectricPower_55ffef01.pdf)
+- P1 E15 · Constant power load issue in DC/DC multi-converter systems: past studies and recent trends · 第5章 [笔记](../reading_notes/E15.md)
+- P1 L01 · Robot Model Identification and Learning: A Modern Perspective · 第6章 [笔记](../reading_notes/L01.md)
+- P1 L02 · Safe Learning in Robotics: From Learning-Based Control to Safe Reinforcement Learning · 第6章 [笔记](../reading_notes/L02.md) [原文](../papers/L-learning/L02_2022_brunke_SafeLearningInRoboticsFromLearning_28264ab0.pdf)
+- P1 L03 · Learning-Based Model Predictive Control: Toward Safe Learning in Control · 第6章 [笔记](../reading_notes/L03.md)
+- P1 L04 · Linear Matrix Inequalities for Physically Consistent Inertial Parameter Identification: A Statistical Perspective on the Mass Distribution · 第6章 [笔记](../reading_notes/L04.md) [原文](../papers/L-learning/L04_2018_wensing_LinearMatrixInequalitiesForPhysicallyConsistent_0fd388eb.pdf)
+- P1 L05 · Self-Correcting Quadratic Programming-Based Robot Control · 第6章 [笔记](../reading_notes/L05.md)
+- P1 L06 · Deep Lagrangian Networks: Using Physics as Model Prior for Deep Learning · 第6章 [笔记](../reading_notes/L06.md) [原文](../papers/L-learning/L06_2019_lutter_DeepLagrangianNetworksUsingPhysicsAs_03ddf815.pdf)
+- P1 L07 · Cautious Model Predictive Control Using Gaussian Process Regression · 第6章 [笔记](../reading_notes/L07.md) [原文](../papers/L-learning/L07_2020_hewing_CautiousModelPredictiveControlUsingGaussian_2a38976c.pdf)
+- P1 L08 · Adaptive Model Predictive Control with Robust Constraint Satisfaction · 第6章 [笔记](../reading_notes/L08.md) [原文](../papers/L-learning/L08_2017_lorenzen_AdaptiveModelPredictiveControlWithRobust_72d0f9a1.pdf)
+- P1 L10 · A robust adaptive model predictive control framework for nonlinear uncertain systems · 第6章 [笔记](../reading_notes/L10.md) [原文](../papers/L-learning/L10_2021_kohler_ARobustAdaptiveModelPredictiveControl_cc645796.pdf)
+- P1 L13 · Learning Model Predictive Control for Iterative Tasks. A Data-Driven Control Framework · 第6章 [笔记](../reading_notes/L13.md) [原文](../papers/L-learning/L13_2018_rosolia_LearningModelPredictiveControlForIterative_8631d6c7.pdf)
+- P1 L16 · Learning Time-optimized Path Tracking with or without Sensory Feedback · 第6章 [笔记](../reading_notes/L16.md) [原文](../papers/L-learning/L16_2022_kiemel_LearningTimeOptimizedPathTrackingWith_6860b6e7.pdf)
+- P1 L17 · Robust Learning Model-Predictive Control for Linear Systems Performing Iterative Tasks · 第6章 [笔记](../reading_notes/L17.md) [原文](../papers/L-learning/L17_2022_rosolia_RobustLearningModelPredictiveControlFor_6b1039f8.pdf)
+- P1 L19 · Adaptive Conformal Inference Under Distribution Shift · 第6章 [笔记](../reading_notes/L19.md) [原文](../papers/L-learning/L19_2021_gibbs_AdaptiveConformalInferenceUnderDistributionShift_09bafbdf.pdf)
+- P1 L21 · Safety-Critical Control with Uncertainty Quantification using Adaptive Conformal Prediction · 第6章 [笔记](../reading_notes/L21.md) [原文](../papers/L-learning/L21_2024_zhou_SafetyCriticalControlWithUncertaintyQuantification_cf6babaf.pdf)
+- P1 L55 · Constrained model predictive control: Stability and optimality · 第6章 [笔记](../reading_notes/L55.md)
+- P1 V01 · Preshaping Command Inputs to Reduce System Vibration · 第4章 [笔记](../reading_notes/V01.md)
+- P1 V02 · Command shaping for flexible systems: A review of the first 50 years · 第4章 [笔记](../reading_notes/V02.md)
+- P1 V03 · Modeling and Control of Elastic Joint Robots · 第4章 [笔记](../reading_notes/V03.md)
+- P1 V04 · Preshaping input trajectories of industrial robots for vibration suppression · 第4章 [笔记](../reading_notes/V04.md)
+- P1 V07 · On time-optimal trajectory planning for a flexible link robot · 第4章 [笔记](../reading_notes/V07.md)
+- P1 V08 · Time-Optimal Trajectory Planning for Flexible Joint Robots · 第4章 [笔记](../reading_notes/V08.md)
+- P1 V09 · Time-varying input shaping technique applied to vibration reduction of an industrial robot · 第4章 [笔记](../reading_notes/V09.md)
+- P1 V13 · An adaptive trajectory vibration suppression method for robots considering pose-dependent dynamics · 第4章 [笔记](../reading_notes/V13.md)
+- P1 V14 · Near Time‐Optimal Trajectory Generation for Flexible Systems Utilizing Time‐Optimal Motion Primitives · 第4章 [笔记](../reading_notes/V14.md)
+- P1 V15 · Flexible robot manipulator path design to reduce the endpoint residual vibration under torque constraints · 第4章 [笔记](../reading_notes/V15.md)
+- P1 V16 · Analysis and control of a flexible robot arm by using experimental modal analysis. · 第4章 [笔记](../reading_notes/V16.md)
+- P1 V17 · Modeling of Configuration-Dependent Flexible Joints for a Parallel Robot · 第4章 [笔记](../reading_notes/V17.md)
+- P1 V18 · Design of an adaptive multi-frequency input shaping controller with a wide band for industrial robotic arms · 第4章 [笔记](../reading_notes/V18.md)
+- P2 D15 · A real-time trajectory planning method for enhanced path-tracking performance of serial manipulators · 第2/3章 [原文](../papers/D-dynamics/D15_2021_faroni_ARealTimeTrajectoryPlanningMethod_f302b34b.pdf)
+- P2 D16 · Time-Optimal Path Parameterization for Cooperative Multi-Arm Robotic Systems with Third-Order Constraints · 第2/3章 
+- P2 D18 · A Cartesian-Based Trajectory Optimization with Jerk Constraints for a Robot · 第2/3章 
+- P2 D19 · Time-Jerk Optimal Robotic Trajectory Planning Under Jerk and Continuity Constraints via Convex Optimization · 第2/3章 
+- P2 D22 · Complete and Time-Optimal Path-Constrained Trajectory Planning With Torque and Velocity Constraints: Theory and Applications · 第2/3章 
+- P2 D24 · A Receding Horizon Online Trajectory Generation Method for Time-Efficient Path Tracking with Dynamic Factors · 第2/3章 
+- P2 D25 · Design of jerk model and optimal time trajectory planning method based on smooth continuous oscillatory type curves · 第2/3章 
+- P2 D26 · A geometric characterization of observability in inertial parameter identification · 第2/3章 [原文](../papers/D-dynamics/D26_2024_wensing_AGeometricCharacterizationOfObservabilityIn_5ec480d4.pdf)
+- P2 D27 · Sequential semidefinite optimization for physically and statistically consistent robot identification · 第2/3章 [原文](../papers/D-dynamics/D27_2021_janot_SequentialSemidefiniteOptimizationForPhysicallyAnd_80b7fe43.pdf)
+- P2 D28 · Time-optimal trajectory generation for path following with bounded acceleration and velocity · 第2/3章 [原文](../papers/D-dynamics/D28_2012_kunz_TimeOptimalTrajectoryGenerationForPath_dd6aa2a6.pdf)
+- P2 D29 · Time-optimal motion planning for n-DOF robot manipulators using a path-parametric system reformulation · 第2/3章 [原文](../papers/D-dynamics/D29_2016_verschueren_TimeOptimalMotionPlanningForN_7080f0b9.pdf)
+- P2 D30 · Smooth and time-optimal trajectory planning for industrial manipulators along specified paths · 第2/3章 
+- P2 D31 · Experimental validation and comparative analysis of optimal time-jerk algorithms for trajectory planning · 第2/3章 
+- P2 D32 · Time-optimal and jerk-continuous trajectory planning for robot manipulators with kinematic constraints · 第2/3章 
+- P2 D33 · Smooth trajectory planning for a parallel manipulator with joint friction and jerk constraints · 第2/3章 
+- P2 D34 · Smooth motion control of rigid robotic manipulators with constraints on high-order kinematic variables · 第2/3章 
+- P2 E06 · A Review on Energy-Saving Optimization Methods for Robotic and Automatic Systems · 第5章 
+- P2 E07 · A Scoping Review of Energy Consumption in Industrial Robotics · 第5章 
+- P2 E08 · Optimization of energy consumption in industrial robots, a review · 第5章 [原文](../papers/E-electromechanical/E08_2023_soori_OptimizationOfEnergyConsumptionInIndustrial_0e4d63dd.pdf)
+- P2 E14 · DC microgrid stability control with constant power load: a review · 第5章 
+- P2 E16 · Stability analysis of DC microgrids with constant power load under distributed control methods · 第5章 [原文](../papers/E-electromechanical/E16_2018_liu_StabilityAnalysisOfDcMicrogridsWith_8e8d2e2b.pdf)
+- P2 E17 · Adaptive negative impedance strategy for stability improvement in DC microgrid with constant power loads · 第5章 
+- P2 E18 · Energy Saving Trajectory Planning for Industrial Robot in Manufacturing Environment · 第5章 [原文](../papers/E-electromechanical/E18_2021_zhao_EnergySavingTrajectoryPlanningForIndustrial_5e6cc9f3.pdf)
+- P2 E19 · Energy-efficient trajectory planning for an industrial robot using a multi-objective optimisation approach · 第5章 
+- P2 E20 · Trajectory Planning for Robotic Manipulators in Automated Palletizing: A Comprehensive Review · 第5章 
+- P2 E21 · Energy-Conscious Trajectory Methods for Robotic Manipulators: A Systematic Review · 第5章 
+- P2 E22 · Automatic Optimization of Industrial Robotic Workstations for Sustainable Energy Consumption · 第5章 [原文](../papers/E-electromechanical/E22_2026_wierbica_AutomaticOptimizationOfIndustrialRoboticWorkstations_b0d85bcf.pdf)
+- P2 L09 · Robust MPC with recursive model update · 第6章 [原文](../papers/L-learning/L09_2019_lorenzen_RobustMpcWithRecursiveModelUpdate_bf28b8b3.pdf)
+- P2 L11 · Online learning‐based model predictive control with Gaussian process models and stability guarantees · 第6章 [原文](../papers/L-learning/L11_2021_maiworm_OnlineLearningBasedModelPredictiveControl_d962c405.pdf)
+- P2 L12 · A robust and adaptive MPC formulation for Gaussian process models · 第6章 [原文](../papers/L-learning/L12_2026_dubied_ARobustAndAdaptiveMpcFormulation_67429a1f.pdf)
+- P2 L18 · Learning safety in model-based Reinforcement Learning using MPC and Gaussian Processes · 第6章 [原文](../papers/L-learning/L18_2023_airaldi_LearningSafetyInModelBasedReinforcement_41e845d8.pdf)
+- P2 L20 · Conformal Inference for Online Prediction with Arbitrary Distribution Shifts · 第6章 [原文](../papers/L-learning/L20_2024_gibbs_ConformalInferenceForOnlinePredictionWith_d75505c3.pdf)
+- P2 L22 · Conformal Prediction: A Data Perspective · 第6章 [原文](../papers/L-learning/L22_2026_zhou_ConformalPredictionADataPerspective_ea881716.pdf)
+- P2 L23 · The Safety Filter: A Unified View of Safety-Critical Control in Autonomous Systems · 第6章 [原文](../papers/L-learning/L23_2024_hsu_TheSafetyFilterAUnifiedView_9c3f859f.pdf)
+- P2 L24 · Robust learning‐based iterative model predictive control for unknown non‐linear systems · 第6章 
+- P2 L25 · Robust adaptive model predictive control with persistent excitation conditions · 第6章 [原文](../papers/L-learning/L25_2023_lu_RobustAdaptiveModelPredictiveControlWith_a6d074a4.pdf)
+- P2 L26 · Robust adaptive model predictive control: Performance and parameter estimation · 第6章 [原文](../papers/L-learning/L26_2021_lu_RobustAdaptiveModelPredictiveControlPerformance_a32959f5.pdf)
+- P2 L27 · Adaptive Scenario-Based Predictive Control: A Set Membership Learning Approach · 第6章 
+- P2 L28 · Adaptive robust predictive control with sample-based persistent excitation · 第6章 [原文](../papers/L-learning/L28_2023_lu_AdaptiveRobustPredictiveControlWithSample_67445f0c.pdf)
+- P2 L29 · Dual adaptive MPC using an exact set-membership reformulation · 第6章 [原文](../papers/L-learning/L29_2023_parsi_DualAdaptiveMpcUsingAnExact_be691a6f.pdf)
+- P2 L30 · Time-aware Motion Planning in Dynamic Environments with Conformal Prediction · 第6章 [原文](../papers/L-learning/L30_2026_liang_TimeAwareMotionPlanningInDynamic_db5f2248.pdf)
+- P2 L31 · Learning Model Predictive Control for Iterative Tasks: A Computationally Efficient Approach for Linear System · 第6章 [原文](../papers/L-learning/L31_2017_rosolia_LearningModelPredictiveControlForIterative_e444df04.pdf)
+- P2 L32 · Parameter estimation in stochastic grey-box models · 第6章 
+- P2 L33 · Nonlinear System Identification: A User-Oriented Road Map · 第6章 [原文](../papers/L-learning/L33_2019_schoukens_NonlinearSystemIdentificationAUserOriented_e9b4f8cc.pdf)
+- P2 L34 · Output Error Methods for Robot Identification · 第6章 [原文](../papers/L-learning/L34_2020_brunot_OutputErrorMethodsForRobotIdentification_7bb103a8.pdf)
+- P2 L35 · Optimal robot excitation and identification · 第6章 [原文](../papers/L-learning/L35_1997_swevers_OptimalRobotExcitationAndIdentification_041a465c.pdf)
+- P2 L36 · A New Closed-Loop Output Error Method for Parameter Identification of Robot Dynamics · 第6章 [原文](../papers/L-learning/L36_2013_gautier_ANewClosedLoopOutputError_01f66cc5.pdf)
+- P2 L37 · Estimation of Inertial Parameters of Manipulator Loads and Links · 第6章 
+- P2 L38 · Base parameters of manipulator dynamic models · 第6章 
+- P2 L39 · A direct determination of minimum inertial parameters of robots · 第6章 
+- P2 L40 · Minimum operations and minimum parameters of the dynamic models of tree structure robots · 第6章 
+- P2 L41 · 3D inertia transfer concept and symbolic determination of the base inertial parameters · 第6章 
+- P2 L42 · Numerical calculation of the base inertial parameters of robots · 第6章 
+- P2 L43 · A Generic Instrumental Variable Approach for Industrial Robot Identification · 第6章 [原文](../papers/L-learning/L43_2014_janot_AGenericInstrumentalVariableApproachFor_733a8832.pdf)
+- P2 L44 · Using robust regressions and residual analysis to verify the reliability of LS estimation: Application in robotics · 第6章 
+- P2 L45 · Robust Dynamic Experimental Identification of Robots With Set Membership Uncertainty · 第6章 
+- P2 L46 · Humanoid and Human Inertia Parameter Identification Using Hierarchical Optimization · 第6章 [原文](../papers/L-learning/L46_2016_jovic_HumanoidAndHumanInertiaParameterIdentification_fb9e7dec.pdf)
+- P2 L47 · Real2Sim: Visco-elastic parameter estimation from dynamic motion · 第6章 [原文](../papers/L-learning/L47_2019_hahn_Real2sim_e13dfef6.pdf)
+- P2 L48 · Model predictive control: past, present and future · 第6章 
+- P2 L49 · MPC: Current practice and challenges · 第6章 
+- P2 L50 · Robust model predictive control: A survey · 第6章 
+- P2 L51 · Stochastic Model Predictive Control: An Overview and Perspectives for Future Research · 第6章 
+- P2 L52 · Iterative learning control applied to batch processes: An overview · 第6章 
+- P2 L53 · Iterative nonlinear model predictive control. Stability, robustness and applications · 第6章 
+- P2 L54 · Learning a feasible and stabilizing explicit model predictive control law by robust optimization · 第6章 
+- P2 L56 · Nonlinear model predictive control using neural networks · 第6章 
+- P2 L57 · Learning to adapt in dynamic, real-world environments through meta-reinforcement learning · 第6章 [原文](../papers/L-learning/L57_2019_nagabandi_LearningToAdaptInDynamicReal_d29a949d.pdf)
+- P2 L58 · Data-Enabled Predictive Control: In the Shallows of the DeePC · 第6章 [原文](../papers/L-learning/L58_2019_coulson_DataEnabledPredictiveControlInThe_ffd22c53.pdf)
+- P2 L59 · MPC-based dual control with online experiment design · 第6章 
+- P2 L60 · New approach to constrained predictive control with simultaneous model identification · 第6章 
+- P2 L61 · Persistently exciting model predictive control · 第6章 
+- P2 L62 · Dual robust nonlinear model predictive control: A multi-stage approach · 第6章 [原文](../papers/L-learning/L62_2018_thangavel_DualRobustNonlinearModelPredictiveControl_c28b3325.pdf)
+- P2 L63 · Learning multi-step prediction models for receding horizon control · 第6章 
+- P2 L64 · Robust predictive control with data-based multi-step prediction models · 第6章 
+- P2 L65 · Learning-based predictive control for linear systems: A unitary approach · 第6章 [原文](../papers/L-learning/L65_2019_terzi_LearningBasedPredictiveControlForLinear_7f6c996c.pdf)
+- P2 L66 · Indirect adaptive model predictive control for linear systems with polytopic uncertainty · 第6章 [原文](../papers/L-learning/L66_2016_dicairano_IndirectAdaptiveModelPredictiveControlFor_fab723fe.pdf)
+- P2 L67 · Indirect adaptive MPC for output tracking of uncertain linear polytopic systems · 第6章 
+- P2 L68 · Adaptive model predictive control for a class of constrained linear systems based on the comparison model · 第6章 
+- P2 L69 · Adaptive receding horizon predictive control for constrained discrete-time linear systems with parameter uncertainties · 第6章 
+- P2 L70 · Adaptive model predictive control for constrained nonlinear systems · 第6章 
+- P2 L71 · Robust adaptive MPC for constrained uncertain nonlinear systems · 第6章 
+- P2 L72 · Robust discrete-time set-based adaptive predictive control for nonlinear systems · 第6章 
+- P2 L73 · Robust design of predictive controllers using Set Membership identified models* · 第6章 
+- P2 V10 · An improved S-curve motion profile with local input shaping for vibration suppression in robotic systems · 第4章 
+- P2 V19 · Adaptive control of a single-link flexible manipulator · 第4章 
+- P2 V20 · Polynomial-Method-Based Design of Low-Order Controllers for Two-Mass Systems · 第4章 
+- P2 V21 · Finite element based model predictive control for active vibration suppression of a one-link flexible manipulator · 第4章 
+- P2 V22 · Residual Vibration Reduction of High-Speed Pick-and-Place Parallel Robot Using Input Shaping · 第4章 
+- P2 V23 · Robust Trajectory Generation for Multi-Axis Vibration Avoidance · 第4章 
+- P2 V24 · Integrated Five-Axis Trajectory Shaping and Contour Error Compensation for High-Speed CNC Machine Tools · 第4章 
+- P2 V25 · Vibration Reduction Using Multi-Hump Input Shapers · 第4章 
+- P2 V26 · Trajectory Optimization Method of Special Operation Redundant Robot for Vibration Suppression · 第4章 
+- P2 V27 · Acceleration Profiles for Minimizing Residual Response · 第4章 
+- P2 V28 · Optimization of Generalized S-Curve Trajectories for Residual Vibration Suppression and Compliance With Kinematic Bounds · 第4章 
+- P2 V29 · Optimization Process for Polynomial Motion Profiles to Achieve Fast Movement With Low Vibration · 第4章 
+- P2 V30 · Motion Profile Design to Reduce Residual Vibration of High-Speed Positioning Stages · 第4章 
+- P2 V31 · Planning algorithms for s-curve trajectories · 第4章 
+- P2 V32 · Time-Optimal Asymmetric S-Curve Trajectory Planning of Redundant Manipulators under Kinematic Constraints · 第4章 
+- P2 V33 · Time-Optimal Pick-and-Throw S-Curve Trajectories for Fast Parallel Robots · 第4章 [原文](../papers/V-vibration/V33_2022_hassan_TimeOptimalPickAndThrowS_989d8e50.pdf)
+- P2 V34 · Time-Optimal Freeform S-Curve Profile Under Positioning Error and Robustness Constraints · 第4章 
+- P2 V35 · Robust Zero Placement for Motion Control of Lightly Damped Systems · 第4章 
+- P2 V36 · Optimal Trajectory Planning and Linear Velocity Feedback Control of a Flexible Piezoelectric Manipulator for Vibration Suppression · 第4章 
+- P2 V37 · Vibration reduction for flexible systems by command smoothing · 第4章 
+- P2 V38 · Smooth online time-varying input shaping with fractional delay FIR filtering · 第4章 
+- P2 V39 · Combined S-curve feedrate profiling and input shaping for glass substrate transfer robot vibration suppression · 第4章 
+- P2 V40 · Minimum-time S-curve commands for vibration-free transportation of an overhead crane with actuator limits · 第4章 
+- P2 V41 · Analysis and control of a flexible joint robot · 第4章 
+- P2 V42 · Modelling and control of a three degree of freedom manipulator with two flexible links · 第4章 
+- P2 V43 · Posicast Control of Damped Oscillatory Systems · 第4章 
+- P2 V44 · Residual Vibration Reduction Using Vector Diagrams to Generate Shaped Inputs · 第4章 
+- P2 V45 · Active vibration control of Flexible Joint Manipulator using Input Shaping and Adaptive Parameter Auto Disturbance Rejection Controller · 第4章 
+- P2 V46 · Adaptive input shaper design for flexible robot manipulators · 第4章 
+- P2 V47 · Dynamic modelling, simulation and control of a manipulator with flexible links and joints · 第4章

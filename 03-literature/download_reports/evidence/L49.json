@@ -1,0 +1,225 @@
+{
+ "id": "L49",
+ "checked": "2026-12-07T02:47:09+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1016/j.conengprac.2011.12.004",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "https://doi.org/10.3182/20090712-4-tr-2008.00014",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=MPC%3A+current+practice+and+challenges&rows=5",
+ "record": {
+  "title": [
+   "MPC: Current practice and challenges"
+  ],
+  "author": [
+   {
+    "given": "Mark L.",
+    "family": "Darby",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Michael",
+    "family": "Nikolaou",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1016/j.conengprac.2011.12.004",
+  "published-print": {
+   "date-parts": [
+    [
+     2012,
+     4
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2012,
+     4
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2012,
+     4
+    ]
+   ]
+  },
+  "container-title": [
+   "Control Engineering Practice"
+  ],
+  "volume": "20",
+  "issue": "4",
+  "page": "328-342",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "URL": "https://doi.org/10.1016/j.conengprac.2011.12.004",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0967066111002528?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0967066111002528?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W4211081235",
+  "title": "MPC: Current practice and challenges",
+  "publication_year": 2012,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5076365105",
+     "display_name": "Mark L. Darby",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-5861-1582",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-5861-1582"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Mark L. Darby",
+    "raw_affiliation_strings": [
+     "CMiD Solutions, 13106 Dogwood Blossom Trail, Houston, TX, USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "CMiD Solutions, 13106 Dogwood Blossom Trail, Houston, TX, USA",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5026723848",
+     "display_name": "Michael Nikolaou",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-0241-6600",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-0241-6600"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I44461941",
+      "display_name": "University of Houston",
+      "ror": "https://ror.org/048sx0r50",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I44461941"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Michael Nikolaou",
+    "raw_affiliation_strings": [
+     "Chemical and Biomolecular Engineering, University of Houston, 4800 Calhoun Ave. Houston, TX 77204-4004, USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Chemical and Biomolecular Engineering, University of Houston, 4800 Calhoun Ave. Houston, TX 77204-4004, USA",
+      "institution_ids": [
+       "https://openalex.org/I44461941"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1016/j.conengprac.2011.12.004",
+   "doi": "https://doi.org/10.1016/j.conengprac.2011.12.004",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1016/j.conengprac.2011.12.004",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S105928092",
+    "display_name": "Control Engineering Practice",
+    "issn_l": "0967-0661",
+    "issn": [
+     "0967-0661",
+     "1873-6939"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-c",
+     "jufo-2",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Control Engineering Practice",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

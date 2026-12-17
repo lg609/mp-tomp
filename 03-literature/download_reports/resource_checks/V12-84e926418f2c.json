@@ -1,0 +1,18 @@
+{
+ "id": "V12",
+ "label": "国家知识产权局检索系统",
+ "url": "https://pss-system.cponline.cnipa.gov.cn/",
+ "checked": "2026-12-07T02:33:22+00:00",
+ "status": "待核",
+ "title": "",
+ "local": "",
+ "sha256": "",
+ "license": "",
+ "commit": "",
+ "version": "",
+ "speaker": "",
+ "duration": "",
+ "date": "",
+ "summary": "",
+ "detail": "HTTP Error 412: Precondition Failed"
+}

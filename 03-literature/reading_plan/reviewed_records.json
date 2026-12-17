@@ -1,0 +1,659 @@
+{
+ "D12": {
+  "doi": "10.1016/j.robot.2023.104530",
+  "basis": "原 DOI 与完整题名对应，原计划省略 for robotic manipulation"
+ },
+ "V09": {
+  "doi": "10.1016/j.conengprac.2004.02.009",
+  "basis": "按原 ScienceDirect PII 选择期刊版本，排除同题会议稿"
+ },
+ "L06": {
+  "basis": "https://openreview.net/pdf/6a4c8189f356a112f26ceb69d7c1966da761c73d.pdf",
+  "record": {
+   "title": [
+    "Deep Lagrangian Networks: Using Physics as Model Prior for Deep Learning"
+   ],
+   "author": [
+    {
+     "given": "Michael",
+     "family": "Lutter"
+    },
+    {
+     "given": "Christian",
+     "family": "Ritter"
+    },
+    {
+     "given": "Jan",
+     "family": "Peters"
+    }
+   ],
+   "published": {
+    "date-parts": [
+     [
+      2019
+     ]
+    ]
+   },
+   "container-title": [
+    "International Conference on Learning Representations"
+   ],
+   "type": "proceedings-article",
+   "DOI": "",
+   "URL": "https://openreview.net/pdf/6a4c8189f356a112f26ceb69d7c1966da761c73d.pdf"
+  }
+ },
+ "L19": {
+  "basis": "https://papers.neurips.cc/paper_files/paper/2021/file/0d441de75945e5acbc865406fc9a2559-Paper.pdf",
+  "record": {
+   "title": [
+    "Adaptive Conformal Inference Under Distribution Shift"
+   ],
+   "author": [
+    {
+     "given": "Isaac",
+     "family": "Gibbs"
+    },
+    {
+     "given": "Emmanuel",
+     "family": "Candès"
+    }
+   ],
+   "published": {
+    "date-parts": [
+     [
+      2021
+     ]
+    ]
+   },
+   "container-title": [
+    "Advances in Neural Information Processing Systems"
+   ],
+   "type": "proceedings-article",
+   "DOI": "",
+   "URL": "https://papers.neurips.cc/paper_files/paper/2021/file/0d441de75945e5acbc865406fc9a2559-Paper.pdf"
+  }
+ },
+ "D16": {
+  "doi": "10.1109/iros58592.2024.10802342",
+  "basis": "原表 DOI 与主题对应，原题名为简写。采用出版社登记全题。"
+ },
+ "V10": {
+  "doi": "10.1177/17298806261431130",
+  "basis": "原表 DOI 与主题对应，原题名为简写。采用出版社登记全题。"
+ },
+ "E02": {
+  "doi": "10.1002/pamm.201110013",
+  "basis": "原表 DOI 与主题对应，原题名为简写。采用出版社登记全题。"
+ },
+ "L18": {
+  "doi": "10.1016/j.ifacol.2023.10.563",
+  "basis": "按原入口和主题核对完整题名，保留计划简称。"
+ },
+ "L23": {
+  "doi": "10.1146/annurev-control-071723-102940",
+  "basis": "按原入口和主题核对完整题名，保留计划简称。"
+ },
+ "L26": {
+  "doi": "10.1002/rnc.5175",
+  "basis": "按原入口和主题核对完整题名，保留计划简称。"
+ },
+ "L27": {
+  "doi": "10.1016/j.ifacol.2025.12.055",
+  "basis": "按原入口和主题核对完整题名，保留计划简称。"
+ },
+ "L31": {
+  "doi": "10.1016/j.ifacol.2017.08.324",
+  "basis": "按原入口和主题核对完整题名，保留计划简称。"
+ },
+ "L20": {
+  "basis": "https://www.jmlr.org/papers/v25/22-1218.html",
+  "record": {
+   "title": [
+    "Conformal Inference for Online Prediction with Arbitrary Distribution Shifts"
+   ],
+   "author": [
+    {
+     "given": "Isaac",
+     "family": "Gibbs"
+    },
+    {
+     "given": "Emmanuel",
+     "family": "Candès"
+    }
+   ],
+   "published": {
+    "date-parts": [
+     [
+      2024
+     ]
+    ]
+   },
+   "container-title": [
+    "Journal of Machine Learning Research"
+   ],
+   "volume": "25",
+   "page": "1-36",
+   "type": "journal-article",
+   "DOI": "",
+   "URL": "https://www.jmlr.org/papers/v25/22-1218.html"
+  }
+ },
+ "L30": {
+  "basis": "https://proceedings.mlr.press/v331/liang26a.html",
+  "record": {
+   "title": [
+    "Time-aware Motion Planning in Dynamic Environments with Conformal Prediction"
+   ],
+   "author": [
+    {
+     "given": "Kaier",
+     "family": "Liang"
+    },
+    {
+     "given": "Licheng",
+     "family": "Luo"
+    },
+    {
+     "given": "Yixuan",
+     "family": "Wang"
+    },
+    {
+     "given": "Mingyu",
+     "family": "Cai"
+    },
+    {
+     "given": "Cristian Ioan",
+     "family": "Vasile"
+    }
+   ],
+   "published": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "container-title": [
+    "Proceedings of The 8th Annual Learning for Dynamics and Control Conference"
+   ],
+   "volume": "331",
+   "page": "183-195",
+   "type": "proceedings-article",
+   "DOI": "",
+   "URL": "https://proceedings.mlr.press/v331/liang26a.html"
+  }
+ },
+ "L25": {
+  "doi": "10.1016/j.automatica.2023.110959",
+  "basis": "按原线索的作者、年度或出版入口消歧，采用完整出版题名。"
+ },
+ "L42": {
+  "doi": "10.1002/rob.4620080405",
+  "basis": "按原线索的作者、年度或出版入口消歧，采用完整出版题名。"
+ },
+ "L47": {
+  "doi": "10.1145/3355089.3356548",
+  "basis": "按原线索的作者、年度或出版入口消歧，采用完整出版题名。"
+ },
+ "L67": {
+  "doi": "10.23919/acc.2017.7963416",
+  "basis": "按原线索的作者、年度或出版入口消歧，采用完整出版题名。"
+ },
+ "L70": {
+  "doi": "10.1016/j.sysconle.2008.12.002",
+  "basis": "按原线索的作者、年度或出版入口消歧，采用完整出版题名。"
+ },
+ "D28": {
+  "basis": "https://roboticsproceedings.org/rss08/p27.html",
+  "record": {
+   "title": [
+    "Time-optimal trajectory generation for path following with bounded acceleration and velocity"
+   ],
+   "author": [
+    {
+     "given": "Tobias",
+     "family": "Kunz"
+    },
+    {
+     "given": "Mike",
+     "family": "Stilman"
+    }
+   ],
+   "published": {
+    "date-parts": [
+     [
+      2012
+     ]
+    ]
+   },
+   "container-title": [
+    "Robotics: Science and Systems VIII"
+   ],
+   "type": "proceedings-article",
+   "DOI": "10.15607/RSS.2012.VIII.027",
+   "URL": "https://roboticsproceedings.org/rss08/p27.html"
+  }
+ },
+ "E18": {
+  "basis": "https://robot.sia.cn/en/article/doi/10.13973/j.cnki.robot.200489",
+  "record": {
+   "title": [
+    "Energy Saving Trajectory Planning for Industrial Robot in Manufacturing Environment"
+   ],
+   "author": [
+    {
+     "given": "Junyu",
+     "family": "Zhao"
+    },
+    {
+     "given": "Ping",
+     "family": "Zhang"
+    },
+    {
+     "given": "Fang",
+     "family": "Li"
+    },
+    {
+     "given": "Xinye",
+     "family": "Chen"
+    }
+   ],
+   "published": {
+    "date-parts": [
+     [
+      2021
+     ]
+    ]
+   },
+   "container-title": [
+    "Robot"
+   ],
+   "type": "journal-article",
+   "DOI": "10.13973/j.cnki.robot.200489",
+   "URL": "https://robot.sia.cn/en/article/doi/10.13973/j.cnki.robot.200489",
+   "volume": "43",
+   "issue": "6",
+   "page": "653-663"
+  }
+ },
+ "L57": {
+  "basis": "https://arxiv.org/abs/1803.11347",
+  "record": {
+   "title": [
+    "Learning to adapt in dynamic, real-world environments through meta-reinforcement learning"
+   ],
+   "author": [
+    {
+     "given": "Anusha",
+     "family": "Nagabandi"
+    },
+    {
+     "given": "Ignasi",
+     "family": "Clavera"
+    },
+    {
+     "given": "Simin",
+     "family": "Liu"
+    },
+    {
+     "given": "Ronald S.",
+     "family": "Fearing"
+    },
+    {
+     "given": "Pieter",
+     "family": "Abbeel"
+    },
+    {
+     "given": "Sergey",
+     "family": "Levine"
+    },
+    {
+     "given": "Chelsea",
+     "family": "Finn"
+    }
+   ],
+   "published": {
+    "date-parts": [
+     [
+      2019
+     ]
+    ]
+   },
+   "container-title": [
+    "International Conference on Learning Representations"
+   ],
+   "type": "proceedings-article",
+   "DOI": "",
+   "URL": "https://arxiv.org/abs/1803.11347"
+  }
+ },
+ "L38": {
+  "record": {
+   "title": [
+    "Base parameters of manipulator dynamic models"
+   ],
+   "author": [
+    {
+     "given": "H.",
+     "family": "Mayeda",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "K.",
+     "family": "Yoshida",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "K.",
+     "family": "Osuka",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "DOI": "10.1109/robot.1988.12258",
+   "issued": {
+    "date-parts": [
+     [
+      null
+     ]
+    ]
+   },
+   "container-title": [
+    "Proceedings. 1988 IEEE International Conference on Robotics and Automation"
+   ],
+   "page": "1367-1372",
+   "type": "proceedings-article",
+   "publisher": "IEEE Comput. Soc. Press",
+   "URL": "https://doi.org/10.1109/robot.1988.12258",
+   "link": [
+    {
+     "URL": "http://xplorestaging.ieee.org/ielx4/202/541/00012258.pdf?arnumber=12258",
+     "content-type": "unspecified",
+     "content-version": "vor",
+     "intended-application": "similarity-checking"
+    }
+   ],
+   "published": {
+    "date-parts": [
+     [
+      1988
+     ]
+    ]
+   }
+  },
+  "basis": "会议名称或原始年份线索补年，引用前复核"
+ },
+ "L39": {
+  "record": {
+   "title": [
+    "A direct determination of minimum inertial parameters of robots"
+   ],
+   "author": [
+    {
+     "given": "M.",
+     "family": "Gautier",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "W.",
+     "family": "Khalil",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "DOI": "10.1109/robot.1988.12308",
+   "issued": {
+    "date-parts": [
+     [
+      null
+     ]
+    ]
+   },
+   "container-title": [
+    "Proceedings. 1988 IEEE International Conference on Robotics and Automation"
+   ],
+   "page": "1682-1687",
+   "type": "proceedings-article",
+   "publisher": "IEEE Comput. Soc. Press",
+   "URL": "https://doi.org/10.1109/robot.1988.12308",
+   "link": [
+    {
+     "URL": "http://xplorestaging.ieee.org/ielx4/202/541/00012308.pdf?arnumber=12308",
+     "content-type": "unspecified",
+     "content-version": "vor",
+     "intended-application": "similarity-checking"
+    }
+   ],
+   "published": {
+    "date-parts": [
+     [
+      1988
+     ]
+    ]
+   }
+  },
+  "basis": "会议名称或原始年份线索补年，引用前复核"
+ },
+ "L50": {
+  "record": {
+   "title": [
+    "Robust model predictive control: A survey"
+   ],
+   "author": [
+    {
+     "given": "Alberto",
+     "family": "Bemporad",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Manfred",
+     "family": "Morari",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "DOI": "10.1007/bfb0109870",
+   "issued": {
+    "date-parts": [
+     [
+      null
+     ]
+    ]
+   },
+   "container-title": [
+    "Lecture Notes in Control and Information Sciences",
+    "Robustness in identification and control"
+   ],
+   "page": "207-226",
+   "type": "book-chapter",
+   "publisher": "Springer London",
+   "URL": "https://doi.org/10.1007/bfb0109870",
+   "link": [
+    {
+     "URL": "http://link.springer.com/content/pdf/10.1007/BFb0109870.pdf",
+     "content-type": "unspecified",
+     "content-version": "vor",
+     "intended-application": "similarity-checking"
+    }
+   ],
+   "published": {
+    "date-parts": [
+     [
+      1999
+     ]
+    ]
+   }
+  },
+  "basis": "会议名称或原始年份线索补年，引用前复核"
+ },
+ "L51": {
+  "record": {
+   "title": [
+    "Stochastic Model Predictive Control: An Overview and Perspectives for Future Research"
+   ],
+   "DOI": "10.1109/mcs.2016.2602087",
+   "published-print": {
+    "date-parts": [
+     [
+      2016,
+      12
+     ]
+    ]
+   },
+   "published": {
+    "date-parts": [
+     [
+      2016,
+      12
+     ]
+    ]
+   },
+   "issued": {
+    "date-parts": [
+     [
+      2016,
+      12
+     ]
+    ]
+   },
+   "container-title": [
+    "IEEE Control Systems"
+   ],
+   "volume": "36",
+   "issue": "6",
+   "page": "30-44",
+   "type": "journal-article",
+   "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+   "URL": "https://doi.org/10.1109/mcs.2016.2602087",
+   "link": [
+    {
+     "URL": "http://xplorestaging.ieee.org/ielx7/5488303/7740970/07740982.pdf?arnumber=7740982",
+     "content-type": "unspecified",
+     "content-version": "vor",
+     "intended-application": "similarity-checking"
+    }
+   ],
+   "author": [
+    {
+     "given": "Ali",
+     "family": "Mesbah"
+    }
+   ]
+  },
+  "basis": "Crossref 缺作者。L51 据 UC Berkeley 机构稿，L56 作者顺序及拼写待原文核对。"
+ },
+ "L56": {
+  "record": {
+   "title": [
+    "Nonlinear model predictive control using neural networks"
+   ],
+   "DOI": "10.1109/37.845038",
+   "published-print": {
+    "date-parts": [
+     [
+      2000,
+      6
+     ]
+    ]
+   },
+   "published": {
+    "date-parts": [
+     [
+      2000,
+      6
+     ]
+    ]
+   },
+   "issued": {
+    "date-parts": [
+     [
+      2000,
+      6
+     ]
+    ]
+   },
+   "container-title": [
+    "IEEE Control Systems"
+   ],
+   "volume": "20",
+   "issue": "3",
+   "page": "53-62",
+   "type": "journal-article",
+   "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+   "URL": "https://doi.org/10.1109/37.845038",
+   "link": [
+    {
+     "URL": "http://xplorestaging.ieee.org/ielx5/5488303/18317/00845038.pdf?arnumber=845038",
+     "content-type": "unspecified",
+     "content-version": "vor",
+     "intended-application": "similarity-checking"
+    }
+   ],
+   "author": [
+    {
+     "given": "S.",
+     "family": "Piché"
+    },
+    {
+     "given": "B.",
+     "family": "Sayyarrodsari"
+    },
+    {
+     "given": "D.",
+     "family": "Johnson"
+    },
+    {
+     "given": "M.",
+     "family": "Gerules"
+    }
+   ]
+  },
+  "basis": "Crossref 缺作者。L51 据 UC Berkeley 机构稿，L56 作者顺序及拼写待原文核对。"
+ }
+}

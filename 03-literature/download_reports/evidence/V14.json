@@ -1,0 +1,262 @@
+{
+ "id": "V14",
+ "checked": "2026-12-07T02:33:52+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1049/cth2.70141",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Near Time‐Optimal Trajectory Generation for Flexible Systems Utilizing Time‐Optimal Motion Primitives"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0009-0009-8097-1969",
+    "authenticated-orcid": false,
+    "given": "Thomas",
+    "family": "Auer",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Institute of Automation and Control Engineering (IACE) UMIT TIROL Hall in Tirol Austria"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Frank",
+    "family": "Woittennek",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Institute of Automation and Control Engineering (IACE) UMIT TIROL Hall in Tirol Austria"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1049/cth2.70141",
+  "published-print": {
+   "date-parts": [
+    [
+     2026,
+     1
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2026,
+     6,
+     26
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     1
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     1
+    ]
+   ]
+  },
+  "container-title": [
+   "IET Control Theory &amp; Applications"
+  ],
+  "volume": "20",
+  "issue": "1",
+  "article-number": "e70141",
+  "type": "journal-article",
+  "publisher": "Institution of Engineering and Technology (IET)",
+  "URL": "https://doi.org/10.1049/cth2.70141",
+  "link": [
+   {
+    "URL": "https://ietresearch.onlinelibrary.wiley.com/doi/pdf/10.1049/cth2.70141",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://ietresearch.onlinelibrary.wiley.com/doi/full-xml/10.1049/cth2.70141",
+    "content-type": "application/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://ietresearch.onlinelibrary.wiley.com/doi/pdf/10.1049/cth2.70141",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W7166023614",
+  "title": "Near Time‐Optimal Trajectory Generation for Flexible Systems Utilizing Time‐Optimal Motion Primitives",
+  "publication_year": 2026,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5102808296",
+     "display_name": "Thomas Auer",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0008-9713-5433",
+     "observed_orcids": [
+      "https://orcid.org/0009-0008-9713-5433",
+      "https://orcid.org/0009-0009-8097-1969"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210114246",
+      "display_name": "UMIT TIROL - Private University for Health Sciences and Health Technology",
+      "ror": "https://ror.org/02d0kps43",
+      "country_code": "AT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4210114246"
+      ]
+     }
+    ],
+    "countries": [
+     "AT"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Thomas Auer",
+    "raw_affiliation_strings": [
+     "Institute of Automation and Control Engineering (IACE) UMIT TIROL Hall in Tirol Austria"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0009-8097-1969",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute of Automation and Control Engineering (IACE) UMIT TIROL Hall in Tirol Austria",
+      "institution_ids": [
+       "https://openalex.org/I4210114246"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5004573767",
+     "display_name": "Frank Woittennek",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-8268-9582",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-8268-9582"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210114246",
+      "display_name": "UMIT TIROL - Private University for Health Sciences and Health Technology",
+      "ror": "https://ror.org/02d0kps43",
+      "country_code": "AT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4210114246"
+      ]
+     }
+    ],
+    "countries": [
+     "AT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Frank Woittennek",
+    "raw_affiliation_strings": [
+     "Institute of Automation and Control Engineering (IACE) UMIT TIROL Hall in Tirol Austria"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute of Automation and Control Engineering (IACE) UMIT TIROL Hall in Tirol Austria",
+      "institution_ids": [
+       "https://openalex.org/I4210114246"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1049/cth2.70141",
+   "doi": "https://doi.org/10.1049/cth2.70141",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1049/cth2.70141",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S46640599",
+    "display_name": "IET Control Theory and Applications",
+    "issn_l": "1751-8644",
+    "issn": [
+     "1751-8644",
+     "1751-8652"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-c",
+     "jufo-1",
+     "norway-1",
+     "oarl",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310311714",
+    "host_organization_name": "Institution of Engineering and Technology",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310311714"
+    ],
+    "host_organization_lineage_names": [
+     "Institution of Engineering and Technology"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IET Control Theory &amp; Applications",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

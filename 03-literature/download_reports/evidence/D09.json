@@ -1,0 +1,398 @@
+{
+ "id": "D09",
+ "checked": "2026-12-07T02:32:34+00:00",
+ "events": [
+  [
+   "https://ieeexplore.ieee.org/ielx7/3516/9714539/09369148.pdf",
+   "OK"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "A Predictive Technique for the Real-Time Trajectory Scaling Under High-Order Constraints"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-0046-9242",
+    "authenticated-orcid": false,
+    "given": "Corrado",
+    "family": "Guarino Lo Bianco",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-9633-4301",
+    "authenticated-orcid": false,
+    "given": "Marco",
+    "family": "Faroni",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-8845-2313",
+    "authenticated-orcid": false,
+    "given": "Manuel",
+    "family": "Beschi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-9246-5715",
+    "authenticated-orcid": false,
+    "given": "Antonio",
+    "family": "Visioli",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/tmech.2021.3063627",
+  "published-print": {
+   "date-parts": [
+    [
+     2022,
+     2
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2022,
+     2
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     2
+    ]
+   ]
+  },
+  "container-title": [
+   "IEEE/ASME Transactions on Mechatronics"
+  ],
+  "volume": "27",
+  "issue": "1",
+  "page": "315-326",
+  "type": "journal-article",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "URL": "https://doi.org/10.1109/tmech.2021.3063627",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/3516/9714539/09369148.pdf?arnumber=9369148",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W3135593740",
+  "title": "A Predictive Technique for the Real-Time Trajectory Scaling Under High-Order Constraints",
+  "publication_year": 2021,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5035476966",
+     "display_name": "Corrado Guarino Lo Bianco",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0046-9242",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0046-9242"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I124601658",
+      "display_name": "University of Parma",
+      "ror": "https://ror.org/02k7wn190",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I124601658"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Corrado Guarino Lo Bianco",
+    "raw_affiliation_strings": [
+     "Dipartimento di Ingegneria dell’Informazione, University of Parma, Parma, Italy",
+     "UNIPR - Università degli studi di Parma = University of Parma (via Università, 12 - I 43121 Parma - Italy)"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-0046-9242",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Dipartimento di Ingegneria dell’Informazione, University of Parma, Parma, Italy",
+      "institution_ids": [
+       "https://openalex.org/I124601658"
+      ]
+     },
+     {
+      "raw_affiliation_string": "UNIPR - Università degli studi di Parma = University of Parma (via Università, 12 - I 43121 Parma - Italy)",
+      "institution_ids": [
+       "https://openalex.org/I124601658"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5064520615",
+     "display_name": "Marco Faroni",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9633-4301",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9633-4301"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210155236",
+      "display_name": "National Research Council",
+      "ror": "https://ror.org/04zaypm56",
+      "country_code": "IT",
+      "type": "nonprofit",
+      "lineage": [
+       "https://openalex.org/I4210155236"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4399598443",
+      "display_name": "Institute of Intelligent Industrial Systems and Technologies for Advanced Manufacturing",
+      "ror": "https://ror.org/01jzrzb86",
+      "country_code": "IT",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I4399598443"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Marco Faroni",
+    "raw_affiliation_strings": [
+     "Istituto di Sistemi e Tecnologie Industriali Intelligenti per il Manifatturiero Avanzato, National Research Council, Milan, Italy",
+     "CNR - Consiglio Nazionale delle Ricerche [Milano] (Via Bassini, 15 - Via Corti 12 - 20133 Milano - Italy)"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-9633-4301",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Istituto di Sistemi e Tecnologie Industriali Intelligenti per il Manifatturiero Avanzato, National Research Council, Milan, Italy",
+      "institution_ids": [
+       "https://openalex.org/I4210155236",
+       "https://openalex.org/I4399598443"
+      ]
+     },
+     {
+      "raw_affiliation_string": "CNR - Consiglio Nazionale delle Ricerche [Milano] (Via Bassini, 15 - Via Corti 12 - 20133 Milano - Italy)",
+      "institution_ids": [
+       "https://openalex.org/I4210155236"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5090961865",
+     "display_name": "Manuel Beschi",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-8845-2313",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-8845-2313"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I79940851",
+      "display_name": "University of Brescia",
+      "ror": "https://ror.org/02q2d2610",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I79940851"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Manuel Beschi",
+    "raw_affiliation_strings": [
+     "Dipartimento di Ingegneria Meccanica e Industriale, University of Brescia, Brescia, Italy",
+     "UniBs - Università degli Studi di Brescia = University of Brescia (Piazza del Mercato, 15 - 25121 Brescia - Italy)"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-8845-2313",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Dipartimento di Ingegneria Meccanica e Industriale, University of Brescia, Brescia, Italy",
+      "institution_ids": [
+       "https://openalex.org/I79940851"
+      ]
+     },
+     {
+      "raw_affiliation_string": "UniBs - Università degli Studi di Brescia = University of Brescia (Piazza del Mercato, 15 - 25121 Brescia - Italy)",
+      "institution_ids": [
+       "https://openalex.org/I79940851"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5077205052",
+     "display_name": "Antonio Visioli",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9246-5715",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9246-5715"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I79940851",
+      "display_name": "University of Brescia",
+      "ror": "https://ror.org/02q2d2610",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I79940851"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Antonio Visioli",
+    "raw_affiliation_strings": [
+     "Dipartimento di Ingegneria Meccanica e Industriale, University of Brescia, Brescia, Italy",
+     "UniBs - Università degli Studi di Brescia = University of Brescia (Piazza del Mercato, 15 - 25121 Brescia - Italy)"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-9246-5715",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Dipartimento di Ingegneria Meccanica e Industriale, University of Brescia, Brescia, Italy",
+      "institution_ids": [
+       "https://openalex.org/I79940851"
+      ]
+     },
+     {
+      "raw_affiliation_string": "UniBs - Università degli Studi di Brescia = University of Brescia (Piazza del Mercato, 15 - 25121 Brescia - Italy)",
+      "institution_ids": [
+       "https://openalex.org/I79940851"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/tmech.2021.3063627",
+   "doi": "https://doi.org/10.1109/tmech.2021.3063627",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1109/tmech.2021.3063627",
+   "pdf_url": "https://ieeexplore.ieee.org/ielx7/3516/9714539/09369148.pdf",
+   "source": {
+    "id": "https://openalex.org/S13961689",
+    "display_name": "IEEE/ASME Transactions on Mechatronics",
+    "issn_l": "1083-4435",
+    "issn": [
+     "1083-4435",
+     "1941-014X"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "jufo-3",
+     "norway-2",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE/ASME Transactions on Mechatronics",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://ieeexplore.ieee.org/ielx7/3516/9714539/09369148.pdf",
+   "publishedVersion"
+  ],
+  [
+   "https://re.public.polimi.it/bitstream/11311/1255950/2/11311-1255950_Lo%20Bianco.pdf",
+   "submittedVersion"
+  ]
+ ],
+ "path": "papers/D-dynamics/D09_2022_guarinolobianco_APredictiveTechniqueForTheReal_e0a9ce8d.pdf",
+ "sha256": "e0a9ce8db1037d5126d8fbe6440538681f08a142f674e0348b158c9def49eb37",
+ "size": 1939880,
+ "pages": 12,
+ "downloaded": "2026-12-07T02:32:50+00:00",
+ "version": "publishedVersion",
+ "url": "https://ieeexplore.ieee.org/ielx7/3516/9714539/09369148.pdf",
+ "source": "https://ieeexplore.ieee.org/ielx7/3516/9714539/09369148.pdf"
+}

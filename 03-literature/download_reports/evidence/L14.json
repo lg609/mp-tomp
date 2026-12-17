@@ -1,0 +1,292 @@
+{
+ "id": "L14",
+ "checked": "2026-12-07T02:30:22+00:00",
+ "events": [
+  [
+   "https://arxiv.org/pdf/1911.09239",
+   "OK"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Minimum time learning model predictive control"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-1682-0551",
+    "authenticated-orcid": false,
+    "given": "Ugo",
+    "family": "Rosolia",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Mechanical and Civil Engineering California Institute of Technology Pasadena California USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Francesco",
+    "family": "Borrelli",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Mechanical Engineering University of California Berkeley Berkeley California USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1002/rnc.5284",
+  "published-print": {
+   "date-parts": [
+    [
+     2021,
+     12
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2020,
+     10,
+     22
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2020,
+     10,
+     22
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     10,
+     22
+    ]
+   ]
+  },
+  "container-title": [
+   "International Journal of Robust and Nonlinear Control"
+  ],
+  "volume": "31",
+  "issue": "18",
+  "page": "8830-8854",
+  "type": "journal-article",
+  "publisher": "Wiley",
+  "URL": "https://doi.org/10.1002/rnc.5284",
+  "link": [
+   {
+    "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/rnc.5284",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://onlinelibrary.wiley.com/doi/full-xml/10.1002/rnc.5284",
+    "content-type": "application/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://onlinelibrary.wiley.com/doi/am-pdf/10.1002/rnc.5284",
+    "content-type": "application/pdf",
+    "content-version": "am",
+    "intended-application": "syndication"
+   },
+   {
+    "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/rnc.5284",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2991226844",
+  "title": "Minimum time learning model predictive control",
+  "publication_year": 2020,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5026281392",
+     "display_name": "Ugo Rosolia",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-1682-0551",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-1682-0551"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I122411786",
+      "display_name": "California Institute of Technology",
+      "ror": "https://ror.org/05dxps055",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I122411786"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Ugo Rosolia",
+    "raw_affiliation_strings": [
+     "Department of Mechanical and Civil Engineering California Institute of Technology Pasadena California USA",
+     "#N##TAB##TAB##TAB##TAB# California Institute of Technology#N##TAB##TAB##TAB#"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-1682-0551",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mechanical and Civil Engineering California Institute of Technology Pasadena California USA",
+      "institution_ids": [
+       "https://openalex.org/I122411786"
+      ]
+     },
+     {
+      "raw_affiliation_string": "#N##TAB##TAB##TAB##TAB# California Institute of Technology#N##TAB##TAB##TAB#",
+      "institution_ids": [
+       "https://openalex.org/I122411786"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5025067440",
+     "display_name": "Francesco Borrelli",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-8919-6430",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-8919-6430"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I95457486",
+      "display_name": "University of California, Berkeley",
+      "ror": "https://ror.org/01an7q238",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I95457486"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Francesco Borrelli",
+    "raw_affiliation_strings": [
+     "Department of Mechanical Engineering University of California Berkeley Berkeley California USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mechanical Engineering University of California Berkeley Berkeley California USA",
+      "institution_ids": [
+       "https://openalex.org/I95457486"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1002/rnc.5284",
+   "doi": "https://doi.org/10.1002/rnc.5284",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1002/rnc.5284",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S156578089",
+    "display_name": "International Journal of Robust and Nonlinear Control",
+    "issn_l": "1049-8923",
+    "issn": [
+     "1049-8923",
+     "1099-1239"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-c",
+     "jufo-2",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320595",
+    "host_organization_name": "Wiley",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320595"
+    ],
+    "host_organization_lineage_names": [
+     "Wiley"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "International Journal of Robust and Nonlinear Control",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://arxiv.org/pdf/1911.09239",
+   "submittedVersion"
+  ],
+  [
+   "https://arxiv.org/pdf/1911.09239",
+   "版本待核"
+  ],
+  [
+   "https://arxiv.org/pdf/1911.09239",
+   "版本待核"
+  ]
+ ],
+ "path": "papers/L-learning/L14_2021_rosolia_MinimumTimeLearningModelPredictiveControl_071ac057.pdf",
+ "sha256": "071ac057bfd635cad17265cb6298f0c8812d0686b1faba1357ff54cca086e849",
+ "size": 1356949,
+ "pages": 25,
+ "downloaded": "2026-12-07T02:30:35+00:00",
+ "version": "arXiv",
+ "url": "https://arxiv.org/pdf/1911.09239",
+ "source": "https://arxiv.org/pdf/1911.09239"
+}

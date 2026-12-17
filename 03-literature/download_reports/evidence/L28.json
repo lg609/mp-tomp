@@ -1,0 +1,231 @@
+{
+ "id": "L28",
+ "checked": "2026-12-07T02:45:35+00:00",
+ "events": [
+  [
+   "https://ora.ox.ac.uk/objects/uuid:ae86eed4-3a22-48f0-86d9-fb86fe8ed738/files/rqf85nc195",
+   "OK"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Adaptive robust predictive control with sample-based persistent excitation"
+  ],
+  "author": [
+   {
+    "given": "Xiaonan",
+    "family": "Lu",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mark",
+    "family": "Cannon",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1016/j.ifacol.2023.10.1131",
+  "published-print": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": [
+   "IFAC-PapersOnLine"
+  ],
+  "volume": "56",
+  "issue": "2",
+  "page": "8451-8456",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "URL": "https://doi.org/10.1016/j.ifacol.2023.10.1131",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S2405896323015343?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S2405896323015343?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W4388904167",
+  "title": "Adaptive robust predictive control with sample-based persistent excitation",
+  "publication_year": 2023,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5107747675",
+     "display_name": "Xiaonan Lu",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0005-5290-9907",
+     "observed_orcids": [
+      "https://orcid.org/0009-0005-5290-9907"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Xiaonan Lu",
+    "raw_affiliation_strings": [
+     "Bosch China Investment Ltd, Shanghai, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Bosch China Investment Ltd, Shanghai, China",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5059593338",
+     "display_name": "Mark Cannon",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2189-7876",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2189-7876"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I40120149",
+      "display_name": "University of Oxford",
+      "ror": "https://ror.org/052gg0110",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I40120149"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Mark Cannon",
+    "raw_affiliation_strings": [
+     "Department of Engineering Science, University of Oxford, UK"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Engineering Science, University of Oxford, UK",
+      "institution_ids": [
+       "https://openalex.org/I40120149"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1016/j.ifacol.2023.10.1131",
+   "doi": "https://doi.org/10.1016/j.ifacol.2023.10.1131",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.ifacol.2023.10.1131",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S2898405271",
+    "display_name": "IFAC-PapersOnLine",
+    "issn_l": "2405-8963",
+    "issn": [
+     "2405-8963",
+     "2405-8971"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "jufo-1",
+     "norway-1",
+     "poland-20",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IFAC-PapersOnLine",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://ora.ox.ac.uk/objects/uuid:ae86eed4-3a22-48f0-86d9-fb86fe8ed738/files/rqf85nc195",
+   "publishedVersion"
+  ],
+  [
+   "https://arxiv.org/pdf/2211.12478",
+   "submittedVersion"
+  ],
+  [
+   "https://arxiv.org/pdf/2211.12478",
+   "版本待核"
+  ]
+ ],
+ "path": "papers/L-learning/L28_2023_lu_AdaptiveRobustPredictiveControlWithSample_67445f0c.pdf",
+ "sha256": "67445f0c26bbe11976620c172eaea786b7dfc803f627c99f3e2696d2a399bcf3",
+ "size": 1390170,
+ "pages": 6,
+ "downloaded": "2026-12-07T02:46:02+00:00",
+ "version": "publishedVersion",
+ "url": "https://ora.ox.ac.uk/objects/uuid:ae86eed4-3a22-48f0-86d9-fb86fe8ed738/files/rqf85nc195",
+ "source": "https://ora.ox.ac.uk/objects/uuid:ae86eed4-3a22-48f0-86d9-fb86fe8ed738/files/rqf85nc195"
+}

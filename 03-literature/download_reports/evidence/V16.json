@@ -1,0 +1,220 @@
+{
+ "id": "V16",
+ "checked": "2026-12-07T02:49:30+00:00",
+ "events": [
+  [
+   "https://www.jstage.jst.go.jp/article/jsmec1988/33/4/33_4_634/_pdf",
+   "Command '['curl.exe', '-fsSL', '--proto', '=https', '--max-time', '30', '--max-filesize', '42000000', '-w', '\\n%{url_effective}', 'https://www.jstage.jst.go.jp/article/jsmec1988/33/4/33_4_634/_pdf']' returned non-zero exit status 28."
+  ],
+  [
+   "https://doi.org/10.1299/jsmec1988.33.634",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ],
+  [
+   "https://www.jstage.jst.go.jp/article/jsmec1988/33/4/33_4_634/_pdf",
+   "首页题名或作者未自动匹配 NII-Electronic Library Service\n\nNII-Electronic Library Service\n"
+  ],
+  [
+   "https://doi.org/10.1299/jsmec1988.33.634",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 3,
+ "record": {
+  "title": [
+   "Analysis and control of a flexible robot arm by using experimental modal analysis."
+  ],
+  "author": [
+   {
+    "given": "Yoshitaka",
+    "family": "MORIMOTO",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Toyoshiro",
+    "family": "INAMURA",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Ryutaro",
+    "family": "MAKITA",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1299/jsmec1988.33.634",
+  "published-print": {
+   "date-parts": [
+    [
+     1990
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     1990
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     1990
+    ]
+   ]
+  },
+  "container-title": [
+   "JSME international journal. Ser. 3, Vibration, control engineering, engineering for industry"
+  ],
+  "volume": "33",
+  "issue": "4",
+  "page": "634-640",
+  "type": "journal-article",
+  "publisher": "Japan Society of Mechanical Engineers",
+  "URL": "https://doi.org/10.1299/jsmec1988.33.634",
+  "link": [
+   {
+    "URL": "http://www.jstage.jst.go.jp/article/jsmec1988/33/4/33_4_634/_pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2053610789",
+  "title": "Analysis and control of a flexible robot arm by using experimental modal analysis.",
+  "publication_year": 1990,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5026922314",
+     "display_name": "Yoshitaka Morimoto",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yoshitaka MORIMOTO",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5112755663",
+     "display_name": "Toyoshiro INAMURA",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Toyoshiro INAMURA",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5088454131",
+     "display_name": "Ryutaro MAKITA",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ryutaro MAKITA",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1299/jsmec1988.33.634",
+   "doi": "https://doi.org/10.1299/jsmec1988.33.634",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1299/jsmec1988.33.634",
+   "pdf_url": "https://www.jstage.jst.go.jp/article/jsmec1988/33/4/33_4_634/_pdf",
+   "source": {
+    "id": "https://openalex.org/S2764684422",
+    "display_name": "JSME international journal Ser 3 Vibration control engineering engineering for industry",
+    "issn_l": "0914-8825",
+    "issn": [
+     "0914-8825"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4310313571",
+    "host_organization_name": "Japan Society Mechanical Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310313571"
+    ],
+    "host_organization_lineage_names": [
+     "Japan Society Mechanical Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "JSME international journal. Ser. 3, Vibration, control engineering, engineering for industry",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://www.jstage.jst.go.jp/article/jsmec1988/33/4/33_4_634/_pdf",
+   "publishedVersion"
+  ]
+ ]
+}

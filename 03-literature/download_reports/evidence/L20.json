@@ -1,0 +1,62 @@
+{
+ "id": "L20",
+ "checked": "2026-12-07T02:48:28+00:00",
+ "events": [
+  [
+   "Crossref",
+   "题名或著录不确定，停止自动映射"
+  ],
+  [
+   "https://www.jmlr.org/papers/volume25/22-1218/22-1218.pdf",
+   "OK"
+  ]
+ ],
+ "start": 1,
+ "search": "https://api.crossref.org/works?query.title=Conformal+Inference+for+Online+Prediction+with+Arbitrary+Distribution+Shifts&rows=5",
+ "record": {
+  "title": [
+   "Conformal Inference for Online Prediction with Arbitrary Distribution Shifts"
+  ],
+  "author": [
+   {
+    "given": "Isaac",
+    "family": "Gibbs"
+   },
+   {
+    "given": "Emmanuel",
+    "family": "Candès"
+   }
+  ],
+  "DOI": "",
+  "published": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": [
+   "Journal of Machine Learning Research"
+  ],
+  "volume": "25",
+  "page": "1-36",
+  "type": "journal-article",
+  "URL": "https://www.jmlr.org/papers/v25/22-1218.html"
+ },
+ "score": 1.0,
+ "manual": "https://www.jmlr.org/papers/v25/22-1218.html",
+ "oa_candidates": [
+  [
+   "https://www.jmlr.org/papers/volume25/22-1218/22-1218.pdf",
+   "版本待核"
+  ]
+ ],
+ "path": "papers/L-learning/L20_2024_gibbs_ConformalInferenceForOnlinePredictionWith_d75505c3.pdf",
+ "sha256": "d75505c3c8fbb5cc3f30dff3bd356ee127364d4f079ee4213ecf999aefdce146",
+ "size": 3795116,
+ "pages": 36,
+ "downloaded": "2026-12-07T02:48:42+00:00",
+ "version": "版本待核",
+ "url": "https://www.jmlr.org/papers/volume25/22-1218/22-1218.pdf",
+ "source": "https://www.jmlr.org/papers/volume25/22-1218/22-1218.pdf"
+}

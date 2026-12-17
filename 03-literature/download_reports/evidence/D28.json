@@ -1,0 +1,189 @@
+{
+ "id": "D28",
+ "checked": "2026-12-07T02:50:58+00:00",
+ "events": [
+  [
+   "https://doi.org/10.7551/mitpress/9816.003.0032",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ],
+  [
+   "https://doi.org/10.15607/rss.2012.viii.027",
+   "OK"
+  ]
+ ],
+ "start": 2,
+ "search": "https://api.crossref.org/works?query.title=Time-optimal+trajectory+generation+for+path+following+with+bounded+acceleration+and+velocity&rows=5",
+ "record": {
+  "title": [
+   "Time-optimal trajectory generation for path following with bounded acceleration and velocity"
+  ],
+  "author": [
+   {
+    "given": "Tobias",
+    "family": "Kunz"
+   },
+   {
+    "given": "Mike",
+    "family": "Stilman"
+   }
+  ],
+  "DOI": "10.15607/RSS.2012.VIII.027",
+  "published": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "container-title": [
+   "Robotics: Science and Systems VIII"
+  ],
+  "type": "proceedings-article",
+  "URL": "https://roboticsproceedings.org/rss08/p27.html"
+ },
+ "score": 1.0,
+ "oa_candidates": [
+  [
+   "https://doi.org/10.15607/rss.2012.viii.027",
+   "publishedVersion"
+  ],
+  [
+   "https://roboticsproceedings.org/rss08/p27.pdf",
+   "版本待核"
+  ]
+ ],
+ "manual": "https://roboticsproceedings.org/rss08/p27.html",
+ "openalex": {
+  "id": "https://openalex.org/W4237688380",
+  "title": "Time-Optimal Trajectory Generation for Path Following with Bounded Acceleration and Velocity",
+  "publication_year": 2012,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5007673474",
+     "display_name": "Tobias Kunz",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-5614-2265",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-5614-2265"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I130701444",
+      "display_name": "Georgia Institute of Technology",
+      "ror": "https://ror.org/01zkghx44",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Tobias Kunz",
+    "raw_affiliation_strings": [
+     "School of Interactive Computing, Center for Robotics and Intelligent Machines Georgia Institute of Technology Atlanta, GA 30332"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Interactive Computing, Center for Robotics and Intelligent Machines Georgia Institute of Technology Atlanta, GA 30332",
+      "institution_ids": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5044606805",
+     "display_name": "Mike Stilman",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I130701444",
+      "display_name": "Georgia Institute of Technology",
+      "ror": "https://ror.org/01zkghx44",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Mike Stilman",
+    "raw_affiliation_strings": [
+     "School of Interactive Computing, Center for Robotics and Intelligent Machines Georgia Institute of Technology Atlanta, GA 30332"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Interactive Computing, Center for Robotics and Intelligent Machines Georgia Institute of Technology Atlanta, GA 30332",
+      "institution_ids": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.15607/rss.2012.viii.027",
+   "doi": "https://doi.org/10.15607/rss.2012.viii.027",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.15607/rss.2012.viii.027",
+   "pdf_url": "https://doi.org/10.15607/rss.2012.viii.027",
+   "source": {
+    "id": "https://openalex.org/S4306420803",
+    "display_name": "Robotics: Science and Systems",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Robotics: Science and Systems VIII",
+   "raw_type": "proceedings-article"
+  }
+ },
+ "path": "papers/D-dynamics/D28_2012_kunz_TimeOptimalTrajectoryGenerationForPath_dd6aa2a6.pdf",
+ "sha256": "dd6aa2a6cc609ebc6036e36771b4bd591e28cb4a5f54a5ddb0c0d9249b3a0ab4",
+ "size": 740215,
+ "pages": 8,
+ "downloaded": "2026-12-07T02:51:12+00:00",
+ "version": "publishedVersion",
+ "url": "https://www.roboticsproceedings.org/rss08/p27.pdf",
+ "source": "https://doi.org/10.15607/rss.2012.viii.027"
+}

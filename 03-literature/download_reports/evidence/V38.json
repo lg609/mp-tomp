@@ -1,0 +1,367 @@
+{
+ "id": "V38",
+ "checked": "2026-12-07T02:42:21+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1016/j.conengprac.2019.04.003",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=Smooth+online+time-varying+input+shaping+with+fractional+delay+FIR+filtering&rows=5",
+ "record": {
+  "title": [
+   "Smooth online time-varying input shaping with fractional delay FIR filtering"
+  ],
+  "author": [
+   {
+    "given": "Dan Kielsholm",
+    "family": "Thomsen",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rune",
+    "family": "Søe-Knudsen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "David",
+    "family": "Brandt",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ole",
+    "family": "Balling",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xuping",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1016/j.conengprac.2019.04.003",
+  "published-print": {
+   "date-parts": [
+    [
+     2019,
+     7
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2019,
+     7
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     7
+    ]
+   ]
+  },
+  "container-title": [
+   "Control Engineering Practice"
+  ],
+  "volume": "88",
+  "page": "21-37",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "URL": "https://doi.org/10.1016/j.conengprac.2019.04.003",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0967066118307123?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0967066118307123?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2943973632",
+  "title": "Smooth online time-varying input shaping with fractional delay FIR filtering",
+  "publication_year": 2019,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5083017717",
+     "display_name": "Dan Kielsholm Thomsen",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I204337017",
+      "display_name": "Aarhus University",
+      "ror": "https://ror.org/01aj84f44",
+      "country_code": "DK",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I204337017"
+      ]
+     }
+    ],
+    "countries": [
+     "DK"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Dan Kielsholm Thomsen",
+    "raw_affiliation_strings": [
+     "Aarhus University, Department of Engineering, Inge Lehmanns Gade 10, DK-8000 Aarhus C, Denmark",
+     "Universal Robots A/S, Energivej 25, DK-5260 Odense S, Denmark"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Aarhus University, Department of Engineering, Inge Lehmanns Gade 10, DK-8000 Aarhus C, Denmark",
+      "institution_ids": [
+       "https://openalex.org/I204337017"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Universal Robots A/S, Energivej 25, DK-5260 Odense S, Denmark",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5013505411",
+     "display_name": "Rune Søe-Knudsen",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Rune Søe-Knudsen",
+    "raw_affiliation_strings": [
+     "Universal Robots A/S, Energivej 25, DK-5260 Odense S, Denmark"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Universal Robots A/S, Energivej 25, DK-5260 Odense S, Denmark",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5030169477",
+     "display_name": "David Brandt",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "David Brandt",
+    "raw_affiliation_strings": [
+     "Universal Robots A/S, Energivej 25, DK-5260 Odense S, Denmark"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Universal Robots A/S, Energivej 25, DK-5260 Odense S, Denmark",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5024477474",
+     "display_name": "Ole Balling",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I204337017",
+      "display_name": "Aarhus University",
+      "ror": "https://ror.org/01aj84f44",
+      "country_code": "DK",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I204337017"
+      ]
+     }
+    ],
+    "countries": [
+     "DK"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ole Balling",
+    "raw_affiliation_strings": [
+     "Aarhus University, Department of Engineering, Inge Lehmanns Gade 10, DK-8000 Aarhus C, Denmark"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Aarhus University, Department of Engineering, Inge Lehmanns Gade 10, DK-8000 Aarhus C, Denmark",
+      "institution_ids": [
+       "https://openalex.org/I204337017"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5100719433",
+     "display_name": "Xuping Zhang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7498-495X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7498-495X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I204337017",
+      "display_name": "Aarhus University",
+      "ror": "https://ror.org/01aj84f44",
+      "country_code": "DK",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I204337017"
+      ]
+     }
+    ],
+    "countries": [
+     "DK"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Xuping Zhang",
+    "raw_affiliation_strings": [
+     "Aarhus University, Department of Engineering, Inge Lehmanns Gade 10, DK-8000 Aarhus C, Denmark"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Aarhus University, Department of Engineering, Inge Lehmanns Gade 10, DK-8000 Aarhus C, Denmark",
+      "institution_ids": [
+       "https://openalex.org/I204337017"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1016/j.conengprac.2019.04.003",
+   "doi": "https://doi.org/10.1016/j.conengprac.2019.04.003",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1016/j.conengprac.2019.04.003",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S105928092",
+    "display_name": "Control Engineering Practice",
+    "issn_l": "0967-0661",
+    "issn": [
+     "0967-0661",
+     "1873-6939"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-c",
+     "jufo-2",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Control Engineering Practice",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

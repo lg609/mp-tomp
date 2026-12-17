@@ -1,0 +1,287 @@
+{
+ "id": "V31",
+ "checked": "2026-12-07T02:41:25+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1109/aim.2007.4412440",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=Planning+algorithms+for+s-curve+trajectories&rows=5",
+ "record": {
+  "title": [
+   "Planning algorithms for s-curve trajectories"
+  ],
+  "author": [
+   {
+    "family": "Kim Doang Nguyen",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "family": "I-Ming Chen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "family": "Teck-Chew Ng",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/aim.2007.4412440",
+  "published-print": {
+   "date-parts": [
+    [
+     2007
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2007
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2007
+    ]
+   ]
+  },
+  "container-title": [
+   "2007 IEEE/ASME international conference on advanced intelligent mechatronics"
+  ],
+  "page": "1-6",
+  "type": "proceedings-article",
+  "publisher": "IEEE",
+  "URL": "https://doi.org/10.1109/aim.2007.4412440",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx5/4412397/4412398/04412440.pdf?arnumber=4412440",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2109483642",
+  "title": "Planning algorithms for s-curve trajectories",
+  "publication_year": 2007,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5103559859",
+     "display_name": "Kim Doang Nguyen",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I172675005",
+      "display_name": "Nanyang Technological University",
+      "ror": "https://ror.org/02e7b5302",
+      "country_code": "SG",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I172675005"
+      ]
+     }
+    ],
+    "countries": [
+     "SG"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Kim Doang Nguyen",
+    "raw_affiliation_strings": [
+     "School of Mechanical and Aerospace Engineering, Nanyang Technological University, Singapore",
+     "Nanyang Technol Univ, Singapore#TAB#"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Mechanical and Aerospace Engineering, Nanyang Technological University, Singapore",
+      "institution_ids": [
+       "https://openalex.org/I172675005"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Nanyang Technol Univ, Singapore#TAB#",
+      "institution_ids": [
+       "https://openalex.org/I172675005"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5046605612",
+     "display_name": "I‐Ming Chen",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4831-3781",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4831-3781"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I172675005",
+      "display_name": "Nanyang Technological University",
+      "ror": "https://ror.org/02e7b5302",
+      "country_code": "SG",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I172675005"
+      ]
+     }
+    ],
+    "countries": [
+     "SG"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "I-Ming Chen",
+    "raw_affiliation_strings": [
+     "School of Mechanical and Aerospace Engineering, Nanyang Technological University, Singapore",
+     "Nanyang Technol Univ, Singapore#TAB#"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Mechanical and Aerospace Engineering, Nanyang Technological University, Singapore",
+      "institution_ids": [
+       "https://openalex.org/I172675005"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Nanyang Technol Univ, Singapore#TAB#",
+      "institution_ids": [
+       "https://openalex.org/I172675005"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": null,
+     "display_name": "Teck-Chew Ng",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I172675005",
+      "display_name": "Nanyang Technological University",
+      "ror": "https://ror.org/02e7b5302",
+      "country_code": "SG",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I172675005"
+      ]
+     }
+    ],
+    "countries": [
+     "SG"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Teck-Chew Ng",
+    "raw_affiliation_strings": [
+     "School of Mechanical and Aerospace Engineering, Nanyang Technological University, Singapore",
+     "Nanyang Technol Univ, Singapore#TAB#"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Mechanical and Aerospace Engineering, Nanyang Technological University, Singapore",
+      "institution_ids": [
+       "https://openalex.org/I172675005"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Nanyang Technol Univ, Singapore#TAB#",
+      "institution_ids": [
+       "https://openalex.org/I172675005"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/aim.2007.4412440",
+   "doi": "https://doi.org/10.1109/aim.2007.4412440",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/aim.2007.4412440",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4393918220",
+    "display_name": "IEEE/ASME International Conference on Advanced Intelligent Mechatronics",
+    "issn_l": "2159-6247",
+    "issn": [
+     "2159-6247"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "jufo-1",
+     "norway-1"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "2007 IEEE/ASME international conference on advanced intelligent mechatronics",
+   "raw_type": "proceedings-article"
+  }
+ },
+ "oa_candidates": []
+}

@@ -1,0 +1,354 @@
+{
+ "id": "L26",
+ "checked": "2026-12-07T02:48:28+00:00",
+ "events": [
+  [
+   "Crossref",
+   "题名或著录不确定，停止自动映射"
+  ],
+  [
+   "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/rnc.5175",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://ora.ox.ac.uk/objects/uuid:b55e62d1-7ca9-48f9-af97-01fab4c4fb0d/files/rb2773w147",
+   "OK"
+  ]
+ ],
+ "start": 1,
+ "search": "https://api.crossref.org/works?query.title=Robust+adaptive+MPC+with+performance+and+parameter+estimation&rows=5",
+ "record": {
+  "title": [
+   "Robust adaptive model predictive control: Performance and parameter estimation"
+  ],
+  "author": [
+   {
+    "given": "Xiaonan",
+    "family": "Lu",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Engineering Science University of Oxford  Oxford UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-2189-7876",
+    "authenticated-orcid": false,
+    "given": "Mark",
+    "family": "Cannon",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Engineering Science University of Oxford  Oxford UK"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Denis",
+    "family": "Koksal‐Rivet",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Mathematics University of Chicago  Chicago Illinois USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1002/rnc.5175",
+  "published-print": {
+   "date-parts": [
+    [
+     2021,
+     12
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2020,
+     8,
+     20
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2020,
+     8,
+     20
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     8,
+     20
+    ]
+   ]
+  },
+  "container-title": [
+   "International Journal of Robust and Nonlinear Control"
+  ],
+  "volume": "31",
+  "issue": "18",
+  "page": "8703-8724",
+  "type": "journal-article",
+  "publisher": "Wiley",
+  "URL": "https://doi.org/10.1002/rnc.5175",
+  "link": [
+   {
+    "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/rnc.5175",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://onlinelibrary.wiley.com/doi/full-xml/10.1002/rnc.5175",
+    "content-type": "application/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/rnc.5175",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 0.8455284552845529,
+ "manual": "按原入口和主题核对完整题名，保留计划简称。",
+ "openalex": {
+  "id": "https://openalex.org/W3081272029",
+  "title": "Robust adaptive model predictive control: Performance and parameter estimation",
+  "publication_year": 2020,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5100684375",
+     "display_name": "Xiaonan Lu",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0920-1939",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0920-1939"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I40120149",
+      "display_name": "University of Oxford",
+      "ror": "https://ror.org/052gg0110",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I40120149"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Xiaonan Lu",
+    "raw_affiliation_strings": [
+     "Department of Engineering Science, University of Oxford, Oxford, UK"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Engineering Science, University of Oxford, Oxford, UK",
+      "institution_ids": [
+       "https://openalex.org/I40120149"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5059593338",
+     "display_name": "Mark Cannon",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2189-7876",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2189-7876"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I40120149",
+      "display_name": "University of Oxford",
+      "ror": "https://ror.org/052gg0110",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I40120149"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Mark Cannon",
+    "raw_affiliation_strings": [
+     "Department of Engineering Science, University of Oxford, Oxford, UK"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-2189-7876",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Engineering Science, University of Oxford, Oxford, UK",
+      "institution_ids": [
+       "https://openalex.org/I40120149"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5048262751",
+     "display_name": "Denis Koksal‐Rivet",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I40347166",
+      "display_name": "University of Chicago",
+      "ror": "https://ror.org/024mw5h28",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I40347166"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Denis Koksal‐Rivet",
+    "raw_affiliation_strings": [
+     "Department of Mathematics, University of Chicago, Chicago, Illinois, USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mathematics, University of Chicago, Chicago, Illinois, USA",
+      "institution_ids": [
+       "https://openalex.org/I40347166"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1002/rnc.5175",
+   "doi": "https://doi.org/10.1002/rnc.5175",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1002/rnc.5175",
+   "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/rnc.5175",
+   "source": {
+    "id": "https://openalex.org/S156578089",
+    "display_name": "International Journal of Robust and Nonlinear Control",
+    "issn_l": "1049-8923",
+    "issn": [
+     "1049-8923",
+     "1099-1239"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-c",
+     "jufo-2",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320595",
+    "host_organization_name": "Wiley",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320595"
+    ],
+    "host_organization_lineage_names": [
+     "Wiley"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "International Journal of Robust and Nonlinear Control",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/rnc.5175",
+   "publishedVersion"
+  ],
+  [
+   "https://ora.ox.ac.uk/objects/uuid:b55e62d1-7ca9-48f9-af97-01fab4c4fb0d/files/rb2773w147",
+   "publishedVersion"
+  ],
+  [
+   "https://arxiv.org/pdf/1911.00865",
+   "submittedVersion"
+  ],
+  [
+   "https://arxiv.org/pdf/1911.00865",
+   "版本待核"
+  ],
+  [
+   "https://arxiv.org/pdf/1911.00865",
+   "版本待核"
+  ]
+ ],
+ "path": "papers/L-learning/L26_2021_lu_RobustAdaptiveModelPredictiveControlPerformance_a32959f5.pdf",
+ "sha256": "a32959f598eabf69342dff1871d32655f464546acb26d08fb15ca6c75d1323d8",
+ "size": 980473,
+ "pages": 22,
+ "downloaded": "2026-12-07T02:48:53+00:00",
+ "version": "publishedVersion",
+ "url": "https://ora.ox.ac.uk/objects/uuid:b55e62d1-7ca9-48f9-af97-01fab4c4fb0d/files/rb2773w147",
+ "source": "https://ora.ox.ac.uk/objects/uuid:b55e62d1-7ca9-48f9-af97-01fab4c4fb0d/files/rb2773w147"
+}

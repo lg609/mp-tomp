@@ -1,0 +1,339 @@
+{
+ "id": "D29",
+ "checked": "2026-12-07T02:40:14+00:00",
+ "events": [
+  [
+   "https://lirias.kuleuven.be/retrieve/45fe0e63-0aef-407f-bcef-02c0ded1b94d",
+   "OK"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=Time-optimal+motion+planning+for+n-DOF+robot+manipulators+using+a+path-parametric+system+reformulation&rows=5",
+ "record": {
+  "title": [
+   "Time-optimal motion planning for n-DOF robot manipulators using a path-parametric system reformulation"
+  ],
+  "author": [
+   {
+    "given": "Robin",
+    "family": "Verschueren",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Niels",
+    "family": "van Duijkeren",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jan",
+    "family": "Swevers",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Moritz",
+    "family": "Diehl",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/acc.2016.7525227",
+  "published-print": {
+   "date-parts": [
+    [
+     2016,
+     7
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2016,
+     7
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2016,
+     7
+    ]
+   ]
+  },
+  "container-title": [
+   "2016 American Control Conference (ACC)"
+  ],
+  "page": "2092-2097",
+  "type": "proceedings-article",
+  "publisher": "IEEE",
+  "URL": "https://doi.org/10.1109/acc.2016.7525227",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/7518121/7524873/07525227.pdf?arnumber=7525227",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2497377127",
+  "title": "Time-optimal motion planning for n-DOF robot manipulators using a path-parametric system reformulation",
+  "publication_year": 2016,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5078228406",
+     "display_name": "Robin Verschueren",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I161046081",
+      "display_name": "University of Freiburg",
+      "ror": "https://ror.org/0245cg223",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I161046081"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Robin Verschueren",
+    "raw_affiliation_strings": [
+     "Department of Microsystems Engineering, University of Freiburg, Germany"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Microsystems Engineering, University of Freiburg, Germany",
+      "institution_ids": [
+       "https://openalex.org/I161046081"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5087908475",
+     "display_name": "Niels van Duijkeren",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7132-1595",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7132-1595"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I99464096",
+      "display_name": "KU Leuven",
+      "ror": "https://ror.org/05f950310",
+      "country_code": "BE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I99464096"
+      ]
+     }
+    ],
+    "countries": [
+     "BE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Niels van Duijkeren",
+    "raw_affiliation_strings": [
+     "Division of Production engineering, Department of Mechanical Engineering, Leuven, KU, Belgium"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Division of Production engineering, Department of Mechanical Engineering, Leuven, KU, Belgium",
+      "institution_ids": [
+       "https://openalex.org/I99464096"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5021674650",
+     "display_name": "Jan Swevers",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2034-5519",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2034-5519"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I99464096",
+      "display_name": "KU Leuven",
+      "ror": "https://ror.org/05f950310",
+      "country_code": "BE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I99464096"
+      ]
+     }
+    ],
+    "countries": [
+     "BE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Jan Swevers",
+    "raw_affiliation_strings": [
+     "Division of Production engineering, Department of Mechanical Engineering, Leuven, KU, Belgium"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Division of Production engineering, Department of Mechanical Engineering, Leuven, KU, Belgium",
+      "institution_ids": [
+       "https://openalex.org/I99464096"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5057375078",
+     "display_name": "Moritz Diehl",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-6556-8252",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-6556-8252"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I161046081",
+      "display_name": "University of Freiburg",
+      "ror": "https://ror.org/0245cg223",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I161046081"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Moritz Diehl",
+    "raw_affiliation_strings": [
+     "Department of Microsystems Engineering, University of Freiburg, Germany"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Microsystems Engineering, University of Freiburg, Germany",
+      "institution_ids": [
+       "https://openalex.org/I161046081"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/acc.2016.7525227",
+   "doi": "https://doi.org/10.1109/acc.2016.7525227",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/acc.2016.7525227",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210168941",
+    "display_name": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+    "issn_l": "0743-1619",
+    "issn": [
+     "0743-1619",
+     "2378-5861"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "jufo-1",
+     "norway-1"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "2016 American Control Conference (ACC)",
+   "raw_type": "proceedings-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://lirias.kuleuven.be/retrieve/45fe0e63-0aef-407f-bcef-02c0ded1b94d",
+   "publishedVersion"
+  ]
+ ],
+ "path": "papers/D-dynamics/D29_2016_verschueren_TimeOptimalMotionPlanningForN_7080f0b9.pdf",
+ "sha256": "7080f0b957ab7606a38e437b92c1e6f80a334bff7c70a40590c1cb8b595a7a5d",
+ "size": 607490,
+ "pages": 6,
+ "downloaded": "2026-12-07T02:40:28+00:00",
+ "version": "publishedVersion",
+ "url": "https://lirias.kuleuven.be/retrieve/45fe0e63-0aef-407f-bcef-02c0ded1b94d",
+ "source": "https://lirias.kuleuven.be/retrieve/45fe0e63-0aef-407f-bcef-02c0ded1b94d"
+}

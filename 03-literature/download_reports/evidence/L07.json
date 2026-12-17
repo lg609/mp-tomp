@@ -1,0 +1,344 @@
+{
+ "id": "L07",
+ "checked": "2026-12-07T02:36:05+00:00",
+ "events": [
+  [
+   "https://arxiv.org/pdf/1705.10702",
+   "OK"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Cautious Model Predictive Control Using Gaussian Process Regression"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-2770-4687",
+    "authenticated-orcid": false,
+    "given": "Lukas",
+    "family": "Hewing",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Juraj",
+    "family": "Kabzan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-4570-7571",
+    "authenticated-orcid": false,
+    "given": "Melanie N.",
+    "family": "Zeilinger",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/tcst.2019.2949757",
+  "published-print": {
+   "date-parts": [
+    [
+     2020,
+     11
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2020,
+     11
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     11
+    ]
+   ]
+  },
+  "container-title": [
+   "IEEE Transactions on Control Systems Technology"
+  ],
+  "volume": "28",
+  "issue": "6",
+  "page": "2736-2743",
+  "type": "journal-article",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "URL": "https://doi.org/10.1109/tcst.2019.2949757",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/87/9218013/08909368.pdf?arnumber=8909368",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2619551236",
+  "title": "Cautious Model Predictive Control Using Gaussian Process Regression",
+  "publication_year": 2019,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5007687853",
+     "display_name": "Lukas Hewing",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-2770-4687",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-2770-4687"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I35440088",
+      "display_name": "ETH Zurich",
+      "ror": "https://ror.org/05a28rw58",
+      "country_code": "CH",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I35440088"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4405256045",
+      "display_name": "Institute for Dynamic Systems and Control",
+      "ror": "https://ror.org/03pzc2n68",
+      "country_code": "CH",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I35440088",
+       "https://openalex.org/I4405256045"
+      ]
+     }
+    ],
+    "countries": [
+     "CH"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Lukas Hewing",
+    "raw_affiliation_strings": [
+     "Institute for Dynamic Systems and Control, ETH Zürich, Zürich, Switzerland"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-2770-4687",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute for Dynamic Systems and Control, ETH Zürich, Zürich, Switzerland",
+      "institution_ids": [
+       "https://openalex.org/I35440088",
+       "https://openalex.org/I4405256045"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Juraj Kabzan",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I35440088",
+      "display_name": "ETH Zurich",
+      "ror": "https://ror.org/05a28rw58",
+      "country_code": "CH",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I35440088"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4405256045",
+      "display_name": "Institute for Dynamic Systems and Control",
+      "ror": "https://ror.org/03pzc2n68",
+      "country_code": "CH",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I35440088",
+       "https://openalex.org/I4405256045"
+      ]
+     }
+    ],
+    "countries": [
+     "CH"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Juraj Kabzan",
+    "raw_affiliation_strings": [
+     "Institute for Dynamic Systems and Control, ETH Zürich, Zürich, Switzerland"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute for Dynamic Systems and Control, ETH Zürich, Zürich, Switzerland",
+      "institution_ids": [
+       "https://openalex.org/I35440088",
+       "https://openalex.org/I4405256045"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5037513714",
+     "display_name": "Melanie N. Zeilinger",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-4570-7571",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-4570-7571"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I35440088",
+      "display_name": "ETH Zurich",
+      "ror": "https://ror.org/05a28rw58",
+      "country_code": "CH",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I35440088"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4405256045",
+      "display_name": "Institute for Dynamic Systems and Control",
+      "ror": "https://ror.org/03pzc2n68",
+      "country_code": "CH",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I35440088",
+       "https://openalex.org/I4405256045"
+      ]
+     }
+    ],
+    "countries": [
+     "CH"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Melanie N. Zeilinger",
+    "raw_affiliation_strings": [
+     "Institute for Dynamic Systems and Control, ETH Zürich, Zürich, Switzerland"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-4570-7571",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute for Dynamic Systems and Control, ETH Zürich, Zürich, Switzerland",
+      "institution_ids": [
+       "https://openalex.org/I35440088",
+       "https://openalex.org/I4405256045"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/tcst.2019.2949757",
+   "doi": "https://doi.org/10.1109/tcst.2019.2949757",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/tcst.2019.2949757",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S133363738",
+    "display_name": "IEEE Transactions on Control Systems Technology",
+    "issn_l": "1063-6536",
+    "issn": [
+     "1063-6536",
+     "1558-0865",
+     "2374-0159"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "jufo-2",
+     "norway-2",
+     "poland-140",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE Transactions on Control Systems Technology",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://arxiv.org/pdf/1705.10702",
+   "submittedVersion"
+  ],
+  [
+   "https://arxiv.org/pdf/1705.10702",
+   "版本待核"
+  ],
+  [
+   "https://arxiv.org/pdf/1705.10702",
+   "版本待核"
+  ]
+ ],
+ "path": "papers/L-learning/L07_2020_hewing_CautiousModelPredictiveControlUsingGaussian_2a38976c.pdf",
+ "sha256": "2a38976ca6b6adfb6dd9cf4f85ab9039e46666c2dd263f887e7f54ddcbd0bc36",
+ "size": 1817694,
+ "pages": 12,
+ "downloaded": "2026-12-07T02:36:18+00:00",
+ "version": "arXiv",
+ "url": "https://arxiv.org/pdf/1705.10702",
+ "source": "https://arxiv.org/pdf/1705.10702"
+}

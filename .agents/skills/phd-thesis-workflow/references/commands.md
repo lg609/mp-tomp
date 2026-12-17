@@ -61,3 +61,17 @@ Pop-Location
 ## 按需建目录
 
 当前工程为 MP-TOMP。不预建空目录。图导出时建立对应格式和日志目录，实验登记时建立该次数据目录。章节材料直接放01-thesis/chapters，任务清单放01-thesis/research-tasks.md，已有汇报放01-thesis/presentations。
+
+## 文献管理与按编号精读
+
+输入“精读D05”“精读V06”或“精读L15并做可编辑PPT”。入口自动路由到 paper-reading.md，完整规则见 literature.md，统一报告模板在 assets/paper-reading-template.md。
+
+~~~powershell
+.thesis-venv/Scripts/python.exe .agents/skills/phd-thesis-workflow/scripts/prepare_reading.py --help
+.thesis-venv/Scripts/python.exe .agents/skills/phd-thesis-workflow/scripts/prepare_reading.py D05
+.thesis-venv/Scripts/python.exe .agents/skills/phd-thesis-workflow/scripts/prepare_reading.py V06 --output .workflow-tests/reading-v06/context.json
+~~~
+
+默认命令仅输出资料清单。--output 写一个新的逐页文本上下文，不覆盖已有文件，不生成完成状态或阅读结论。代理须继续读取原文页面与模板，再撰写详细中文报告。扫描件、缺全文或哈希异常会返回相应状态，按模块处理。现有学习PPT只是配套资料，缺正文时不能据此宣布全文精读。
+
+下载和资料刷新复用工程 scripts/analysis/literature_fetch.py、literature_resources.py、literature_code.py、literature_catalog.py。执行参数和范围见 literature.md，避免为单篇任务全库重抓。工程优先使用 .thesis-venv，定位提取需 PyMuPDF，目录生成还需 PyYAML。Poppler 第二次渲染为按需复查。

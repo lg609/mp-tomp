@@ -1,0 +1,334 @@
+{
+ "id": "L05",
+ "checked": "2026-12-07T02:35:55+00:00",
+ "events": [
+  [
+   "https://infoscience.epfl.ch/bitstreams/abb23ca2-1ce5-4571-8896-54e78f36cfa1/download",
+   "HTTP Error 405: Not Allowed"
+  ],
+  [
+   "http://infoscience.epfl.ch/record/301975",
+   "HTTP Error 405: Not Allowed"
+  ],
+  [
+   "https://doi.org/10.1109/tsmc.2023.3262954",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Self-Correcting Quadratic Programming-Based Robot Control"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0003-3519-3052",
+    "authenticated-orcid": false,
+    "given": "Farshad",
+    "family": "Khadivar",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Swiss Federal School of Technology in Lausanne, LASA, Lausanne, Switzerland"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-3585-1027",
+    "authenticated-orcid": false,
+    "given": "Konstantinos",
+    "family": "Chatzilygeroudis",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Computer Technology Institute and Press &#x201D;Diophantus,&#x201D;, Patras, Greece"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Aude",
+    "family": "Billard",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Swiss Federal School of Technology in Lausanne, LASA, Lausanne, Switzerland"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/tsmc.2023.3262954",
+  "published-print": {
+   "date-parts": [
+    [
+     2023,
+     8
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2023,
+     8
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     8
+    ]
+   ]
+  },
+  "container-title": [
+   "IEEE Transactions on Systems, Man, and Cybernetics: Systems"
+  ],
+  "volume": "53",
+  "issue": "8",
+  "page": "5236-5247",
+  "type": "journal-article",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "URL": "https://doi.org/10.1109/tsmc.2023.3262954",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/6221021/10186109/10102575.pdf?arnumber=10102575",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W4365801536",
+  "title": "Self-Correcting Quadratic Programming-Based Robot Control",
+  "publication_year": 2023,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5086124343",
+     "display_name": "Farshad Khadivar",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-3519-3052",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-3519-3052"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I5124864",
+      "display_name": "École Polytechnique Fédérale de Lausanne",
+      "ror": "https://ror.org/02s376052",
+      "country_code": "CH",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I5124864"
+      ]
+     }
+    ],
+    "countries": [
+     "CH"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Farshad Khadivar",
+    "raw_affiliation_strings": [
+     "Swiss Federal School of Technology in Lausanne, LASA, Lausanne, Switzerland"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-3519-3052",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Swiss Federal School of Technology in Lausanne, LASA, Lausanne, Switzerland",
+      "institution_ids": [
+       "https://openalex.org/I5124864"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5048630321",
+     "display_name": "Konstantinos I. Chatzilygeroudis",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-3585-1027",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-3585-1027"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I120729142",
+      "display_name": "Computer Technology Institute and Press “DIOPHANTUS”",
+      "ror": "https://ror.org/021nszj63",
+      "country_code": "GR",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I120729142",
+       "https://openalex.org/I4210154149"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I174878644",
+      "display_name": "University of Patras",
+      "ror": "https://ror.org/017wvtq80",
+      "country_code": "GR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I174878644"
+      ]
+     }
+    ],
+    "countries": [
+     "GR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Konstantinos Chatzilygeroudis",
+    "raw_affiliation_strings": [
+     "Computer Technology Institute and Press ”Diophantus,”, Patras, Greece",
+     "Computer Engineering and Informatics Department, University of Patras, Patras, Greece"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-3585-1027",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Computer Technology Institute and Press ”Diophantus,”, Patras, Greece",
+      "institution_ids": [
+       "https://openalex.org/I120729142"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Computer Engineering and Informatics Department, University of Patras, Patras, Greece",
+      "institution_ids": [
+       "https://openalex.org/I174878644"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5090592452",
+     "display_name": "Aude Billard",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7076-8010",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7076-8010"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I5124864",
+      "display_name": "École Polytechnique Fédérale de Lausanne",
+      "ror": "https://ror.org/02s376052",
+      "country_code": "CH",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I5124864"
+      ]
+     }
+    ],
+    "countries": [
+     "CH"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Aude Billard",
+    "raw_affiliation_strings": [
+     "Swiss Federal School of Technology in Lausanne, LASA, Lausanne, Switzerland"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Swiss Federal School of Technology in Lausanne, LASA, Lausanne, Switzerland",
+      "institution_ids": [
+       "https://openalex.org/I5124864"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/tsmc.2023.3262954",
+   "doi": "https://doi.org/10.1109/tsmc.2023.3262954",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/tsmc.2023.3262954",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210209078",
+    "display_name": "IEEE Transactions on Systems Man and Cybernetics Systems",
+    "issn_l": "2168-2216",
+    "issn": [
+     "2168-2216",
+     "2168-2232"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "ccf-b",
+     "cwts-core",
+     "dongbi-b",
+     "fnege-2",
+     "jufo-2",
+     "norway-1",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://infoscience.epfl.ch/bitstreams/abb23ca2-1ce5-4571-8896-54e78f36cfa1/download",
+   "submittedVersion"
+  ]
+ ]
+}

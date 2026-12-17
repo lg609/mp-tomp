@@ -1,7 +1,14 @@
-version: 1.2.0
-date: '2026-12-06'
+version: 1.3.0
+date: '2026-12-08'
 changes:
-- 研究项目简称统一为MP-TOMP（Multi-Physics Time-Optimal Motion Planning），正式中文论文题名不变。
-- 取消预建空目录，按实际文件建父目录；简化章节、研究任务、汇报与插图源的路径。
-- 导出及实验登记脚本按需建立日志和数据目录。
+- 增加文献管理与按编号精读模块，复用工程检索、下载、去重和核验脚本。
+- 新增十二项中文精读模板及只读资料定位与逐页文本提取工具。
+- 补充可编辑精读PPT的证据与图形规范、质量清单、使用和实测说明。
 reviewed_research_sha256: e2ecae58085659dc91873d35d63f875541402d6025e2aefac39bf5a6af51db0c
+history:
+- version: 1.2.0
+  date: '2026-12-06'
+  changes:
+  - 研究项目简称统一为MP-TOMP（Multi-Physics Time-Optimal Motion Planning），正式中文论文题名不变。
+  - 取消预建空目录，按实际文件建父目录；简化章节、研究任务、汇报与插图源的路径。
+  - 导出及实验登记脚本按需建立日志和数据目录。

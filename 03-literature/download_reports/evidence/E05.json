@@ -1,0 +1,455 @@
+{
+ "id": "E05",
+ "checked": "2026-12-07T02:34:32+00:00",
+ "events": [
+  [
+   "https://www.mdpi.com/2076-3417/10/21/7475/pdf?version=1603531084",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://dx.doi.org/10.3390/app10217475",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://bia.unibz.it/esploro/outputs/journalArticle/Minimization-of-the-Energy-Consumption-in/991006092335101241",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "http://hdl.handle.net/11577/3369137",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://doi.org/10.3390/app10217475",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Minimization of the Energy Consumption in Industrial Robots through Regenerative Drives and Optimally Designed Compliant Elements"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-9621-9477",
+    "authenticated-orcid": false,
+    "given": "Ilaria",
+    "family": "Palomba",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Faculty of Science and Technology, Free University of Bozen-Bolzano, Piazza Università 5, 39100 Bolzano, Italy"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-5760-4468",
+    "authenticated-orcid": false,
+    "given": "Erich",
+    "family": "Wehrle",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Faculty of Science and Technology, Free University of Bozen-Bolzano, Piazza Università 5, 39100 Bolzano, Italy"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-9226-5361",
+    "authenticated-orcid": false,
+    "given": "Giovanni",
+    "family": "Carabin",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Faculty of Science and Technology, Free University of Bozen-Bolzano, Piazza Università 5, 39100 Bolzano, Italy"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-7429-0974",
+    "authenticated-orcid": false,
+    "given": "Renato",
+    "family": "Vidoni",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Faculty of Science and Technology, Free University of Bozen-Bolzano, Piazza Università 5, 39100 Bolzano, Italy"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.3390/app10217475",
+  "published-online": {
+   "date-parts": [
+    [
+     2020,
+     10,
+     24
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2020,
+     10,
+     24
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     10,
+     24
+    ]
+   ]
+  },
+  "container-title": [
+   "Applied Sciences"
+  ],
+  "volume": "10",
+  "issue": "21",
+  "page": "7475",
+  "type": "journal-article",
+  "publisher": "MDPI AG",
+  "URL": "https://doi.org/10.3390/app10217475",
+  "link": [
+   {
+    "URL": "https://www.mdpi.com/2076-3417/10/21/7475/pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W3097103660",
+  "title": "Minimization of the Energy Consumption in Industrial Robots through Regenerative Drives and Optimally Designed Compliant Elements",
+  "publication_year": 2020,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5025226136",
+     "display_name": "Ilaria Palomba",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9621-9477",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9621-9477"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I171543936",
+      "display_name": "Free University of Bozen-Bolzano",
+      "ror": "https://ror.org/012ajp527",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I171543936"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/software",
+      "display_name": "Software"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing – original draft"
+     }
+    ],
+    "raw_author_name": "Ilaria Palomba",
+    "raw_affiliation_strings": [
+     "Faculty of Science and Technology, Free University of Bozen-Bolzano, Piazza Università 5, 39100 Bolzano, Italy"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-9621-9477",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Faculty of Science and Technology, Free University of Bozen-Bolzano, Piazza Università 5, 39100 Bolzano, Italy",
+      "institution_ids": [
+       "https://openalex.org/I171543936"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5067331931",
+     "display_name": "Erich Wehrle",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-5760-4468",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-5760-4468"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I171543936",
+      "display_name": "Free University of Bozen-Bolzano",
+      "ror": "https://ror.org/012ajp527",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I171543936"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/software",
+      "display_name": "Software"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Erich Wehrle",
+    "raw_affiliation_strings": [
+     "Faculty of Science and Technology, Free University of Bozen-Bolzano, Piazza Università 5, 39100 Bolzano, Italy"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-5760-4468",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Faculty of Science and Technology, Free University of Bozen-Bolzano, Piazza Università 5, 39100 Bolzano, Italy",
+      "institution_ids": [
+       "https://openalex.org/I171543936"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5043361575",
+     "display_name": "Giovanni Carabin",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9226-5361",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9226-5361"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I171543936",
+      "display_name": "Free University of Bozen-Bolzano",
+      "ror": "https://ror.org/012ajp527",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I171543936"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/software",
+      "display_name": "Software"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Giovanni Carabin",
+    "raw_affiliation_strings": [
+     "Faculty of Science and Technology, Free University of Bozen-Bolzano, Piazza Università 5, 39100 Bolzano, Italy"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-9226-5361",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Faculty of Science and Technology, Free University of Bozen-Bolzano, Piazza Università 5, 39100 Bolzano, Italy",
+      "institution_ids": [
+       "https://openalex.org/I171543936"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5055755579",
+     "display_name": "Renato Vidoni",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7429-0974",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7429-0974"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I171543936",
+      "display_name": "Free University of Bozen-Bolzano",
+      "ror": "https://ror.org/012ajp527",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I171543936"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/supervision",
+      "display_name": "Supervision"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Renato Vidoni",
+    "raw_affiliation_strings": [
+     "Faculty of Science and Technology, Free University of Bozen-Bolzano, Piazza Università 5, 39100 Bolzano, Italy"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-7429-0974",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Faculty of Science and Technology, Free University of Bozen-Bolzano, Piazza Università 5, 39100 Bolzano, Italy",
+      "institution_ids": [
+       "https://openalex.org/I171543936"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.3390/app10217475",
+   "doi": "https://doi.org/10.3390/app10217475",
+   "is_oa": true,
+   "landing_page_url": "https://dx.doi.org/10.3390/app10217475",
+   "pdf_url": "https://www.mdpi.com/2076-3417/10/21/7475/pdf?version=1603531084",
+   "source": {
+    "id": "https://openalex.org/S4210205812",
+    "display_name": "Applied Sciences",
+    "issn_l": "2076-3417",
+    "issn": [
+     "2076-3417"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "norway-1",
+     "oarl",
+     "poland-100",
+     "russia-white-list-2",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Applied Sciences",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://www.mdpi.com/2076-3417/10/21/7475/pdf?version=1603531084",
+   "publishedVersion"
+  ]
+ ]
+}

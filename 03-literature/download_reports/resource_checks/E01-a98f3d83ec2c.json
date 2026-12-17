@@ -1,0 +1,33 @@
+{
+ "id": "E01",
+ "label": "Richter 作者课题页面：代码、Case 1–3 实验视频",
+ "url": "https://academic.csuohio.edu/richter-hanz/control-and-optimization-of-robots-with-energy-regeneration/",
+ "checked": "2026-12-07T02:32:47+00:00",
+ "status": "可访问",
+ "title": "Control and Optimization of Robots with Energy Regeneration – Richter, Hanz",
+ "local": "",
+ "sha256": "",
+ "license": "",
+ "commit": "",
+ "version": "",
+ "speaker": "",
+ "duration": "",
+ "date": "",
+ "summary": "",
+ "detail": "https://academic.csuohio.edu/richter-hanz/control-and-optimization-of-robots-with-energy-regeneration/",
+ "outgoing": [
+  "https://academic.csuohio.edu/richter-hanz/wp-content/uploads/sites/61/2023/02/adPhD.pdf",
+  "https://academic.csuohio.edu/richter-hanz/wp-content/uploads/sites/61/2023/02/Intro.pdf",
+  "https://academic.csuohio.edu/richter-hanz/wp-content/uploads/sites/61/2023/02/Modeling1.pdf",
+  "https://academic.csuohio.edu/richter-hanz/wp-content/uploads/sites/61/2023/02/Modeling2.pdf",
+  "https://academic.csuohio.edu/richter-hanz/wp-content/uploads/sites/61/2023/02/SVC.pdf",
+  "https://academic.csuohio.edu/richter-hanz/wp-content/uploads/sites/61/2023/02/Parametric.pdf",
+  "https://academic.csuohio.edu/richter-hanz/wp-content/uploads/sites/61/2023/02/Trajectory.pdf",
+  "https://github.com/csurowing/regenrobotics/blob/master/DCoptPuma",
+  "https://www.youtube.com/watch?v=z7B2AlWAXis",
+  "https://www.youtube.com/watch?v=DmRABfKjJDg",
+  "https://www.youtube.com/watch?v=-wqAdJ92OIY",
+  "https://academic.csuohio.edu/richter-hanz/wp-content/uploads/sites/61/2023/02/BLDC1.pdf",
+  "https://academic.csuohio.edu/richter-hanz/wp-content/uploads/sites/61/2023/02/CrankSliderActuator.zip"
+ ]
+}

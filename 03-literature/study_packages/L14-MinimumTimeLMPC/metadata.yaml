@@ -1,0 +1,203 @@
+record:
+  id: handoff-v1.1-L14
+  title: Minimum time learning model predictive control
+  author: Ugo Rosolia; Francesco Borrelli
+  year: '2021'
+  doi: 10.1002/rnc.5284
+  source_file: 03-literature/pending/canonical_candidates.csv
+  chapter: '6'
+  verified: 著录交叉核对，引用前核原文
+  notes: Crossref题名匹配，待人工与全文核验；全文未审读
+  original_record: '{"id": "handoff-v1.1-L14", "title": "Minimum Time Learning Model
+    Predictive Control", "author": "Ugo Rosolia; Francesco Borrelli", "year": "2020",
+    "doi": "10.1002/rnc.5284", "source_file": "03-literature/pending/canonical_candidates.csv",
+    "chapter": "6", "verified": "待核验，禁直接作为正式引文", "notes": "Crossref题名匹配，待人工与全文核验；全文未审读"}'
+  ref_id: L14
+  priority: P0
+  topic: 学习控制
+  section: 第六章 6.5.3 / 6.5.5 / 6.6.5
+  plan_title: Minimum Time Learning Model Predictive Control
+  plan_link: https://doi.org/10.1002/rnc.5284
+  week: '9'
+  deliverable: 按PPT完成推导、边界、对照矩阵及复现任务
+  resources: https://www.youtube.com/watch?v=6XXgmUAK-oU | https://urosolia.github.io/talks/
+    | https://urosolia.github.io/jekyll/update/2021/08/06/MPC-Part-II.html | https://urosolia.github.io/software/
+    | https://urosolia.github.io/downloads/LMPC_Thesis.pdf | https://urosolia.github.io/presentations/ETH.pdf
+    | https://github.com/urosolia/LMPC | https://arxiv.org/abs/1609.01387
+  code: https://github.com/urosolia/LMPC
+  reading_status: 待阅读
+  fulltext_review: 未登记
+  cited: 未登记
+  venue: International Journal of Robust and Nonlinear Control
+  publisher_url: https://doi.org/10.1002/rnc.5284
+  metadata_status: 著录交叉核对
+  bib_key: MPTOMPL14
+  download_status: 已获取
+  oa_url: https://arxiv.org/pdf/1911.09239
+  pdf_path: papers/L-learning/L14_2021_rosolia_MinimumTimeLearningModelPredictiveControl_071ac057.pdf
+  pdf_version: arXiv
+  source_type: arxiv.org
+  sha256: 071ac057bfd635cad17265cb6298f0c8812d0686b1faba1357ff54cca086e849
+  bytes: 1356949
+  downloaded: '2026-12-07T02:30:35+00:00'
+  failure: ''
+  next_step: 核版本、逐式精读并登记引用
+  note_path: study_packages/L14-MinimumTimeLMPC/reading_note.md
+  evidence: download_reports/evidence/L14.json
+  package: study_packages/L14-MinimumTimeLMPC/README.md
+  metadata_basis: Crossref + OpenAlex
+  online_year: '2020'
+  access_checked: '2026-12-07T02:30:22+00:00'
+  file_status: 可打开并逐页渲染
+resources:
+- id: L14
+  label: 作者 Autonomy Talks：LMPC 理论与应用（相关讲座）
+  url: https://www.youtube.com/watch?v=6XXgmUAK-oU
+  checked: '2026-12-07T02:32:53+00:00'
+  status: 平台标题和频道已核
+  title: 'Autonomy Talks - Ugo Rosolia: LMPC: A data-​efficient model-​based RL strategy
+    for iterative tasks'
+  local: ''
+  sha256: ''
+  license: ''
+  commit: ''
+  version: ''
+  speaker: Ugo Rosolia（作者报告列表）
+  duration: ''
+  date: ''
+  summary: 迭代任务的学习模型预测控制，相关讲座。
+  detail: https://www.youtube.com/watch
+  channel: Autonomy Talks
+  kind: 视频
+  origin: 作者或团队相关，归属见说明
+- id: L14
+  label: 作者报告列表
+  url: https://urosolia.github.io/talks/
+  checked: '2026-12-07T02:33:02+00:00'
+  status: 可访问
+  title: Talks | Ugo Rosolia
+  local: ''
+  sha256: ''
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: https://urosolia.github.io/talks/
+  kind: 其他
+  origin: 作者或团队相关，归属见说明
+- id: L14
+  label: 作者博客：MPC Part II – Learning from data
+  url: https://urosolia.github.io/jekyll/update/2021/08/06/MPC-Part-II.html
+  checked: '2026-12-07T02:32:57+00:00'
+  status: 可访问
+  title: 'Model Predictive Control Part II: Learning from data | Ugo Rosolia'
+  local: ''
+  sha256: ''
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: https://urosolia.github.io/jekyll/update/2021/08/06/MPC-Part-II.html
+  kind: 博客
+  origin: 作者或团队相关，归属见说明
+- id: L14
+  label: 作者软件及代码（LMPC / RacingLMPC，非本篇专属复现）
+  url: https://urosolia.github.io/software/
+  checked: '2026-12-07T02:33:00+00:00'
+  status: 可访问
+  title: Software | Ugo Rosolia
+  local: ''
+  sha256: ''
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: https://urosolia.github.io/software/
+  kind: 其他
+  origin: 作者或团队相关，归属见说明
+- id: L14
+  label: 作者学位论文
+  url: https://urosolia.github.io/downloads/LMPC_Thesis.pdf
+  checked: '2026-12-07T02:33:16+00:00'
+  status: 可访问
+  title: 'Learning Model Predictive Control: Theory and Applications by Ugo Rosolia
+    A dissertation submitted in partial satisfaction of the requirements for the degree
+    of Doctor of Philosophy in Engineering - Mechanical'
+  local: study_packages/L14-MinimumTimeLMPC/thesis/L14_LMPC_Thesis_3fb9bc78.pdf
+  sha256: 3fb9bc785114897eec62bfacf350ffd9ce45d6357763ea54c69ef71616d61132
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: ''
+  kind: 学位论文
+  origin: 作者或团队相关，归属见说明
+- id: L14
+  label: 作者 ETH 报告幻灯片
+  url: https://urosolia.github.io/presentations/ETH.pdf
+  checked: '2026-12-07T02:38:57+00:00'
+  status: 可访问
+  title: Learning Model Predictive Control for Iterative Tasks Theory and Applications
+    Ugo Rosolia Research Scientist @Amazon Work done @Caltech and @UCB Feb 22nd, 2022
+    OpenAI Google Success Stories from AI Alpha GO Wa
+  local: study_packages/L14-MinimumTimeLMPC/supplementary/L14_ETH_82ade1b3.pdf
+  sha256: 82ade1b34f5f7903eec7e9ff801441c174456c23bdd6a614992530f392a0e3b4
+  license: ''
+  commit: ''
+  version: ''
+  speaker: Ugo Rosolia
+  duration: ''
+  date: '2022-02-22'
+  summary: 报告封面日期，非视频发布日期。
+  detail: ''
+  kind: 讲义
+  origin: 作者或团队相关，归属见说明
+- id: L14
+  label: 作者 LMPC 示例，核对适用算法
+  url: https://github.com/urosolia/LMPC
+  checked: '2026-12-07T02:36:26+00:00'
+  status: 远端提交已核
+  title: ''
+  local: study_packages/L14-MinimumTimeLMPC/code/L14_LMPC_506a2c40c6.zip
+  sha256: 08b36211346e9e69205c2e46c4b8c617622e07dd919c89b6ae57dc40bf4e83b9
+  license: MIT
+  commit: 506a2c40c641bd34b333b1c2b9c5f067c2f9b0f7
+  version: master
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: git ls-remote HEAD
+  kind: 代码
+  origin: 作者或团队相关，归属见说明
+- id: L14
+  label: 前序工作 L13
+  url: https://arxiv.org/abs/1609.01387
+  checked: '2026-12-07T02:33:17+00:00'
+  status: 可访问
+  title: '[1609.01387] Learning Model Predictive Control for iterative tasks. A Data-Driven
+    Control Framework'
+  local: ''
+  sha256: ''
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: https://arxiv.org/abs/1609.01387
+  kind: 其他
+  origin: 作者或团队相关，归属见说明

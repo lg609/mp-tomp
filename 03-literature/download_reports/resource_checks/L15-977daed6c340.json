@@ -1,0 +1,33 @@
+{
+ "id": "L15",
+ "label": "作者主页",
+ "url": "https://www.kimpeter.de/",
+ "checked": "2026-12-07T02:33:20+00:00",
+ "status": "可访问",
+ "title": "Highlights - Kim Peter Wabersich",
+ "local": "",
+ "sha256": "",
+ "license": "",
+ "commit": "",
+ "version": "",
+ "speaker": "",
+ "duration": "",
+ "date": "",
+ "summary": "",
+ "detail": "https://www.kimpeter.de/",
+ "outgoing": [
+  "https://arxiv.org/pdf/2411.19258",
+  "https://arxiv.org/pdf/2404.05496",
+  "https://arxiv.org/pdf/2401.11183",
+  "https://arxiv.org/pdf/2401.07780",
+  "https://arxiv.org/pdf/2211.15104",
+  "https://arxiv.org/pdf/2212.00351",
+  "https://www.mesbahlab.com/s/ACC22-AM-etal.pdf",
+  "https://arxiv.org/pdf/2105.10241.pdf",
+  "https://arxiv.org/pdf/2109.03962.pdf",
+  "https://arxiv.org/pdf/1812.05506.pdf",
+  "https://www.youtube.com/channel/UCm_QV52An8y5ENZKJ34AU8w",
+  "https://arxiv.org/pdf/2102.11907.pdf",
+  "https://www.youtube.com/watch?v=myqd3Ggmemk&ab_channel=ETHZ%C3%BCrichFrazzoli"
+ ]
+}

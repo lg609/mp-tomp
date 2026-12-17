@@ -1,0 +1,281 @@
+{
+ "id": "E13",
+ "checked": "2026-12-07T02:35:22+00:00",
+ "events": [
+  [
+   "https://link.springer.com/content/pdf/10.1007/s40565-014-0066-y.pdf",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "https://opus.lib.uts.edu.au/bitstream/10453/118642/1/10.1007%252Fs40565-014-0066-y.pdf",
+   "OK"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Active stabilization methods of electric power systems with constant power loads: a review"
+  ],
+  "author": [
+   {
+    "given": "Mingfei",
+    "family": "WU",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Dylan Dah-Chuan",
+    "family": "LU",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1007/s40565-014-0066-y",
+  "published-print": {
+   "date-parts": [
+    [
+     2014,
+     9
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2014,
+     8,
+     22
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2014,
+     8,
+     22
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2014,
+     8,
+     22
+    ]
+   ]
+  },
+  "container-title": [
+   "Journal of Modern Power Systems and Clean Energy"
+  ],
+  "volume": "2",
+  "issue": "3",
+  "page": "233-243",
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC",
+  "URL": "https://doi.org/10.1007/s40565-014-0066-y",
+  "link": [
+   {
+    "URL": "http://link.springer.com/article/10.1007/s40565-014-0066-y/fulltext.html",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "http://link.springer.com/content/pdf/10.1007/s40565-014-0066-y.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "http://link.springer.com/content/pdf/10.1007/s40565-014-0066-y",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2042639580",
+  "title": "Active stabilization methods of electric power systems with constant power loads: a review",
+  "publication_year": 2014,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5009903852",
+     "display_name": "Mingfei Wu",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I129604602",
+      "display_name": "The University of Sydney",
+      "ror": "https://ror.org/0384j8v12",
+      "country_code": "AU",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I129604602"
+      ]
+     }
+    ],
+    "countries": [
+     "AU"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Mingfei WU",
+    "raw_affiliation_strings": [
+     "School of Electrical and Information Engineering, The University of Sydney, Darlington, NSW, Australia",
+     "School of Electrical and Information Engineering, The University of Sydney, Darlington , Australia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Electrical and Information Engineering, The University of Sydney, Darlington, NSW, Australia",
+      "institution_ids": [
+       "https://openalex.org/I129604602"
+      ]
+     },
+     {
+      "raw_affiliation_string": "School of Electrical and Information Engineering, The University of Sydney, Darlington , Australia",
+      "institution_ids": [
+       "https://openalex.org/I129604602"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5035574908",
+     "display_name": "Dylan Dah‐Chuan Lu",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2145-0580",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2145-0580"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I129604602",
+      "display_name": "The University of Sydney",
+      "ror": "https://ror.org/0384j8v12",
+      "country_code": "AU",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I129604602"
+      ]
+     }
+    ],
+    "countries": [
+     "AU"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Dylan Dah-Chuan LU",
+    "raw_affiliation_strings": [
+     "School of Electrical and Information Engineering, The University of Sydney, Darlington, NSW, Australia",
+     "School of Electrical and Information Engineering, The University of Sydney, Darlington , Australia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Electrical and Information Engineering, The University of Sydney, Darlington, NSW, Australia",
+      "institution_ids": [
+       "https://openalex.org/I129604602"
+      ]
+     },
+     {
+      "raw_affiliation_string": "School of Electrical and Information Engineering, The University of Sydney, Darlington , Australia",
+      "institution_ids": [
+       "https://openalex.org/I129604602"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1007/s40565-014-0066-y",
+   "doi": "https://doi.org/10.1007/s40565-014-0066-y",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1007/s40565-014-0066-y",
+   "pdf_url": "https://link.springer.com/content/pdf/10.1007/s40565-014-0066-y.pdf",
+   "source": {
+    "id": "https://openalex.org/S4210194934",
+    "display_name": "Journal of Modern Power Systems and Clean Energy",
+    "issn_l": "2196-5420",
+    "issn": [
+     "2196-5420",
+     "2196-5625"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-b",
+     "jufo-1",
+     "norway-1",
+     "oarl",
+     "poland-100",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310319965",
+    "host_organization_name": "Springer Nature",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of Modern Power Systems and Clean Energy",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://link.springer.com/content/pdf/10.1007/s40565-014-0066-y.pdf",
+   "publishedVersion"
+  ],
+  [
+   "https://opus.lib.uts.edu.au/bitstream/10453/118642/1/10.1007%252Fs40565-014-0066-y.pdf",
+   "submittedVersion"
+  ]
+ ],
+ "path": "papers/E-electromechanical/E13_2014_wu_ActiveStabilizationMethodsOfElectricPower_55ffef01.pdf",
+ "sha256": "55ffef0165adde7072fdda2f2e5017fa53f0da408ed4c9abbb94706a170e7e4c",
+ "size": 2584565,
+ "pages": 11,
+ "downloaded": "2026-12-07T02:35:55+00:00",
+ "version": "submittedVersion",
+ "url": "https://opus.lib.uts.edu.au/bitstream/10453/118642/1/10.1007%252Fs40565-014-0066-y.pdf",
+ "source": "https://opus.lib.uts.edu.au/bitstream/10453/118642/1/10.1007%252Fs40565-014-0066-y.pdf"
+}

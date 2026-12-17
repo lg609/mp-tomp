@@ -1,0 +1,308 @@
+{
+ "id": "L37",
+ "checked": "2026-12-07T02:46:17+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1177/027836498600500306",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=Estimation+of+inertial+parameters+of+manipulator+loads+and+links&rows=5",
+ "record": {
+  "title": [
+   "Estimation of Inertial Parameters of Manipulator Loads and Links"
+  ],
+  "author": [
+   {
+    "given": "Christopher G.",
+    "family": "Atkeson",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Artificial Intelligence Laboratory Massachusetts Institute of Technology Cambridge, Massachusetts 02139"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Chae H.",
+    "family": "An",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Artificial Intelligence Laboratory Massachusetts Institute of Technology Cambridge, Massachusetts 02139"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "John M.",
+    "family": "Hollerbach",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Artificial Intelligence Laboratory Massachusetts Institute of Technology Cambridge, Massachusetts 02139"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1177/027836498600500306",
+  "published-print": {
+   "date-parts": [
+    [
+     1986,
+     9
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     1986,
+     9,
+     1
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     1986,
+     9
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     1986,
+     9
+    ]
+   ]
+  },
+  "container-title": [
+   "The International Journal of Robotics Research"
+  ],
+  "volume": "5",
+  "issue": "3",
+  "page": "101-119",
+  "type": "journal-article",
+  "publisher": "SAGE Publications",
+  "URL": "https://doi.org/10.1177/027836498600500306",
+  "link": [
+   {
+    "URL": "https://journals.sagepub.com/doi/pdf/10.1177/027836498600500306",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://journals.sagepub.com/doi/pdf/10.1177/027836498600500306",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2001524797",
+  "title": "Estimation of Inertial Parameters of Manipulator Loads and Links",
+  "publication_year": 1986,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5055330939",
+     "display_name": "Christopher G. Atkeson",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-4265-8452",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-4265-8452"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I63966007",
+      "display_name": "Massachusetts Institute of Technology",
+      "ror": "https://ror.org/042nb2s44",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I63966007"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Christopher G. Atkeson",
+    "raw_affiliation_strings": [
+     "Artificial Intelligence Laboratory Massachusetts Institute of Technology Cambridge, Massachusetts 02139"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Artificial Intelligence Laboratory Massachusetts Institute of Technology Cambridge, Massachusetts 02139",
+      "institution_ids": [
+       "https://openalex.org/I63966007"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5113887832",
+     "display_name": "Chae H. An",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I63966007",
+      "display_name": "Massachusetts Institute of Technology",
+      "ror": "https://ror.org/042nb2s44",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I63966007"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Chae H. An",
+    "raw_affiliation_strings": [
+     "Artificial Intelligence Laboratory Massachusetts Institute of Technology Cambridge, Massachusetts 02139"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Artificial Intelligence Laboratory Massachusetts Institute of Technology Cambridge, Massachusetts 02139",
+      "institution_ids": [
+       "https://openalex.org/I63966007"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5069193029",
+     "display_name": "John M. Hollerbach",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-2093-9176",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-2093-9176"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I63966007",
+      "display_name": "Massachusetts Institute of Technology",
+      "ror": "https://ror.org/042nb2s44",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I63966007"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "John M. Hollerbach",
+    "raw_affiliation_strings": [
+     "Artificial Intelligence Laboratory Massachusetts Institute of Technology Cambridge, Massachusetts 02139"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Artificial Intelligence Laboratory Massachusetts Institute of Technology Cambridge, Massachusetts 02139",
+      "institution_ids": [
+       "https://openalex.org/I63966007"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1177/027836498600500306",
+   "doi": "https://doi.org/10.1177/027836498600500306",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1177/027836498600500306",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S73484101",
+    "display_name": "The International Journal of Robotics Research",
+    "issn_l": "0278-3649",
+    "issn": [
+     "0278-3649",
+     "1741-3176"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "jufo-3",
+     "norway-1",
+     "poland-200",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310320017",
+    "host_organization_name": "SAGE Publishing",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320017"
+    ],
+    "host_organization_lineage_names": [
+     "SAGE Publishing"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "The International Journal of Robotics Research",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

@@ -1,0 +1,419 @@
+{
+ "id": "L54",
+ "checked": "2026-12-07T02:47:29+00:00",
+ "events": [
+  [
+   "https://infoscience.epfl.ch/bitstreams/14b85594-3aad-4f41-97a1-1d688bdb4a39/download",
+   "HTTP Error 405: Not Allowed"
+  ],
+  [
+   "https://infoscience.epfl.ch/handle/20.500.14299/71895",
+   "HTTP Error 405: Not Allowed"
+  ],
+  [
+   "http://infoscience.epfl.ch/record/169723",
+   "HTTP Error 405: Not Allowed"
+  ],
+  [
+   "https://doi.org/10.1109/cdc.2011.6161258",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=Learning+a+feasible+and+stabilizing+explicit+model+predictive+control+law+by+robust+optimization&rows=5",
+ "record": {
+  "title": [
+   "Learning a feasible and stabilizing explicit model predictive control law by robust optimization"
+  ],
+  "author": [
+   {
+    "given": "Alexander",
+    "family": "Domahidi",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Melanie N.",
+    "family": "Zeilinger",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Manfred",
+    "family": "Morari",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Colin N.",
+    "family": "Jones",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/cdc.2011.6161258",
+  "published-print": {
+   "date-parts": [
+    [
+     2011,
+     12
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2011,
+     12
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2011,
+     12
+    ]
+   ]
+  },
+  "container-title": [
+   "IEEE Conference on Decision and Control and European Control Conference"
+  ],
+  "page": "513-519",
+  "type": "proceedings-article",
+  "publisher": "IEEE",
+  "URL": "https://doi.org/10.1109/cdc.2011.6161258",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx5/6149620/6159299/06161258.pdf?arnumber=6161258",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2030469774",
+  "title": "Learning a feasible and stabilizing explicit model predictive control law by robust optimization",
+  "publication_year": 2011,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5079722989",
+     "display_name": "Alexander Domahidi",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-6828-1668",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-6828-1668"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I35440088",
+      "display_name": "ETH Zurich",
+      "ror": "https://ror.org/05a28rw58",
+      "country_code": "CH",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I35440088"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4405255889",
+      "display_name": "Automatic Control Laboratory",
+      "ror": "https://ror.org/03hjcs512",
+      "country_code": "CH",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I35440088",
+       "https://openalex.org/I4405255889"
+      ]
+     }
+    ],
+    "countries": [
+     "CH"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Alexander Domahidi",
+    "raw_affiliation_strings": [
+     "Automatic Control Laboratory, Department of Information Technology and Electrical Engineering, ETH Zurich, Zurich, Switzerland",
+     "[Automatic Control Laboratory, Department of Information Technology and Electrical Engineering, ETH Zurich, 8092, Switzerland]"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Automatic Control Laboratory, Department of Information Technology and Electrical Engineering, ETH Zurich, Zurich, Switzerland",
+      "institution_ids": [
+       "https://openalex.org/I35440088",
+       "https://openalex.org/I4405255889"
+      ]
+     },
+     {
+      "raw_affiliation_string": "[Automatic Control Laboratory, Department of Information Technology and Electrical Engineering, ETH Zurich, 8092, Switzerland]",
+      "institution_ids": [
+       "https://openalex.org/I35440088",
+       "https://openalex.org/I4405255889"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5037513714",
+     "display_name": "Melanie N. Zeilinger",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-4570-7571",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-4570-7571"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I35440088",
+      "display_name": "ETH Zurich",
+      "ror": "https://ror.org/05a28rw58",
+      "country_code": "CH",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I35440088"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4405255889",
+      "display_name": "Automatic Control Laboratory",
+      "ror": "https://ror.org/03hjcs512",
+      "country_code": "CH",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I35440088",
+       "https://openalex.org/I4405255889"
+      ]
+     }
+    ],
+    "countries": [
+     "CH"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Melanie N. Zeilinger",
+    "raw_affiliation_strings": [
+     "Automatic Control Laboratory, Department of Information Technology and Electrical Engineering, ETH Zurich, Zurich, Switzerland",
+     "[Automatic Control Laboratory, Department of Information Technology and Electrical Engineering, ETH Zurich, 8092, Switzerland]"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Automatic Control Laboratory, Department of Information Technology and Electrical Engineering, ETH Zurich, Zurich, Switzerland",
+      "institution_ids": [
+       "https://openalex.org/I35440088",
+       "https://openalex.org/I4405255889"
+      ]
+     },
+     {
+      "raw_affiliation_string": "[Automatic Control Laboratory, Department of Information Technology and Electrical Engineering, ETH Zurich, 8092, Switzerland]",
+      "institution_ids": [
+       "https://openalex.org/I35440088",
+       "https://openalex.org/I4405255889"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5025946191",
+     "display_name": "Manfred Morari",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7696-5058",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7696-5058"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I35440088",
+      "display_name": "ETH Zurich",
+      "ror": "https://ror.org/05a28rw58",
+      "country_code": "CH",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I35440088"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4405255889",
+      "display_name": "Automatic Control Laboratory",
+      "ror": "https://ror.org/03hjcs512",
+      "country_code": "CH",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I35440088",
+       "https://openalex.org/I4405255889"
+      ]
+     }
+    ],
+    "countries": [
+     "CH"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Manfred Morari",
+    "raw_affiliation_strings": [
+     "Automatic Control Laboratory, Department of Information Technology and Electrical Engineering, ETH Zurich, Zurich, Switzerland",
+     "[Automatic Control Laboratory, Department of Information Technology and Electrical Engineering, ETH Zurich, 8092, Switzerland]"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Automatic Control Laboratory, Department of Information Technology and Electrical Engineering, ETH Zurich, Zurich, Switzerland",
+      "institution_ids": [
+       "https://openalex.org/I35440088",
+       "https://openalex.org/I4405255889"
+      ]
+     },
+     {
+      "raw_affiliation_string": "[Automatic Control Laboratory, Department of Information Technology and Electrical Engineering, ETH Zurich, 8092, Switzerland]",
+      "institution_ids": [
+       "https://openalex.org/I35440088",
+       "https://openalex.org/I4405255889"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5085117832",
+     "display_name": "Colin Neil Jones",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-7239-4799",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-7239-4799"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I5124864",
+      "display_name": "École Polytechnique Fédérale de Lausanne",
+      "ror": "https://ror.org/02s376052",
+      "country_code": "CH",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I5124864"
+      ]
+     }
+    ],
+    "countries": [
+     "CH"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Colin N. Jones",
+    "raw_affiliation_strings": [
+     "Automatic Control Laboratory, École Polytechnique Fédérale de Lausanne, Lausanne, Switzerland",
+     "Automatic Control Laboratory, Ácole Polytechnique Fédérale de Lausanne (EPFL), 1015, Switzerland"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Automatic Control Laboratory, École Polytechnique Fédérale de Lausanne, Lausanne, Switzerland",
+      "institution_ids": [
+       "https://openalex.org/I5124864"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Automatic Control Laboratory, Ácole Polytechnique Fédérale de Lausanne (EPFL), 1015, Switzerland",
+      "institution_ids": [
+       "https://openalex.org/I5124864"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/cdc.2011.6161258",
+   "doi": "https://doi.org/10.1109/cdc.2011.6161258",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/cdc.2011.6161258",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210221977",
+    "display_name": "IEEE Conference on Decision and Control (CDC)",
+    "issn_l": "0191-2216",
+    "issn": [
+     "0191-2216"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE Conference on Decision and Control and European Control Conference",
+   "raw_type": "proceedings-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://infoscience.epfl.ch/bitstreams/14b85594-3aad-4f41-97a1-1d688bdb4a39/download",
+   "submittedVersion"
+  ]
+ ]
+}

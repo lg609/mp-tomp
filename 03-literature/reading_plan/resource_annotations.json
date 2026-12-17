@@ -1,0 +1,50 @@
+{
+ "https://www.youtube.com/watch?v=o-p1EmpLIV8": {
+  "title": "Time-Optimal Path Tracking via Reachability Analysis",
+  "date": "2018-05-16",
+  "summary": "ICRA 2018 Spotlight，对应 D14，仅供 D05 延伸阅读。",
+  "status": "平台题名与日期已核"
+ },
+ "https://www.youtube.com/watch?v=myqd3Ggmemk": {
+  "title": "Autonomy Talks – A safety filter for learning-based control of constrained systems",
+  "speaker": "Kim Wabersich",
+  "date": "2021-01-18",
+  "summary": "介绍约束系统中的预测安全过滤。",
+  "status": "平台题名、报告人与日期已核"
+ },
+ "https://www.youtube.com/watch?v=6XXgmUAK-oU": {
+  "speaker": "Ugo Rosolia（作者报告列表）",
+  "summary": "迭代任务的学习模型预测控制，相关讲座。"
+ },
+ "https://www.kimpeter.de/": {
+  "origin": "作者主页"
+ },
+ "https://hungpham2511.github.io/": {
+  "status": "404，改用 TOPPRA 文档"
+ },
+ "https://github.com/csurowing/regenrobotics": {
+  "license": "未确认，禁止据此推断可再分发",
+  "summary": "Richter 项目页指向 DCoptPuma，需核对与论文算例的对应关系。"
+ },
+ "https://urosolia.github.io/presentations/ETH.pdf": {
+  "kind": "讲义",
+  "speaker": "Ugo Rosolia",
+  "date": "2022-02-22",
+  "summary": "报告封面日期，非视频发布日期。"
+ },
+ "https://www.research-collection.ethz.ch/items/92add7de-83ea-4800-bf7c-da72f3f7f9f0": {
+  "status": "落地页访问失败，已由 ETH 公开附件取得学位论文"
+ },
+ "https://www.scitepress.org/PublishedPapers/2019/78345/pdf/index.html": {
+  "status": "已有同站 2019 会议 PDF，非 V06 正文"
+ },
+ "https://link.springer.com/article/10.1007/s12555-019-0703-3": {
+  "status": "验证页，待学校访问"
+ },
+ "https://doi.org/10.1007/s40565-014-0066-y": {
+  "status": "验证页，E13 已由机构库取得"
+ },
+ "https://doi.org/10.3390/en10101656": {
+  "status": "入口受限，E11 已由机构库取得"
+ }
+}

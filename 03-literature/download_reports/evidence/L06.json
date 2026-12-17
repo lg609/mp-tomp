@@ -1,0 +1,72 @@
+{
+ "id": "L06",
+ "checked": "2026-12-07T02:39:51+00:00",
+ "events": [
+  [
+   "Crossref",
+   "题名或著录不确定，停止自动映射"
+  ],
+  [
+   "https://arxiv.org/pdf/1907.04490",
+   "OK"
+  ]
+ ],
+ "start": 1,
+ "search": "https://api.crossref.org/works?query.title=Deep+Lagrangian+Networks%3A+Using+Physics+as+Model+Prior+for+Deep+Learning&rows=5",
+ "record": {
+  "title": [
+   "Deep Lagrangian Networks: Using Physics as Model Prior for Deep Learning"
+  ],
+  "author": [
+   {
+    "given": "Michael",
+    "family": "Lutter"
+   },
+   {
+    "given": "Christian",
+    "family": "Ritter"
+   },
+   {
+    "given": "Jan",
+    "family": "Peters"
+   }
+  ],
+  "DOI": "",
+  "published": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "container-title": [
+   "International Conference on Learning Representations"
+  ],
+  "type": "proceedings-article",
+  "URL": "https://openreview.net/pdf/6a4c8189f356a112f26ceb69d7c1966da761c73d.pdf"
+ },
+ "score": 1.0,
+ "manual": "https://openreview.net/pdf/6a4c8189f356a112f26ceb69d7c1966da761c73d.pdf",
+ "oa_candidates": [
+  [
+   "https://arxiv.org/pdf/1907.04490",
+   "版本待核"
+  ],
+  [
+   "https://openreview.net/pdf/6a4c8189f356a112f26ceb69d7c1966da761c73d.pdf",
+   "版本待核"
+  ],
+  [
+   "https://arxiv.org/pdf/1907.04490",
+   "版本待核"
+  ]
+ ],
+ "path": "papers/L-learning/L06_2019_lutter_DeepLagrangianNetworksUsingPhysicsAs_03ddf815.pdf",
+ "sha256": "03ddf815bfc368ea2930f4ab0843d3d7798230980a4262f329a1b38f04bd4bd5",
+ "size": 4629375,
+ "pages": 17,
+ "downloaded": "2026-12-07T02:40:36+00:00",
+ "version": "arXiv",
+ "url": "https://arxiv.org/pdf/1907.04490",
+ "source": "https://arxiv.org/pdf/1907.04490"
+}

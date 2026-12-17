@@ -1,0 +1,251 @@
+{
+ "id": "L48",
+ "checked": "2026-12-07T02:47:08+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1016/s0098-1354(98)00301-9",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=Model+predictive+control%3A+past%2C+present+and+future&rows=5",
+ "record": {
+  "title": [
+   "Model predictive control: past, present and future"
+  ],
+  "author": [
+   {
+    "given": "Manfred",
+    "family": "Morari",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jay",
+    "family": "H. Lee",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1016/s0098-1354(98)00301-9",
+  "published-print": {
+   "date-parts": [
+    [
+     1999,
+     5
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     1999,
+     5
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     1999,
+     5
+    ]
+   ]
+  },
+  "container-title": [
+   "Computers &amp; Chemical Engineering"
+  ],
+  "volume": "23",
+  "issue": "4-5",
+  "page": "667-682",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "URL": "https://doi.org/10.1016/s0098-1354(98)00301-9",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0098135498003019?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0098135498003019?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2016211524",
+  "title": "Model predictive control: past, present and future",
+  "publication_year": 1999,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5025946191",
+     "display_name": "Manfred Morari",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7696-5058",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7696-5058"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I35440088",
+      "display_name": "ETH Zurich",
+      "ror": "https://ror.org/05a28rw58",
+      "country_code": "CH",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I35440088"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4405255889",
+      "display_name": "Automatic Control Laboratory",
+      "ror": "https://ror.org/03hjcs512",
+      "country_code": "CH",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I35440088",
+       "https://openalex.org/I4405255889"
+      ]
+     }
+    ],
+    "countries": [
+     "CH"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Manfred Morari",
+    "raw_affiliation_strings": [
+     "Institut für Automatik, ETH-Z/ETL, CH-8092 Zurich, Switzerland"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institut für Automatik, ETH-Z/ETL, CH-8092 Zurich, Switzerland",
+      "institution_ids": [
+       "https://openalex.org/I35440088",
+       "https://openalex.org/I4405255889"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5070891335",
+     "display_name": "Jay H. Lee",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-6134-6118",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-6134-6118"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I82497590",
+      "display_name": "Auburn University",
+      "ror": "https://ror.org/02v80fc35",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I82497590"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Jay H. Lee",
+    "raw_affiliation_strings": [
+     "Department of Chemical Engineering, Auburn University, Auburn AL 36849-5127, USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Chemical Engineering, Auburn University, Auburn AL 36849-5127, USA",
+      "institution_ids": [
+       "https://openalex.org/I82497590"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1016/s0098-1354(98)00301-9",
+   "doi": "https://doi.org/10.1016/s0098-1354(98)00301-9",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1016/s0098-1354(98)00301-9",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S150671403",
+    "display_name": "Computers & Chemical Engineering",
+    "issn_l": "0098-1354",
+    "issn": [
+     "0098-1354",
+     "1873-4375"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-a",
+     "jufo-2",
+     "ki-jl-2",
+     "norway-2",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Computers &amp; Chemical Engineering",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

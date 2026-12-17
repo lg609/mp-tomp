@@ -1,0 +1,18 @@
+{
+ "id": "L14",
+ "label": "作者学位论文",
+ "url": "https://urosolia.github.io/downloads/LMPC_Thesis.pdf",
+ "checked": "2026-12-07T02:33:16+00:00",
+ "status": "可访问",
+ "title": "Learning Model Predictive Control: Theory and Applications by Ugo Rosolia A dissertation submitted in partial satisfaction of the requirements for the degree of Doctor of Philosophy in Engineering - Mechanical",
+ "local": "study_packages/L14-MinimumTimeLMPC/thesis/L14_LMPC_Thesis_3fb9bc78.pdf",
+ "sha256": "3fb9bc785114897eec62bfacf350ffd9ce45d6357763ea54c69ef71616d61132",
+ "license": "",
+ "commit": "",
+ "version": "",
+ "speaker": "",
+ "duration": "",
+ "date": "",
+ "summary": "",
+ "detail": ""
+}

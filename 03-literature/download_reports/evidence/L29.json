@@ -1,0 +1,394 @@
+{
+ "id": "L29",
+ "checked": "2026-12-07T02:45:36+00:00",
+ "events": [
+  [
+   "https://arxiv.org/pdf/2211.16300",
+   "OK"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Dual adaptive MPC using an exact set-membership reformulation"
+  ],
+  "author": [
+   {
+    "given": "Anilkumar",
+    "family": "Parsi",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Diyou",
+    "family": "Liu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Andrea",
+    "family": "Iannelli",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Roy S.",
+    "family": "Smith",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1016/j.ifacol.2023.10.1132",
+  "published-print": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": [
+   "IFAC-PapersOnLine"
+  ],
+  "volume": "56",
+  "issue": "2",
+  "page": "8457-8463",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "URL": "https://doi.org/10.1016/j.ifacol.2023.10.1132",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S2405896323015355?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S2405896323015355?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ]
+ },
+ "score": 0.9807692307692307,
+ "openalex": {
+  "id": "https://openalex.org/W4388904074",
+  "title": "Dual adaptive MPC using an exact set-membership reformulation",
+  "publication_year": 2023,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5081817125",
+     "display_name": "Anilkumar Parsi",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-1806-8332",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-1806-8332"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I35440088",
+      "display_name": "ETH Zurich",
+      "ror": "https://ror.org/05a28rw58",
+      "country_code": "CH",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I35440088"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4405255889",
+      "display_name": "Automatic Control Laboratory",
+      "ror": "https://ror.org/03hjcs512",
+      "country_code": "CH",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I35440088",
+       "https://openalex.org/I4405255889"
+      ]
+     }
+    ],
+    "countries": [
+     "CH"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Anilkumar Parsi",
+    "raw_affiliation_strings": [
+     "Automatic Control Laboratory, ETH Zurich, Zürich 8092"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Automatic Control Laboratory, ETH Zurich, Zürich 8092",
+      "institution_ids": [
+       "https://openalex.org/I35440088",
+       "https://openalex.org/I4405255889"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5055443620",
+     "display_name": "Diyou Liu",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7025-2137",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7025-2137"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I35440088",
+      "display_name": "ETH Zurich",
+      "ror": "https://ror.org/05a28rw58",
+      "country_code": "CH",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I35440088"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4405255889",
+      "display_name": "Automatic Control Laboratory",
+      "ror": "https://ror.org/03hjcs512",
+      "country_code": "CH",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I35440088",
+       "https://openalex.org/I4405255889"
+      ]
+     }
+    ],
+    "countries": [
+     "CH"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Diyou Liu",
+    "raw_affiliation_strings": [
+     "Automatic Control Laboratory, ETH Zurich, Zürich 8092"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Automatic Control Laboratory, ETH Zurich, Zürich 8092",
+      "institution_ids": [
+       "https://openalex.org/I35440088",
+       "https://openalex.org/I4405255889"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5070703646",
+     "display_name": "Andrea Iannelli",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-1865-6978",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-1865-6978"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I100066346",
+      "display_name": "University of Stuttgart",
+      "ror": "https://ror.org/04vnq7t77",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I100066346"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Andrea Iannelli",
+    "raw_affiliation_strings": [
+     "University of Stuttgart, Institute for Systems Theory and Automatic Control, Stuttgart 70569"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Stuttgart, Institute for Systems Theory and Automatic Control, Stuttgart 70569",
+      "institution_ids": [
+       "https://openalex.org/I100066346"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5017078571",
+     "display_name": "Roy S. Smith",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-8139-4683",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-8139-4683"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I35440088",
+      "display_name": "ETH Zurich",
+      "ror": "https://ror.org/05a28rw58",
+      "country_code": "CH",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I35440088"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4405255889",
+      "display_name": "Automatic Control Laboratory",
+      "ror": "https://ror.org/03hjcs512",
+      "country_code": "CH",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I35440088",
+       "https://openalex.org/I4405255889"
+      ]
+     }
+    ],
+    "countries": [
+     "CH"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Roy S. Smith",
+    "raw_affiliation_strings": [
+     "Automatic Control Laboratory, ETH Zurich, Zürich 8092"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Automatic Control Laboratory, ETH Zurich, Zürich 8092",
+      "institution_ids": [
+       "https://openalex.org/I35440088",
+       "https://openalex.org/I4405255889"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1016/j.ifacol.2023.10.1132",
+   "doi": "https://doi.org/10.1016/j.ifacol.2023.10.1132",
+   "is_oa": true,
+   "landing_page_url": "http://dx.doi.org/10.1016/j.ifacol.2023.10.1132",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S2898405271",
+    "display_name": "IFAC-PapersOnLine",
+    "issn_l": "2405-8963",
+    "issn": [
+     "2405-8963",
+     "2405-8971"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "jufo-1",
+     "norway-1",
+     "poland-20",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IFAC-PapersOnLine",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://arxiv.org/pdf/2211.16300",
+   "submittedVersion"
+  ],
+  [
+   "https://arxiv.org/pdf/2211.16300",
+   "版本待核"
+  ]
+ ],
+ "path": "papers/L-learning/L29_2023_parsi_DualAdaptiveMpcUsingAnExact_be691a6f.pdf",
+ "sha256": "be691a6f674663611b4a49846b0a4c5bba561fd9a9a026d17e40a9d64e3a22c3",
+ "size": 275543,
+ "pages": 7,
+ "downloaded": "2026-12-07T02:45:57+00:00",
+ "version": "arXiv",
+ "url": "https://arxiv.org/pdf/2211.16300",
+ "source": "https://arxiv.org/pdf/2211.16300"
+}

@@ -1,0 +1,420 @@
+{
+ "id": "D11",
+ "checked": "2026-12-07T02:32:35+00:00",
+ "events": [
+  [
+   "https://hal.archives-ouvertes.fr/hal-02982648",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "https://re.public.polimi.it/bitstream/11311/1255956/2/11311-1255956_Faroni.pdf",
+   "Command '['curl.exe', '-fsSL', '--proto', '=https', '--max-time', '30', '--max-filesize', '42000000', '-w', '\\n%{url_effective}', 'https://re.public.polimi.it/bitstream/11311/1255956/2/11311-1255956_Faroni.pdf']' returned non-zero exit status 22."
+  ],
+  [
+   "https://hal.science/hal-02982648",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "https://hal.science/hal-02982648/document",
+   "OK"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Predictive joint trajectory scaling for manipulators with kinodynamic constraints"
+  ],
+  "author": [
+   {
+    "given": "Marco",
+    "family": "Faroni",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Manuel",
+    "family": "Beschi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Corrado",
+    "family": "Guarino Lo Bianco",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Antonio",
+    "family": "Visioli",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1016/j.conengprac.2019.104264",
+  "published-print": {
+   "date-parts": [
+    [
+     2020,
+     2
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2020,
+     2
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     2
+    ]
+   ]
+  },
+  "container-title": [
+   "Control Engineering Practice"
+  ],
+  "volume": "95",
+  "page": "104264",
+  "article-number": "104264",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "URL": "https://doi.org/10.1016/j.conengprac.2019.104264",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0967066119302151?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0967066119302151?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2990205712",
+  "title": "Predictive joint trajectory scaling for manipulators with kinodynamic constraints",
+  "publication_year": 2019,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5064520615",
+     "display_name": "Marco Faroni",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9633-4301",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9633-4301"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210155236",
+      "display_name": "National Research Council",
+      "ror": "https://ror.org/04zaypm56",
+      "country_code": "IT",
+      "type": "nonprofit",
+      "lineage": [
+       "https://openalex.org/I4210155236"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4399598443",
+      "display_name": "Institute of Intelligent Industrial Systems and Technologies for Advanced Manufacturing",
+      "ror": "https://ror.org/01jzrzb86",
+      "country_code": "IT",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I4399598443"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Marco Faroni",
+    "raw_affiliation_strings": [
+     "Istituto di Sistemi e Tecnologie Industriali Intelligenti per il Manifatturiero Avanzato, National Research Council, Milan, Italy",
+     "Institute of Intelligent Industrial Technologies and Systems for Advanced Manufacturing [Milano]"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Istituto di Sistemi e Tecnologie Industriali Intelligenti per il Manifatturiero Avanzato, National Research Council, Milan, Italy",
+      "institution_ids": [
+       "https://openalex.org/I4210155236",
+       "https://openalex.org/I4399598443"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Institute of Intelligent Industrial Technologies and Systems for Advanced Manufacturing [Milano]",
+      "institution_ids": [
+       "https://openalex.org/I4399598443"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5090961865",
+     "display_name": "Manuel Beschi",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-8845-2313",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-8845-2313"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210155236",
+      "display_name": "National Research Council",
+      "ror": "https://ror.org/04zaypm56",
+      "country_code": "IT",
+      "type": "nonprofit",
+      "lineage": [
+       "https://openalex.org/I4210155236"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4399598443",
+      "display_name": "Institute of Intelligent Industrial Systems and Technologies for Advanced Manufacturing",
+      "ror": "https://ror.org/01jzrzb86",
+      "country_code": "IT",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I4399598443"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Manuel Beschi",
+    "raw_affiliation_strings": [
+     "Istituto di Sistemi e Tecnologie Industriali Intelligenti per il Manifatturiero Avanzato, National Research Council, Milan, Italy",
+     "Institute of Intelligent Industrial Technologies and Systems for Advanced Manufacturing [Milano]"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Istituto di Sistemi e Tecnologie Industriali Intelligenti per il Manifatturiero Avanzato, National Research Council, Milan, Italy",
+      "institution_ids": [
+       "https://openalex.org/I4210155236",
+       "https://openalex.org/I4399598443"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Institute of Intelligent Industrial Technologies and Systems for Advanced Manufacturing [Milano]",
+      "institution_ids": [
+       "https://openalex.org/I4399598443"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5035476966",
+     "display_name": "Corrado Guarino Lo Bianco",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0046-9242",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0046-9242"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I124601658",
+      "display_name": "University of Parma",
+      "ror": "https://ror.org/02k7wn190",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I124601658"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Corrado Guarino Lo Bianco",
+    "raw_affiliation_strings": [
+     "Dipartimento di Ingegneria e Architettura, Università degli Studi di Parma, Parma, Italy",
+     "Università degli studi di Parma = University of Parma"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Dipartimento di Ingegneria e Architettura, Università degli Studi di Parma, Parma, Italy",
+      "institution_ids": [
+       "https://openalex.org/I124601658"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Università degli studi di Parma = University of Parma",
+      "institution_ids": [
+       "https://openalex.org/I124601658"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5077205052",
+     "display_name": "Antonio Visioli",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9246-5715",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9246-5715"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I79940851",
+      "display_name": "University of Brescia",
+      "ror": "https://ror.org/02q2d2610",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I79940851"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Antonio Visioli",
+    "raw_affiliation_strings": [
+     "Dipartimento di Ingegneria Meccanica e Industriale, University of Brescia, Brescia, Italy",
+     "University of Brescia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Dipartimento di Ingegneria Meccanica e Industriale, University of Brescia, Brescia, Italy",
+      "institution_ids": [
+       "https://openalex.org/I79940851"
+      ]
+     },
+     {
+      "raw_affiliation_string": "University of Brescia",
+      "institution_ids": [
+       "https://openalex.org/I79940851"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1016/j.conengprac.2019.104264",
+   "doi": "https://doi.org/10.1016/j.conengprac.2019.104264",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1016/j.conengprac.2019.104264",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S105928092",
+    "display_name": "Control Engineering Practice",
+    "issn_l": "0967-0661",
+    "issn": [
+     "0967-0661",
+     "1873-6939"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-c",
+     "jufo-2",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Control Engineering Practice",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://hal.archives-ouvertes.fr/hal-02982648",
+   "submittedVersion"
+  ],
+  [
+   "https://re.public.polimi.it/bitstream/11311/1255956/2/11311-1255956_Faroni.pdf",
+   "submittedVersion"
+  ]
+ ],
+ "path": "papers/D-dynamics/D11_2020_faroni_PredictiveJointTrajectoryScalingForManipulators_0e361ef6.pdf",
+ "sha256": "0e361ef6786fb2bbf2b42b0144558bab029d14e5e841d550f2dbadcfc721f77f",
+ "size": 749034,
+ "pages": 15,
+ "downloaded": "2026-12-07T02:33:11+00:00",
+ "version": "版本待核",
+ "url": "https://hal.science/hal-02982648/document",
+ "source": "https://hal.science/hal-02982648/document"
+}

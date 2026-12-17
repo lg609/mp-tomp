@@ -1,0 +1,362 @@
+{
+ "id": "D33",
+ "checked": "2026-12-07T02:40:28+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1007/s12555-014-0495-4",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=Smooth+trajectory+planning+for+a+parallel+manipulator+with+joint+friction+and+jerk+constraints&rows=5",
+ "record": {
+  "title": [
+   "Smooth trajectory planning for a parallel manipulator with joint friction and jerk constraints"
+  ],
+  "author": [
+   {
+    "given": "Liang",
+    "family": "Liu",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Chaoying",
+    "family": "Chen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Xinhua",
+    "family": "Zhao",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Yangmin",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1007/s12555-014-0495-4",
+  "published-print": {
+   "date-parts": [
+    [
+     2016,
+     8
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2016,
+     4,
+     15
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2016,
+     4,
+     15
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2016,
+     4,
+     15
+    ]
+   ]
+  },
+  "container-title": [
+   "International Journal of Control, Automation and Systems"
+  ],
+  "volume": "14",
+  "issue": "4",
+  "page": "1022-1036",
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC",
+  "URL": "https://doi.org/10.1007/s12555-014-0495-4",
+  "link": [
+   {
+    "URL": "http://link.springer.com/content/pdf/10.1007/s12555-014-0495-4.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "http://link.springer.com/article/10.1007/s12555-014-0495-4/fulltext.html",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "http://link.springer.com/content/pdf/10.1007/s12555-014-0495-4",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2340808952",
+  "title": "Smooth trajectory planning for a parallel manipulator with joint friction and jerk constraints",
+  "publication_year": 2016,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5100601806",
+     "display_name": "Liang Liu",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4764-0174",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4764-0174"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I162868743",
+      "display_name": "Tianjin University",
+      "ror": "https://ror.org/012tb2g32",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I162868743"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Liang Liu",
+    "raw_affiliation_strings": [
+     "School of Mechanical Engineering, Tianjin University, 92 Weijin St., Nankai, Tianjin, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Mechanical Engineering, Tianjin University, 92 Weijin St., Nankai, Tianjin, China",
+      "institution_ids": [
+       "https://openalex.org/I162868743"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5052502950",
+     "display_name": "Chaoying Chen",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I162868743",
+      "display_name": "Tianjin University",
+      "ror": "https://ror.org/012tb2g32",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I162868743"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Chaoying Chen",
+    "raw_affiliation_strings": [
+     "School of Mechanical Engineering, Tianjin University, 92 Weijin St., Nankai, Tianjin, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Mechanical Engineering, Tianjin University, 92 Weijin St., Nankai, Tianjin, China",
+      "institution_ids": [
+       "https://openalex.org/I162868743"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5063260254",
+     "display_name": "Xinhua Zhao",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2599-6492",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2599-6492"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I136765683",
+      "display_name": "Tianjin University of Technology",
+      "ror": "https://ror.org/00zbe0w13",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I136765683"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Xinhua Zhao",
+    "raw_affiliation_strings": [
+     "Tianjin Key Laboratory for Advanced Mechatronic System Design and Intelligent Control, Tianjin University of Technology, 391 Binshuixi St., Xiqing, Tianjin, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Tianjin Key Laboratory for Advanced Mechatronic System Design and Intelligent Control, Tianjin University of Technology, 391 Binshuixi St., Xiqing, Tianjin, China",
+      "institution_ids": [
+       "https://openalex.org/I136765683"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5027712402",
+     "display_name": "Yangmin Li",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4448-3310",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4448-3310"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I204512498",
+      "display_name": "University of Macau",
+      "ror": "https://ror.org/01r4q9n85",
+      "country_code": "MO",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I204512498"
+      ]
+     }
+    ],
+    "countries": [
+     "MO"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Yangmin Li",
+    "raw_affiliation_strings": [
+     "Department of Electromechanical Engineering, Faculty of Science and Technology, University of Macau, Av. Da Universidade E11, Taipa, Macao, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electromechanical Engineering, Faculty of Science and Technology, University of Macau, Av. Da Universidade E11, Taipa, Macao, China",
+      "institution_ids": [
+       "https://openalex.org/I204512498"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1007/s12555-014-0495-4",
+   "doi": "https://doi.org/10.1007/s12555-014-0495-4",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1007/s12555-014-0495-4",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4398839",
+    "display_name": "International Journal of Control Automation and Systems",
+    "issn_l": "1598-6446",
+    "issn": [
+     "1598-6446",
+     "2005-4092"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-d",
+     "jufo-1",
+     "kci-registered",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310319900",
+    "host_organization_name": "Springer Science+Business Media",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319900",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Springer Science+Business Media",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "International Journal of Control, Automation and Systems",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

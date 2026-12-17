@@ -1,0 +1,372 @@
+{
+ "id": "E04",
+ "checked": "2026-12-07T02:34:26+00:00",
+ "events": [
+  [
+   "http://urn.kb.se/resolve?urn=urn:nbn:se:liu:diva-73680",
+   "<urlopen error [Errno 2] No such file or directory>"
+  ],
+  [
+   "http://urn.kb.se/resolve?urn=urn:nbn:se:liu:diva-97608",
+   "<urlopen error [Errno 2] No such file or directory>"
+  ],
+  [
+   "https://doi.org/10.3182/20110828-6-it-1002.01136",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Convex Optimization approach for Time-Optimal Path Tracking of Robots with Speed Dependent Constraints"
+  ],
+  "author": [
+   {
+    "given": "Tohid",
+    "family": "Ardeshiri",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mikael",
+    "family": "Norrlöf",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Johan",
+    "family": "Löfberg",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Anders",
+    "family": "Hansson",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.3182/20110828-6-it-1002.01136",
+  "published-print": {
+   "date-parts": [
+    [
+     2011,
+     1
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2011,
+     1
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2011,
+     1
+    ]
+   ]
+  },
+  "container-title": [
+   "IFAC Proceedings Volumes"
+  ],
+  "volume": "44",
+  "issue": "1",
+  "page": "14648-14653",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "URL": "https://doi.org/10.3182/20110828-6-it-1002.01136",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S1474667016459823?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S1474667016459823?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2043306880",
+  "title": "Convex Optimization approach for Time-Optimal Path Tracking of Robots with Speed Dependent Constraints",
+  "publication_year": 2011,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5019643618",
+     "display_name": "Tohid Ardeshiri",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-4945-9130",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-4945-9130"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I102134673",
+      "display_name": "Linköping University",
+      "ror": "https://ror.org/05ynxx418",
+      "country_code": "SE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I102134673"
+      ]
+     }
+    ],
+    "countries": [
+     "SE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Tohid Ardeshiri",
+    "raw_affiliation_strings": [
+     "Department of Electrical Engineering, Linköping University, SE-581 83 Sweden",
+     "Dept. of Electrical Engineering, Linköping University, SE-581 83, Sweden"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electrical Engineering, Linköping University, SE-581 83 Sweden",
+      "institution_ids": [
+       "https://openalex.org/I102134673"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Dept. of Electrical Engineering, Linköping University, SE-581 83, Sweden",
+      "institution_ids": [
+       "https://openalex.org/I102134673"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5060961630",
+     "display_name": "Mikael Norrlöf",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-2100-6378",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-2100-6378"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I102134673",
+      "display_name": "Linköping University",
+      "ror": "https://ror.org/05ynxx418",
+      "country_code": "SE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I102134673"
+      ]
+     }
+    ],
+    "countries": [
+     "SE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Mikael Norrlöf",
+    "raw_affiliation_strings": [
+     "Department of Electrical Engineering, Linköping University, SE-581 83 Sweden",
+     "Dept. of Electrical Engineering, Linköping University, SE-581 83, Sweden"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electrical Engineering, Linköping University, SE-581 83 Sweden",
+      "institution_ids": [
+       "https://openalex.org/I102134673"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Dept. of Electrical Engineering, Linköping University, SE-581 83, Sweden",
+      "institution_ids": [
+       "https://openalex.org/I102134673"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5010140840",
+     "display_name": "Johan Löfberg",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-6901-5938",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-6901-5938"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I102134673",
+      "display_name": "Linköping University",
+      "ror": "https://ror.org/05ynxx418",
+      "country_code": "SE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I102134673"
+      ]
+     }
+    ],
+    "countries": [
+     "SE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Johan Löfberg",
+    "raw_affiliation_strings": [
+     "Department of Electrical Engineering, Linköping University, SE-581 83 Sweden",
+     "Dept. of Electrical Engineering, Linköping University, SE-581 83, Sweden"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electrical Engineering, Linköping University, SE-581 83 Sweden",
+      "institution_ids": [
+       "https://openalex.org/I102134673"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Dept. of Electrical Engineering, Linköping University, SE-581 83, Sweden",
+      "institution_ids": [
+       "https://openalex.org/I102134673"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5113604613",
+     "display_name": "Anders Hansson",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7934-6009",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7934-6009"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I102134673",
+      "display_name": "Linköping University",
+      "ror": "https://ror.org/05ynxx418",
+      "country_code": "SE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I102134673"
+      ]
+     }
+    ],
+    "countries": [
+     "SE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Anders Hansson",
+    "raw_affiliation_strings": [
+     "Department of Electrical Engineering, Linköping University, SE-581 83 Sweden",
+     "Dept. of Electrical Engineering, Linköping University, SE-581 83, Sweden"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electrical Engineering, Linköping University, SE-581 83 Sweden",
+      "institution_ids": [
+       "https://openalex.org/I102134673"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Dept. of Electrical Engineering, Linköping University, SE-581 83, Sweden",
+      "institution_ids": [
+       "https://openalex.org/I102134673"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.3182/20110828-6-it-1002.01136",
+   "doi": "https://doi.org/10.3182/20110828-6-it-1002.01136",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.3182/20110828-6-it-1002.01136",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S2898246533",
+    "display_name": "IFAC Proceedings Volumes",
+    "issn_l": "1474-6670",
+    "issn": [
+     "1474-6670",
+     "2589-3653"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IFAC Proceedings Volumes",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

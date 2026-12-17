@@ -1,0 +1,360 @@
+{
+ "id": "D19",
+ "checked": "2026-12-07T02:39:49+00:00",
+ "events": [
+  [
+   "https://www.mdpi.com/2076-0825/14/6/272/pdf?version=1748531552",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://doi.org/10.3390/act14060272",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Time-Jerk Optimal Robotic Trajectory Planning Under Jerk and Continuity Constraints via Convex Optimization"
+  ],
+  "author": [
+   {
+    "given": "Chen",
+    "family": "Qian",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "College of Mechanical and Electrical Engineering, Harbin Engineering University, Harbin 150001, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jianjun",
+    "family": "Yao",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "College of Mechanical and Electrical Engineering, Harbin Engineering University, Harbin 150001, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yikun",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "College of Mechanical and Electrical Engineering, Harbin Engineering University, Harbin 150001, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.3390/act14060272",
+  "published-online": {
+   "date-parts": [
+    [
+     2025,
+     5,
+     29
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     5,
+     29
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     5,
+     29
+    ]
+   ]
+  },
+  "container-title": [
+   "Actuators"
+  ],
+  "volume": "14",
+  "issue": "6",
+  "page": "272",
+  "type": "journal-article",
+  "publisher": "MDPI AG",
+  "URL": "https://doi.org/10.3390/act14060272",
+  "link": [
+   {
+    "URL": "https://www.mdpi.com/2076-0825/14/6/272/pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W4410901815",
+  "title": "Time-Jerk Optimal Robotic Trajectory Planning Under Jerk and Continuity Constraints via Convex Optimization",
+  "publication_year": 2025,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5091671773",
+     "display_name": "Chen Qian",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2995-437X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2995-437X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I151727225",
+      "display_name": "Harbin Engineering University",
+      "ror": "https://ror.org/03x80pn82",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I151727225"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/software",
+      "display_name": "Software"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/visualization",
+      "display_name": "Visualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing – original draft"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Chen Qian",
+    "raw_affiliation_strings": [
+     "College of Mechanical and Electrical Engineering, Harbin Engineering University, Harbin 150001, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "College of Mechanical and Electrical Engineering, Harbin Engineering University, Harbin 150001, China",
+      "institution_ids": [
+       "https://openalex.org/I151727225"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5048924584",
+     "display_name": "Jianjun Yao",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1640-3923",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1640-3923",
+      "https://orcid.org/0009-0005-8510-0856"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I151727225",
+      "display_name": "Harbin Engineering University",
+      "ror": "https://ror.org/03x80pn82",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I151727225"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/supervision",
+      "display_name": "Supervision"
+     }
+    ],
+    "raw_author_name": "Jianjun Yao",
+    "raw_affiliation_strings": [
+     "College of Mechanical and Electrical Engineering, Harbin Engineering University, Harbin 150001, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "College of Mechanical and Electrical Engineering, Harbin Engineering University, Harbin 150001, China",
+      "institution_ids": [
+       "https://openalex.org/I151727225"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5100629918",
+     "display_name": "Yikun Zhang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4048-4869",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4048-4869"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I151727225",
+      "display_name": "Harbin Engineering University",
+      "ror": "https://ror.org/03x80pn82",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I151727225"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/resources",
+      "display_name": "Resources"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/software",
+      "display_name": "Software"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     }
+    ],
+    "raw_author_name": "Yikun Zhang",
+    "raw_affiliation_strings": [
+     "College of Mechanical and Electrical Engineering, Harbin Engineering University, Harbin 150001, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "College of Mechanical and Electrical Engineering, Harbin Engineering University, Harbin 150001, China",
+      "institution_ids": [
+       "https://openalex.org/I151727225"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.3390/act14060272",
+   "doi": "https://doi.org/10.3390/act14060272",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/act14060272",
+   "pdf_url": "https://www.mdpi.com/2076-0825/14/6/272/pdf?version=1748531552",
+   "source": {
+    "id": "https://openalex.org/S2736557103",
+    "display_name": "Actuators",
+    "issn_l": "2076-0825",
+    "issn": [
+     "2076-0825"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "norway-1",
+     "poland-20",
+     "russia-white-list-2"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Actuators",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://www.mdpi.com/2076-0825/14/6/272/pdf?version=1748531552",
+   "publishedVersion"
+  ]
+ ]
+}

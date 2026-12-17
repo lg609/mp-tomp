@@ -1,0 +1,218 @@
+{
+ "id": "E14",
+ "checked": "2026-12-07T02:44:07+00:00",
+ "events": [
+  [
+   "https://doi.org/10.62756/jmsi.1674-8042.2024053",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "DC microgrid stability control with constant power load: a review"
+  ],
+  "author": [
+   {
+    "given": "LI",
+    "family": "Xin",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "name": "兰州交通大学 新能源与动力工程学院, 甘肃兰州730070 School of New Energy and Power Engineering, Lanzhou Jiaotong University, Lanzhou730070, China",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "ZOU",
+    "family": "Junnan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "LIU",
+    "family": "Jinhui",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "name": "兰州交通大学 自动化与电气工程学院, 甘肃兰州730070 School of Automation and Electrical Engineering, Lanzhou Jiaotong University, Lanzhou730070, China",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.62756/jmsi.1674-8042.2024053",
+  "published-print": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": [
+   "Journal of Measurement Science and Instrumentation"
+  ],
+  "volume": "15",
+  "issue": "4",
+  "page": "532-546",
+  "type": "journal-article",
+  "publisher": "North University of China",
+  "URL": "https://doi.org/10.62756/jmsi.1674-8042.2024053"
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W4405774946",
+  "title": "DC microgrid stability control with constant power load: a review",
+  "publication_year": 2024,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5100353867",
+     "display_name": "Xin Li",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4370-2876",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4370-2876"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "LI Xin",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5130772783",
+     "display_name": "ZOU Junnan",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "ZOU Junnan",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5130738561",
+     "display_name": "LIU Jinhui",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "LIU Jinhui",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.62756/jmsi.1674-8042.2024053",
+   "doi": "https://doi.org/10.62756/jmsi.1674-8042.2024053",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.62756/jmsi.1674-8042.2024053",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306553811",
+    "display_name": "Journal of Measurement Science and Instrumentation",
+    "issn_l": "1674-8042",
+    "issn": [
+     "1674-8042"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "doaj",
+     "oarl"
+    ],
+    "host_organization": "https://openalex.org/P4324304531",
+    "host_organization_name": "North University of China",
+    "host_organization_lineage": [
+     "https://openalex.org/P4324304531"
+    ],
+    "host_organization_lineage_names": [
+     "North University of China"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of Measurement Science and Instrumentation",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

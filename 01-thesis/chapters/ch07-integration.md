@@ -4,7 +4,7 @@ created: 2026-12-06
 updated: 2026-12-06
 type: chapter
 tags: [phd, dissertation, motion-planning]
-sources: ["../../论文思路/博士论文思路.md"]
+sources: ["../论文思路/博士论文思路.md", "../../04-methods/aral-topp-review.md"]
 ---
 
 # 第七章联合验证与耦合分析
@@ -12,6 +12,12 @@ sources: ["../../论文思路/博士论文思路.md"]
 项目简称 **MP-TOMP**，英文全称 **Multi-Physics Time-Optimal Motion Planning**。中文学位论文题目与既定章节结构保持不变。
 
 **状态为研究方案及条件性推导，未完成理论证明或实机验证。** 原交接包中关于查新、期刊和方法效果的判断仍待核。源文献编号以待核验库为准。
+
+## 现有规划器与本章研究的关系
+
+复用提交路径、生成轮廓和周期取点的接口。拟增加入队前复核、模型版本、实际时长和失败原因，区分求解、复核及取点耗时。重规划时交接加速度、整形历史、模态和电气状态，单独验证失效回退。
+
+[源码审查及拟开发内容](../../04-methods/aral-topp-review.md) · [任务验收](../research-tasks.md)
 
 # **十二、机电耦合关系值得重点研究**
 

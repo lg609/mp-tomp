@@ -1,0 +1,18 @@
+{
+ "id": "E01",
+ "label": "作者项目页列出的程序",
+ "url": "https://github.com/csurowing/regenrobotics",
+ "checked": "2026-12-07T02:36:17+00:00",
+ "status": "远端提交已核",
+ "title": "",
+ "local": "study_packages/E01-RegenerativeDrive/code/E01_regenrobotics_296d53364a.zip",
+ "sha256": "2e8c3991208698f23ff63272532b509cbdac808235423abf09bf1fc3fa0767a4",
+ "license": "",
+ "commit": "296d53364a46bf838ce42b2c2f88d824ad9f607a",
+ "version": "master",
+ "speaker": "",
+ "duration": "",
+ "date": "",
+ "summary": "",
+ "detail": "git ls-remote HEAD"
+}

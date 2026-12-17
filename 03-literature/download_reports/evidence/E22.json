@@ -1,0 +1,602 @@
+{
+ "id": "E22",
+ "checked": "2026-12-07T02:44:33+00:00",
+ "events": [
+  [
+   "https://www.mdpi.com/2673-2688/7/1/17/pdf",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://dspace.vsb.cz/bitstreams/1cf9e36f-990e-4425-8dc0-c7277cdd06ee/download",
+   "OK"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Automatic Optimization of Industrial Robotic Workstations for Sustainable Energy Consumption"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-8536-3369",
+    "authenticated-orcid": false,
+    "given": "Rostislav",
+    "family": "Wierbica",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Robotics, VSB—Technical University of Ostrava, 708 00 Ostrava, Czech Republic"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-8003-8740",
+    "authenticated-orcid": false,
+    "given": "Jakub",
+    "family": "Krejčí",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Robotics, VSB—Technical University of Ostrava, 708 00 Ostrava, Czech Republic"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-2219-0840",
+    "authenticated-orcid": false,
+    "given": "Ján",
+    "family": "Babjak",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Robotics, VSB—Technical University of Ostrava, 708 00 Ostrava, Czech Republic"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-2357-806X",
+    "authenticated-orcid": false,
+    "given": "Tomáš",
+    "family": "Kot",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Robotics, VSB—Technical University of Ostrava, 708 00 Ostrava, Czech Republic"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-4840-6961",
+    "authenticated-orcid": false,
+    "given": "Václav",
+    "family": "Krys",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Robotics, VSB—Technical University of Ostrava, 708 00 Ostrava, Czech Republic"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-4134-5251",
+    "authenticated-orcid": false,
+    "given": "Zdenko",
+    "family": "Bobovský",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Robotics, VSB—Technical University of Ostrava, 708 00 Ostrava, Czech Republic"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.3390/ai7010017",
+  "published-online": {
+   "date-parts": [
+    [
+     2026,
+     1,
+     8
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     1,
+     8
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     1,
+     8
+    ]
+   ]
+  },
+  "container-title": [
+   "AI"
+  ],
+  "volume": "7",
+  "issue": "1",
+  "page": "17",
+  "type": "journal-article",
+  "publisher": "MDPI AG",
+  "URL": "https://doi.org/10.3390/ai7010017",
+  "link": [
+   {
+    "URL": "https://www.mdpi.com/2673-2688/7/1/17/pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W7119526407",
+  "title": "Automatic Optimization of Industrial Robotic Workstations for Sustainable Energy Consumption",
+  "publication_year": 2026,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5086959643",
+     "display_name": "Rostislav Wierbica",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-8536-3369",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-8536-3369"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I142208455",
+      "display_name": "VSB - Technical University of Ostrava",
+      "ror": "https://ror.org/05x8mcb75",
+      "country_code": "CZ",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I142208455"
+      ]
+     }
+    ],
+    "countries": [
+     "CZ"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/data-curation",
+      "display_name": "Data curation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/resources",
+      "display_name": "Resources"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/supervision",
+      "display_name": "Supervision"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/visualization",
+      "display_name": "Visualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing – original draft"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Rostislav Wierbica",
+    "raw_affiliation_strings": [
+     "Department of Robotics, VSB—Technical University of Ostrava, 708 00 Ostrava, Czech Republic"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-8536-3369",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Robotics, VSB—Technical University of Ostrava, 708 00 Ostrava, Czech Republic",
+      "institution_ids": [
+       "https://openalex.org/I142208455"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5007739788",
+     "display_name": "Jakub Krejčí",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-8003-8740",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-8003-8740"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I142208455",
+      "display_name": "VSB - Technical University of Ostrava",
+      "ror": "https://ror.org/05x8mcb75",
+      "country_code": "CZ",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I142208455"
+      ]
+     }
+    ],
+    "countries": [
+     "CZ"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/data-curation",
+      "display_name": "Data curation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/resources",
+      "display_name": "Resources"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/software",
+      "display_name": "Software"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/visualization",
+      "display_name": "Visualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing – original draft"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Jakub Krejčí",
+    "raw_affiliation_strings": [
+     "Department of Robotics, VSB—Technical University of Ostrava, 708 00 Ostrava, Czech Republic"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-8003-8740",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Robotics, VSB—Technical University of Ostrava, 708 00 Ostrava, Czech Republic",
+      "institution_ids": [
+       "https://openalex.org/I142208455"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5000403464",
+     "display_name": "Ján Babjak",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-2219-0840",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-2219-0840"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I142208455",
+      "display_name": "VSB - Technical University of Ostrava",
+      "ror": "https://ror.org/05x8mcb75",
+      "country_code": "CZ",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I142208455"
+      ]
+     }
+    ],
+    "countries": [
+     "CZ"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     }
+    ],
+    "raw_author_name": "Ján Babjak",
+    "raw_affiliation_strings": [
+     "Department of Robotics, VSB—Technical University of Ostrava, 708 00 Ostrava, Czech Republic"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-2219-0840",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Robotics, VSB—Technical University of Ostrava, 708 00 Ostrava, Czech Republic",
+      "institution_ids": [
+       "https://openalex.org/I142208455"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5061430067",
+     "display_name": "Tomáš Kot",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2357-806X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2357-806X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I142208455",
+      "display_name": "VSB - Technical University of Ostrava",
+      "ror": "https://ror.org/05x8mcb75",
+      "country_code": "CZ",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I142208455"
+      ]
+     }
+    ],
+    "countries": [
+     "CZ"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/software",
+      "display_name": "Software"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/visualization",
+      "display_name": "Visualization"
+     }
+    ],
+    "raw_author_name": "Tomáš Kot",
+    "raw_affiliation_strings": [
+     "Department of Robotics, VSB—Technical University of Ostrava, 708 00 Ostrava, Czech Republic"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-2357-806X",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Robotics, VSB—Technical University of Ostrava, 708 00 Ostrava, Czech Republic",
+      "institution_ids": [
+       "https://openalex.org/I142208455"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5056824551",
+     "display_name": "Václav Krys",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4840-6961",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4840-6961"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I142208455",
+      "display_name": "VSB - Technical University of Ostrava",
+      "ror": "https://ror.org/05x8mcb75",
+      "country_code": "CZ",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I142208455"
+      ]
+     }
+    ],
+    "countries": [
+     "CZ"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/project-administration",
+      "display_name": "Project administration"
+     }
+    ],
+    "raw_author_name": "Václav Krys",
+    "raw_affiliation_strings": [
+     "Department of Robotics, VSB—Technical University of Ostrava, 708 00 Ostrava, Czech Republic"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-4840-6961",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Robotics, VSB—Technical University of Ostrava, 708 00 Ostrava, Czech Republic",
+      "institution_ids": [
+       "https://openalex.org/I142208455"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5059629157",
+     "display_name": "Zdenko Bobovský",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-4134-5251",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-4134-5251"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I142208455",
+      "display_name": "VSB - Technical University of Ostrava",
+      "ror": "https://ror.org/05x8mcb75",
+      "country_code": "CZ",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I142208455"
+      ]
+     }
+    ],
+    "countries": [
+     "CZ"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/funding-acquisition",
+      "display_name": "Funding acquisition"
+     }
+    ],
+    "raw_author_name": "Zdenko Bobovský",
+    "raw_affiliation_strings": [
+     "Department of Robotics, VSB—Technical University of Ostrava, 708 00 Ostrava, Czech Republic"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-4134-5251",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Robotics, VSB—Technical University of Ostrava, 708 00 Ostrava, Czech Republic",
+      "institution_ids": [
+       "https://openalex.org/I142208455"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.3390/ai7010017",
+   "doi": "https://doi.org/10.3390/ai7010017",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/ai7010017",
+   "pdf_url": "https://www.mdpi.com/2673-2688/7/1/17/pdf",
+   "source": {
+    "id": "https://openalex.org/S4210200511",
+    "display_name": "AI",
+    "issn_l": "2673-2688",
+    "issn": [
+     "2673-2688"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "jufo-1",
+     "norway-1"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "AI",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://www.mdpi.com/2673-2688/7/1/17/pdf",
+   "publishedVersion"
+  ],
+  [
+   "https://dspace.vsb.cz/bitstreams/1cf9e36f-990e-4425-8dc0-c7277cdd06ee/download",
+   "publishedVersion"
+  ]
+ ],
+ "path": "papers/E-electromechanical/E22_2026_wierbica_AutomaticOptimizationOfIndustrialRoboticWorkstations_b0d85bcf.pdf",
+ "sha256": "b0d85bcfa38acd2180a73e7fc51316d3041018030a591fc390d36704ce593774",
+ "size": 9401796,
+ "pages": 18,
+ "downloaded": "2026-12-07T02:48:52+00:00",
+ "version": "publishedVersion",
+ "url": "https://dspace.vsb.cz/server/api/core/bitstreams/1cf9e36f-990e-4425-8dc0-c7277cdd06ee/content",
+ "source": "https://dspace.vsb.cz/bitstreams/1cf9e36f-990e-4425-8dc0-c7277cdd06ee/download"
+}

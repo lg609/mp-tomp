@@ -18,6 +18,6 @@
 
 **没有材料就不建文件夹。** 单份章节材料直接放在chapters内；同类文件数量增加、确有分类需要时再建子目录。原始资料、历史记录和现行材料分别从工作台链接进入，不预建未来课题、投稿和实验目录。
 
-[Word V0.2](01-thesis/drafts/博士学位论文_多物理约束时间最优运动规划_V0.2.docx) · [研究任务](01-thesis/research-tasks.md) · [目录调整记录](archive/2026-12-06-mp-tomp/summary.md)
+[Word V0.3 审阅稿](01-thesis/drafts/博士学位论文_多物理约束时间最优运动规划_V0.3.docx) · [作者主稿 V0.2](01-thesis/drafts/博士学位论文_多物理约束时间最优运动规划_V0.2.docx) · [研究任务](01-thesis/research-tasks.md) · [目录调整记录](archive/2026-12-06-mp-tomp/summary.md)
 
 [[motion-planning-home]] · [[research-tasks]]

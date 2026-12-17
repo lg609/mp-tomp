@@ -1,0 +1,272 @@
+{
+ "id": "V01",
+ "checked": "2026-12-07T02:46:42+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1115/1.2894142",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ],
+  [
+   "https://dspace.mit.edu/entities/publication/a4b1d339-171a-4641-80c4-85d8c48f166b",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "https://doi.org/10.1115/1.2894142",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://dspace.mit.edu/bitstreams/b17a9560-6fbc-43b5-8d51-0bc3caf7f1fc/download",
+   "HTTP Error 429: Too Many Requests"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 2,
+ "record": {
+  "title": [
+   "Preshaping Command Inputs to Reduce System Vibration"
+  ],
+  "author": [
+   {
+    "given": "N. C.",
+    "family": "Singer",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Mechanical Engineering, Massachusetts Institute of Technology, Cambridge, MA 02139"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "W. P.",
+    "family": "Seering",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Mechanical Engineering, Massachusetts Institute of Technology, Cambridge, MA 02139"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1115/1.2894142",
+  "published-print": {
+   "date-parts": [
+    [
+     1990,
+     3,
+     1
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     1990,
+     3,
+     1
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     1990,
+     3,
+     1
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     1990,
+     3,
+     1
+    ]
+   ]
+  },
+  "container-title": [
+   "Journal of Dynamic Systems, Measurement, and Control"
+  ],
+  "volume": "112",
+  "issue": "1",
+  "page": "76-82",
+  "type": "journal-article",
+  "publisher": "ASME International",
+  "URL": "https://doi.org/10.1115/1.2894142",
+  "link": [
+   {
+    "URL": "http://asmedigitalcollection.asme.org/dynamicsystems/article-pdf/112/1/76/5557473/76_1.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "syndication"
+   },
+   {
+    "URL": "http://asmedigitalcollection.asme.org/dynamicsystems/article-pdf/112/1/76/5557473/76_1.pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W1999177683",
+  "title": "Preshaping Command Inputs to Reduce System Vibration",
+  "publication_year": 1990,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5112517083",
+     "display_name": "Neil C. Singer",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I63966007",
+      "display_name": "Massachusetts Institute of Technology",
+      "ror": "https://ror.org/042nb2s44",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I63966007"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "N. C. Singer",
+    "raw_affiliation_strings": [
+     "Department of Mechanical Engineering, Massachusetts Institute of Technology, Cambridge, MA 02139"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mechanical Engineering, Massachusetts Institute of Technology, Cambridge, MA 02139",
+      "institution_ids": [
+       "https://openalex.org/I63966007"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5030177743",
+     "display_name": "Warren P. Seering",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-8846-4851",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-8846-4851"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I63966007",
+      "display_name": "Massachusetts Institute of Technology",
+      "ror": "https://ror.org/042nb2s44",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I63966007"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "W. P. Seering",
+    "raw_affiliation_strings": [
+     "Department of Mechanical Engineering, Massachusetts Institute of Technology, Cambridge, MA 02139"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mechanical Engineering, Massachusetts Institute of Technology, Cambridge, MA 02139",
+      "institution_ids": [
+       "https://openalex.org/I63966007"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1115/1.2894142",
+   "doi": "https://doi.org/10.1115/1.2894142",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1115/1.2894142",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S182161918",
+    "display_name": "Journal of Dynamic Systems Measurement and Control",
+    "issn_l": "0022-0434",
+    "issn": [
+     "0022-0434",
+     "1528-9028"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-c",
+     "jufo-1",
+     "norway-1",
+     "poland-70",
+     "russia-white-list-2"
+    ],
+    "host_organization": "https://openalex.org/P4310321320",
+    "host_organization_name": "American Society of Mechanical Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310321320"
+    ],
+    "host_organization_lineage_names": [
+     "American Society of Mechanical Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of Dynamic Systems, Measurement, and Control",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://dspace.mit.edu/entities/publication/a4b1d339-171a-4641-80c4-85d8c48f166b",
+   "版本待核"
+  ]
+ ]
+}

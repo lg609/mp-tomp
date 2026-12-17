@@ -1,0 +1,21 @@
+{
+ "id": "L13",
+ "label": "基础 LMPC 预印本",
+ "url": "https://arxiv.org/abs/1609.01387",
+ "checked": "2026-12-07T02:33:15+00:00",
+ "status": "可访问",
+ "title": "[1609.01387] Learning Model Predictive Control for iterative tasks. A Data-Driven Control Framework",
+ "local": "",
+ "sha256": "",
+ "license": "",
+ "commit": "",
+ "version": "",
+ "speaker": "",
+ "duration": "",
+ "date": "",
+ "summary": "",
+ "detail": "https://arxiv.org/abs/1609.01387",
+ "outgoing": [
+  "https://arxiv.org/pdf/1609.01387"
+ ]
+}

@@ -1,0 +1,449 @@
+{
+ "id": "V22",
+ "checked": "2026-12-07T02:47:49+00:00",
+ "events": [
+  [
+   "https://cjme.springeropen.com/track/pdf/10.1186/s10033-022-00679-3",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "https://doi.org/10.1186/s10033-022-00679-3",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ],
+  [
+   "https://cjme.springeropen.com/track/pdf/10.1186/s10033-022-00679-3",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "https://link.springer.com/content/pdf/10.1186/s10033-022-00679-3.pdf",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "https://doi.org/10.1186/s10033-022-00679-3",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 3,
+ "search": "https://api.crossref.org/works?query.title=Residual+vibration+reduction+of+high-speed+pick-and-place+parallel+robot+using+input+shaping&rows=5",
+ "record": {
+  "title": [
+   "Residual Vibration Reduction of High-Speed Pick-and-Place Parallel Robot Using Input Shaping"
+  ],
+  "author": [
+   {
+    "given": "Xianlei",
+    "family": "Shan",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yuhang",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-3873-1899",
+    "authenticated-orcid": false,
+    "given": "Haitao",
+    "family": "Liu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Tian",
+    "family": "Huang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1186/s10033-022-00679-3",
+  "published-print": {
+   "date-parts": [
+    [
+     2022,
+     12
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2022,
+     2,
+     23
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2022,
+     2,
+     23
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     2,
+     23
+    ]
+   ]
+  },
+  "container-title": [
+   "Chinese Journal of Mechanical Engineering"
+  ],
+  "volume": "35",
+  "issue": "1",
+  "article-number": "16",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "URL": "https://doi.org/10.1186/s10033-022-00679-3",
+  "link": [
+   {
+    "URL": "https://link.springer.com/content/pdf/10.1186/s10033-022-00679-3.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://link.springer.com/article/10.1186/s10033-022-00679-3/fulltext.html",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://link.springer.com/content/pdf/10.1186/s10033-022-00679-3.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W4213087612",
+  "title": "Residual Vibration Reduction of High-Speed Pick-and-Place Parallel Robot Using Input Shaping",
+  "publication_year": 2022,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5017260078",
+     "display_name": "Xianlei Shan",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4554-6483",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4554-6483"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I162868743",
+      "display_name": "Tianjin University",
+      "ror": "https://ror.org/012tb2g32",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I162868743"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Xianlei Shan",
+    "raw_affiliation_strings": [
+     "Key Laboratory of Mechanism Theory and Equipment Design of Ministry of Education, Tianjin University, Tianjin, 300354, China",
+     "Key Laboratory of Mechanism Theory and Equipment Design of Ministry of Education, Tianjin University, Tianjin, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Key Laboratory of Mechanism Theory and Equipment Design of Ministry of Education, Tianjin University, Tianjin, 300354, China",
+      "institution_ids": [
+       "https://openalex.org/I162868743"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Key Laboratory of Mechanism Theory and Equipment Design of Ministry of Education, Tianjin University, Tianjin, China",
+      "institution_ids": [
+       "https://openalex.org/I162868743"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5100443280",
+     "display_name": "Yuhang Li",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2735-9921",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2735-9921"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I162868743",
+      "display_name": "Tianjin University",
+      "ror": "https://ror.org/012tb2g32",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I162868743"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yuhang Li",
+    "raw_affiliation_strings": [
+     "Key Laboratory of Mechanism Theory and Equipment Design of Ministry of Education, Tianjin University, Tianjin, 300354, China",
+     "Key Laboratory of Mechanism Theory and Equipment Design of Ministry of Education, Tianjin University, Tianjin, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Key Laboratory of Mechanism Theory and Equipment Design of Ministry of Education, Tianjin University, Tianjin, 300354, China",
+      "institution_ids": [
+       "https://openalex.org/I162868743"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Key Laboratory of Mechanism Theory and Equipment Design of Ministry of Education, Tianjin University, Tianjin, China",
+      "institution_ids": [
+       "https://openalex.org/I162868743"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5100413184",
+     "display_name": "Haitao Liu",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-3873-1899",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-3873-1899",
+      "https://orcid.org/0009-0006-9822-1275"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I162868743",
+      "display_name": "Tianjin University",
+      "ror": "https://ror.org/012tb2g32",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I162868743"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Haitao Liu",
+    "raw_affiliation_strings": [
+     "Key Laboratory of Mechanism Theory and Equipment Design of Ministry of Education, Tianjin University, Tianjin, 300354, China",
+     "Key Laboratory of Mechanism Theory and Equipment Design of Ministry of Education, Tianjin University, Tianjin, China"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-3873-1899",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Key Laboratory of Mechanism Theory and Equipment Design of Ministry of Education, Tianjin University, Tianjin, 300354, China",
+      "institution_ids": [
+       "https://openalex.org/I162868743"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Key Laboratory of Mechanism Theory and Equipment Design of Ministry of Education, Tianjin University, Tianjin, China",
+      "institution_ids": [
+       "https://openalex.org/I162868743"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5022028229",
+     "display_name": "Tian Huang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9292-3627",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9292-3627"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I162868743",
+      "display_name": "Tianjin University",
+      "ror": "https://ror.org/012tb2g32",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I162868743"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I39555362",
+      "display_name": "University of Warwick",
+      "ror": "https://ror.org/01a77tt86",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I39555362"
+      ]
+     }
+    ],
+    "countries": [
+     "CN",
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Tian Huang",
+    "raw_affiliation_strings": [
+     "Key Laboratory of Mechanism Theory and Equipment Design of Ministry of Education, Tianjin University, Tianjin, 300354, China",
+     "School of Engineering, The University of Warwick, Coventry, CV4 7AL, UK",
+     "Key Laboratory of Mechanism Theory and Equipment Design of Ministry of Education, Tianjin University, Tianjin, China",
+     "School of Engineering, The University of Warwick, Coventry, UK"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Key Laboratory of Mechanism Theory and Equipment Design of Ministry of Education, Tianjin University, Tianjin, 300354, China",
+      "institution_ids": [
+       "https://openalex.org/I162868743"
+      ]
+     },
+     {
+      "raw_affiliation_string": "School of Engineering, The University of Warwick, Coventry, CV4 7AL, UK",
+      "institution_ids": [
+       "https://openalex.org/I39555362"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Key Laboratory of Mechanism Theory and Equipment Design of Ministry of Education, Tianjin University, Tianjin, China",
+      "institution_ids": [
+       "https://openalex.org/I162868743"
+      ]
+     },
+     {
+      "raw_affiliation_string": "School of Engineering, The University of Warwick, Coventry, UK",
+      "institution_ids": [
+       "https://openalex.org/I39555362"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1186/s10033-022-00679-3",
+   "doi": "https://doi.org/10.1186/s10033-022-00679-3",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1186/s10033-022-00679-3",
+   "pdf_url": "https://cjme.springeropen.com/track/pdf/10.1186/s10033-022-00679-3",
+   "source": {
+    "id": "https://openalex.org/S4220650901",
+    "display_name": "Chinese Journal of Mechanical Engineering",
+    "issn_l": "1000-9345",
+    "issn": [
+     "1000-9345",
+     "2192-8258"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-c",
+     "jufo-1",
+     "ki-jl-1",
+     "oarl",
+     "poland-70",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319730",
+    "host_organization_name": "China Machine Press",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319730"
+    ],
+    "host_organization_lineage_names": [
+     "China Machine Press"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Chinese Journal of Mechanical Engineering",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://cjme.springeropen.com/track/pdf/10.1186/s10033-022-00679-3",
+   "publishedVersion"
+  ],
+  [
+   "https://link.springer.com/content/pdf/10.1186/s10033-022-00679-3.pdf",
+   "版本待核"
+  ]
+ ]
+}

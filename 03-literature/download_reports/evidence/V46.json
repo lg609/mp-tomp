@@ -1,0 +1,293 @@
+{
+ "id": "V46",
+ "checked": "2026-12-07T02:43:37+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1109/iros.2017.8202191",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=Adaptive+input+shaper+design+for+flexible+robot+manipulators&rows=5",
+ "record": {
+  "title": [
+   "Adaptive input shaper design for flexible robot manipulators"
+  ],
+  "author": [
+   {
+    "given": "Thomas",
+    "family": "Solatges",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Sebastien",
+    "family": "Rubrecht",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Mathieu",
+    "family": "Rognant",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Philippe",
+    "family": "Bidaud",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/iros.2017.8202191",
+  "published-print": {
+   "date-parts": [
+    [
+     2017,
+     9
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2017,
+     9
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     9
+    ]
+   ]
+  },
+  "container-title": [
+   "2017 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)"
+  ],
+  "page": "444-449",
+  "type": "proceedings-article",
+  "publisher": "IEEE",
+  "URL": "https://doi.org/10.1109/iros.2017.8202191",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/8119304/8202121/08202191.pdf?arnumber=8202191",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2775446700",
+  "title": "Adaptive input shaper design for flexible robot manipulators",
+  "publication_year": 2017,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5018139168",
+     "display_name": "Thomas Solatges",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Thomas Solatges",
+    "raw_affiliation_strings": [
+     "SITIA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "SITIA",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5040344295",
+     "display_name": "Sébastien Rubrecht",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Sebastien Rubrecht",
+    "raw_affiliation_strings": [
+     "SITIA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "SITIA",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5016688301",
+     "display_name": "Mathieu Rognant",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I2801658355",
+      "display_name": "Office National d'Études et de Recherches Aérospatiales",
+      "ror": "https://ror.org/005y2ap84",
+      "country_code": "FR",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I2801658355"
+      ]
+     }
+    ],
+    "countries": [
+     "FR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Mathieu Rognant",
+    "raw_affiliation_strings": [
+     "ONERA, Belin, Toulouse"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "ONERA, Belin, Toulouse",
+      "institution_ids": [
+       "https://openalex.org/I2801658355"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5113980796",
+     "display_name": "Philippe Bidaud",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I2801658355",
+      "display_name": "Office National d'Études et de Recherches Aérospatiales",
+      "ror": "https://ror.org/005y2ap84",
+      "country_code": "FR",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I2801658355"
+      ]
+     }
+    ],
+    "countries": [
+     "FR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Philippe Bidaud",
+    "raw_affiliation_strings": [
+     "ONERA, Belin, Toulouse"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "ONERA, Belin, Toulouse",
+      "institution_ids": [
+       "https://openalex.org/I2801658355"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/iros.2017.8202191",
+   "doi": "https://doi.org/10.1109/iros.2017.8202191",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/iros.2017.8202191",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4393918188",
+    "display_name": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+    "issn_l": "2153-0858",
+    "issn": [
+     "2153-0858"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "jufo-1",
+     "norway-1"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "2017 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+   "raw_type": "proceedings-article"
+  }
+ },
+ "oa_candidates": []
+}

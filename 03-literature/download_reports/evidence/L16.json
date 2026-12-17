@@ -1,0 +1,246 @@
+{
+ "id": "L16",
+ "checked": "2026-12-07T02:36:18+00:00",
+ "events": [
+  [
+   "https://arxiv.org/pdf/2203.01968",
+   "OK"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Learning Time-optimized Path Tracking with or without Sensory Feedback"
+  ],
+  "author": [
+   {
+    "given": "Jonas C.",
+    "family": "Kiemel",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Institute for Anthropomatics and Robotics - Intelligent Process Automation and Robotics (IAR-IPR), Karlsruhe Institute of Technology (KIT)"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Torsten",
+    "family": "Kröger",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Institute for Anthropomatics and Robotics - Intelligent Process Automation and Robotics (IAR-IPR), Karlsruhe Institute of Technology (KIT)"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/iros47612.2022.9982053",
+  "published-print": {
+   "date-parts": [
+    [
+     2022,
+     10,
+     23
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2022,
+     10,
+     23
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     10,
+     23
+    ]
+   ]
+  },
+  "container-title": [
+   "2022 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)"
+  ],
+  "page": "4024-4031",
+  "type": "proceedings-article",
+  "publisher": "IEEE",
+  "URL": "https://doi.org/10.1109/iros47612.2022.9982053",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/9981026/9981028/09982053.pdf?arnumber=9982053",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W4312952220",
+  "title": "Learning Time-optimized Path Tracking with or without Sensory Feedback",
+  "publication_year": 2022,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5003356244",
+     "display_name": "Jonas C. Kiemel",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-8044-5111",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-8044-5111"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I102335020",
+      "display_name": "Karlsruhe Institute of Technology",
+      "ror": "https://ror.org/04t3en479",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I102335020",
+       "https://openalex.org/I1305996414"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Jonas C. Kiemel",
+    "raw_affiliation_strings": [
+     "Institute for Anthropomatics and Robotics - Intelligent Process Automation and Robotics (IAR-IPR), Karlsruhe Institute of Technology (KIT)"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute for Anthropomatics and Robotics - Intelligent Process Automation and Robotics (IAR-IPR), Karlsruhe Institute of Technology (KIT)",
+      "institution_ids": [
+       "https://openalex.org/I102335020"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5018921223",
+     "display_name": "Torsten Kröger",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9831-3384",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9831-3384"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I102335020",
+      "display_name": "Karlsruhe Institute of Technology",
+      "ror": "https://ror.org/04t3en479",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I102335020",
+       "https://openalex.org/I1305996414"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Torsten Kröger",
+    "raw_affiliation_strings": [
+     "Institute for Anthropomatics and Robotics - Intelligent Process Automation and Robotics (IAR-IPR), Karlsruhe Institute of Technology (KIT)"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute for Anthropomatics and Robotics - Intelligent Process Automation and Robotics (IAR-IPR), Karlsruhe Institute of Technology (KIT)",
+      "institution_ids": [
+       "https://openalex.org/I102335020"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/iros47612.2022.9982053",
+   "doi": "https://doi.org/10.1109/iros47612.2022.9982053",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/iros47612.2022.9982053",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4393918188",
+    "display_name": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+    "issn_l": "2153-0858",
+    "issn": [
+     "2153-0858"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "jufo-1",
+     "norway-1"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "2022 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+   "raw_type": "proceedings-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://arxiv.org/pdf/2203.01968",
+   "submittedVersion"
+  ],
+  [
+   "https://arxiv.org/pdf/2203.01968",
+   "版本待核"
+  ]
+ ],
+ "path": "papers/L-learning/L16_2022_kiemel_LearningTimeOptimizedPathTrackingWith_6860b6e7.pdf",
+ "sha256": "6860b6e786814a45f3faa7aa9e04d1ca68058a83a84628a09753368e9ce006fd",
+ "size": 5919887,
+ "pages": 8,
+ "downloaded": "2026-12-07T02:38:03+00:00",
+ "version": "arXiv",
+ "url": "https://arxiv.org/pdf/2203.01968",
+ "source": "https://arxiv.org/pdf/2203.01968"
+}

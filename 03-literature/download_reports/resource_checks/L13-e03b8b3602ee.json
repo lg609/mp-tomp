@@ -1,0 +1,18 @@
+{
+ "id": "L13",
+ "label": "作者 LMPC 示例",
+ "url": "https://github.com/urosolia/LMPC",
+ "checked": "2026-12-07T02:36:25+00:00",
+ "status": "远端提交已核",
+ "title": "",
+ "local": "",
+ "sha256": "",
+ "license": "",
+ "commit": "506a2c40c641bd34b333b1c2b9c5f067c2f9b0f7",
+ "version": "master",
+ "speaker": "",
+ "duration": "",
+ "date": "",
+ "summary": "",
+ "detail": "git ls-remote HEAD"
+}

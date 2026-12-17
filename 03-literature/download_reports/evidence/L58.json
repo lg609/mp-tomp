@@ -1,0 +1,304 @@
+{
+ "id": "L58",
+ "checked": "2026-12-07T02:47:43+00:00",
+ "events": [
+  [
+   "https://arxiv.org/pdf/1811.05890",
+   "OK"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=Data-enabled+predictive+control%3A+in+the+shallows+of+the+DeePC&rows=5",
+ "record": {
+  "title": [
+   "Data-Enabled Predictive Control: In the Shallows of the DeePC"
+  ],
+  "author": [
+   {
+    "given": "Jeremy",
+    "family": "Coulson",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "John",
+    "family": "Lygeros",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Florian",
+    "family": "Dorfler",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.23919/ecc.2019.8795639",
+  "published-print": {
+   "date-parts": [
+    [
+     2019,
+     6
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2019,
+     6
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     6
+    ]
+   ]
+  },
+  "container-title": [
+   "2019 18th European Control Conference (ECC)"
+  ],
+  "page": "307-312",
+  "type": "proceedings-article",
+  "publisher": "IEEE",
+  "URL": "https://doi.org/10.23919/ecc.2019.8795639",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/8778424/8795605/08795639.pdf?arnumber=8795639",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2900838060",
+  "title": "Data-Enabled Predictive Control: In the Shallows of the DeePC",
+  "publication_year": 2019,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5043432244",
+     "display_name": "Jeremy Coulson",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-0132-2346",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-0132-2346"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I35440088",
+      "display_name": "ETH Zurich",
+      "ror": "https://ror.org/05a28rw58",
+      "country_code": "CH",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I35440088"
+      ]
+     }
+    ],
+    "countries": [
+     "CH"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Jeremy Coulson",
+    "raw_affiliation_strings": [
+     "Department of Information Technology and Electrical Engineering, ETH Zürich, Switzerland",
+     "ETH Zurich, SWITZERLAND"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Information Technology and Electrical Engineering, ETH Zürich, Switzerland",
+      "institution_ids": [
+       "https://openalex.org/I35440088"
+      ]
+     },
+     {
+      "raw_affiliation_string": "ETH Zurich, SWITZERLAND",
+      "institution_ids": [
+       "https://openalex.org/I35440088"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5007359599",
+     "display_name": "John Lygeros",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-6159-1962",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-6159-1962"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I35440088",
+      "display_name": "ETH Zurich",
+      "ror": "https://ror.org/05a28rw58",
+      "country_code": "CH",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I35440088"
+      ]
+     }
+    ],
+    "countries": [
+     "CH"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "John Lygeros",
+    "raw_affiliation_strings": [
+     "Department of Information Technology and Electrical Engineering, ETH Zürich, Switzerland",
+     "ETH Zurich, SWITZERLAND"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Information Technology and Electrical Engineering, ETH Zürich, Switzerland",
+      "institution_ids": [
+       "https://openalex.org/I35440088"
+      ]
+     },
+     {
+      "raw_affiliation_string": "ETH Zurich, SWITZERLAND",
+      "institution_ids": [
+       "https://openalex.org/I35440088"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5091434894",
+     "display_name": "Florian Dörfler",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9649-5305",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9649-5305"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I35440088",
+      "display_name": "ETH Zurich",
+      "ror": "https://ror.org/05a28rw58",
+      "country_code": "CH",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I35440088"
+      ]
+     }
+    ],
+    "countries": [
+     "CH"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Florian Dorfler",
+    "raw_affiliation_strings": [
+     "Department of Information Technology and Electrical Engineering, ETH Zürich, Switzerland",
+     "ETH Zürich"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Information Technology and Electrical Engineering, ETH Zürich, Switzerland",
+      "institution_ids": [
+       "https://openalex.org/I35440088"
+      ]
+     },
+     {
+      "raw_affiliation_string": "ETH Zürich",
+      "institution_ids": [
+       "https://openalex.org/I35440088"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.23919/ecc.2019.8795639",
+   "doi": "https://doi.org/10.23919/ecc.2019.8795639",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.23919/ecc.2019.8795639",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4363608272",
+    "display_name": "European Control Conference (ECC)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "2019 18th European Control Conference (ECC)",
+   "raw_type": "proceedings-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://arxiv.org/pdf/1811.05890",
+   "submittedVersion"
+  ],
+  [
+   "https://arxiv.org/pdf/1811.05890",
+   "版本待核"
+  ]
+ ],
+ "path": "papers/L-learning/L58_2019_coulson_DataEnabledPredictiveControlInThe_ffd22c53.pdf",
+ "sha256": "ffd22c530525dd6c05606583346d2cec14c83a1853b97213baa80aef2f6ae99f",
+ "size": 1528220,
+ "pages": 8,
+ "downloaded": "2026-12-07T02:48:08+00:00",
+ "version": "arXiv",
+ "url": "https://arxiv.org/pdf/1811.05890",
+ "source": "https://arxiv.org/pdf/1811.05890"
+}

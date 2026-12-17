@@ -1,0 +1,26 @@
+{
+  "collected_date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "project": "arcs/TR",
+  "project_id": 602,
+  "method": "GET GitLab API; state=all; scope=all",
+  "keyword_unique": 826,
+  "keyword_plus_recent_unique": 917,
+  "reviewed_issues": 34,
+  "non_system_comments_read": 544,
+  "attachments_downloaded": false,
+  "limitations": [
+    "Keyword search is not a whole-project audit",
+    "Short Chinese query zero results are not absence evidence",
+    "Issue claims and linked datasets not independently validated"
+  ],
+  "sha256": {
+    "additional-details.json": "9108ce2eb1471ed8377836c2441ffaadf7b4c7ff318ad7fa03302f064925b572",
+    "issues-page-1.json": "3bf8b1b3c1879de1dad0a4bedbed690519be93416580bb99fa22b300cc0b93d1",
+    "issues-union.json": "fa9f19116d9dfd0c32bcce16f5a1f271f2eecd87c135d878b67b7538fb601be5",
+    "issues.json": "37e14bc7b95a3cbe14783a4f1dbecb9b6d8fad3124c8f286258d8fb085bbd371",
+    "search-results.json": "d1060e7ce017caf18c71ffa8f3737712c8b6978d3aad9846add8d782439cd1da",
+    "search-supplement.json": "2778edd4962b9811ced279840c20350320ffbaf2f2936c577b8175714128afd9",
+    "selected-details.json": "e2211b781091bec0f6aa4bf3eb4191844281c0c4d5e71e6377a845a2a801b5e5"
+  }
+}

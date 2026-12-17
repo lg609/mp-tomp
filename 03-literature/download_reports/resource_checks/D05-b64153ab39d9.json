@@ -1,0 +1,23 @@
+{
+ "id": "D05",
+ "label": "作者官方 TOPPRA 文档（教程）",
+ "url": "https://hungpham2511.github.io/toppra/",
+ "checked": "2026-12-07T02:32:31+00:00",
+ "status": "可访问",
+ "title": "toppra documentation",
+ "local": "",
+ "sha256": "",
+ "license": "",
+ "commit": "",
+ "version": "",
+ "speaker": "",
+ "duration": "",
+ "date": "",
+ "summary": "",
+ "detail": "https://hungpham2511.github.io/toppra/",
+ "outgoing": [
+  "https://github.com/hungpham2511/toppra/releases/",
+  "https://github.com/hungpham2511/toppra/issues",
+  "https://github.com/pradyunsg/furo"
+ ]
+}

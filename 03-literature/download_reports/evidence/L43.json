@@ -1,0 +1,310 @@
+{
+ "id": "L43",
+ "checked": "2026-12-07T02:46:39+00:00",
+ "events": [
+  [
+   "https://hal.science/hal-04799881/document",
+   "OK"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=A+generic+instrumental+variable+approach+for+industrial+robot+identification&rows=5",
+ "record": {
+  "title": [
+   "A Generic Instrumental Variable Approach for Industrial Robot Identification"
+  ],
+  "author": [
+   {
+    "given": "Alexandre",
+    "family": "Janot",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Pierre-Olivier",
+    "family": "Vandanjon",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Maxime",
+    "family": "Gautier",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/tcst.2013.2246163",
+  "published-print": {
+   "date-parts": [
+    [
+     2014,
+     1
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2014,
+     1
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2014,
+     1
+    ]
+   ]
+  },
+  "container-title": [
+   "IEEE Transactions on Control Systems Technology"
+  ],
+  "volume": "22",
+  "issue": "1",
+  "page": "132-145",
+  "type": "journal-article",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "URL": "https://doi.org/10.1109/tcst.2013.2246163",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/87/6687265/06472049.pdf?arnumber=6472049",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2026214335",
+  "title": "A Generic Instrumental Variable Approach for Industrial Robot Identification",
+  "publication_year": 2014,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5040559111",
+     "display_name": "Alexandre Janot",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1851-6454",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1851-6454"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Alexandre Janot",
+    "raw_affiliation_strings": [
+     "French Aerospace Laboratory, Toulouse Cedex, France",
+     "French Aerosp. Lab., Toulouse, France"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "French Aerospace Laboratory, Toulouse Cedex, France",
+      "institution_ids": []
+     },
+     {
+      "raw_affiliation_string": "French Aerosp. Lab., Toulouse, France",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5048763987",
+     "display_name": "Pierre‐Olivier Vandanjon",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1833-4669",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1833-4669"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4387153441",
+      "display_name": "Institut Français des Sciences et Technologies des Transports, de l'Aménagement et des Réseaux",
+      "ror": "https://ror.org/02xwvzv71",
+      "country_code": "FR",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I2800365227",
+       "https://openalex.org/I4210154111",
+       "https://openalex.org/I4387153441"
+      ]
+     }
+    ],
+    "countries": [
+     "FR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Pierre-Olivier Vandanjon",
+    "raw_affiliation_strings": [
+     "IFSTTAR, LUNAM University, Bouguenais, France",
+     "Ifsttar, LUNAM Univ., Bouguenais, France"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "IFSTTAR, LUNAM University, Bouguenais, France",
+      "institution_ids": [
+       "https://openalex.org/I4387153441"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Ifsttar, LUNAM Univ., Bouguenais, France",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5101665387",
+     "display_name": "Maxime Gautier",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3927-0054",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3927-0054"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4405260337",
+      "display_name": "Université de Nantes",
+      "ror": "https://ror.org/03kjmz544",
+      "country_code": "FR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4405260337",
+       "https://openalex.org/I97188460"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I97188460",
+      "display_name": "Nantes Université",
+      "ror": "https://ror.org/03gnr7b55",
+      "country_code": "FR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I97188460"
+      ]
+     }
+    ],
+    "countries": [
+     "FR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Maxime Gautier",
+    "raw_affiliation_strings": [
+     "University of Nantes, Nantes Cedex, France",
+     "University of Nantes, NANTES, France;"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Nantes, Nantes Cedex, France",
+      "institution_ids": [
+       "https://openalex.org/I4405260337",
+       "https://openalex.org/I97188460"
+      ]
+     },
+     {
+      "raw_affiliation_string": "University of Nantes, NANTES, France;",
+      "institution_ids": [
+       "https://openalex.org/I4405260337",
+       "https://openalex.org/I97188460"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/tcst.2013.2246163",
+   "doi": "https://doi.org/10.1109/tcst.2013.2246163",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/tcst.2013.2246163",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S133363738",
+    "display_name": "IEEE Transactions on Control Systems Technology",
+    "issn_l": "1063-6536",
+    "issn": [
+     "1063-6536",
+     "1558-0865",
+     "2374-0159"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "jufo-2",
+     "norway-2",
+     "poland-140",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE Transactions on Control Systems Technology",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://hal.science/hal-04799881/document",
+   "submittedVersion"
+  ]
+ ],
+ "path": "papers/L-learning/L43_2014_janot_AGenericInstrumentalVariableApproachFor_733a8832.pdf",
+ "sha256": "733a8832579d360fa5e2ab9c29b8e3f56b9af324a3be56ecf73e28adcbf9b251",
+ "size": 429271,
+ "pages": 30,
+ "downloaded": "2026-12-07T02:47:24+00:00",
+ "version": "submittedVersion",
+ "url": "https://hal.science/hal-04799881/document",
+ "source": "https://hal.science/hal-04799881/document"
+}

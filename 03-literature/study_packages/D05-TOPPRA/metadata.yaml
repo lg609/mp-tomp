@@ -1,0 +1,152 @@
+record:
+  id: handoff-v1.1-D05
+  title: A New Approach to Time-Optimal Path Parameterization Based on Reachability
+    Analysis
+  author: Hung Pham; Quang-Cuong Pham
+  year: '2018'
+  doi: 10.1109/tro.2018.2819195
+  source_file: 03-literature/pending/canonical_candidates.csv
+  chapter: '3'
+  verified: 著录交叉核对，引用前核原文
+  notes: Crossref题名匹配，待人工与全文核验；全文未审读
+  original_record: '{"id": "handoff-v1.1-D05", "title": "A New Approach to Time-Optimal
+    Path Parameterization Based on Reachability Analysis", "author": "Hung Pham; Quang-Cuong
+    Pham", "year": "2018", "doi": "10.1109/tro.2018.2819195", "source_file": "03-literature/pending/canonical_candidates.csv",
+    "chapter": "3", "verified": "待核验，禁直接作为正式引文", "notes": "Crossref题名匹配，待人工与全文核验；全文未审读"}'
+  ref_id: D05
+  priority: P0
+  topic: 动力学
+  section: 第三章 3.3.4 / 3.4.2 / 3.4.5
+  plan_title: A New Approach to Time-Optimal Path Parameterization Based on Reachability
+    Analysis
+  plan_link: https://arxiv.org/abs/1707.07239
+  week: '1'
+  deliverable: 按PPT完成推导、边界、对照矩阵及复现任务
+  resources: https://personal.ntu.edu.sg/cuong/docs/thesis-Hung.pdf | https://hungpham2511.github.io/
+    | https://www.youtube.com/watch?v=o-p1EmpLIV8 | https://hungpham2511.github.io/toppra/
+    | https://github.com/hungpham2511/toppra
+  code: https://github.com/hungpham2511/toppra
+  reading_status: 待阅读
+  fulltext_review: 未登记
+  cited: 未登记
+  venue: IEEE Transactions on Robotics
+  publisher_url: https://doi.org/10.1109/tro.2018.2819195
+  metadata_status: 著录交叉核对
+  bib_key: MPTOMPD05
+  download_status: 已获取
+  oa_url: https://arxiv.org/pdf/1707.07239
+  pdf_path: papers/D-dynamics/D05_2018_pham_ANewApproachToTimeOptimal_d6042acf.pdf
+  pdf_version: arXiv
+  source_type: arxiv.org
+  sha256: d6042acfbd010cd6542f3951afc9ba3c4862bfb062b365bd82302ef72395be3a
+  bytes: 723356
+  downloaded: '2026-12-07T02:29:38+00:00'
+  failure: ''
+  next_step: 核版本、逐式精读并登记引用
+  note_path: study_packages/D05-TOPPRA/reading_note.md
+  evidence: download_reports/evidence/D05.json
+  package: study_packages/D05-TOPPRA/README.md
+  metadata_basis: Crossref + OpenAlex
+  online_year: ''
+  access_checked: '2026-12-07T02:29:22+00:00'
+  file_status: 可打开并逐页渲染
+resources:
+- id: D05
+  label: 作者学位论文，第三章
+  url: https://personal.ntu.edu.sg/cuong/docs/thesis-Hung.pdf
+  checked: '2026-12-07T02:33:07+00:00'
+  status: 本地已有，远程待核
+  title: 'TIME-OPTIMAL MOTION PLANNING AND CONTROL
+
+    PHAM TIEN HUNG
+
+    SCHOOL OF MECHANICAL AND AEROSPACE ENGINEERING
+
+    2019
+
+    '
+  local: TIME-OPTIMAL MOTION PLANNING AND CONTROL-thesis-Hung.pdf
+  sha256: 7349760385fb7178843704029ebf5ad82ec21500d3377aac920e44a21ceeaaf2
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: ''
+  kind: 学位论文
+  origin: 作者或团队相关，归属见说明
+- id: D05
+  label: 作者主页
+  url: https://hungpham2511.github.io/
+  checked: '2026-12-07T02:33:07+00:00'
+  status: 404，改用 TOPPRA 文档
+  title: ''
+  local: ''
+  sha256: ''
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: 'HTTP Error 404: Not Found'
+  kind: 其他
+  origin: 作者或团队相关，归属见说明
+- id: D05
+  label: 相关 D14 ICRA 2018 Spotlight 视频（非本篇报告）
+  url: https://www.youtube.com/watch?v=o-p1EmpLIV8
+  checked: '2026-12-07T02:32:31+00:00'
+  status: 平台题名与日期已核
+  title: Time-Optimal Path Tracking via Reachability Analysis
+  local: ''
+  sha256: ''
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: '2018-05-16'
+  summary: ICRA 2018 Spotlight，对应 D14，仅供 D05 延伸阅读。
+  detail: https://www.youtube.com/watch
+  channel: ICRA 2018
+  kind: 视频
+  origin: 作者或团队相关，归属见说明
+- id: D05
+  label: 作者官方 TOPPRA 文档（教程）
+  url: https://hungpham2511.github.io/toppra/
+  checked: '2026-12-07T02:32:31+00:00'
+  status: 可访问
+  title: toppra documentation
+  local: ''
+  sha256: ''
+  license: ''
+  commit: ''
+  version: ''
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: https://hungpham2511.github.io/toppra/
+  kind: 其他
+  origin: 作者或团队相关，归属见说明
+- id: D05
+  label: 官方 Python/C++ 代码
+  url: https://github.com/hungpham2511/toppra
+  checked: '2026-12-07T02:36:08+00:00'
+  status: 远端提交已核
+  title: ''
+  local: study_packages/D05-TOPPRA/code/D05_toppra_8a2a9252e4.zip
+  sha256: d488a139d93cef16a40335e4ef0b5b4f29e9d9703025912c9cbd86255224bc5f
+  license: MIT
+  commit: 8a2a9252e42089f1082d8d5d69b9852f32d0b338
+  version: develop
+  speaker: ''
+  duration: ''
+  date: ''
+  summary: ''
+  detail: git ls-remote HEAD
+  kind: 代码
+  origin: 作者或团队相关，归属见说明

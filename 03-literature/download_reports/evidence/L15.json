@@ -1,0 +1,295 @@
+{
+ "id": "L15",
+ "checked": "2026-12-07T02:31:19+00:00",
+ "events": [
+  [
+   "https://arxiv.org/pdf/1812.05506",
+   "OK"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "A predictive safety filter for learning-based control of constrained nonlinear dynamical systems"
+  ],
+  "author": [
+   {
+    "given": "Kim Peter",
+    "family": "Wabersich",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Melanie N.",
+    "family": "Zeilinger",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1016/j.automatica.2021.109597",
+  "published-print": {
+   "date-parts": [
+    [
+     2021,
+     7
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2021,
+     7
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     7
+    ]
+   ]
+  },
+  "container-title": [
+   "Automatica"
+  ],
+  "volume": "129",
+  "page": "109597",
+  "article-number": "109597",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "URL": "https://doi.org/10.1016/j.automatica.2021.109597",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0005109821001175?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0005109821001175?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W3132777934",
+  "title": "A predictive safety filter for learning-based control of constrained nonlinear dynamical systems",
+  "publication_year": 2021,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5033920913",
+     "display_name": "Kim P. Wabersich",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-8554-1484",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-8554-1484"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I35440088",
+      "display_name": "ETH Zurich",
+      "ror": "https://ror.org/05a28rw58",
+      "country_code": "CH",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I35440088"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4405256045",
+      "display_name": "Institute for Dynamic Systems and Control",
+      "ror": "https://ror.org/03pzc2n68",
+      "country_code": "CH",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I35440088",
+       "https://openalex.org/I4405256045"
+      ]
+     }
+    ],
+    "countries": [
+     "CH"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Kim Peter Wabersich",
+    "raw_affiliation_strings": [
+     "Institute for Dynamic Systems and Control, ETH Zurich, Zurich, Switzerland",
+     "ETH Zürich"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute for Dynamic Systems and Control, ETH Zurich, Zurich, Switzerland",
+      "institution_ids": [
+       "https://openalex.org/I35440088",
+       "https://openalex.org/I4405256045"
+      ]
+     },
+     {
+      "raw_affiliation_string": "ETH Zürich",
+      "institution_ids": [
+       "https://openalex.org/I35440088"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5037513714",
+     "display_name": "Melanie N. Zeilinger",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-4570-7571",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-4570-7571"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I35440088",
+      "display_name": "ETH Zurich",
+      "ror": "https://ror.org/05a28rw58",
+      "country_code": "CH",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I35440088"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4405256045",
+      "display_name": "Institute for Dynamic Systems and Control",
+      "ror": "https://ror.org/03pzc2n68",
+      "country_code": "CH",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I35440088",
+       "https://openalex.org/I4405256045"
+      ]
+     }
+    ],
+    "countries": [
+     "CH"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Melanie N. Zeilinger",
+    "raw_affiliation_strings": [
+     "Institute for Dynamic Systems and Control, ETH Zurich, Zurich, Switzerland",
+     "ETH Zürich"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute for Dynamic Systems and Control, ETH Zurich, Zurich, Switzerland",
+      "institution_ids": [
+       "https://openalex.org/I35440088",
+       "https://openalex.org/I4405256045"
+      ]
+     },
+     {
+      "raw_affiliation_string": "ETH Zürich",
+      "institution_ids": [
+       "https://openalex.org/I35440088"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1016/j.automatica.2021.109597",
+   "doi": "https://doi.org/10.1016/j.automatica.2021.109597",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1016/j.automatica.2021.109597",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S51360982",
+    "display_name": "Automatica",
+    "issn_l": "0005-1098",
+    "issn": [
+     "0005-1098",
+     "1873-2836"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-a",
+     "jufo-3",
+     "ki-jl-1",
+     "norway-2",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Automatica",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://arxiv.org/pdf/1812.05506",
+   "submittedVersion"
+  ],
+  [
+   "https://arxiv.org/pdf/1812.05506",
+   "版本待核"
+  ],
+  [
+   "https://arxiv.org/pdf/1812.05506",
+   "版本待核"
+  ]
+ ],
+ "path": "papers/L-learning/L15_2021_wabersich_APredictiveSafetyFilterForLearning_f1604802.pdf",
+ "sha256": "f1604802bf91f0eb672ca04b7772eee536dfccebd4a42072456130ba74fe8f52",
+ "size": 3500753,
+ "pages": 17,
+ "downloaded": "2026-12-07T02:32:11+00:00",
+ "version": "arXiv",
+ "url": "https://arxiv.org/pdf/1812.05506",
+ "source": "https://arxiv.org/pdf/1812.05506"
+}

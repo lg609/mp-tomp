@@ -1,0 +1,563 @@
+{
+ "id": "D06",
+ "checked": "2026-12-07T02:32:11+00:00",
+ "events": [
+  [
+   "https://lirias.kuleuven.be/retrieve/1985ba6a-a5b2-4ca5-9a1e-d9cd746e6cd1",
+   "OK"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Time-Optimal Path Following for Robots With Convex–Concave Constraints Using Sequential Convex Programming"
+  ],
+  "author": [
+   {
+    "given": "Frederik",
+    "family": "Debrouwere",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Wannes",
+    "family": "Van Loock",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Goele",
+    "family": "Pipeleers",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Quoc Tran",
+    "family": "Dinh",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Moritz",
+    "family": "Diehl",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Joris",
+    "family": "De Schutter",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jan",
+    "family": "Swevers",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/tro.2013.2277565",
+  "published-print": {
+   "date-parts": [
+    [
+     2013,
+     12
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2013,
+     12
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2013,
+     12
+    ]
+   ]
+  },
+  "container-title": [
+   "IEEE Transactions on Robotics"
+  ],
+  "volume": "29",
+  "issue": "6",
+  "page": "1485-1495",
+  "type": "journal-article",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "URL": "https://doi.org/10.1109/tro.2013.2277565",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/8860/6670312/06634254.pdf?arnumber=6634254",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2005996430",
+  "title": "Time-Optimal Path Following for Robots With Convex–Concave Constraints Using Sequential Convex Programming",
+  "publication_year": 2013,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5070892469",
+     "display_name": "Frederik Debrouwere",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-8214-4977",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-8214-4977"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I99464096",
+      "display_name": "KU Leuven",
+      "ror": "https://ror.org/05f950310",
+      "country_code": "BE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I99464096"
+      ]
+     }
+    ],
+    "countries": [
+     "BE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Frederik Debrouwere",
+    "raw_affiliation_strings": [
+     "Department of Mechanical Engineering, Machine Design and Automation, KU Leuven, Heverlee, Belgium",
+     "Dept. of Mech. Eng., KU Leuven, Heverlee, Belgium"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mechanical Engineering, Machine Design and Automation, KU Leuven, Heverlee, Belgium",
+      "institution_ids": [
+       "https://openalex.org/I99464096"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Dept. of Mech. Eng., KU Leuven, Heverlee, Belgium",
+      "institution_ids": [
+       "https://openalex.org/I99464096"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5038994249",
+     "display_name": "Wannes Van Loock",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I99464096",
+      "display_name": "KU Leuven",
+      "ror": "https://ror.org/05f950310",
+      "country_code": "BE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I99464096"
+      ]
+     }
+    ],
+    "countries": [
+     "BE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Wannes Van Loock",
+    "raw_affiliation_strings": [
+     "Department of Mechanical Engineering, Machine Design and Automation, KU Leuven, Heverlee, Belgium",
+     "Dept. of Mech. Eng., KU Leuven, Heverlee, Belgium"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mechanical Engineering, Machine Design and Automation, KU Leuven, Heverlee, Belgium",
+      "institution_ids": [
+       "https://openalex.org/I99464096"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Dept. of Mech. Eng., KU Leuven, Heverlee, Belgium",
+      "institution_ids": [
+       "https://openalex.org/I99464096"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5061080337",
+     "display_name": "Goele Pipeleers",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1849-809X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1849-809X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I99464096",
+      "display_name": "KU Leuven",
+      "ror": "https://ror.org/05f950310",
+      "country_code": "BE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I99464096"
+      ]
+     }
+    ],
+    "countries": [
+     "BE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Goele Pipeleers",
+    "raw_affiliation_strings": [
+     "Department of Mechanical Engineering, Machine Design and Automation, KU Leuven, Heverlee, Belgium",
+     "Dept. of Mech. Eng., KU Leuven, Heverlee, Belgium"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mechanical Engineering, Machine Design and Automation, KU Leuven, Heverlee, Belgium",
+      "institution_ids": [
+       "https://openalex.org/I99464096"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Dept. of Mech. Eng., KU Leuven, Heverlee, Belgium",
+      "institution_ids": [
+       "https://openalex.org/I99464096"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5056282016",
+     "display_name": "Quoc Tran-Dinh",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-1077-2579",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-1077-2579",
+      "https://orcid.org/0000-0002-5866-0787"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I5124864",
+      "display_name": "École Polytechnique Fédérale de Lausanne",
+      "ror": "https://ror.org/02s376052",
+      "country_code": "CH",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I2799323385",
+       "https://openalex.org/I5124864"
+      ]
+     }
+    ],
+    "countries": [
+     "CH"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Quoc Tran Dinh",
+    "raw_affiliation_strings": [
+     "Ecole Polytechnique Federale de Lausanne, Laboratory for Information and Inference System, Lausanne, CH, Switzerland",
+     "Lab. for Inf. & Inference Syst., Ecole Polytech. Fed. de Lausanne, Lausanne, Switzerland"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Ecole Polytechnique Federale de Lausanne, Laboratory for Information and Inference System, Lausanne, CH, Switzerland",
+      "institution_ids": [
+       "https://openalex.org/I5124864"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Lab. for Inf. & Inference Syst., Ecole Polytech. Fed. de Lausanne, Lausanne, Switzerland",
+      "institution_ids": [
+       "https://openalex.org/I5124864"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5057375078",
+     "display_name": "Moritz Diehl",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-6556-8252",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-6556-8252"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I99464096",
+      "display_name": "KU Leuven",
+      "ror": "https://ror.org/05f950310",
+      "country_code": "BE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I99464096"
+      ]
+     }
+    ],
+    "countries": [
+     "BE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Moritz Diehl",
+    "raw_affiliation_strings": [
+     "Department of Electrical Engineering, KU Leuven, Heverlee, Belgium",
+     "Dept. of Electr. Eng., KU Leuven, Heverlee, Belgium"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electrical Engineering, KU Leuven, Heverlee, Belgium",
+      "institution_ids": [
+       "https://openalex.org/I99464096"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Dept. of Electr. Eng., KU Leuven, Heverlee, Belgium",
+      "institution_ids": [
+       "https://openalex.org/I99464096"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5006282526",
+     "display_name": "Joris De Schutter",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9619-5815",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9619-5815"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I99464096",
+      "display_name": "KU Leuven",
+      "ror": "https://ror.org/05f950310",
+      "country_code": "BE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I99464096"
+      ]
+     }
+    ],
+    "countries": [
+     "BE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Joris De Schutter",
+    "raw_affiliation_strings": [
+     "Department of Mechanical Engineering, Machine Design and Automation, KU Leuven, Heverlee, Belgium",
+     "Dept. of Mech. Eng., KU Leuven, Heverlee, Belgium"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mechanical Engineering, Machine Design and Automation, KU Leuven, Heverlee, Belgium",
+      "institution_ids": [
+       "https://openalex.org/I99464096"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Dept. of Mech. Eng., KU Leuven, Heverlee, Belgium",
+      "institution_ids": [
+       "https://openalex.org/I99464096"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5021674650",
+     "display_name": "Jan Swevers",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2034-5519",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2034-5519"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I99464096",
+      "display_name": "KU Leuven",
+      "ror": "https://ror.org/05f950310",
+      "country_code": "BE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I99464096"
+      ]
+     }
+    ],
+    "countries": [
+     "BE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Jan Swevers",
+    "raw_affiliation_strings": [
+     "Department of Mechanical Engineering, Machine Design and Automation, KU Leuven, Heverlee, Belgium",
+     "Dept. of Mech. Eng., KU Leuven, Heverlee, Belgium"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mechanical Engineering, Machine Design and Automation, KU Leuven, Heverlee, Belgium",
+      "institution_ids": [
+       "https://openalex.org/I99464096"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Dept. of Mech. Eng., KU Leuven, Heverlee, Belgium",
+      "institution_ids": [
+       "https://openalex.org/I99464096"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/tro.2013.2277565",
+   "doi": "https://doi.org/10.1109/tro.2013.2277565",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/tro.2013.2277565",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S144620930",
+    "display_name": "IEEE Transactions on Robotics",
+    "issn_l": "1552-3098",
+    "issn": [
+     "1552-3098",
+     "1546-1904",
+     "1941-0468"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "ccf-b",
+     "cwts-core",
+     "dongbi-a",
+     "jufo-3",
+     "norway-2",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE Transactions on Robotics",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://lirias.kuleuven.be/retrieve/1985ba6a-a5b2-4ca5-9a1e-d9cd746e6cd1",
+   "publishedVersion"
+  ]
+ ],
+ "path": "papers/D-dynamics/D06_2013_debrouwere_TimeOptimalPathFollowingForRobots_1e0a0a4e.pdf",
+ "sha256": "1e0a0a4ef712a8f736372a3d0ef558d89a961946797ec229de3d22dfcda246a9",
+ "size": 8426534,
+ "pages": 12,
+ "downloaded": "2026-12-07T02:33:11+00:00",
+ "version": "publishedVersion",
+ "url": "https://lirias.kuleuven.be/retrieve/1985ba6a-a5b2-4ca5-9a1e-d9cd746e6cd1",
+ "source": "https://lirias.kuleuven.be/retrieve/1985ba6a-a5b2-4ca5-9a1e-d9cd746e6cd1"
+}

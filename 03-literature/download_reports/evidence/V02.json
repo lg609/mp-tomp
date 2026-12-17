@@ -1,0 +1,209 @@
+{
+ "id": "V02",
+ "checked": "2026-12-07T02:33:18+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1007/s12541-009-0084-2",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Command shaping for flexible systems: A review of the first 50 years"
+  ],
+  "author": [
+   {
+    "given": "William",
+    "family": "Singhose",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1007/s12541-009-0084-2",
+  "published-print": {
+   "date-parts": [
+    [
+     2009,
+     10
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2009,
+     10,
+     1
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2009,
+     10
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2009,
+     10
+    ]
+   ]
+  },
+  "container-title": [
+   "International Journal of Precision Engineering and Manufacturing"
+  ],
+  "volume": "10",
+  "issue": "4",
+  "page": "153-168",
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC",
+  "URL": "https://doi.org/10.1007/s12541-009-0084-2",
+  "link": [
+   {
+    "URL": "http://link.springer.com/content/pdf/10.1007/s12541-009-0084-2.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "http://link.springer.com/article/10.1007/s12541-009-0084-2/fulltext.html",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "http://link.springer.com/content/pdf/10.1007/s12541-009-0084-2",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   },
+   {
+    "URL": "http://link.springer.com/content/pdf/10.1007/s12541-009-0084-2.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2085448794",
+  "title": "Command shaping for flexible systems: A review of the first 50 years",
+  "publication_year": 2009,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5069918633",
+     "display_name": "William Singhose",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-8419-7220",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-8419-7220"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I130701444",
+      "display_name": "Georgia Institute of Technology",
+      "ror": "https://ror.org/01zkghx44",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "William Singhose",
+    "raw_affiliation_strings": [
+     "Woodruff School of Mechanical Engineering, Georgia Institute of Technology, Atlanta, Georgia, 30332, USA",
+     "Woodruff School of Mechanical Engineering, Georgia Institute of Technology, Atlanta, USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Woodruff School of Mechanical Engineering, Georgia Institute of Technology, Atlanta, Georgia, 30332, USA",
+      "institution_ids": [
+       "https://openalex.org/I130701444"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Woodruff School of Mechanical Engineering, Georgia Institute of Technology, Atlanta, USA",
+      "institution_ids": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1007/s12541-009-0084-2",
+   "doi": "https://doi.org/10.1007/s12541-009-0084-2",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1007/s12541-009-0084-2",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S130039360",
+    "display_name": "International Journal of Precision Engineering and Manufacturing",
+    "issn_l": "1229-8557",
+    "issn": [
+     "1229-8557",
+     "2005-4602",
+     "2234-7593"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-d",
+     "jufo-1",
+     "kci-registered",
+     "poland-70",
+     "russia-white-list-2"
+    ],
+    "host_organization": "https://openalex.org/P4310319900",
+    "host_organization_name": "Springer Science+Business Media",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319900",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Springer Science+Business Media",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "International Journal of Precision Engineering and Manufacturing",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

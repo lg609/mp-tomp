@@ -1,0 +1,83 @@
+{
+ "id": "E18",
+ "checked": "2026-12-07T02:50:58+00:00",
+ "events": [
+  [
+   "Crossref",
+   "题名或著录不确定，停止自动映射"
+  ],
+  [
+   "https://api.openalex.org/works/https://doi.org/10.13973/j.cnki.robot.200489",
+   "HTTP Error 404: Not Found"
+  ],
+  [
+   "https://robot.sia.cn/en/article/doi/10.13973/j.cnki.robot.200489",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "https://doi.org/10.13973/j.cnki.robot.200489",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "https://robot.sia.cn/en/article/pdf/preview/10.13973/j.cnki.robot.200489.pdf",
+   "OK"
+  ]
+ ],
+ "start": 1,
+ "search": "https://api.crossref.org/works?query.title=Energy+Saving+Trajectory+Planning+for+Industrial+Robot+in+Manufacturing+Environment&rows=5",
+ "record": {
+  "title": [
+   "Energy Saving Trajectory Planning for Industrial Robot in Manufacturing Environment"
+  ],
+  "author": [
+   {
+    "given": "Junyu",
+    "family": "Zhao"
+   },
+   {
+    "given": "Ping",
+    "family": "Zhang"
+   },
+   {
+    "given": "Fang",
+    "family": "Li"
+   },
+   {
+    "given": "Xinye",
+    "family": "Chen"
+   }
+  ],
+  "DOI": "10.13973/j.cnki.robot.200489",
+  "published": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": [
+   "Robot"
+  ],
+  "volume": "43",
+  "issue": "6",
+  "page": "653-663",
+  "type": "journal-article",
+  "URL": "https://robot.sia.cn/en/article/doi/10.13973/j.cnki.robot.200489"
+ },
+ "score": 1.0,
+ "manual": "https://robot.sia.cn/en/article/doi/10.13973/j.cnki.robot.200489",
+ "oa_candidates": [
+  [
+   "https://robot.sia.cn/en/article/doi/10.13973/j.cnki.robot.200489",
+   "版本待核"
+  ]
+ ],
+ "path": "papers/E-electromechanical/E18_2021_zhao_EnergySavingTrajectoryPlanningForIndustrial_5e6cc9f3.pdf",
+ "sha256": "5e6cc9f3fdf034c3808dfeb62a3a11e9a88c653d084c9d193dfe664e48321edc",
+ "size": 3303296,
+ "pages": 11,
+ "downloaded": "2026-12-07T02:51:29+00:00",
+ "version": "版本待核",
+ "url": "https://robot.sia.cn/en/article/pdf/preview/10.13973/j.cnki.robot.200489.pdf",
+ "source": "https://robot.sia.cn/en/article/pdf/preview/10.13973/j.cnki.robot.200489.pdf"
+}

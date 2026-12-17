@@ -1,0 +1,359 @@
+{
+ "id": "V21",
+ "checked": "2026-12-07T02:40:52+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1016/j.isatra.2014.05.023",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=Finite+element+based+model+predictive+control+for+active+vibration+suppression+of+a+one-link+flexible+manipulator&rows=5",
+ "record": {
+  "title": [
+   "Finite element based model predictive control for active vibration suppression of a one-link flexible manipulator"
+  ],
+  "author": [
+   {
+    "given": "Rickey",
+    "family": "Dubay",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Marwan",
+    "family": "Hassan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Chunying",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Meaghan",
+    "family": "Charest",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1016/j.isatra.2014.05.023",
+  "published-print": {
+   "date-parts": [
+    [
+     2014,
+     9
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2014,
+     9
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2014,
+     9
+    ]
+   ]
+  },
+  "container-title": [
+   "ISA Transactions"
+  ],
+  "volume": "53",
+  "issue": "5",
+  "page": "1609-1619",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "URL": "https://doi.org/10.1016/j.isatra.2014.05.023",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0019057814001128?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0019057814001128?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W1977592222",
+  "title": "Finite element based model predictive control for active vibration suppression of a one-link flexible manipulator",
+  "publication_year": 2014,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5048290919",
+     "display_name": "Rickey Dubay",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4132-6483",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4132-6483"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I106938459",
+      "display_name": "University of New Brunswick",
+      "ror": "https://ror.org/05nkf0n29",
+      "country_code": "CA",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I106938459"
+      ]
+     }
+    ],
+    "countries": [
+     "CA"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Rickey Dubay",
+    "raw_affiliation_strings": [
+     "Department of Mechanical Engineering, 15 Dineen Drive, P.O. Box 4400, University of New Brunswick, Fredericton, NB, Canada E3B5A3. Electronic address: dubayr@unb.ca",
+     "Department of Mechanical Engineering, 15 Dineen Drive, P.O. Box 4400, University of New Brunswick, Fredericton, NB, Canada E3B5A3"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mechanical Engineering, 15 Dineen Drive, P.O. Box 4400, University of New Brunswick, Fredericton, NB, Canada E3B5A3. Electronic address: dubayr@unb.ca",
+      "institution_ids": [
+       "https://openalex.org/I106938459"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Department of Mechanical Engineering, 15 Dineen Drive, P.O. Box 4400, University of New Brunswick, Fredericton, NB, Canada E3B5A3",
+      "institution_ids": [
+       "https://openalex.org/I106938459"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5036272522",
+     "display_name": "Marwan A. Hassan",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-3256-1307",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-3256-1307"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I79817857",
+      "display_name": "University of Guelph",
+      "ror": "https://ror.org/01r7awg59",
+      "country_code": "CA",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I79817857"
+      ]
+     }
+    ],
+    "countries": [
+     "CA"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Marwan Hassan",
+    "raw_affiliation_strings": [
+     "School of Engineering, University of Guelph, Guelph, Ontario, Canada N1G 2W1",
+     "School of Engineering, Univ. of Guelph, Guelph, Ontario, Canada, N1G 2W1"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Engineering, University of Guelph, Guelph, Ontario, Canada N1G 2W1",
+      "institution_ids": [
+       "https://openalex.org/I79817857"
+      ]
+     },
+     {
+      "raw_affiliation_string": "School of Engineering, Univ. of Guelph, Guelph, Ontario, Canada, N1G 2W1",
+      "institution_ids": [
+       "https://openalex.org/I79817857"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5107143448",
+     "display_name": "Chunying Li",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-8795-9200",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-8795-9200"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I106938459",
+      "display_name": "University of New Brunswick",
+      "ror": "https://ror.org/05nkf0n29",
+      "country_code": "CA",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I106938459"
+      ]
+     }
+    ],
+    "countries": [
+     "CA"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Chunying Li",
+    "raw_affiliation_strings": [
+     "Department of Mechanical Engineering, 15 Dineen Drive, P.O. Box 4400, University of New Brunswick, Fredericton, NB, Canada E3B5A3"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mechanical Engineering, 15 Dineen Drive, P.O. Box 4400, University of New Brunswick, Fredericton, NB, Canada E3B5A3",
+      "institution_ids": [
+       "https://openalex.org/I106938459"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5058444970",
+     "display_name": "Meaghan Charest-Finn",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1034-6796",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1034-6796"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I106938459",
+      "display_name": "University of New Brunswick",
+      "ror": "https://ror.org/05nkf0n29",
+      "country_code": "CA",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I106938459"
+      ]
+     }
+    ],
+    "countries": [
+     "CA"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Meaghan Charest",
+    "raw_affiliation_strings": [
+     "Department of Mechanical Engineering, 15 Dineen Drive, P.O. Box 4400, University of New Brunswick, Fredericton, NB, Canada E3B5A3"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mechanical Engineering, 15 Dineen Drive, P.O. Box 4400, University of New Brunswick, Fredericton, NB, Canada E3B5A3",
+      "institution_ids": [
+       "https://openalex.org/I106938459"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1016/j.isatra.2014.05.023",
+   "doi": "https://doi.org/10.1016/j.isatra.2014.05.023",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1016/j.isatra.2014.05.023",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S89543202",
+    "display_name": "ISA Transactions",
+    "issn_l": "0019-0578",
+    "issn": [
+     "0019-0578",
+     "1879-2022"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-a",
+     "jufo-2",
+     "medline",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "ISA Transactions",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

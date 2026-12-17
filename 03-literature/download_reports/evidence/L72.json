@@ -1,0 +1,238 @@
+{
+ "id": "L72",
+ "checked": "2026-12-07T02:48:44+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1016/j.jprocont.2015.12.006",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=Robust+discrete-time+set-based+adaptive+predictive+control+for+nonlinear+systems&rows=5",
+ "record": {
+  "title": [
+   "Robust discrete-time set-based adaptive predictive control for nonlinear systems"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-5818-5760",
+    "authenticated-orcid": false,
+    "given": "Guilherme A.A.",
+    "family": "Gonçalves",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-4660-7978",
+    "authenticated-orcid": false,
+    "given": "Martin",
+    "family": "Guay",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1016/j.jprocont.2015.12.006",
+  "published-print": {
+   "date-parts": [
+    [
+     2016,
+     3
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2016,
+     3
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2016,
+     3
+    ]
+   ]
+  },
+  "container-title": [
+   "Journal of Process Control"
+  ],
+  "volume": "39",
+  "page": "111-122",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "URL": "https://doi.org/10.1016/j.jprocont.2015.12.006",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0959152415002401?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0959152415002401?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2251588794",
+  "title": "Robust discrete-time set-based adaptive predictive control for nonlinear systems",
+  "publication_year": 2016,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5014003462",
+     "display_name": "Guilherme Gonçalves",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-5818-5760",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-5818-5760"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I122140584",
+      "display_name": "Universidade Federal do Rio de Janeiro",
+      "ror": "https://ror.org/03490as77",
+      "country_code": "BR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I122140584"
+      ]
+     }
+    ],
+    "countries": [
+     "BR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Guilherme A.A. Gonçalves",
+    "raw_affiliation_strings": [
+     "Chemical Engineering Program – COPPE – Universidade Federal do Rio de Janeiro, Rio de Janeiro 21941-972, Brazil"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-5818-5760",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Chemical Engineering Program – COPPE – Universidade Federal do Rio de Janeiro, Rio de Janeiro 21941-972, Brazil",
+      "institution_ids": [
+       "https://openalex.org/I122140584"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5045503070",
+     "display_name": "Martin Guay",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-4660-7978",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-4660-7978"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I204722609",
+      "display_name": "Queen's University",
+      "ror": "https://ror.org/02y72wh86",
+      "country_code": "CA",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I204722609"
+      ]
+     }
+    ],
+    "countries": [
+     "CA"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Martin Guay",
+    "raw_affiliation_strings": [
+     "Department of Chemical Engineering, Queen's University, Kingston, Ontario, Canada K7L 3N6"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-4660-7978",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Chemical Engineering, Queen's University, Kingston, Ontario, Canada K7L 3N6",
+      "institution_ids": [
+       "https://openalex.org/I204722609"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1016/j.jprocont.2015.12.006",
+   "doi": "https://doi.org/10.1016/j.jprocont.2015.12.006",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1016/j.jprocont.2015.12.006",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S96000363",
+    "display_name": "Journal of Process Control",
+    "issn_l": "0959-1524",
+    "issn": [
+     "0959-1524",
+     "1873-2771"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-b",
+     "jufo-2",
+     "norway-2",
+     "poland-140",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of Process Control",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

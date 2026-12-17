@@ -1,0 +1,286 @@
+{
+ "id": "E17",
+ "checked": "2026-12-07T02:44:16+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1016/j.compeleceng.2021.107296",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Adaptive negative impedance strategy for stability improvement in DC microgrid with constant power loads"
+  ],
+  "author": [
+   {
+    "given": "Ramesh",
+    "family": "Kumar",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rahul",
+    "family": "Sharma",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ashwani",
+    "family": "Kumar",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1016/j.compeleceng.2021.107296",
+  "published-print": {
+   "date-parts": [
+    [
+     2021,
+     9
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2021,
+     9
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     9
+    ]
+   ]
+  },
+  "container-title": [
+   "Computers &amp; Electrical Engineering"
+  ],
+  "volume": "94",
+  "page": "107296",
+  "article-number": "107296",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "URL": "https://doi.org/10.1016/j.compeleceng.2021.107296",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0045790621002767?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0045790621002767?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W3179550113",
+  "title": "Adaptive negative impedance strategy for stability improvement in DC microgrid with constant power loads",
+  "publication_year": 2021,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5048970328",
+     "display_name": "R. Tharwin Kumar",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3781-3967",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3781-3967"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I105094715",
+      "display_name": "National Institute of Technology Kurukshetra",
+      "ror": "https://ror.org/04909p852",
+      "country_code": "IN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I105094715"
+      ]
+     }
+    ],
+    "countries": [
+     "IN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ramesh Kumar",
+    "raw_affiliation_strings": [
+     "SREE, National Institute of Technology Kurukshetra, 136119, India"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "SREE, National Institute of Technology Kurukshetra, 136119, India",
+      "institution_ids": [
+       "https://openalex.org/I105094715"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5033791367",
+     "display_name": "Rahul Sharma",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-0531-153X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-0531-153X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I105094715",
+      "display_name": "National Institute of Technology Kurukshetra",
+      "ror": "https://ror.org/04909p852",
+      "country_code": "IN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I105094715"
+      ]
+     }
+    ],
+    "countries": [
+     "IN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Rahul Sharma",
+    "raw_affiliation_strings": [
+     "SREE, National Institute of Technology Kurukshetra, 136119, India"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "SREE, National Institute of Technology Kurukshetra, 136119, India",
+      "institution_ids": [
+       "https://openalex.org/I105094715"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5110551783",
+     "display_name": "Ashwani Kumar",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I105094715",
+      "display_name": "National Institute of Technology Kurukshetra",
+      "ror": "https://ror.org/04909p852",
+      "country_code": "IN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I105094715"
+      ]
+     }
+    ],
+    "countries": [
+     "IN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ashwani Kumar",
+    "raw_affiliation_strings": [
+     "SREE, National Institute of Technology Kurukshetra, 136119, India"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "SREE, National Institute of Technology Kurukshetra, 136119, India",
+      "institution_ids": [
+       "https://openalex.org/I105094715"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1016/j.compeleceng.2021.107296",
+   "doi": "https://doi.org/10.1016/j.compeleceng.2021.107296",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1016/j.compeleceng.2021.107296",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S121340289",
+    "display_name": "Computers & Electrical Engineering",
+    "issn_l": "0045-7906",
+    "issn": [
+     "0045-7906",
+     "1879-0755"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-d",
+     "jufo-1",
+     "norway-1",
+     "poland-70",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Computers &amp; Electrical Engineering",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

@@ -1,0 +1,307 @@
+{
+ "id": "E10",
+ "checked": "2026-12-07T02:32:55+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1016/j.rser.2017.01.027",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ],
+  [
+   "https://www.sciencedirect.com/science/article/pii/S1364032117300412/pdfft?isDTMRedir=true&download=true",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://doi.org/10.1016/j.rser.2017.01.027",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 2,
+ "record": {
+  "title": [
+   "Constant power loads and their effects in DC distributed power systems: A review"
+  ],
+  "author": [
+   {
+    "given": "Suresh",
+    "family": "Singh",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Aditya R.",
+    "family": "Gautam",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Deepak",
+    "family": "Fulwani",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1016/j.rser.2017.01.027",
+  "published-print": {
+   "date-parts": [
+    [
+     2017,
+     5
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2017,
+     5
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     5
+    ]
+   ]
+  },
+  "container-title": [
+   "Renewable and Sustainable Energy Reviews"
+  ],
+  "volume": "72",
+  "page": "407-421",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "URL": "https://doi.org/10.1016/j.rser.2017.01.027",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S1364032117300412?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S1364032117300412?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2572635924",
+  "title": "Constant power loads and their effects in DC distributed power systems: A review",
+  "publication_year": 2017,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5032874655",
+     "display_name": "Suresh Singh",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I154549908",
+      "display_name": "Indian Institute of Technology Jodhpur",
+      "ror": "https://ror.org/03yacj906",
+      "country_code": "IN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I154549908"
+      ]
+     }
+    ],
+    "countries": [
+     "IN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Suresh Singh",
+    "raw_affiliation_strings": [
+     "Department of Electrical Engineering, Indian Institute of Technology Jodhpur, Jodhpur, Rajasthan 342011, India"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electrical Engineering, Indian Institute of Technology Jodhpur, Jodhpur, Rajasthan 342011, India",
+      "institution_ids": [
+       "https://openalex.org/I154549908"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5062625323",
+     "display_name": "Aditya R. Gautam",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-8732-6158",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-8732-6158"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I154549908",
+      "display_name": "Indian Institute of Technology Jodhpur",
+      "ror": "https://ror.org/03yacj906",
+      "country_code": "IN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I154549908"
+      ]
+     }
+    ],
+    "countries": [
+     "IN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Aditya R. Gautam",
+    "raw_affiliation_strings": [
+     "Department of Electrical Engineering, Indian Institute of Technology Jodhpur, Jodhpur, Rajasthan 342011, India"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electrical Engineering, Indian Institute of Technology Jodhpur, Jodhpur, Rajasthan 342011, India",
+      "institution_ids": [
+       "https://openalex.org/I154549908"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5043150634",
+     "display_name": "Deepak Fulwani",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-8881-783X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-8881-783X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I154549908",
+      "display_name": "Indian Institute of Technology Jodhpur",
+      "ror": "https://ror.org/03yacj906",
+      "country_code": "IN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I154549908"
+      ]
+     }
+    ],
+    "countries": [
+     "IN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Deepak Fulwani",
+    "raw_affiliation_strings": [
+     "Department of Electrical Engineering, Indian Institute of Technology Jodhpur, Jodhpur, Rajasthan 342011, India"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electrical Engineering, Indian Institute of Technology Jodhpur, Jodhpur, Rajasthan 342011, India",
+      "institution_ids": [
+       "https://openalex.org/I154549908"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1016/j.rser.2017.01.027",
+   "doi": "https://doi.org/10.1016/j.rser.2017.01.027",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1016/j.rser.2017.01.027",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S68497187",
+    "display_name": "Renewable and Sustainable Energy Reviews",
+    "issn_l": "1364-0321",
+    "issn": [
+     "1364-0321",
+     "1879-0690"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "abdc-a",
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-b",
+     "jufo-2",
+     "ki-jl-2",
+     "norway-2",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Renewable and Sustainable Energy Reviews",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://www.sciencedirect.com/science/article/pii/S1364032117300412/pdfft?isDTMRedir=true&download=true",
+   "版本待核"
+  ]
+ ]
+}

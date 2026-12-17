@@ -1,0 +1,342 @@
+{
+ "id": "V13",
+ "checked": "2026-12-07T02:33:49+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1016/j.rcim.2026.103457",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "An adaptive trajectory vibration suppression method for robots considering pose-dependent dynamics"
+  ],
+  "author": [
+   {
+    "given": "Hongwei",
+    "family": "Sun",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xu",
+    "family": "Tang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jixiang",
+    "family": "Yang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Han",
+    "family": "Ding",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1016/j.rcim.2026.103457",
+  "published-print": {
+   "date-parts": [
+    [
+     2027,
+     4
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2027,
+     4
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2027,
+     4
+    ]
+   ]
+  },
+  "container-title": [
+   "Robotics and Computer-Integrated Manufacturing"
+  ],
+  "volume": "104",
+  "page": "103457",
+  "article-number": "103457",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "URL": "https://doi.org/10.1016/j.rcim.2026.103457",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0736584526002772?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0736584526002772?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W7225730342",
+  "title": "An adaptive trajectory vibration suppression method for robots considering pose-dependent dynamics",
+  "publication_year": 2026,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5100694343",
+     "display_name": "Hongwei Sun",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-0864-273X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-0864-273X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I47720641",
+      "display_name": "Huazhong University of Science and Technology",
+      "ror": "https://ror.org/00p991c53",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I47720641"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Hongwei Sun",
+    "raw_affiliation_strings": [
+     "School of Mechanical Science and Engineering, State Key Laboratory of Intelligent Manufacturing Equipment and Technology, Huazhong University of Science and Technology, Wuhan, Hubei 430074, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Mechanical Science and Engineering, State Key Laboratory of Intelligent Manufacturing Equipment and Technology, Huazhong University of Science and Technology, Wuhan, Hubei 430074, China",
+      "institution_ids": [
+       "https://openalex.org/I47720641"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5059356781",
+     "display_name": "Xu Tang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9789-5266",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9789-5266"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I47720641",
+      "display_name": "Huazhong University of Science and Technology",
+      "ror": "https://ror.org/00p991c53",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I47720641"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Xu Tang",
+    "raw_affiliation_strings": [
+     "School of Mechanical Science and Engineering, State Key Laboratory of Intelligent Manufacturing Equipment and Technology, Huazhong University of Science and Technology, Wuhan, Hubei 430074, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Mechanical Science and Engineering, State Key Laboratory of Intelligent Manufacturing Equipment and Technology, Huazhong University of Science and Technology, Wuhan, Hubei 430074, China",
+      "institution_ids": [
+       "https://openalex.org/I47720641"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5102339990",
+     "display_name": "Yang Jixiang",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I47720641",
+      "display_name": "Huazhong University of Science and Technology",
+      "ror": "https://ror.org/00p991c53",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I47720641"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Jixiang Yang",
+    "raw_affiliation_strings": [
+     "School of Mechanical Science and Engineering, State Key Laboratory of Intelligent Manufacturing Equipment and Technology, Huazhong University of Science and Technology, Wuhan, Hubei 430074, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Mechanical Science and Engineering, State Key Laboratory of Intelligent Manufacturing Equipment and Technology, Huazhong University of Science and Technology, Wuhan, Hubei 430074, China",
+      "institution_ids": [
+       "https://openalex.org/I47720641"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5161375045",
+     "display_name": "Han Ding",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I47720641",
+      "display_name": "Huazhong University of Science and Technology",
+      "ror": "https://ror.org/00p991c53",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I47720641"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Han Ding",
+    "raw_affiliation_strings": [
+     "School of Mechanical Science and Engineering, State Key Laboratory of Intelligent Manufacturing Equipment and Technology, Huazhong University of Science and Technology, Wuhan, Hubei 430074, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Mechanical Science and Engineering, State Key Laboratory of Intelligent Manufacturing Equipment and Technology, Huazhong University of Science and Technology, Wuhan, Hubei 430074, China",
+      "institution_ids": [
+       "https://openalex.org/I47720641"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1016/j.rcim.2026.103457",
+   "doi": "https://doi.org/10.1016/j.rcim.2026.103457",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1016/j.rcim.2026.103457",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S118216261",
+    "display_name": "Robotics and Computer-Integrated Manufacturing",
+    "issn_l": "0736-5845",
+    "issn": [
+     "0736-5845",
+     "1879-2537"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-a",
+     "jufo-3",
+     "ki-jl-1",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Robotics and Computer-Integrated Manufacturing",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": []
+}

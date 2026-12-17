@@ -1,0 +1,747 @@
+{
+ "id": "E12",
+ "checked": "2026-12-07T02:35:18+00:00",
+ "events": [
+  [
+   "https://www.mdpi.com/1996-1073/13/10/2663/pdf?version=1590478362",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://doi.org/10.3390/en13102663",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "Comparative Study of Control Strategies for Stabilization and Performance Improvement of DC Microgrids with a CPL Connected"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-7973-4239",
+    "authenticated-orcid": false,
+    "given": "Isaías V.",
+    "family": "de Bessa",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Electricity, Federal University of Amazonas, Manaus-AM 69080-900, Brazil"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-1645-2736",
+    "authenticated-orcid": false,
+    "given": "Renan L. P.",
+    "family": "de Medeiros",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Electricity, Federal University of Amazonas, Manaus-AM 69080-900, Brazil"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-6603-3476",
+    "authenticated-orcid": false,
+    "given": "Iury",
+    "family": "Bessa",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Electricity, Federal University of Amazonas, Manaus-AM 69080-900, Brazil"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-0266-1019",
+    "authenticated-orcid": false,
+    "given": "Florindo A. C.",
+    "family": "Ayres Junior",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Electricity, Federal University of Amazonas, Manaus-AM 69080-900, Brazil"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-5417-7616",
+    "authenticated-orcid": false,
+    "given": "Alessandra R.",
+    "family": "de Menezes",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Electricity, Federal University of Amazonas, Manaus-AM 69080-900, Brazil"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Gustavo M.",
+    "family": "Torres",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Electricity, Federal University of Amazonas, Manaus-AM 69080-900, Brazil"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-5066-1243",
+    "authenticated-orcid": false,
+    "given": "João Edgar",
+    "family": "Chaves Filho",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Electricity, Federal University of Amazonas, Manaus-AM 69080-900, Brazil"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.3390/en13102663",
+  "published-online": {
+   "date-parts": [
+    [
+     2020,
+     5,
+     25
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2020,
+     5,
+     25
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     5,
+     25
+    ]
+   ]
+  },
+  "container-title": [
+   "Energies"
+  ],
+  "volume": "13",
+  "issue": "10",
+  "page": "2663",
+  "type": "journal-article",
+  "publisher": "MDPI AG",
+  "URL": "https://doi.org/10.3390/en13102663",
+  "link": [
+   {
+    "URL": "https://www.mdpi.com/1996-1073/13/10/2663/pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W3027696566",
+  "title": "Comparative Study of Control Strategies for Stabilization and Performance Improvement of DC Microgrids with a CPL Connected",
+  "publication_year": 2020,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5051457336",
+     "display_name": "Isaías Valente de Bessa",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7973-4239",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7973-4239"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I62885914",
+      "display_name": "Universidade Federal do Amazonas",
+      "ror": "https://ror.org/02263ky35",
+      "country_code": "BR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I62885914"
+      ]
+     }
+    ],
+    "countries": [
+     "BR"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/data-curation",
+      "display_name": "Data curation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/software",
+      "display_name": "Software"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing – original draft"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Isaías V. de Bessa",
+    "raw_affiliation_strings": [
+     "Department of Electricity, Federal University of Amazonas, Manaus-AM 69080-900, Brazil"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-7973-4239",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electricity, Federal University of Amazonas, Manaus-AM 69080-900, Brazil",
+      "institution_ids": [
+       "https://openalex.org/I62885914"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5075976398",
+     "display_name": "Renan Landau Paiva de Medeiros",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-1645-2736",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-1645-2736"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I62885914",
+      "display_name": "Universidade Federal do Amazonas",
+      "ror": "https://ror.org/02263ky35",
+      "country_code": "BR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I62885914"
+      ]
+     }
+    ],
+    "countries": [
+     "BR"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/funding-acquisition",
+      "display_name": "Funding acquisition"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/project-administration",
+      "display_name": "Project administration"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/resources",
+      "display_name": "Resources"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/supervision",
+      "display_name": "Supervision"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing – original draft"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Renan L. P. de Medeiros",
+    "raw_affiliation_strings": [
+     "Department of Electricity, Federal University of Amazonas, Manaus-AM 69080-900, Brazil"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-1645-2736",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electricity, Federal University of Amazonas, Manaus-AM 69080-900, Brazil",
+      "institution_ids": [
+       "https://openalex.org/I62885914"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5029633547",
+     "display_name": "Iury Valente de Bessa",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-6603-3476",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-6603-3476"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I62885914",
+      "display_name": "Universidade Federal do Amazonas",
+      "ror": "https://ror.org/02263ky35",
+      "country_code": "BR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I62885914"
+      ]
+     }
+    ],
+    "countries": [
+     "BR"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Iury Bessa",
+    "raw_affiliation_strings": [
+     "Department of Electricity, Federal University of Amazonas, Manaus-AM 69080-900, Brazil"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-6603-3476",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electricity, Federal University of Amazonas, Manaus-AM 69080-900, Brazil",
+      "institution_ids": [
+       "https://openalex.org/I62885914"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5033872378",
+     "display_name": "Florindo A. C. Ayres",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0266-1019",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0266-1019"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I62885914",
+      "display_name": "Universidade Federal do Amazonas",
+      "ror": "https://ror.org/02263ky35",
+      "country_code": "BR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I62885914"
+      ]
+     }
+    ],
+    "countries": [
+     "BR"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/data-curation",
+      "display_name": "Data curation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/funding-acquisition",
+      "display_name": "Funding acquisition"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/project-administration",
+      "display_name": "Project administration"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/software",
+      "display_name": "Software"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/visualization",
+      "display_name": "Visualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Florindo A. C. Ayres Junior",
+    "raw_affiliation_strings": [
+     "Department of Electricity, Federal University of Amazonas, Manaus-AM 69080-900, Brazil"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-0266-1019",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electricity, Federal University of Amazonas, Manaus-AM 69080-900, Brazil",
+      "institution_ids": [
+       "https://openalex.org/I62885914"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5049592168",
+     "display_name": "Alessandra Ribeiro de Menezes",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-5417-7616",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-5417-7616"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I62885914",
+      "display_name": "Universidade Federal do Amazonas",
+      "ror": "https://ror.org/02263ky35",
+      "country_code": "BR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I62885914"
+      ]
+     }
+    ],
+    "countries": [
+     "BR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/funding-acquisition",
+      "display_name": "Funding acquisition"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/resources",
+      "display_name": "Resources"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Alessandra R. de Menezes",
+    "raw_affiliation_strings": [
+     "Department of Electricity, Federal University of Amazonas, Manaus-AM 69080-900, Brazil"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-5417-7616",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electricity, Federal University of Amazonas, Manaus-AM 69080-900, Brazil",
+      "institution_ids": [
+       "https://openalex.org/I62885914"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5055937993",
+     "display_name": "Gustavo M. Torres",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I62885914",
+      "display_name": "Universidade Federal do Amazonas",
+      "ror": "https://ror.org/02263ky35",
+      "country_code": "BR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I62885914"
+      ]
+     }
+    ],
+    "countries": [
+     "BR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/data-curation",
+      "display_name": "Data curation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/resources",
+      "display_name": "Resources"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/software",
+      "display_name": "Software"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/visualization",
+      "display_name": "Visualization"
+     }
+    ],
+    "raw_author_name": "Gustavo M. Torres",
+    "raw_affiliation_strings": [
+     "Department of Electricity, Federal University of Amazonas, Manaus-AM 69080-900, Brazil"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electricity, Federal University of Amazonas, Manaus-AM 69080-900, Brazil",
+      "institution_ids": [
+       "https://openalex.org/I62885914"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5038867334",
+     "display_name": "João Edgar Chaves Filho",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-5066-1243",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-5066-1243"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I62885914",
+      "display_name": "Universidade Federal do Amazonas",
+      "ror": "https://ror.org/02263ky35",
+      "country_code": "BR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I62885914"
+      ]
+     }
+    ],
+    "countries": [
+     "BR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/data-curation",
+      "display_name": "Data curation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/supervision",
+      "display_name": "Supervision"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "João Edgar Chaves Filho",
+    "raw_affiliation_strings": [
+     "Department of Electricity, Federal University of Amazonas, Manaus-AM 69080-900, Brazil"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-5066-1243",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electricity, Federal University of Amazonas, Manaus-AM 69080-900, Brazil",
+      "institution_ids": [
+       "https://openalex.org/I62885914"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.3390/en13102663",
+   "doi": "https://doi.org/10.3390/en13102663",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/en13102663",
+   "pdf_url": "https://www.mdpi.com/1996-1073/13/10/2663/pdf?version=1590478362",
+   "source": {
+    "id": "https://openalex.org/S198098182",
+    "display_name": "Energies",
+    "issn_l": "1996-1073",
+    "issn": [
+     "1996-1073"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-2",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Energies",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://www.mdpi.com/1996-1073/13/10/2663/pdf?version=1590478362",
+   "publishedVersion"
+  ]
+ ]
+}

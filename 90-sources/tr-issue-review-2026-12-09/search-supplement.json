@@ -1,0 +1,1409 @@
+[
+  {
+    "query": "振动测试",
+    "complete": true,
+    "pages": 1,
+    "issues": [
+      {
+        "iid": 20878,
+        "title": "【生产工具】厂内振动测试方案",
+        "description": "- [ ] 数据分析\n- [ ] 过程管控\n- [ ] 数据追溯\n- [ ] 数据标记",
+        "state": "opened",
+        "labels": [
+          "生产工具"
+        ],
+        "created_at": "2026-12-07T13:58:25.117+08:00",
+        "updated_at": "2026-12-08T11:53:18.077+08:00",
+        "closed_at": null,
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20878",
+        "user_notes_count": 3
+      },
+      {
+        "iid": 20277,
+        "title": "【应用笔记】整理振动测试说明",
+        "description": "[ECON数据采集与分析仪使用指南.docx](/uploads/12f8808b0f2dbd8c7ba94e8aa7f7027a/ECON数据采集与分析仪使用指南.docx)",
+        "state": "closed",
+        "labels": [
+          "documentation",
+          "应用笔记归档"
+        ],
+        "created_at": "2026-10-29T14:09:11.987+08:00",
+        "updated_at": "2026-11-09T14:38:10.060+08:00",
+        "closed_at": "2026-11-09T14:38:09.786+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20277",
+        "user_notes_count": 1
+      },
+      {
+        "iid": 18008,
+        "title": "【需求】jointgo软件增加振动监测功能",
+        "description": "![电机噪声振动测试](/uploads/9706e3508d264e6c9ee9afde25267dbc/电机噪声振动测试.mp4)",
+        "state": "opened",
+        "labels": [
+          "Joint_go"
+        ],
+        "created_at": "2026-06-11T09:56:30.105+08:00",
+        "updated_at": "2026-11-18T09:50:21.183+08:00",
+        "closed_at": null,
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/18008",
+        "user_notes_count": 2
+      },
+      {
+        "iid": 17174,
+        "title": "【关节】【振动测试】普通can模块，支持振动测试",
+        "description": "i系列关节、C系列关节，需要支持振动测试；  \n\n要求如下：  \n\n1、按照1000Hz频率记录数据，1ms记录一条数据；  \n\n2、记录的数据如下；  \n\n![image.png](/uploads/cbecf6a52be5e1494e9ab3f47475c578/image.png)",
+        "state": "closed",
+        "labels": [
+          "P0-重要，紧急"
+        ],
+        "created_at": "2026-04-20T10:33:44.479+08:00",
+        "updated_at": "2026-05-08T21:19:02.721+08:00",
+        "closed_at": "2026-05-08T21:19:02.718+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/17174",
+        "user_notes_count": 1
+      },
+      {
+        "iid": 17167,
+        "title": "【aubo_friction 辨识老化软件】增加振动测试功能",
+        "description": "1、增加记录振动测试数据功能；  \n\n2、增加计算振动频率功能；",
+        "state": "opened",
+        "labels": [
+          "P0-重要，紧急"
+        ],
+        "created_at": "2026-04-18T02:38:15.078+08:00",
+        "updated_at": "2026-11-18T09:52:33.632+08:00",
+        "closed_at": null,
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/17167",
+        "user_notes_count": 2
+      },
+      {
+        "iid": 17166,
+        "title": "【关节振动测试】导入量产汇总",
+        "description": "![image.png](/uploads/09ecc316d28ab3e0aa177ea8585f1f43/image.png)",
+        "state": "opened",
+        "labels": [
+          "Doing"
+        ],
+        "created_at": "2026-04-18T02:05:45.034+08:00",
+        "updated_at": "2026-04-20T10:33:53.400+08:00",
+        "closed_at": null,
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/17166",
+        "user_notes_count": 0
+      },
+      {
+        "iid": 17010,
+        "title": "【关节辨识老化】增加一段轨迹，用于振动测试",
+        "description": "**轨迹方案如下：**\n\n1、以100RPM速度，0度-顺时针运动，至少转一圈，停止后，回零停顿5s；\n\n2、以200RPM速度，0度-顺时针运动，至少转一圈，停止后，回零停顿5s；\n\n3、以300RPM速度，0度-顺时针运动，至少转一圈，停止后，回零停顿5s；\n\n4、以400RPM速度，0度-顺时针运动，至少转一圈，停止后，回零停顿5s；\n\n5、以500RPM速度，0度-顺时针运动，至少转一圈，停止后，回零停顿5s；\n\n6、以600RPM速度，0度-顺时针运动，至少转一圈，停止后，回零停顿5s；\n\n7、以800RPM速度，0度-顺时针运动，至少转一圈，停止后，回零停顿5s；\n\n8、以1000RPM速度，0度-顺时针运动，至少转一圈，停止后，回零停顿5s；\n\n9、以1500RPM速度，0度-顺时针运动，至少转一圈，停止后，回零停顿5s；\n\n10、以2000RPM速度，0度-顺时针运动，至少转一圈，停止后，回零停顿5s；\n\n11、以2500RPM速度，0度-顺时针运动，至少转一圈，停止后，回零停顿5s；\n\n12、以3000RPM速度，0度-顺时针运动，至少转一圈，停止后，回零停顿5s；以此类推，达到关节最大速度；\n\n备注：如果关节最大速度支持是2200，则以2200RPM速度，0度-顺时针运动，至少转一圈，停止后，回零停顿5s；结束测试。\n\n**数据条件如下：**\n\n1、按照1000Hz频率记录数据，1ms记录一条数据；\n\n2、记录的数据如下：\n\n![image.png](/uploads/d753e0768449e23a813c8a3f064b0a3f/image.png)\n\n3、记录的数据必须保证≥8192条；\n\n如果100rpm速度运行时，优先满足转一圈，数据量会比较多，然后把所有记录的数据都上传；\n\n如果3000rpm速度运行时，优先满足数据量≥8192条，可以转很多圈，然后结束转动并上传数据；  \n\n4、记录速度稳定后的数据；例如：100rpm速度运行时，关节稳定跑100rpm速度后，再上传数据；",
+        "state": "opened",
+        "labels": [
+          "BLOCK",
+          "P0-重要，紧急"
+        ],
+        "created_at": "2026-04-10T16:15:59.816+08:00",
+        "updated_at": "2026-10-14T19:53:08.325+08:00",
+        "closed_at": null,
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/17010",
+        "user_notes_count": 9
+      },
+      {
+        "iid": 13013,
+        "title": "特殊测试模式下，需要支持can 1M通信，用于振动测试",
+        "description": "![image](/uploads/a78f00c11d9227957cec96eee9fe2c34/image.png)  \n原因如下：  \n1、目前生产端使用的蓝马can，方便后面导入量产；  \n2、MB模块是F405芯片，不支持canFD-5M通信；  \n------\n期望固件包发布时，能使用蓝马can进行振动测试。",
+        "state": "closed",
+        "labels": [
+          "Fixed",
+          "无测试条件",
+          "测试人：林天云"
+        ],
+        "created_at": "2025-05-29T11:03:53.145+08:00",
+        "updated_at": "2025-07-15T08:53:32.365+08:00",
+        "closed_at": "2025-07-15T08:53:32.357+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/13013",
+        "user_notes_count": 2
+      }
+    ]
+  },
+  {
+    "query": "振动抑制",
+    "complete": true,
+    "pages": 1,
+    "issues": [
+      {
+        "iid": 20689,
+        "title": "【测试】IS20振动抑制模态辨识",
+        "description": "需要对IS20全系列进行模态测量。\n\n前置条件：更新至最新软件，固件。\n\n测试轨迹：使用提供的程序进行辨识，有两个程序v14,v15\n\n注意事项： 1. 优先使用默认的速度和加速度，如果抖动过于剧烈，请降低代码里的速度和加速度的系数（默认0.4） 2. 打开加速度自适应 3. 注意测试空间，2关节需要+-180，1关节角度可任选(改这句 local q1 = -90)",
+        "state": "opened",
+        "labels": [
+          "P2-紧急，不重要"
+        ],
+        "created_at": "2026-11-24T11:26:33.464+08:00",
+        "updated_at": "2026-12-04T14:57:34.089+08:00",
+        "closed_at": null,
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20689",
+        "user_notes_count": 5
+      },
+      {
+        "iid": 20516,
+        "title": "【振动抑制二阶段】无线问题汇总",
+        "description": "- [x] 选择 “在该点停止” 后，才能选择 “振动抑制”\n\n- [x] 将 “使用共享交融半径” 和 “使用交融半径”放到一行",
+        "state": "closed",
+        "labels": [
+          "0-web_scope",
+          "9-待测试",
+          "Fixed",
+          "confirmed",
+          "测试人：林天云"
+        ],
+        "created_at": "2026-11-12T15:43:33.316+08:00",
+        "updated_at": "2026-12-03T13:34:42.563+08:00",
+        "closed_at": "2026-12-03T13:34:42.559+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20516",
+        "user_notes_count": 4
+      },
+      {
+        "iid": 19639,
+        "title": "【测试】G40 振动抑制测试",
+        "description": "1. 使用行脚本开启振动抑制 `setOnlineVibrationSuppressEnable(true)`\n2. 满载情况下对比开启/关闭效果：不限于 speedJ/speedL/moveL/moveJ/moveC 示教以及工程(是否交融，多种运动交融，比如：moveJ + moveL)\n3. 采集csv数据，多段路劲单关节运动查看规划是否连续，交融路径段亦是如此\n4. 对比开关振动抑制后的节拍",
+        "state": "opened",
+        "labels": [],
+        "created_at": "2026-09-14T16:58:45.901+08:00",
+        "updated_at": "2026-12-01T14:55:51.308+08:00",
+        "closed_at": null,
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/19639",
+        "user_notes_count": 30
+      },
+      {
+        "iid": 19466,
+        "title": "【振动抑制】【有线】振动抑制示教器界面开发",
+        "description": null,
+        "state": "closed",
+        "labels": [
+          "0-wired_scope",
+          "9-待测试",
+          "D0-开发容易",
+          "Fixed",
+          "P0-重要，紧急",
+          "W0-工作量小",
+          "confirmed",
+          "测试人：林天云"
+        ],
+        "created_at": "2026-09-07T15:20:24.156+08:00",
+        "updated_at": "2026-12-07T10:00:48.691+08:00",
+        "closed_at": "2026-12-07T10:00:48.686+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/19466",
+        "user_notes_count": 4
+      },
+      {
+        "iid": 19319,
+        "title": "【振动抑制】【0.32.4-alpha.28】离线辨识后抑制时无法正常移动，抑制后逆解失败",
+        "description": "ARCS人家版本：0.32.4-alpha.28  、0.32.1-rc.35\n\n测试设备：iS20\n\n测试现象：\n\n1. 0.32.1-rc.35 版本可以正常离线辨识抑制，抑制效果显著\n\n   [离线辨识_关节1.log](/uploads/a70b596ea78d8e91d08468170b35e588/%E7%A6%BB%E7%BA%BF%E8%BE%A8%E8%AF%86_%E5%85%B3%E8%8A%821.log)\n2. 0.32.4-alpha.28 版本离线辨识后抑制时无法正常移动，抑制后逆解失败\n\n   [aubo_control(1).log](/uploads/42f2dffb5ce36d8ad8af4b31e88e5b2b/aubo_control_1_.log)",
+        "state": "opened",
+        "labels": [
+          "0-aubo_control",
+          "bug"
+        ],
+        "created_at": "2026-08-31T11:11:55.436+08:00",
+        "updated_at": "2026-10-29T16:25:15.505+08:00",
+        "closed_at": null,
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/19319",
+        "user_notes_count": 0
+      },
+      {
+        "iid": 18863,
+        "title": "【振动抑制】G35模态辨识",
+        "description": "需要对G35进行模态测量。\n\n前置条件：更新至最新软件，固件。\n\n测试轨迹：使用提供的程序进行辨识，有两个程序v14,v15\n\n注意事项：\n         1. 优先使用默认的速度和加速度，如果抖动过于剧烈，请降低代码里的速度和加速度的系数（默认0.4）\n         2. 打开加速度自适应 \n         3. 注意测试空间，2关节需要+-180，1关节角度可任选(local q1 = -90)\n\n测试内容： 分别选取35kg，20kg，10kg负载，进行测试，记录csv数据.",
+        "state": "closed",
+        "labels": [
+          "G系列开发",
+          "Reqt-测试需求"
+        ],
+        "created_at": "2026-08-03T20:04:45.774+08:00",
+        "updated_at": "2026-11-24T11:23:57.942+08:00",
+        "closed_at": "2026-11-24T11:23:57.841+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/18863",
+        "user_notes_count": 6
+      },
+      {
+        "iid": 18861,
+        "title": "【振动抑制】需要支持交融和速度模式(speedJoint/speedLine)",
+        "description": "",
+        "state": "opened",
+        "labels": [
+          "1-开发需求",
+          "feature",
+          "运动功能"
+        ],
+        "created_at": "2026-08-03T17:27:57.905+08:00",
+        "updated_at": "2026-11-17T19:32:37.306+08:00",
+        "closed_at": null,
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/18861",
+        "user_notes_count": 2
+      },
+      {
+        "iid": 18838,
+        "title": "【G系列】振动抑制整形前后结果一样",
+        "description": "[aubo_control.1.log](/uploads/40ba2b5da0b21ee037b32ec4b1d4f3e5/aubo_control.1.log)\n\n[aubo_control.log](/uploads/b3c126cf389935c31edc437322a628ac/aubo_control.log)\n\n[rob1_20260730200059.csv](/uploads/8939b089c28a05a9d8546800e05a6c54/rob1_20260730200059.csv)",
+        "state": "closed",
+        "labels": [
+          "Fixed",
+          "G系列开发",
+          "bug",
+          "confirmed",
+          "测试人：林天云"
+        ],
+        "created_at": "2026-07-31T17:52:41.598+08:00",
+        "updated_at": "2026-09-11T09:27:48.470+08:00",
+        "closed_at": "2026-09-11T09:27:44.571+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/18838",
+        "user_notes_count": 7
+      },
+      {
+        "iid": 18074,
+        "title": "【振动抑制数据采集】【G40】满载40KG采集抖动数据时机械臂掉臂",
+        "description": "ARCS软件版本：0.32.3-alpha.23\n\n固件版本：\n\n测试现象：满载40KG采集抖动数据时机械臂掉臂\n\n[report_20260616_14_03_27.zip](/uploads/7c2ef0752b8ee6665975b7ef6ef16cb1/report_20260616_14_03_27.zip)\n\n![normal_video.mp4](/uploads/ffc0e50d05ab772ac02bec7be99349d9/normal_video.mp4)",
+        "state": "closed",
+        "labels": [
+          "Fixed",
+          "G系列开发",
+          "bug",
+          "伺服问题"
+        ],
+        "created_at": "2026-06-16T14:08:41.536+08:00",
+        "updated_at": "2026-09-17T17:13:53.854+08:00",
+        "closed_at": "2026-09-17T17:13:53.850+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/18074",
+        "user_notes_count": 4
+      },
+      {
+        "iid": 17694,
+        "title": "【G40】【振动抑制】【老化测试】DVT 3台样机进行老化测试错误问题汇总",
+        "description": "ARCS软件版本：0.32.3-alpha.5\n\n关节固件版本：1.0.27\n\n振动抑制功能开启\n\n测试现象：\n\n1. DVT1-1 2关节跟踪精度、1关节电机卡死；  （电流饱和）\n2. DVT1-2 4关节 双编电角度偏差过大；\n3. DVT2-1 3关节跟踪精度、3关节电机卡死；  （电流未饱和）\n\n从日志来看都是周六停止的\n\n\n[DVT1-1.zip](/uploads/b31f33f3e32413436702a9936d2169ad/DVT1-1.zip)\n\n[DVT1-2.zip](/uploads/a903ed2fa4cd9747d4e6ba273c58ef5a/DVT1-2.zip)\n\n[DVT2-1.zip](/uploads/9127e1f5ea99b248d78fa85663bd5f10/DVT2-1.zip)",
+        "state": "closed",
+        "labels": [
+          "Fixed"
+        ],
+        "created_at": "2026-05-25T09:19:59.874+08:00",
+        "updated_at": "2026-06-22T16:26:49.964+08:00",
+        "closed_at": "2026-06-04T11:02:37.196+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/17694",
+        "user_notes_count": 3
+      },
+      {
+        "iid": 17681,
+        "title": "【G40】振动抑制失效",
+        "description": "算法内部周期和频率参数异常",
+        "state": "closed",
+        "labels": [
+          "0-算法原因",
+          "duplicated"
+        ],
+        "created_at": "2026-05-22T13:27:55.488+08:00",
+        "updated_at": "2026-05-26T17:06:10.071+08:00",
+        "closed_at": "2026-05-26T16:46:58.151+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/17681",
+        "user_notes_count": 2
+      },
+      {
+        "iid": 17678,
+        "title": "【0.10.3-alpha.1】【0.10.2-beta.1】【需求】脚本行编辑栏选择位姿时，需要可以选择路点",
+        "description": "ARCS软件版本：0.32.3-alpha.3\n\nAPP版本：0.10.3-alpha.1、0.10.2-beta.1\n\n测试现象：\n\n1. 有线中，脚本行编辑栏选择位姿时，可以正常选择路点；目前一阶段的振动抑制功能需要用到此功能；\n2. APP目前无此功能，需要加上；\n\n![lQDPJv_7TREiydHNAyDNBQCwBpSLjDh0LbsJ5Qta8_KNAA_1280_800.jpg](/uploads/2bf928f5e4868d8ff9f638e43e66b09b/lQDPJv_7TREiydHNAyDNBQCwBpSLjDh0LbsJ5Qta8_KNAA_1280_800.jpg)",
+        "state": "closed",
+        "labels": [
+          "0-web_scope",
+          "P0-重要，紧急",
+          "duplicated"
+        ],
+        "created_at": "2026-05-22T11:25:28.835+08:00",
+        "updated_at": "2026-05-22T11:36:08.233+08:00",
+        "closed_at": "2026-05-22T11:36:08.230+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/17678",
+        "user_notes_count": 6
+      },
+      {
+        "iid": 17619,
+        "title": "【0.32.3-alpha.2】【0.32.1-rc.16】【振动抑制】vibration_suppress脚本中部分内容需要修改",
+        "description": "ARCS软件版本：0.32.2-alpha.55、0.32.3-alpha.2、0.32.1-rc.16\n\n测试现象：\n\n1. 使用版本自带的 `vibration_suppress.lua`  会出现  变量 `vib_sup` 被认为是一个函数（function），但代码试图把它当作表（table）进行索引操作；\n2. 使用之前的测试版本的`vibration_suppress.lua` 则能够正常辨识振动抑制参数；\n\n   [aubo_control.log](/uploads/a4f2834559bda5240644ecd25bc9cbfb/aubo_control.log)\n\n   ![image.png](/uploads/6fbfedde94f79c0ab9de090b09edb617/image.png)\n\n测试版本文件如下：\n\n[vibration_suppress.lua](/uploads/ab964bf8926bddb9408e4ef0b1da8c4a/vibration_suppress.lua)\n\n初步分析如下：\n\n![image.png](/uploads/3af336eaca1226f310fb2dd18b96448c/image.png)",
+        "state": "closed",
+        "labels": [
+          "正常现象"
+        ],
+        "created_at": "2026-05-19T18:54:21.398+08:00",
+        "updated_at": "2026-05-20T13:39:45.771+08:00",
+        "closed_at": "2026-05-20T13:39:45.768+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/17619",
+        "user_notes_count": 2
+      },
+      {
+        "iid": 17605,
+        "title": "【DVT1-1】【G40】【振动抑制】开启振动抑制功能后，抑制效果不明显",
+        "description": "ARCS软件版本：0.32.3-alpha.2\n\n测试设备：DVT1-1 G40_T1\n\n测试现象：\n\n开启振动抑制功能后，抑制效果不明显\n\n[aubo_control.log](/uploads/2a40ee947413db19db1b24f622a042e7/aubo_control.log)\n\n[date.csv](/uploads/d4c21062a9ae2cdf2c4c09d64ca33182/date.csv)\n\n测试程序如下：\n\n[振动抑制.lua](/uploads/6f0bf2d73befd5231f1430c10aff9291/%E6%8C%AF%E5%8A%A8%E6%8A%91%E5%88%B6.lua)\n\n[振动抑制.pro](/uploads/72ffecdb6499834aaaf99f6e5aacf345/%E6%8C%AF%E5%8A%A8%E6%8A%91%E5%88%B6.pro)",
+        "state": "closed",
+        "labels": [
+          "0-算法原因",
+          "Fixed",
+          "confirmed"
+        ],
+        "created_at": "2026-05-19T13:35:11.320+08:00",
+        "updated_at": "2026-06-03T15:17:19.282+08:00",
+        "closed_at": "2026-06-03T15:17:19.278+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/17605",
+        "user_notes_count": 13
+      },
+      {
+        "iid": 17185,
+        "title": "【G40#1】【0.32.2-alpha.31】无法开启振动抑制",
+        "description": "arcs版本：0.32.2-alpha.31\n\n固件版本：1.0.0-alpha.3\n\n问题：无法开启振动抑制\n\n[aubo_control.1.log](/uploads/84709b4ebf5b5bf85bcd0581246e8c70/aubo_control.1.log)",
+        "state": "closed",
+        "labels": [
+          "Fixed",
+          "P0-重要，紧急",
+          "confirmed"
+        ],
+        "created_at": "2026-04-20T16:16:35.917+08:00",
+        "updated_at": "2026-05-14T15:29:56.086+08:00",
+        "closed_at": "2026-04-30T09:06:10.799+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/17185",
+        "user_notes_count": 7
+      },
+      {
+        "iid": 16724,
+        "title": "【振动抑制二阶段】示教器界面开发",
+        "description": "",
+        "state": "closed",
+        "labels": [
+          "0-web_scope",
+          "1-开发需求",
+          "Fixed",
+          "confirmed",
+          "测试人：林天云"
+        ],
+        "created_at": "2026-03-19T13:42:26.411+08:00",
+        "updated_at": "2026-11-16T11:02:48.867+08:00",
+        "closed_at": "2026-10-29T19:44:10.702+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/16724",
+        "user_notes_count": 21
+      },
+      {
+        "iid": 15957,
+        "title": "【需求】提供类似 startRecord/stopRecord 的接口用于关节数据的获取",
+        "description": "目前有好几处场景，都需要记录一段时间的关节数据，然后给到算法计算，比如\n\n1. 碰撞阈值计算\n2. 电流负载辨识\n3. 振动抑制的辨识\n\n目前的方式都是通过 startRecord/stopRecord 记录到文件，然后解析文件得到数据，很麻烦，而且没必要。\n\n提供一种更直接高效的方式：\n* startRecord(name) 开始记录，只在内存里\n* stopRecord() 停止记录，不生成文件\n* getRecord(name) 获取记录信息",
+        "state": "closed",
+        "labels": [
+          "0-aubo_control",
+          "Fixed",
+          "confirmed"
+        ],
+        "created_at": "2025-12-25T17:03:00.612+08:00",
+        "updated_at": "2026-04-01T08:39:17.786+08:00",
+        "closed_at": "2026-04-01T08:39:17.782+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/15957",
+        "user_notes_count": 7
+      },
+      {
+        "iid": 15318,
+        "title": "【Bug】【振动抑制】【0.32.0-alpha.283】开启振动抑制后路点之间不等待直接运行，将直接出现目标位置突然改变；",
+        "description": "ARCS软件版本:0.32.0-alpha.283 +补丁包\n\n测试设备：i20 +20KG负载\n\n振动抑制参数：`4.10156,4.42708,4.94792,4.9,4.9,10.351`\n\n测试现象：无论是关节运动还是直线运动，开启振动抑制后路点之间如果不等待直接运行，将直接出现目标位置突然改变；（不开启振动抑制无此现象）\n\n[aubo_control.1.log](/uploads/5dd74ff89da8ac86ce47d82a32a4c750/aubo_control.1.log)\n\n[aubo_control.log](/uploads/b5bde0db29e58637fc4b7d9dd8625e65/aubo_control.log)\n\n![image.png](/uploads/e3bb015404dcaf2a9e7582c9e87cef67/image.png)",
+        "state": "closed",
+        "labels": [],
+        "created_at": "2025-11-12T09:51:54.541+08:00",
+        "updated_at": "2025-11-13T10:51:14.513+08:00",
+        "closed_at": "2025-11-13T10:51:14.510+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/15318",
+        "user_notes_count": 2
+      },
+      {
+        "iid": 15317,
+        "title": "【Bug】【振动抑制】【i20】开启振动抑制后，运行过程中停止工程或暂停工程后恢复运行时出现目标位置突然改变",
+        "description": "ARCS软件版本:0.32.0-alpha.283 +补丁包\n\n测试设备：i20\n\n测试现象：开启振动抑制后，运行过程中停止工程或暂停工程后恢复运行时出现目标位置突然改变；未开启时无此现象；\n\n[aubo_control.1.log](/uploads/f543f4237d2b2f4dd399c4be3b70fd20/aubo_control.1.log)\n\n[aubo_control.log](/uploads/3fdd20819f69f4888f42d6a54dd6300d/aubo_control.log)\n\n[aubo_scope.log](/uploads/1c0efdf54678f1f93421787d3ef89d97/aubo_scope.log)\n\n[rob1_20251112093209.csv](/uploads/0941b2989cb8ca90c0ca876df7135beb/rob1_20251112093209.csv)\n\n[rob1_20251112093358.csv](/uploads/25086d0e15c97b8c3993c06a9964aa03/rob1_20251112093358.csv)\n\n[rob1_20251112093408.csv](/uploads/f24a9f4a77b1ac180a15b1a1beff90cd/rob1_20251112093408.csv)",
+        "state": "closed",
+        "labels": [
+          "Fixed",
+          "confirmed",
+          "测试人：林天云"
+        ],
+        "created_at": "2025-11-12T09:36:36.976+08:00",
+        "updated_at": "2025-12-09T10:35:33.032+08:00",
+        "closed_at": "2025-12-09T10:35:33.029+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/15317",
+        "user_notes_count": 26
+      },
+      {
+        "iid": 15302,
+        "title": "【测试】【振动抑制】验证关节运动和直线运动的不同整形方案效果",
+        "description": "1. 关节运动moveJ，到奇异位姿附近及零位，验证开启振动抑制无轨迹报错（关节指令跳变）\n2. 关节运动moveJ，肉眼抖动明显的轨迹，开启和关闭数据\n3. 直线运动moveL，关闭振动抑制时运动轨迹包含或经过奇异位姿，验证开启后轨迹是否报错（弹窗规划失败/关节指令跳变）\n4. 直线运动moveL，肉眼抖动明显的轨迹，开启和关闭数据",
+        "state": "closed",
+        "labels": [
+          "Fixed"
+        ],
+        "created_at": "2025-11-11T11:11:51.275+08:00",
+        "updated_at": "2025-11-14T14:46:59.842+08:00",
+        "closed_at": "2025-11-14T14:46:59.839+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/15302",
+        "user_notes_count": 12
+      },
+      {
+        "iid": 15145,
+        "title": "【测试】【振动抑制功能】不同系列臂，不同轨迹测试",
+        "description": "测试条件  \n1. 运动类型：关节运动moveJ, 直线运动moveL  \n2. 轨迹：点动（示教界面长按/短按点动按钮生成的轨迹），连续运动（工作空间内示教5个路点，每个路点停顿3s）  \n3. 臂型：i5H，i10H，i20，iS20L，iS35 满载  \n4. 激光跟踪仪测试tcp端位置轨迹和速度轨迹  \n\n注：所有测试轨迹需避开奇异姿态。分别保存关闭和开启振动抑制功能的数据。",
+        "state": "closed",
+        "labels": [],
+        "created_at": "2025-10-29T09:47:00.287+08:00",
+        "updated_at": "2026-06-25T14:15:53.527+08:00",
+        "closed_at": "2026-06-25T14:15:53.523+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/15145",
+        "user_notes_count": 5
+      },
+      {
+        "iid": 15132,
+        "title": "【振动抑制测试】针对算法振动抑制功能系统测试",
+        "description": "测试条件\n1. 不同类型振动轨迹：moveJ, moveL, 关节方向点动，笛卡尔方向点动\n2. 臂型：i5H，i10H，i20，i30 满载\n\n注：点动轨迹为arcs示教界面，长按/短按 关节或笛卡尔方向点动按钮所生成轨迹\n\n测试方案\n1. 针对moveJ，关节点动这类运动，对关节空间关节角，角速度，角加速度整型，分别测试整型前后效果；\n2. 针对moveL，笛卡尔方向点动这类运动，对笛卡尔空间位置，速度，加速度整型，分别测试整型前后效果；",
+        "state": "closed",
+        "labels": [],
+        "created_at": "2025-10-28T15:56:32.731+08:00",
+        "updated_at": "2025-11-03T09:24:07.277+08:00",
+        "closed_at": "2025-11-03T09:24:07.274+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/15132",
+        "user_notes_count": 2
+      },
+      {
+        "iid": 15123,
+        "title": "【Bug】【振动抑制】笛卡尔整形，机械臂运动到奇异位姿附近，逆解跳变",
+        "description": "整形后笛卡尔轨迹连续，当运动到奇异位姿附近时，逆解得到的关节q跳变。",
+        "state": "closed",
+        "labels": [
+          "Fixed"
+        ],
+        "created_at": "2025-10-28T09:32:36.518+08:00",
+        "updated_at": "2025-11-12T14:03:08.746+08:00",
+        "closed_at": "2025-11-12T14:03:08.743+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/15123",
+        "user_notes_count": 10
+      },
+      {
+        "iid": 15026,
+        "title": "【Bug】【振动抑制】【0.32.0-alpha.267】使用关节直线混合的测试轨迹辨识出的参数，在初始点运动到下一个路点时出现目标位置突然改变；",
+        "description": "0.32.0-alpha.267\n\n测试设备：i20+iS控制柜\n\n负载:20KG\n\n测试运动类型：关节直线混合运动\n\n使用关节直线混合的测试轨迹辨识出的参数，在初始点运动到下一个路点时出现的目标位置突然改变；\n\n[aubo_control.log](/uploads/2f8ca9a231b879d0893b01b54d6c7ea8/aubo_control.log)\n\n[rob1_20251021150905.csv](/uploads/c493b9237f664f77e507421ddfa6375d/rob1_20251021150905.csv)\n\n[Minxingmove_open.csv](/uploads/ad4778b2fa90b0e72ef99e5d5ebc001b/Minxingmove_open.csv)\n\n使用的振动抑制参数如下：\n\n```\n3.37612, 3.56445, 3.71094, 2.67857, 3.98438, 9.26339\n```\n\n![627539f85bf44e16b6929eecda87e137.png](/uploads/3d1e8747d8fd8d5b585b2aa0ac559090/627539f85bf44e16b6929eecda87e137.png)",
+        "state": "closed",
+        "labels": [
+          "0-算法原因",
+          "Fixed",
+          "P0-重要，紧急",
+          "测试人：林天云",
+          "补丁包confirmed"
+        ],
+        "created_at": "2025-10-21T15:19:00.887+08:00",
+        "updated_at": "2025-11-19T11:30:04.090+08:00",
+        "closed_at": "2025-11-19T11:30:04.081+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/15026",
+        "user_notes_count": 20
+      },
+      {
+        "iid": 14722,
+        "title": "【振动抑制】【i20】【moveL/moveJ】开启振动抑制,在工程最后一个路点，出现目标位置突然改变",
+        "description": "ARCS软件版本:0.32.0-alpha.250 +补丁\n\n测试设备：i20+iS控制柜\n\n负载:20KG\n\n测试运动类型：直线运动；\n\nPose数量：4\n\n速度400，加速度8000，未开启振动抑制前在路点二、三停止时能够观测到抖动；轨迹数据：\n\n[moveL.csv](/uploads/f03088403ac86a82c8b5eac284e3c4ba/moveL.csv)\n\n`振动抑制参数为：[4.6875, 4.6875, 4.6875, 4.94792, 5.20833, 3.90625], [0.01, 0.01, 0.01, 0.01, 0.01, 0.01]`\n\n使用该参数开启振动抑制，运行同样的测试轨迹，已经无法肉眼观察到抖动，在最后一个路点四，出现目标位置突然改变；\n\n[moveL_open.csv](/uploads/e6e34f907413313f9a95e0b391533b48/moveL_open.csv)  （由于最后一个点没有跑完，数据一直在记录，后面的数据可能是无效的）\n\n[report_20250923_14_29_39.zip](/uploads/fbe7393bee120eb83799c73c73934ce5/report_20250923_14_29_39.zip)\n\n![image.png](/uploads/059f0f1b15b8b7537b59b2a71aabffc5/image.png)\n\n![image.png](/uploads/3048ba8456c8a8aeecf75fff36233262/image.png)",
+        "state": "closed",
+        "labels": [
+          "0-算法原因",
+          "Fixed",
+          "confirmed"
+        ],
+        "created_at": "2025-09-23T14:35:16.824+08:00",
+        "updated_at": "2025-10-21T10:30:59.976+08:00",
+        "closed_at": "2025-10-21T10:29:13.741+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/14722",
+        "user_notes_count": 8
+      },
+      {
+        "iid": 14537,
+        "title": "【振动抑制开发】内测跟进",
+        "description": null,
+        "state": "closed",
+        "labels": [
+          "Fixed",
+          "confirmed",
+          "测试人：林天云"
+        ],
+        "created_at": "2025-09-04T17:23:08.141+08:00",
+        "updated_at": "2026-03-24T14:27:14.187+08:00",
+        "closed_at": "2026-03-24T14:27:14.169+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/14537",
+        "user_notes_count": 51
+      },
+      {
+        "iid": 14536,
+        "title": "【振动抑制开发】振动抑制开发汇总（一阶段）",
+        "description": "",
+        "state": "closed",
+        "labels": [
+          "Fixed",
+          "confirmed",
+          "控制器软件层面fixed",
+          "测试人：林天云"
+        ],
+        "created_at": "2025-09-04T17:13:25.504+08:00",
+        "updated_at": "2026-04-26T17:02:07.079+08:00",
+        "closed_at": "2026-04-22T18:46:26.653+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/14536",
+        "user_notes_count": 29
+      },
+      {
+        "iid": 14328,
+        "title": "振动抑制功能导入",
+        "description": null,
+        "state": "closed",
+        "labels": [
+          "Fixed",
+          "测试人：林天云"
+        ],
+        "created_at": "2025-08-15T17:14:59.604+08:00",
+        "updated_at": "2026-04-01T16:58:53.022+08:00",
+        "closed_at": "2026-04-01T16:58:53.018+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/14328",
+        "user_notes_count": 8
+      }
+    ]
+  },
+  {
+    "query": "运行抖动",
+    "complete": true,
+    "pages": 1,
+    "issues": [
+      {
+        "iid": 20889,
+        "title": "【罗升】成都现场I25机械臂运行抖动",
+        "description": "客户现场上位机版本由0.31.1-rc.44更新到0.31.1-rc.84，机械臂运行抖动位置看着比之前明显些，抖动时有拍急停，是其中一个抖动位置，受累看下情况是不是需要修改配置文件增加vff_gain = [0,0,0,0,0,0]，时间在12月7号下午17：27分，谢谢[report_20261207_17_28_49.zip](/uploads/d16c19674c488c1c477e9f52a21c9603/report_20261207_17_28_49.zip)",
+        "state": "opened",
+        "labels": [
+          "客户反馈",
+          "运动功能",
+          "问题_0.31.1"
+        ],
+        "created_at": "2026-12-07T17:51:33.714+08:00",
+        "updated_at": "2026-12-08T19:01:36.213+08:00",
+        "closed_at": null,
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20889",
+        "user_notes_count": 3
+      },
+      {
+        "iid": 19375,
+        "title": "【奇瑞KD物流园】【BUG】1、机械臂运行抖动2、手动快速不走直线",
+        "description": "_软件bug使用此模板_  \n\n**标题格式：【奇瑞KD物流园】【BUG】1、机械臂运行抖动 2、手动快速不走直线   \n\n**版本及样机信息（此处可以直接上传关于界面图片和固件界面图片）**      \n![版本信息1](/uploads/5e15bdebc318eee92a79af4c607ada9f/版本信息1.jpg)\n\n![版本信息2](/uploads/4a1b6656e7b9dc383993c370f40bb71f/版本信息2.jpg)\n\n\n**是否必现（如果偶现需标明出现次数）必现 <br>\n\n   问题必现  \n\n**使用场景描述：** <br>   \n   <br> 涂胶，\n**期望解决的时间（时间解决时间请参考里程碑）：** <br>    \n- [ ] 正常版本迭代<br>  \n\n- [ ] 2026年 10月 1日之前解决<br> \n\n**问题描述（具体情况）：**  <br>  \n\n1. 问题一：正常运行抖动很严重，涂胶没法满足客户要求，由于工位设计问题，胶管很重，机械臂运动范围大，运动过程中会对机械臂产生力，机械臂末端重心实时变化，机械臂负载不可能设置正确      问题二：  该臂直线运动，如视频所示慢速是直线，快速走的是弧线  \n2. 预期效果（应该是什么样）   能正常涂胶，没有波浪线和堆胶    \n3. 实际效果（实际是什么样）     波浪线的胶还有粗细不一 \n \n**操作步骤：** <br>\n\n1.    正常运行\n2.    \n3.    \n\n\n**图片或视频（弹窗照片和问题视频需要拍摄整个屏幕，尤其是要包含右上角的精确到秒的时间）** <br>    \n   <br> ![不走直线视频](/uploads/ba5b91a70222a7171fd379bb28bccad4/不走直线视频.mp4)\n\n![涂胶后轨迹视频](/uploads/a2a8f0fe5f55abecf16d9ae9ac25a0c4/涂胶后轨迹视频.mp4)\n**日志（主页-日志-下载）** <br>     \n   <br> [report_20260820_12_04_19.zip](/uploads/75269eda111d29ba9d6ecdc7330bf8e8/report_20260820_12_04_19.zip)\n**推测原因（非必填）** <br>\n   <br>",
+        "state": "closed",
+        "labels": [
+          "High",
+          "bug"
+        ],
+        "created_at": "2026-09-02T14:04:59.337+08:00",
+        "updated_at": "2026-09-07T17:58:06.713+08:00",
+        "closed_at": "2026-09-07T17:58:06.708+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/19375",
+        "user_notes_count": 5
+      },
+      {
+        "iid": 17876,
+        "title": "E5机械臂运行抖动",
+        "description": "\n\nE5机械臂运行抖动\n\n项目已启动，需要紧急解决。  \n\n\n**需要解决的时间:**<br>  \n\n  2026年  6月  8日上午/下午之前解决<br>  \n\n**版本及样机信息（此处可以直接上传关于界面图片和固件界面图片）**      \n\n1. 软件版本：    ![关于界面](/uploads/e0463c12f2921c1d0010d697c496d5d4/关于界面.jpg)    \n2. 固件版本：   ![固件版本](/uploads/58b180fc435b3b84038207080c0452b1/固件版本.jpg)\n3. 机械臂类型：    E5\n4. 控制柜类型： IS控制柜\n\n**是否必现（如果偶现需标明出现次数）**<br>\n\n运行毕现\n\n**问题描述（具体情况）：** <br>  \n\n1. 机械臂正常运行，运行时在臂展比较长时抖动，安装末端后抖动严重。        \n2. 运行稳定，不抖动。      \n3. 运动抖动。    \n \n\n\n\n**图片或视频 ![抖动视频](/uploads/669c5bcf410b792ba35852f14369ea82/抖动视频.mp4)\n   \n**日志（主页-日志-下载）** <br>  [report_20260603_13_53_49.zip](/uploads/80708e83a7fe1451a4111b1f17bf205a/report_20260603_13_53_49.zip)   \n\n**推测原因（非必填）**<br>",
+        "state": "opened",
+        "labels": [],
+        "created_at": "2026-06-03T17:51:16.375+08:00",
+        "updated_at": "2026-06-09T20:19:53.994+08:00",
+        "closed_at": null,
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/17876",
+        "user_notes_count": 8
+      },
+      {
+        "iid": 17860,
+        "title": "【马泽彬客户】【客户反馈】机械臂运行抖动，视频效果不太明显",
+        "description": "客户反馈机械臂运动抖动，查看日志只做base坐标系的Z轴直线运动，具体可以定位急停后的信息。\n[report_20260602_16_24_11.zip](/uploads/ffff3ebdb7608f7b4f760798d0447532/report_20260602_16_24_11.zip)\n\n需要帮忙看看是否软件配置需要修改，还是硬件。\n\n![image](/uploads/b7815f42b00ed76f2cad08311aa26466/image.png)\n\n![image](/uploads/2e3da608299953ffcd42efcf960fae6b/image.png)\n\n![image](/uploads/ac88808f3abc567092074f01407259fc/image.png)\n\n![抖动视频1](/uploads/b538beef614ea2240a53dc0765703d2d/抖动视频1.mp4)\n\n![抖动视频2](/uploads/3ff50cb3c33f4e33176234fe89074e17/抖动视频2.mp4)",
+        "state": "opened",
+        "labels": [
+          "客户反馈",
+          "待确认"
+        ],
+        "created_at": "2026-06-02T17:40:56.682+08:00",
+        "updated_at": "2026-06-03T16:19:04.644+08:00",
+        "closed_at": null,
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/17860",
+        "user_notes_count": 2
+      },
+      {
+        "iid": 17317,
+        "title": "【博格华纳】I16机械臂带拧紧枪运行抖动",
+        "description": "@dengyuxin @zhangleilei 邓工，张工两位好，客户现场一台I16机械臂末端带的拧紧枪，工具也比较长，负载有设置按力控不明显位移，在80%以下移动时可以看到拧紧枪有明显抖动，80%也有抖动但是不太明显，也可能速度快看不出明显抖动，测试时间在4月27号下午4:08分左右，分别测试了20%，30%，50%，80%下运行情况，附件是抖动视频和日志文件，帮忙看下情况，谢谢[report_20260427_16_14_17.zip](/uploads/4d5ae62192a4b3726f0cbdc43a019434/report_20260427_16_14_17.zip)\n\n![抖动视频](/uploads/766b668cacb34e49df0d4875ca7a97e8/抖动视频.mp4)",
+        "state": "opened",
+        "labels": [],
+        "created_at": "2026-04-28T11:24:19.206+08:00",
+        "updated_at": "2026-06-10T20:29:24.898+08:00",
+        "closed_at": null,
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/17317",
+        "user_notes_count": 11
+      },
+      {
+        "iid": 17085,
+        "title": "宝龙比亚迪/直线运行抖动",
+        "description": "宝龙比亚迪使用他们自己二次开发的上位机，控制机器人运动。\n上位机版本0.31.0-rc94\n轴动到达取料位置上方，直线运动向下降与取完料直线运动向上抬高的动作，运动会抖动。\n过渡路径，轴动运动偶发也会抖动，抖动比较明显。\n现场保密车间，无法录像",
+        "state": "closed",
+        "labels": [
+          "0-算法原因",
+          "Fixed"
+        ],
+        "created_at": "2026-04-15T13:58:24.955+08:00",
+        "updated_at": "2026-06-17T16:23:19.315+08:00",
+        "closed_at": "2026-05-27T18:47:35.380+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/17085",
+        "user_notes_count": 16
+      },
+      {
+        "iid": 14217,
+        "title": "【先惠】【福州现场】版本0.31.1-beta.28，客户反馈异常停止，运行抖动，提示关节速度超限。",
+        "description": "![抖动视频](/uploads/9ba22f5a4cba5e912c90e314f0c8a6c8/抖动视频.mp4)\n\n![异常提示](/uploads/fb601342506786986fca0fc95ae36fb3/异常提示.jpg)[report_20250809_19_13_38.zip](/uploads/e5f1badbe975687f49e28a2a4fa7d420/report_20250809_19_13_38.zip)",
+        "state": "closed",
+        "labels": [
+          "duplicated"
+        ],
+        "created_at": "2025-08-09T19:18:58.437+08:00",
+        "updated_at": "2025-08-14T18:24:20.230+08:00",
+        "closed_at": "2025-08-14T18:24:20.226+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/14217",
+        "user_notes_count": 5
+      },
+      {
+        "iid": 11465,
+        "title": "trackJoint 运行抖动",
+        "description": "软件版本： 0.32.0-alpha.51\n\n测试 Demo： [example_trackj.cpp](/uploads/ce3ce78ca891c2315f11a5fc937a0a8f/example_trackj.cpp)\n\n日志：  \n[aubo_control.1.log](/uploads/28deb908455f2da57824cd8429a5bed9/aubo_control.1.log)\n\n[aubo_control.2.log](/uploads/20219272270d844d06fac778520ad6c4/aubo_control.2.log)\n\n[aubo_control.3.log](/uploads/35e77712c69bb65c362f35f301ec380b/aubo_control.3.log)\n\n诊断数据：\n[test-updatecycle-4.csv](/uploads/d0a44af29bc307f512c4df78dbda12ec/test-updatecycle-4.csv)",
+        "state": "closed",
+        "labels": [],
+        "created_at": "2025-02-10T15:19:22.983+08:00",
+        "updated_at": "2026-11-11T15:21:14.594+08:00",
+        "closed_at": "2026-11-11T15:21:14.510+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/11465",
+        "user_notes_count": 2
+      }
+    ]
+  },
+  {
+    "query": "末端抖动",
+    "complete": true,
+    "pages": 1,
+    "issues": []
+  },
+  {
+    "query": "电源欠压",
+    "complete": true,
+    "pages": 1,
+    "issues": [
+      {
+        "iid": 13613,
+        "title": "【深圳安诺】C控制柜110V供电，偶发重置接口板问题",
+        "description": "_软件bug使用此模板_  \n\n**标题格式：【项目（如果有）】【BUG】【功能模块】问题描述**<br>    \n\n**版本及样机信息（此处可以直接上传关于界面图片和固件界面图片）**      \n\n  ![固件版本](/uploads/2d73d7376ebcb5b9f4043476c3cfa265/固件版本.jpg)\n\n![软件版本](/uploads/4fc22bea1eda065e1e33a5fc0ef13043/软件版本.jpg)\n\n1. 软件版本：        \n2. 固件版本：   \n3. 机械臂类型：    \n4. 控制柜类型： \n\n**是否必现（如果偶现需标明出现次数）** <br>\n否\n   出现3次  \n\n**使用场景描述：** <br>   \n   <br> 海外设备调酒机器人，控制柜110V供电，\n**期望解决的时间（时间解决时间请参考里程碑）：** <br>    \n- [√] 正常版本迭代<br>  \n- [ ] 0.28.5版本解决<br> \n- [ ] 0.29.2版本解决<br> \n- [ ] 0.31.0版本解决<br> \n- [ ] 年 月 日之前解决<br> \n\n**问题描述（具体情况）：**  <br>  \n\n1. 问题发生的前置情况描述   机械臂偶发重置接口板，无弹窗报错      \n2. 预期效果（应该是什么样） 机械臂处于上电状态      \n3. 实际效果（实际是什么样） 机械臂处于掉电状态     \n \n**操作步骤：** <br>\n\n1.    \n2.    \n3.    \n\n\n**图片或视频（弹窗照片和问题视频需要拍摄整个屏幕，尤其是要包含右上角的精确到秒的时间）** <br>    \n   <br> ![重置接口板](/uploads/ebfa8c7ca0ea4af361bd102ebdf4dfde/重置接口板.jpg)\n  \n  日志排查电源欠压\n  ![2d5c7b9879c57897857a9d76035bfb4](/uploads/a1fe1aeb2e60b1d81191ac96aa2b8fe2/2d5c7b9879c57897857a9d76035bfb4.png)\n**日志（主页-日志-下载）** <br>     \n   <br> [report_20250703_18_23_39.zip](/uploads/c0a8dc666e57720e6806cab1e013644e/report_20250703_18_23_39.zip)\n**推测原因（非必填）** <br>\n   <br>",
+        "state": "closed",
+        "labels": [
+          "Fixed",
+          "无测试条件",
+          "测试人：赵昊泽"
+        ],
+        "created_at": "2025-07-03T20:29:19.060+08:00",
+        "updated_at": "2026-05-06T11:55:47.543+08:00",
+        "closed_at": "2026-05-06T11:55:47.539+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/13613",
+        "user_notes_count": 10
+      }
+    ]
+  },
+  {
+    "query": "欠压报警",
+    "complete": true,
+    "pages": 1,
+    "issues": [
+      {
+        "iid": 20225,
+        "title": "【G40】【G35】【canlite】满速关节欠压报错",
+        "description": "软件版本：0.32.3-rc.21  \n固件版本：1.0.0-alpha.43   \n\n1、G40昨晚满载满速老化2小时，出现了高温提示，关节欠压报警（先不管日期，3576板子时间不对）   \n\n![image](/uploads/8fc3d4adf62b54f7ecdaf9d674fdbc38/image.png){width=900 height=452}\n\n[aubo_control.1.log](/uploads/3cdd0069ab0fca3943140981e96f1a35/aubo_control.1.log)\n\n[aubo_control.log](/uploads/0f8fae74b564291036c34b03a96a382f/aubo_control.log)\n\n[rob1_20261026135919.csv](/uploads/c7ac5ac900594942513627589bef9a9f/rob1_20261026135919.csv)\n2、G35空载满速，也出现了关节欠压，后整体50%比例老化一晚暂无问题，欠压日志在http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20072",
+        "state": "opened",
+        "labels": [
+          "CANLite",
+          "bug",
+          "关节驱动",
+          "测试人：邓永康"
+        ],
+        "created_at": "2026-10-27T08:58:29.214+08:00",
+        "updated_at": "2026-12-04T11:34:59.916+08:00",
+        "closed_at": null,
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20225",
+        "user_notes_count": 5
+      }
+    ]
+  },
+  {
+    "query": "过压报警",
+    "complete": true,
+    "pages": 1,
+    "issues": []
+  },
+  {
+    "query": "直流母线",
+    "complete": true,
+    "pages": 1,
+    "issues": []
+  },
+  {
+    "query": "关节力矩",
+    "complete": true,
+    "pages": 1,
+    "issues": [
+      {
+        "iid": 20525,
+        "title": "【长安天枢项目】机械臂总成-软件与控制开发工作分解",
+        "description": "## 依据\n《02-机械臂总成-产品开发技术要求.pdf》（2026-09-20版）。本 issue 负责底层运动控制、力控、安全逻辑、开放接口、仿真和配置工具。\n\n## 开发工作\n- [ ]  实现 7 轴关节伺服、正/逆运动学、轨迹插补、关节/笛卡尔/连续路径运动、在线速度调整、双臂独立/异步/同步控制。\n- [ ] 实现奇异点、关节限位、自碰撞、外部碰撞、超载和工作空间安全区检测；实现 STO、急停、故障降级、可预测停止及安全恢复。\n- [ ] 实现全关节力矩感知与闭环力矩控制、笛卡尔阻抗/导纳、力/位混合、碰撞阈值、拖动示教、负载辨识、重力补偿及力控异常回退。\n- [ ] 提供 Linux C++ SDK/API、ROS2 驱动、示例程序、配置/诊断/升级/回退工具；不得依赖示教器、加密狗、试用期、节点数限制或未声明功能锁。\n- [ ] 提供关节目标/实际/估算力矩、笛卡尔目标力/力矩、柔顺参数、力控状态、接触/饱和/异常状态和六维力传感器数据接口。\n- [ ] 实现 Modbus TCP、Ethernet TCP/IP、PROFINET、EtherNet/IP、CC-Link 配置和映射资料；统一故障码、日志、状态字和诊断接口。\n- [ ] 交付 DH/等效运动学、动力学、URDF/xacro、碰撞模型、MoveIt2 配置和 Gazebo/MuJoCo/Isaac Sim 至少一种仿真接入资料。\n- [ ] 建立零位、TCP、绝对精度补偿、腕部相机内外参和版本基线管理；支持更换关键部件后的重新标定与回退。\n\n## 交付物\n1. 控制软件、固件、SDK/API、ROS2 驱动及示例；\n2. 协议、寄存器/消息、状态字、故障码、日志和诊断文档；\n3. 力控/碰撞/安全功能说明、参数表和接口测试报告；\n4. 配置、升级、回退、标定和数据备份工具；\n5. 运动学/动力学/仿真模型及使用说明；\n6. 软件版本兼容矩阵、发布包、源代码/构建说明（按合同范围）和变更记录。\n\n## 验收标准\n- 甲方上层可通过 SDK/API/ROS2 完成典型轨迹、状态读取、故障恢复和双臂协调；\n- 全 7 关节力控及力矩接口可用，力控测试参数和原始数据可追溯；\n- 安全接口、故障注入、参数恢复、升级回退和通信异常处理通过验证；\n- 软件接口长期可用、无未声明限制，版本与每条机械臂序列号/标定数据绑定。\n\n## 依赖与节点\n- 依赖硬件控制板/总线、电气 ICD、机械运动学参数和甲方上层软件环境；\n- 目标节点：首件前交付 SDK/协议，EVT/DV 完成控制与安全验证，DVT 完成 ROS2/双臂联调。",
+        "state": "opened",
+        "labels": [],
+        "created_at": "2026-11-12T17:41:12.613+08:00",
+        "updated_at": "2026-11-24T11:38:29.759+08:00",
+        "closed_at": null,
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20525",
+        "user_notes_count": 2
+      },
+      {
+        "iid": 19969,
+        "title": "【BUG】【5.0.0-alpaha10】robot_config 连接机器人时稳定触发 Segmentation Fault",
+        "description": "工具：robot_config v5.0.0-alpha.10（Built: Sep 15 2026 14:09:54）\n\n工具路径：/opt/arcs/5.0.0-alpha.10/bin/robot_config\n\n服务：aubo_control v5.0.0-alpha.10\n\n服务路径：/opt/arcs/5.0.0-alpha.10/bin/aubo_control\n\n控制器主机：aubo-1477987062\n\n接口板网卡：enp2s0（MAC CC:82:7F:45:C3:D9）\n\nSSH 网卡\tenp1s0（MAC CC:82:7F:45:C3:D8，IP 172.17.41.133/24）\n\n机器人型号：aubo_i12H（subtype 10，序列号 111501210A2FJ70624）\n\n关节配置：J1/J2: M32H_h200，J3: M25HA_h100，J4/J5/J6: M17H_h101\n\n控制柜类型：cb_ISStation（序列号 120910072DN10035）\n\n现象：robot_config v5.0.0-alpha.10 在执行任何连接机器人硬件的命令时，会在 robot_hw.cpp:8665 处理完关节力矩常量后稳定触发 Segmentation Fault，进程崩溃退出，并将 aubo_control 服务留在停止状态。\n\n\n[aubo_control.log](/uploads/799ca87730bf180d4dcdbba7d8630200/aubo_control.log)",
+        "state": "closed",
+        "labels": [
+          "duplicated"
+        ],
+        "created_at": "2026-10-09T11:31:04.564+08:00",
+        "updated_at": "2026-10-10T09:47:03.404+08:00",
+        "closed_at": "2026-10-10T09:47:03.400+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/19969",
+        "user_notes_count": 1
+      },
+      {
+        "iid": 18348,
+        "title": "【需求】【智能谐波减速器】关节力矩环控制和摩擦前馈补偿",
+        "description": "背景：\n\n![image](/uploads/b32d390af634b936e0957003e780f70a/image.png)\n\n需求文档：\n\n[国家重点研发_智能谐波项目_机器人控制接口开放相关需求.docx](/uploads/538accd78f71a5adda788203ca438d2e/国家重点研发_智能谐波项目_机器人控制接口开放相关需求.docx)",
+        "state": "opened",
+        "labels": [
+          "1-产品需求",
+          "● Reqt-新增功能",
+          "力控功能"
+        ],
+        "created_at": "2026-07-02T10:36:45.442+08:00",
+        "updated_at": "2026-11-23T11:17:06.323+08:00",
+        "closed_at": null,
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/18348",
+        "user_notes_count": 8
+      },
+      {
+        "iid": 17328,
+        "title": "【关节转子惯量】数据补充",
+        "description": "**问题：**\n1. 目前[仓库](http://git.aubo-robotics.cn:8001/arcs/aubo_description/-/blame/master/config/joint_M40HA_h200.conf?ref_type=heads#L9) 关节转子惯量参数大部分为0, 会影响加减速时关节力矩计算准确度, 需要统计，补充该参数\n2. 具体需要补充的模块统计分析见文档: [joint_modules_for_inertia_zero_urdf_models.md.crdownload](/uploads/249617352eee343486c25f7678d04c28/joint_modules_for_inertia_zero_urdf_models.md.crdownload)\n\n**算法需求：**\n1. 参数含义: `rotor_inertia` 输出侧的电机等效转子惯量 $$ \\eta^2 * Im $$\n2. Im 的含义: \n\n![7228d39724aee5ef58fd38b6aff9d673](/uploads/1b8a9bcf810cbc701536dde3b3830cb9/7228d39724aee5ef58fd38b6aff9d673.png){width=734 height=522}\n![d7e9d1ca30862c5fd36e9b9ec9b542aa](/uploads/4584b4b85396ca20d4cdf3edfae9aeaa/d7e9d1ca30862c5fd36e9b9ec9b542aa.png){width=513 height=148}\n\n**预期结果:**\n1. 给出参数统计表格\n2. 参数更新到 [aubo_description](http://git.aubo-robotics.cn:8001/arcs/aubo_description/-/blob/master/config/joint_M40HA_h200.conf?ref_type=heads) 仓库\n\n@lw @lg609 @tangzhongpeng @zhangjing 请知晓。",
+        "state": "opened",
+        "labels": [],
+        "created_at": "2026-04-28T15:59:21.474+08:00",
+        "updated_at": "2026-04-28T16:07:56.551+08:00",
+        "closed_at": null,
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/17328",
+        "user_notes_count": 0
+      },
+      {
+        "iid": 17312,
+        "title": "【测试】G系列模组力矩传感器温漂/零飘测试",
+        "description": "1. 在室温，使用坤维上位机软件读取关节力矩传感器测量值和温度值；  \n2. 模组放置高温箱，设置60℃，静置两个小时后，再用坤维上位机软件读取关节力矩传感器测量值和温度值；  \n3. 测试结果统计/补充到下表：   \n[温漂测试结果.xlsx](/uploads/79678f27b2b3b0f52e0d10f9021bcb5f/温漂测试结果.xlsx)   \n  \n注：需要测试25/40/50模组，有样品后持续跟踪测试，做好数据统计",
+        "state": "closed",
+        "labels": [
+          "confirmed",
+          "测试人：林天云"
+        ],
+        "created_at": "2026-04-28T10:20:24.972+08:00",
+        "updated_at": "2026-06-01T15:12:44.626+08:00",
+        "closed_at": "2026-06-01T15:12:44.623+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/17312",
+        "user_notes_count": 9
+      },
+      {
+        "iid": 16255,
+        "title": "单关节力矩传感器标定（在整臂层面进行标定）功能开发",
+        "description": "- [x] @xinqiang 提供标定方案；\n- [x] @tyw 按照方案确定开发计划，有需要提接口需求issue给算法和驱动；",
+        "state": "closed",
+        "labels": [],
+        "created_at": "2026-01-21T18:25:52.266+08:00",
+        "updated_at": "2026-05-13T13:31:24.526+08:00",
+        "closed_at": "2026-05-13T13:31:24.523+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/16255",
+        "user_notes_count": 13
+      },
+      {
+        "iid": 16250,
+        "title": "【软件需求】机械臂设计校核工具开发",
+        "description": "需求如下：\n- [x] urdf 文件校核\n- [x] 支持静力矩校核\n- [x] 支持 stl 文件显示校核\n- [x] 支持负载偏移曲线绘制\n- [x] 支持 SRDF 文件的生成\n- [x] 支持轨迹关节力矩校核（关注平均负载扭矩,启停扭矩指标）\n\n请知晓 @liuhui @lg609 @wangcc @lw 请知晓该需求",
+        "state": "closed",
+        "labels": [
+          "Fixed"
+        ],
+        "created_at": "2026-01-21T15:09:19.289+08:00",
+        "updated_at": "2026-05-11T15:35:23.074+08:00",
+        "closed_at": "2026-03-17T17:38:00.417+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/16250",
+        "user_notes_count": 14
+      },
+      {
+        "iid": 14973,
+        "title": "【需求】csv 里增加关节的估计接触力矩",
+        "description": "ARAL 接口：\n```c++\n    /**\n     * @brief 估计当前的接触关节力矩\n     * @return: 关节力矩值\n     */\n    ARAL_API_COMMON(1.0) const RLJntArray rsGetCurrentJointContactTorque() const = 0;\n```",
+        "state": "closed",
+        "labels": [
+          "Fixed",
+          "confirmed"
+        ],
+        "created_at": "2025-10-17T16:53:53.101+08:00",
+        "updated_at": "2025-10-24T15:42:26.793+08:00",
+        "closed_at": "2025-10-22T10:07:10.816+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/14973",
+        "user_notes_count": 17
+      },
+      {
+        "iid": 14852,
+        "title": "[机械臂校核]状态计算需求",
+        "description": "目前，不同应用可能需要对机械臂力和力矩进行校核，目前已经存在的需求如下：\n1. 螺丝锁付应用：已知 tcp 以及作用在 tcp 的外力，校核关节力矩是否满足要求，计算方案如下：[螺丝锁付机械臂选型流程.md](/uploads/cca77737be990ff54510d2b011e92b12/螺丝锁付机械臂选型流程.md)\n\n2. 移动小车：倾覆力矩校核，需要知道作用在基坐标系的 6 维力。\n3. 倒挂焊接项目：校核倒挂结构是否能撑得住在臂完全展开的情况下，需要知道整个机械臂在基坐标系的质量和质心。\n\n@lg609 请知晓",
+        "state": "closed",
+        "labels": [
+          "Fixed"
+        ],
+        "created_at": "2025-10-09T09:55:58.289+08:00",
+        "updated_at": "2026-05-27T15:37:41.943+08:00",
+        "closed_at": "2026-05-27T15:37:41.935+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/14852",
+        "user_notes_count": 6
+      },
+      {
+        "iid": 14674,
+        "title": "关节力矩传感器适配",
+        "description": "目前关节力矩传感器还未适配，由于关节有两款力矩传感器，可以在上电时进行自动识别和适配。 \n\n注：串口驱动已经调试通过\n\n以坤维的通讯协议通讯，通讯失败？进行第二步，成功，则力矩传感器类型确定为坤维\n\n切换到蓝点的协议通讯，通讯失败？成功，则力矩传感器类型确定为蓝点\n\n否则报力矩传感器通讯异常",
+        "state": "closed",
+        "labels": [],
+        "created_at": "2025-09-18T09:34:18.327+08:00",
+        "updated_at": "2025-09-23T14:03:52.710+08:00",
+        "closed_at": "2025-09-23T14:03:52.701+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/14674",
+        "user_notes_count": 2
+      },
+      {
+        "iid": 14401,
+        "title": "智能谐波上电时出现关节设计的范围超过了从硬件接口读取的范围弹窗后会对智能谐波的力矩值进行清零的问题",
+        "description": "智能谐波上电时关节力矩值正常，但当系统出现关节设计的范围超过了从硬件接口读取的范围弹窗后谐波的力矩值被清零了，具体如下图\n\n![image](/uploads/fb8aea0a0cd14d924756ee4e9852770f/image.png)\n\n日志：[aubo_control.log](/uploads/a8b986dc31bc96df6c017a7f6942bfab/aubo_control.log)",
+        "state": "closed",
+        "labels": [
+          "Fixed",
+          "测试组不测试标记"
+        ],
+        "created_at": "2025-08-21T20:35:20.959+08:00",
+        "updated_at": "2025-11-04T13:39:45.324+08:00",
+        "closed_at": "2025-11-04T13:39:45.322+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/14401",
+        "user_notes_count": 8
+      },
+      {
+        "iid": 13589,
+        "title": "【出厂诊断】考虑出厂的时候校验关节力矩系数",
+        "description": "![image](/uploads/1fd531f4e30cc1df7ced0e0b48cf6d97/image.png)  \n考虑出厂时校验关节力矩系数.",
+        "state": "closed",
+        "labels": [],
+        "created_at": "2025-07-03T08:39:51.544+08:00",
+        "updated_at": "2025-08-21T10:01:28.779+08:00",
+        "closed_at": "2025-08-21T10:01:28.770+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/13589",
+        "user_notes_count": 1
+      },
+      {
+        "iid": 12059,
+        "title": "【生产】M14H搭配铂瑞谐波V2，异响",
+        "description": "![normal_video](/uploads/1cf5e8615b164812e2a4bece40de3419/normal_video.mp4)  \n版本等信息如下：  \n![image](/uploads/ff67ab7278203c6a3a2046ef4d654251/image.png)    \n单关节力矩系数测试过程中，关节有异响。计划下周三开始整臂测试；",
+        "state": "closed",
+        "labels": [
+          "0-硬件故障",
+          "P0-重要，紧急"
+        ],
+        "created_at": "2025-03-14T11:05:34.988+08:00",
+        "updated_at": "2025-03-25T08:40:01.297+08:00",
+        "closed_at": "2025-03-25T08:40:01.293+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/12059",
+        "user_notes_count": 3
+      },
+      {
+        "iid": 11709,
+        "title": "【iS35】关节1/2模块没有摩擦力参数，无法启用拖动示教",
+        "description": "软件版本：0.29.5-rc.5\n\n1、MC100模块没有做过辨识老化，所以没有数据，无法写入摩擦力，上电后提示摩擦力无效。  \n2、力矩系数通过./friction工具写入后，也是提示无效，需要修改aubo_description文件。（1/2关节力矩系数是18）。  \n\n![图片](/uploads/1d28dd12a81c78442bed57726c619bc8/图片.png)",
+        "state": "closed",
+        "labels": [
+          "iS35CANLite导入"
+        ],
+        "created_at": "2025-02-20T20:11:26.696+08:00",
+        "updated_at": "2025-04-18T10:11:06.685+08:00",
+        "closed_at": "2025-04-18T10:11:06.678+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/11709",
+        "user_notes_count": 4
+      },
+      {
+        "iid": 10152,
+        "title": "【七自由度】【双臂协同】人形关节力矩系数获取",
+        "description": "7轴目前没有拖动示教和碰撞检测功能",
+        "state": "closed",
+        "labels": [
+          "Fixed"
+        ],
+        "created_at": "2024-10-24T09:57:42.078+08:00",
+        "updated_at": "2024-12-12T16:56:15.370+08:00",
+        "closed_at": "2024-12-12T16:45:31.272+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/10152",
+        "user_notes_count": 11
+      },
+      {
+        "iid": 7644,
+        "title": "【新特性-功能】【专家模式/力矩系数辨识】竖臂之后再进行关节力矩系数标定",
+        "description": "",
+        "state": "closed",
+        "labels": [
+          "P0-重要，紧急"
+        ],
+        "created_at": "2024-05-22T14:35:26.638+08:00",
+        "updated_at": "2025-09-15T21:49:45.301+08:00",
+        "closed_at": "2025-09-15T21:49:45.292+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/7644",
+        "user_notes_count": 97
+      },
+      {
+        "iid": 6769,
+        "title": "重力补偿功能实现细节",
+        "description": "![获取的关节力矩系数](/uploads/454cda11265844c6a0f13df60ad2ac0e/获取的关节力矩系数.png)\n\n获取上位机下发的is系列25关节的关节力矩系数为11000x10mNM/A=110NM/A，实际值应该是707x10mNM/A=7.07NM/A\n\n@haoshuai 请核对\n\n![关节力矩系数定义](/uploads/5f81195f43ca745588e5bf47b7ad58f5/关节力矩系数定义.png)",
+        "state": "closed",
+        "labels": [
+          "Fixed"
+        ],
+        "created_at": "2024-04-07T16:35:11.783+08:00",
+        "updated_at": "2024-04-18T09:32:47.162+08:00",
+        "closed_at": "2024-04-18T09:32:47.155+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/6769",
+        "user_notes_count": 2
+      },
+      {
+        "iid": 5986,
+        "title": "关节力矩系数的获取和使用问题",
+        "description": "目前关节伺服没有关节力矩系数。\n\n摩擦和加速度前馈都是在伺服层计算，输出的物理量为力矩，需要根据关节力矩系数转换成电流才能用于伺服。\n\n现有的伺服程序中将关节力矩系数写入到内存表的默认值中，对于已经出厂的关节不适用，有没有妥当的解决办法",
+        "state": "closed",
+        "labels": [
+          "Fixed",
+          "测试组不测试标记"
+        ],
+        "created_at": "2024-02-28T11:17:55.981+08:00",
+        "updated_at": "2024-03-07T18:30:31.563+08:00",
+        "closed_at": "2024-03-07T18:30:31.555+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/5986",
+        "user_notes_count": 10
+      },
+      {
+        "iid": 5724,
+        "title": "RTDE添加关节力矩",
+        "description": "![image](/uploads/a7d4e7f38b2c6053a877bbfd2cb9f980/image.png)",
+        "state": "closed",
+        "labels": [],
+        "created_at": "2024-01-31T17:25:11.806+08:00",
+        "updated_at": "2024-02-26T13:38:32.752+08:00",
+        "closed_at": "2024-02-26T13:38:32.745+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/5724",
+        "user_notes_count": 5
+      },
+      {
+        "iid": 5075,
+        "title": "控制器在初始化期间阻塞大约200-300ms",
+        "description": "```\n12/18/23 10:59:22.956890 [24708] INFO      robot_driver1 - robot_hw.cpp:7121 ============================\n12/18/23 10:59:22.957848 [25343] INFO      robot_driver1 - tool.c:285 Open serial device /dev/ttyRobotTool for tool serial port using\n12/18/23 10:59:22.961859 [24708] INFO      robot_driver1 - robot_hw.cpp:7121 ============================\n12/18/23 10:59:22.962065 [24807] INFO      robot_driver1 - rtlink.c:840 sync sdo: can->buf_size: 1 cnt: 0 can->sdo_buf[can->buf_head].h.cob_id 501 can->buf_head 0 can->buf_size 1\n12/18/23 10:59:22.962068 [24807] INFO      robot_driver1 - rtlink.c:864 sync sdo: can->buf_size: 0 cnt: 1 can->sdo_buf[can->buf_head].h.cob_id 0 can->buf_head 1 can->buf_size 0\n12/18/23 10:59:22.966515 [24708] WARNING   robot_driver1 - node.c:1766 Ifacebrd NodeProxy_Write TIMEOUT nodeid:1 index:0x30 len:2\n12/18/23 10:59:22.966853 [24708] INFO      robot_driver1 - robot_hw.cpp:7121 ============================\n12/18/23 10:59:22.967030 [24807] INFO      robot_driver1 - rtlink.c:840 sync sdo: can->buf_size: 1 cnt: 0 can->sdo_buf[can->buf_head].h.cob_id 501 can->buf_head 1 can->buf_size 1\n12/18/23 10:59:22.967032 [24807] INFO      robot_driver1 - rtlink.c:864 sync sdo: can->buf_size: 0 cnt: 1 can->sdo_buf[can->buf_head].h.cob_id 0 can->buf_head 2 can->buf_size 0\n12/18/23 10:59:22.967094 [24807] INFO      robot_driver1 - rtlink.c:991 board sdo write cmd, index[30], data[0001], len[2].\n12/18/23 10:59:22.971553 [24708] INFO      robot_driver1 - robot_hw.cpp:6142 Switch to None mode.\n12/18/23 10:59:22.971573 [24708] INFO      robot_driver1 - joint.c:1155 Joint 1: sync set CSP mode.\n12/18/23 10:59:22.971576 [24708] INFO      robot_driver1 - joint.c:1155 Joint 2: sync set CSP mode.\n12/18/23 10:59:22.971578 [24708] INFO      robot_driver1 - joint.c:1155 Joint 3: sync set CSP mode.\n12/18/23 10:59:22.971579 [24708] INFO      robot_driver1 - joint.c:1155 Joint 4: sync set CSP mode.\n12/18/23 10:59:22.971580 [24708] INFO      robot_driver1 - joint.c:1155 Joint 5: sync set CSP mode.\n12/18/23 10:59:22.971581 [24708] INFO      robot_driver1 - joint.c:1155 Joint 6: sync set CSP mode.\n12/18/23 10:59:22.971779 [24708] INFO      rob1:alarm - trace.cpp:77  C30045: Robot mode changed: RobotModeType.Idle\n12/18/23 10:59:22.971783 [24708] INFO      rob1 - robot_manage.cpp:256 Bringup robot succeed.\n12/18/23 10:59:22.971785 [24708] INFO      rob1 - robot_manage.cpp:263 Get robot type from robot hardware_interface type: 'aubo_C3' subtype: '10'\n12/18/23 10:59:22.971839 [24708] WARNING   rob1 - robot_config.cpp:1208 /opt/arcs/0.28.1-rc.29/aubo_description/config/aubo_C3_10.conf not exists. Ignore robot subtype.\n12/18/23 10:59:22.971848 [24708] INFO      rob1:alarm - trace.cpp:77  C30200: Robot type changed to 'aubo_C3', and robot subtype changed to ''\n12/18/23 10:59:22.975268 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:98 Loading robot model... aubo_C3\n12/18/23 10:59:22.975276 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:288 No root/virtual joint specified in SRDF. Assuming fixed joint.\n12/18/23 10:59:22.975314 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节world_joint运动限制，位置上限: 0 下限: 0 速度上限: 0 下限: 0 最大输出力矩: 0 起停扭矩: 0\n12/18/23 10:59:22.976724 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: base_link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:22.976767 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节shoulder_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 61 起停扭矩: 102\n12/18/23 10:59:22.977034 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"PLOjzdBR-SlJK-zmxF\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.RobotState.getRobotModeType\"} rep: {\"id\":\"PLOjzdBR-SlJK-zmxF\",\"jsonrpc\":\"2.0\",\"result\":\"Idle\"}\n12/18/23 10:59:22.977296 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: shoulder_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:22.977298 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"Qh2GgLfW-1y8f-vNjL\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.RobotConfig.getDof\"} rep: {\"id\":\"Qh2GgLfW-1y8f-vNjL\",\"jsonrpc\":\"2.0\",\"result\":6}\n12/18/23 10:59:22.977315 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节upperArm_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 61 起停扭矩: 102\n12/18/23 10:59:22.977633 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"wxqfu67Z-bpDj-Rkgl\",\"jsonrpc\":\"2.0\",\"method\":\"RuntimeMachine.getStatus\"} rep: {\"id\":\"wxqfu67Z-bpDj-Rkgl\",\"jsonrpc\":\"2.0\",\"result\":\"Stopped\"}\n12/18/23 10:59:22.977879 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"JD6R292U-J2rI-qAhp\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.RobotState.getSafetyModeType\"} rep: {\"id\":\"JD6R292U-J2rI-qAhp\",\"jsonrpc\":\"2.0\",\"result\":\"Undefined\"}\n12/18/23 10:59:22.978146 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"Xc9gWWzv-zLBy-qfvy\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.RobotState.getJointUniqueIds\"} rep: {\"id\":\"Xc9gWWzv-zLBy-qfvy\",\"jsonrpc\":\"2.0\",\"result\":[\"00390036500f4e3035362035\",\"004e0025500f413335322035\",\"35254d483837043634594c30\",\"235c5448383315353551324d\",\"3c98314a3730013430414750\",\"096c314a3730013430414750\"]}\n12/18/23 10:59:22.978352 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: upperArm_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:22.978372 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节foreArm_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 49 起停扭矩: 66\n12/18/23 10:59:22.978407 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"vU5JX8yw-tZfo-SAEv\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.RobotState.getToolUniqueId\"} rep: {\"id\":\"vU5JX8yw-tZfo-SAEv\",\"jsonrpc\":\"2.0\",\"result\":\"ff4806728883545310346707\"}\n12/18/23 10:59:22.978635 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"r8QwMpAn-xJRQ-UWR7\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.RobotState.getJointFirmwareVersions\"} rep: {\"id\":\"r8QwMpAn-xJRQ-UWR7\",\"jsonrpc\":\"2.0\",\"result\":[1000019,1000019,1000021,1000021,1000021,1000021]}\n12/18/23 10:59:22.978871 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: foreArm_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:22.978891 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节wrist1_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 13.5 起停扭矩: 34\n12/18/23 10:59:22.979364 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: wrist1_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:22.979387 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节wrist2_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 13.5 起停扭矩: 34\n12/18/23 10:59:22.979920 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: wrist2_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:22.979929 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"ZomHMo71-D3mg-Klc1\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.RobotState.getJointHardwareVersions\"} rep: {\"id\":\"ZomHMo71-D3mg-Klc1\",\"jsonrpc\":\"2.0\",\"result\":[4002000,4002000,4002000,4002000,4002000,4002000]}\n12/18/23 10:59:22.979949 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节wrist3_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 13.5 起停扭矩: 34\n12/18/23 10:59:22.980244 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"SrQ5YNfM-nzAf-6dlr\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.RobotConfig.getJointMaxPositions\"} rep: {\"id\":\"SrQ5YNfM-nzAf-6dlr\",\"jsonrpc\":\"2.0\",\"result\":[3.1066860685499065,3.1066860685499065,3.1066860685499065,3.1066860685499065,3.1066860685499065,3.1066860685499065]}\n12/18/23 10:59:22.980439 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: wrist3_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:22.980460 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节end_effector运动限制，位置上限: 0 下限: 0 速度上限: 0 下限: 0 最大输出力矩: 0 起停扭矩: 0\n12/18/23 10:59:22.980503 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"NNsANGpp-ioA8-P41b\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.RobotConfig.getJointMinPositions\"} rep: {\"id\":\"NNsANGpp-ioA8-P41b\",\"jsonrpc\":\"2.0\",\"result\":[-3.1066860685499065,-3.1066860685499065,-3.1066860685499065,-3.1066860685499065,-3.1066860685499065,-3.1066860685499065]}\n12/18/23 10:59:22.980518 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 1 dh参数为: 类型：modified, :a:       0, d:   0.157, alpha:       0, theta:3.14159, joint type: 2\n12/18/23 10:59:22.980536 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 2 dh参数为: 类型：modified, :a:       0, d:   0.119, alpha: -1.5708, theta:-1.5708, joint type: 2\n12/18/23 10:59:22.980548 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 3 dh参数为: 类型：modified, :a:   0.266, d:       0, alpha: 3.14159, theta:      0, joint type: 2\n12/18/23 10:59:22.980560 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 4 dh参数为: 类型：modified, :a:  0.2565, d:       0, alpha: 3.14159, theta:-1.5708, joint type: 2\n12/18/23 10:59:22.980573 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 5 dh参数为: 类型：modified, :a:       0, d:  0.1025, alpha: -1.5708, theta:      0, joint type: 2\n12/18/23 10:59:22.980586 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 6 dh参数为: 类型：modified, :a:       0, d:   0.094, alpha:  1.5708, theta:      0, joint type: 2\n12/18/23 10:59:22.980598 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:133 初始化重力加速度向量为: 0, 0, -9.81\n12/18/23 10:59:22.980618 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:141 初始化关节力矩常数为: 7.03, 7.03, 6.07, 5.895, 5.895, 5.895, \n12/18/23 10:59:22.980628 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:149 初始化关节转子惯量为: 0, 0, 0, 0, 0, 0, \n12/18/23 10:59:22.980630 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:152 初始化连杆动力学参数为: \n12/18/23 10:59:22.980653 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 1 mass: 3.2573 center: [-1.6e-05,    0.001852,   -0.015716] Ic: [0.005717, 0.005636, 0.003863, 1e-06, 4e-06, -0.000131]\n12/18/23 10:59:22.980673 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 2 mass: 6.11685 center: [0.113925,      -6e-06,   -0.006424] Ic: [0.009999, 0.106325, 0.102883, 1.8e-05, -0.000214, 3e-06]\n12/18/23 10:59:22.980693 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 3 mass: 2.35152 center: [0.201115,    -3.6e-05,    0.093625] Ic: [0.00276, 0.022363, 0.021553, 3e-06, 0.000301, 4e-06]\n12/18/23 10:59:22.980712 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 4 mass: 1.62802 center: [3.8e-05,    0.011278,   -0.001539] Ic: [0.001951, 0.001154, 0.001931, 3e-06, 1e-06, -4.2e-05]\n12/18/23 10:59:22.980732 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 5 mass: 1.62802 center: [-3.8e-05,   -0.011278,   -0.001539] Ic: [0.001951, 0.001154, 0.001931, 3e-06, -1e-06, 4.2e-05]\n12/18/23 10:59:22.980751 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 6 mass: 0.1978 center: [2.2e-05,      0.0006,   -0.017081] Ic: [0.000118, 0.000112, 0.000184, 0, 0, 1e-06]\n12/18/23 10:59:22.980779 [24708] INFO      rob1::alg - aral::rlInitiateRobotModelFromFiles - robot_handler.cpp:147 load model module, version: 1.1.1+4e3f372\n12/18/23 10:59:22.980850 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"eazcXqvl-lu7V-1aGJ\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.RobotConfig.getJointMaxSpeeds\"} rep: {\"id\":\"eazcXqvl-lu7V-1aGJ\",\"jsonrpc\":\"2.0\",\"result\":[3.1104877758314786,3.1104877758314786,3.1104877758314786,3.1104877758314786,3.1104877758314786,3.1104877758314786]}\n12/18/23 10:59:22.980907 [24706] DEBUG     core - aubo_control.cpp:628 comm: forwardKinematicsVelocity\n964629.3 us (+  18.7 us): hardware_comm: inverseDynamics\n964632.2 us (+   2.9 us): hardware_comm: assignment\n964640.9 us (+   8.7 us): hardware_comm: update hw\n964642.5 us (+   1.6 us): hardware_comm: updateHwState\n964647.1 us (+   4.7 us): hardware_comm: servo\n964744.6 us (+  97.5 us): hardware_comm: lowLevelCommunication\n964803.5 us (+  58.9 us): hardware_comm: updateDiagnoseData\n964806.5 us (+   3.0 us): Task[11] <<<<<<<< end 4979\n969238.8 us (+4432.4 us): Task FRAME ++++++++++ started, 12 tasks\n969245.1 us (+   6.2 us): Task[0] >>>>>>>> started\n969251.3 us (+   6.2 us): Task[0] <<<<<<<< end 4981\n969257.9 us (+   6.7 us): Task[1] >>>>>>>> started\n969263.3 us (+   5.3 us): Task[1] <<<<<<<< end 4981\n969265.9 us (+   2.6 us): Task[2] >>>>>>>> started\n969267.2 us (+   1.3 us): Task[2] <<<<<<<< end 4981\n969268.2 us (+   1.0 us): Task[3] >>>>>>>> started\n1011391.0 us (+42122.9 us): Task[3] <<<<<<<< end 4981\n1011404.2 us (+  13.2 us): Task[4] >>>>>>>> started\n1011425.2 us (+  20.9 us): Task[4] <<<<<<<< end 4980\n1011425.6 us (+   0.4 us): Task[5] >>>>>>>> started\n1011430.4 us (+   4.8 us): Task[5] <<<<<<<< end 4980\n1011431.0 us (+   0.6 us): Task[6] >>>>>>>> started\n1011446.8 us (+  15.8 us): Task[6] <<<<<<<< end 4980\n1011447.2 us (+   0.4 us): Task[7] >>>>>>>> started\n1011456.4 us (+   9.2 us): Task[7] <<<<<<<< end 4980\n1011456.8 us (+   0.3 us): Task[8] >>>>>>>> started\n1011458.3 us (+   1.5 us): Task[8] <<<<<<<< end 4980\n1011458.5 us (+   0.3 us): Task[9] >>>>>>>> started\n1011460.1 us (+   1.5 us): Task[9] <<<<<<<< end 4980\n1011460.4 us (+   0.3 us): Task[10] >>>>>>>> started\n1011515.9 us (+  55.5 us): Task[10] <<<<<<<< end 4980\n1011516.5 us (+   0.6 us): Task[11] >>>>>>>> started\n1011536.9 us (+  20.4 us): hardware_comm: dh comp\n1011540.7 us (+   3.8 us): hardware_comm: monitorHardware\n1011552.6 us (+  11.9 us): hardware_comm: isPositionWithinSafetyLimits\n1011556.3 us (+   3.6 us): hardware_comm: isSteady\n1011602.3 us (+  46.0 us): hardware_comm: forwardElbowPosition\n1011613.7 us (+  11.5 us): hardware_comm: forwardElbowVelocity\n1011621.2 us (+   7.5 us): hardware_comm: forwardDynamics\n1011634.6 us (+  13.4 us): hardware_comm: forwardKinematics\n1011645.1 us (+  10.5 us): hardware_comm: forwardToolKinematics\n1011653.6 us (+   8.5 us): hardware_comm: forwardKinematicsVelocity\n1011672.4 us (+  18.8 us): hardware_comm: inverseDynamics\n1011675.2 us (+   2.7 us): hardware_comm: assignment\n1011683.0 us (+   7.9 us): hardware_comm: update hw\n1011684.3 us (+   1.3 us): hardware_comm: updateHwState\n1011687.5 us (+   3.2 us): hardware_comm: servo\n1011755.3 us (+  67.7 us): hardware_comm: lowLevelCommunication\n1011799.9 us (+  44.6 us): hardware_comm: updateDiagnoseData\n1011801.9 us (+   2.0 us): Task[11] <<<<<<<< end 4980\n1014239.6 us (+2437.7 us): Task FRAME ++++++++++ started, 12 tasks\n1014243.8 us (+   4.2 us): Task[0] >>>>>>>> started\n1014247.3 us (+   3.5 us): Task[0] <<<<<<<< end 4982\n1014250.5 us (+   3.2 us): Task[1] >>>>>>>> started\n1014262.5 us (+  12.1 us): Task[1] <<<<<<<< end 4982\n1014264.1 us (+   1.5 us): Task[2] >>>>>>>> started\n1014265.2 us (+   1.2 us): Task[2] <<<<<<<< end 4982\n1014265.9 us (+   0.7 us): Task[3] >>>>>>>> started\n1014276.6 us (+  10.7 us): Task[3] <<<<<<<< end 4982\n1014277.4 us (+   0.8 us): Task[4] >>>>>>>> started\n1014291.0 us (+  13.6 us): Task[4] <<<<<<<< end 4981\n1014291.4 us (+   0.5 us): Task[5] >>>>>>>> started\n1014301.3 us (+   9.9 us): Task[5] <<<<<<<< end 4981\n1014302.0 us (+   0.7 us): Task[6] >>>>>>>> started\n1014315.7 us (+  13.7 us): Task[6] <<<<<<<< end 4981\n1014316.2 us (+   0.6 us): Task[7] >>>>>>>> started\n1014325.9 us (+   9.7 us): Task[7] <<<<<<<< end 4981\n1014326.2 us (+   0.3 us): Task[8] >>>>>>>> started\n1014327.6 us (+   1.4 us): Task[8] <<<<<<<< end 4981\n1014327.9 us (+   0.3 us): Task[9] >>>>>>>> started\n1014329.1 us (+   1.2 us): Task[9] <<<<<<<< end 4981\n1014329.4 us (+   0.2 us): Task[10] >>>>>>>> started\n1014394.6 us (+  65.2 us): Task[10] <<<<<<<< end 4981\n1014395.2 us (+   0.7 us): Task[11] >>>>>>>> started\n1014427.8 us (+  32.6 us): hardware_comm: dh comp\n1014434.2 us (+   6.4 us): hardware_comm: monitorHardware\n1014448.2 us (+  13.9 us): hardware_comm: isPositionWithinSafetyLimits\n1014452.9 us (+   4.7 us): hardware_comm: isSteady\n1014519.8 us (+  66.9 us): hardware_comm: forwardElbowPosition\n1014539.2 us (+  19.4 us): hardware_comm: forwardElbowVelocity\n1014550.4 us (+  11.2 us): hardware_comm: forwardDynamics\n1014565.9 us (+  15.5 us): hardware_comm: forwardKinematics\n1014577.0 us (+  11.1 us): hardware_comm: forwardToolKinematics\n1014592.0 us (+  15.0 us): hardware_comm: forwardKinematicsVelocity\n1014620.7 us (+  28.8 us): hardware_comm: inverseDynamics\n1014623.7 us (+   3.0 us): hardware_comm: assignment\n1014634.3 us (+  10.5 us): hardware_comm: update hw\n1014636.0 us (+   1.8 us): hardware_comm: updateHwState\n1014639.5 us (+   3.5 us): hardware_comm: servo\n1014679.1 us (+  39.5 us): hardware_comm: lowLevelCommunication\n1014731.5 us (+  52.4 us): hardware_comm: updateDiagnoseData\n1014733.2 us (+   1.7 us): Task[11] <<<<<<<< end 4981\n12/18/23 10:59:22.981178 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"cJlRw7bL-lBdT-Jftn\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.RobotConfig.getJointMaxAccelerations\"} rep: {\"id\":\"cJlRw7bL-lBdT-Jftn\",\"jsonrpc\":\"2.0\",\"result\":[22.689280275926283,22.689280275926283,22.689280275926283,22.689280275926283,22.689280275926283,22.689280275926283]}\n12/18/23 10:59:22.981646 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"WbpLBS1a-VyVG-sk29\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.RobotState.getToolFirmwareVersion\"} rep: {\"id\":\"WbpLBS1a-VyVG-sk29\",\"jsonrpc\":\"2.0\",\"result\":1001008}\n12/18/23 10:59:22.982042 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"7gBBe9iD-IBcN-QvHG\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.RobotState.getToolHardwareVersion\"} rep: {\"id\":\"7gBBe9iD-IBcN-QvHG\",\"jsonrpc\":\"2.0\",\"result\":3021000}\n12/18/23 10:59:22.982410 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"Hl2BsO9b-Capn-nodD\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.RobotState.getPedestalUniqueId\"} rep: {\"id\":\"Hl2BsO9b-Capn-nodD\",\"jsonrpc\":\"2.0\",\"result\":\"547b314a3630043730573750\"}\n12/18/23 10:59:22.982910 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"PRExs8qN-GhY0-QcIg\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.RobotState.getPedestalFirmwareVersion\"} rep: {\"id\":\"PRExs8qN-GhY0-QcIg\",\"jsonrpc\":\"2.0\",\"result\":1000007}\n12/18/23 10:59:22.983298 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"xJnZnOFo-p8Zo-MS0i\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.RobotState.getPedestalHardwareVersion\"} rep: {\"id\":\"xJnZnOFo-p8Zo-MS0i\",\"jsonrpc\":\"2.0\",\"result\":1000000}\n12/18/23 10:59:22.983723 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"qolLftCm-Uf85-2HlY\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.RobotConfig.getKinematicsParam\",\"params\":{\"real\":true}} rep: {\"id\":\"qolLftCm-Uf85-2HlY\",\"jsonrpc\":\"2.0\",\"result\":{\"a\":[0.0,0.0,0.266,0.2565,0.0,0.0],\"alpha\":[0.0,-1.5707963267948966,3.141592653589793,3.141592653589793,-1.5707963267948966,1.5707963267948966],\"beta\":[0.0,0.0,0.0,0.0,0.0,0.0],\"d\":[0.157,0.119,0.0,0.0,0.1025,0.094],\"theta\":[3.141592653589793,-1.5707963267948966,0.0,-1.5707963267948966,0.0,0.0]}}\n12/18/23 10:59:22.984003 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"mfeENhik-TNXW-dQtg\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.RobotConfig.getGravity\"} rep: {\"id\":\"mfeENhik-TNXW-dQtg\",\"jsonrpc\":\"2.0\",\"result\":[0.0,0.0,-9.8]}\n12/18/23 10:59:22.984227 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"xiotprWU-QHul-Hh7n\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.RobotState.getMasterBoardUniqueId\"} rep: {\"id\":\"xiotprWU-QHul-Hh7n\",\"jsonrpc\":\"2.0\",\"result\":\"003d001b5116333032393735\"}\n12/18/23 10:59:22.984432 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"hjynilQL-Wi1S-HFMZ\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.RobotState.getSlaveBoardUniqueId\"} rep: {\"id\":\"hjynilQL-Wi1S-HFMZ\",\"jsonrpc\":\"2.0\",\"result\":\"74612065203d312235313032\"}\n12/18/23 10:59:22.984631 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"q5p63f5C-vOYe-J56x\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.RobotState.getMasterBoardFirmwareVersion\"} rep: {\"id\":\"q5p63f5C-vOYe-J56x\",\"jsonrpc\":\"2.0\",\"result\":1000012}\n12/18/23 10:59:22.984827 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"xY7Z0vTy-mYHj-dLqo\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.RobotState.getMasterBoardHardwareVersion\"} rep: {\"id\":\"xY7Z0vTy-mYHj-dLqo\",\"jsonrpc\":\"2.0\",\"result\":1000000}\n12/18/23 10:59:22.985025 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"S7jbfBhu-yhq3-OeAi\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.RobotState.getSlaveBoardFirmwareVersion\"} rep: {\"id\":\"S7jbfBhu-yhq3-OeAi\",\"jsonrpc\":\"2.0\",\"result\":1000012}\n12/18/23 10:59:22.985381 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"XBBx6Gec-fNeJ-STa4\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.RobotState.getSlaveBoardHardwareVersion\"} rep: {\"id\":\"XBBx6Gec-fNeJ-STa4\",\"jsonrpc\":\"2.0\",\"result\":7010097}\n12/18/23 10:59:22.985734 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"Ik7Jg9ce-IaVV-4BE7\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.IoControl.getStandardDigitalInputNum\"} rep: {\"id\":\"Ik7Jg9ce-IaVV-4BE7\",\"jsonrpc\":\"2.0\",\"result\":8}\n12/18/23 10:59:22.985941 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"RcnHAynV-Ugdb-kVrx\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.IoControl.getToolDigitalInputNum\"} rep: {\"id\":\"RcnHAynV-Ugdb-kVrx\",\"jsonrpc\":\"2.0\",\"result\":4}\n12/18/23 10:59:22.986242 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"H7fLFpZD-aieU-uNSk\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.IoControl.getConfigurableDigitalInputNum\"} rep: {\"id\":\"H7fLFpZD-aieU-uNSk\",\"jsonrpc\":\"2.0\",\"result\":16}\n12/18/23 10:59:22.986445 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"DKIZHMD9-Avmx-YR6n\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.IoControl.getStandardDigitalOutputNum\"} rep: {\"id\":\"DKIZHMD9-Avmx-YR6n\",\"jsonrpc\":\"2.0\",\"result\":8}\n12/18/23 10:59:22.986641 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"WltnjHrx-UMbH-50DO\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.IoControl.getToolDigitalOutputNum\"} rep: {\"id\":\"WltnjHrx-UMbH-50DO\",\"jsonrpc\":\"2.0\",\"result\":4}\n12/18/23 10:59:22.986836 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"l7GLqiqq-4D4i-0jHU\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.IoControl.getConfigurableDigitalOutputNum\"} rep: {\"id\":\"l7GLqiqq-4D4i-0jHU\",\"jsonrpc\":\"2.0\",\"result\":16}\n12/18/23 10:59:22.987033 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"sokXKJbZ-xKDI-cwwl\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.IoControl.getStandardAnalogInputNum\"} rep: {\"id\":\"sokXKJbZ-xKDI-cwwl\",\"jsonrpc\":\"2.0\",\"result\":2}\n12/18/23 10:59:22.987227 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"rSexJYLE-mh7b-FE8b\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.IoControl.getToolAnalogInputNum\"} rep: {\"id\":\"rSexJYLE-mh7b-FE8b\",\"jsonrpc\":\"2.0\",\"result\":2}\n12/18/23 10:59:22.987422 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"BPuA22KN-n34u-aQ8H\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.IoControl.getStandardAnalogOutputNum\"} rep: {\"id\":\"BPuA22KN-n34u-aQ8H\",\"jsonrpc\":\"2.0\",\"result\":2}\n12/18/23 10:59:22.987616 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"e5x0lDsn-hGDL-Hg2G\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.IoControl.getToolAnalogOutputNum\"} rep: {\"id\":\"e5x0lDsn-hGDL-Hg2G\",\"jsonrpc\":\"2.0\",\"result\":0}\n12/18/23 10:59:22.987820 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"fK1DvMIO-toNN-jaZI\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.IoControl.getStaticLinkInputNum\"} rep: {\"id\":\"fK1DvMIO-toNN-jaZI\",\"jsonrpc\":\"2.0\",\"result\":8}\n12/18/23 10:59:22.988036 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"ectuMDG7-BTaH-f0m0\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.IoControl.getStaticLinkOutputNum\"} rep: {\"id\":\"ectuMDG7-BTaH-f0m0\",\"jsonrpc\":\"2.0\",\"result\":0}\n12/18/23 10:59:22.988249 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"FiWwJQep-jimT-NKDk\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.RobotConfig.getTcpMaxSpeeds\"} rep: {\"id\":\"FiWwJQep-jimT-NKDk\",\"jsonrpc\":\"2.0\",\"result\":[2.0,5.0]}\n12/18/23 10:59:22.988461 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"hU9XXc4N-cHDm-mmUh\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.RobotConfig.getTcpMaxAccelerations\"} rep: {\"id\":\"hU9XXc4N-cHDm-mmUh\",\"jsonrpc\":\"2.0\",\"result\":[10.0,10.0]}\n12/18/23 10:59:23.002028 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"M6CazYwL-s5XZ-CVTO\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.RobotConfig.getKinematicsParam\",\"params\":{\"real\":false}} rep: {\"id\":\"M6CazYwL-s5XZ-CVTO\",\"jsonrpc\":\"2.0\",\"result\":{\"a\":[0.0,0.0,0.266,0.2565,0.0,0.0],\"alpha\":[0.0,-1.5707963267948966,3.141592653589793,3.141592653589793,-1.5707963267948966,1.5707963267948966],\"beta\":[0.0,0.0,0.0,0.0,0.0,0.0],\"d\":[0.157,0.119,0.0,0.0,0.1025,0.094],\"theta\":[3.141592653589793,-1.5707963267948966,0.0,-1.5707963267948966,0.0,0.0]}}\n12/18/23 10:59:23.008306 [24708] INFO      rob1::alg - aral::getRobotSeries - kin_dyn_analytic_ik.cpp:585 当前机械臂系列为: 0\n12/18/23 10:59:23.008317 [24708] INFO      rob1::alg - aral::setIKAllPlugin - kin_dyn_impl.cpp:517 设置运动学逆解插件成功, type:IKAllPlugin\n12/18/23 10:59:23.008804 [24708] INFO      rob1::alg - aral::initiateRobotModel - trajectory_setup.cpp:112 默认设置的关节最大速度: [3.11049, 3.11049, 3.11049, 3.11049, 3.11049, 3.11049] 关节最大加速度: [31.4, 31.4, 31.4, 31.4, 31.4, 31.4] 笛卡尔空间最大速度: [   2 3.14] 笛卡尔空间最大加速度: [ 5 22] \n12/18/23 10:59:23.009233 [24708] INFO      rob1::alg - aral::setGravityAccInBase - robot_parameter_setup.cpp:269 设置机械臂重力加速度向量为: [0,           0,       -9.81]\n12/18/23 10:59:23.012708 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:98 Loading robot model... aubo_C3\n12/18/23 10:59:23.012715 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:288 No root/virtual joint specified in SRDF. Assuming fixed joint.\n12/18/23 10:59:23.012750 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节world_joint运动限制，位置上限: 0 下限: 0 速度上限: 0 下限: 0 最大输出力矩: 0 起停扭矩: 0\n12/18/23 10:59:23.014173 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: base_link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.014215 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节shoulder_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 61 起停扭矩: 102\n12/18/23 10:59:23.014762 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: shoulder_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.014796 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节upperArm_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 61 起停扭矩: 102\ncrc: 16 f97e8a80 f97e8a80\n12/18/23 10:59:23.015999 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: upperArm_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.016036 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节foreArm_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 49 起停扭矩: 66\n12/18/23 10:59:23.016647 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: foreArm_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.016680 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节wrist1_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 13.5 起停扭矩: 34\n12/18/23 10:59:23.017194 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: wrist1_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.017224 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节wrist2_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 13.5 起停扭矩: 34\n12/18/23 10:59:23.017844 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: wrist2_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.017877 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节wrist3_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 13.5 起停扭矩: 34\n12/18/23 10:59:23.018410 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: wrist3_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.018439 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节end_effector运动限制，位置上限: 0 下限: 0 速度上限: 0 下限: 0 最大输出力矩: 0 起停扭矩: 0\n12/18/23 10:59:23.018505 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 1 dh参数为: 类型：modified, :a:       0, d:   0.157, alpha:       0, theta:3.14159, joint type: 2\n12/18/23 10:59:23.018523 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 2 dh参数为: 类型：modified, :a:       0, d:   0.119, alpha: -1.5708, theta:-1.5708, joint type: 2\n12/18/23 10:59:23.018546 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 3 dh参数为: 类型：modified, :a:   0.266, d:       0, alpha: 3.14159, theta:      0, joint type: 2\n12/18/23 10:59:23.018559 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 4 dh参数为: 类型：modified, :a:  0.2565, d:       0, alpha: 3.14159, theta:-1.5708, joint type: 2\n12/18/23 10:59:23.018573 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 5 dh参数为: 类型：modified, :a:       0, d:  0.1025, alpha: -1.5708, theta:      0, joint type: 2\n12/18/23 10:59:23.018587 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 6 dh参数为: 类型：modified, :a:       0, d:   0.094, alpha:  1.5708, theta:      0, joint type: 2\n12/18/23 10:59:23.018599 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:133 初始化重力加速度向量为: 0, 0, -9.81\n12/18/23 10:59:23.018628 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:141 初始化关节力矩常数为: 7.03, 7.03, 6.07, 5.895, 5.895, 5.895, \n12/18/23 10:59:23.018638 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:149 初始化关节转子惯量为: 0, 0, 0, 0, 0, 0, \n12/18/23 10:59:23.018641 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:152 初始化连杆动力学参数为: \n12/18/23 10:59:23.018666 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 1 mass: 3.2573 center: [-1.6e-05,    0.001852,   -0.015716] Ic: [0.005717, 0.005636, 0.003863, 1e-06, 4e-06, -0.000131]\n12/18/23 10:59:23.018686 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 2 mass: 6.11685 center: [0.113925,      -6e-06,   -0.006424] Ic: [0.009999, 0.106325, 0.102883, 1.8e-05, -0.000214, 3e-06]\n12/18/23 10:59:23.018704 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 3 mass: 2.35152 center: [0.201115,    -3.6e-05,    0.093625] Ic: [0.00276, 0.022363, 0.021553, 3e-06, 0.000301, 4e-06]\n12/18/23 10:59:23.018724 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 4 mass: 1.62802 center: [3.8e-05,    0.011278,   -0.001539] Ic: [0.001951, 0.001154, 0.001931, 3e-06, 1e-06, -4.2e-05]\n12/18/23 10:59:23.018743 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 5 mass: 1.62802 center: [-3.8e-05,   -0.011278,   -0.001539] Ic: [0.001951, 0.001154, 0.001931, 3e-06, -1e-06, 4.2e-05]\n12/18/23 10:59:23.018761 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 6 mass: 0.1978 center: [2.2e-05,      0.0006,   -0.017081] Ic: [0.000118, 0.000112, 0.000184, 0, 0, 1e-06]\n12/18/23 10:59:23.018787 [24708] INFO      rob1::alg - aral::rlInitiateRobotModelFromFiles - robot_handler.cpp:147 load model module, version: 1.1.1+4e3f372\n12/18/23 10:59:23.024355 [24729] INFO      robot_driver1 - robot_hw.cpp:2315 robot serial: AB1113102DM50332\n12/18/23 10:59:23.024365 [24729] INFO      robot_driver1 - robot_hw.cpp:2386 getCustomParameters request:get_robot_serial result:AB1113102DM50332\n12/18/23 10:59:23.024401 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"FEo8bkXG-yjq8-AkTg\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.RobotConfig.getHardwareCustomParameters\",\"params\":{\"param\":\"get_robot_serial\"}} rep: {\"id\":\"FEo8bkXG-yjq8-AkTg\",\"jsonrpc\":\"2.0\",\"result\":\"AB1113102DM50332\"}\n12/18/23 10:59:23.024830 [24729] INFO      robot_driver1 - robot_hw.cpp:2386 getCustomParameters request:get_cb_serial result:120910072DF20066\n12/18/23 10:59:23.024853 [24729] DEBUG     aubo_comm - jsonrpc_asio.h:54 [conn_id:0] req: {\"id\":\"eZdwHJol-SWS1-uWDU\",\"jsonrpc\":\"2.0\",\"method\":\"rob1.RobotConfig.getHardwareCustomParameters\",\"params\":{\"param\":\"get_cb_serial\"}} rep: {\"id\":\"eZdwHJol-SWS1-uWDU\",\"jsonrpc\":\"2.0\",\"result\":\"120910072DF20066\"}\n12/18/23 10:59:23.046259 [24708] INFO      rob1::alg - aral::getRobotSeries - kin_dyn_analytic_ik.cpp:585 当前机械臂系列为: 0\n12/18/23 10:59:23.046270 [24708] INFO      rob1::alg - aral::setIKAllPlugin - kin_dyn_impl.cpp:517 设置运动学逆解插件成功, type:IKAllPlugin\n12/18/23 10:59:23.046723 [24708] INFO      rob1::alg - aral::initiateRobotModel - trajectory_setup.cpp:112 默认设置的关节最大速度: [3.11049, 3.11049, 3.11049, 3.11049, 3.11049, 3.11049] 关节最大加速度: [31.4, 31.4, 31.4, 31.4, 31.4, 31.4] 笛卡尔空间最大速度: [   2 3.14] 笛卡尔空间最大加速度: [ 5 22] \n12/18/23 10:59:23.047134 [24708] INFO      rob1::alg - aral::setGravityAccInBase - robot_parameter_setup.cpp:269 设置机械臂重力加速度向量为: [0,           0,       -9.81]\n12/18/23 10:59:23.050337 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:98 Loading robot model... aubo_C3\n12/18/23 10:59:23.050343 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:288 No root/virtual joint specified in SRDF. Assuming fixed joint.\n12/18/23 10:59:23.050372 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节world_joint运动限制，位置上限: 0 下限: 0 速度上限: 0 下限: 0 最大输出力矩: 0 起停扭矩: 0\n12/18/23 10:59:23.051662 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: base_link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.051687 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节shoulder_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 61 起停扭矩: 102\n12/18/23 10:59:23.052155 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: shoulder_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.052174 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节upperArm_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 61 起停扭矩: 102\n12/18/23 10:59:23.053276 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: upperArm_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.053295 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节foreArm_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 49 起停扭矩: 66\n12/18/23 10:59:23.053807 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: foreArm_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.053828 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节wrist1_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 13.5 起停扭矩: 34\n12/18/23 10:59:23.054310 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: wrist1_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.054329 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节wrist2_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 13.5 起停扭矩: 34\n12/18/23 10:59:23.054816 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: wrist2_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.054834 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节wrist3_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 13.5 起停扭矩: 34\n12/18/23 10:59:23.055266 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: wrist3_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.055281 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节end_effector运动限制，位置上限: 0 下限: 0 速度上限: 0 下限: 0 最大输出力矩: 0 起停扭矩: 0\n12/18/23 10:59:23.055333 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 1 dh参数为: 类型：modified, :a:       0, d:   0.157, alpha:       0, theta:3.14159, joint type: 2\n12/18/23 10:59:23.055350 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 2 dh参数为: 类型：modified, :a:       0, d:   0.119, alpha: -1.5708, theta:-1.5708, joint type: 2\n12/18/23 10:59:23.055362 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 3 dh参数为: 类型：modified, :a:   0.266, d:       0, alpha: 3.14159, theta:      0, joint type: 2\n12/18/23 10:59:23.055374 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 4 dh参数为: 类型：modified, :a:  0.2565, d:       0, alpha: 3.14159, theta:-1.5708, joint type: 2\n12/18/23 10:59:23.055387 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 5 dh参数为: 类型：modified, :a:       0, d:  0.1025, alpha: -1.5708, theta:      0, joint type: 2\n12/18/23 10:59:23.055400 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 6 dh参数为: 类型：modified, :a:       0, d:   0.094, alpha:  1.5708, theta:      0, joint type: 2\n12/18/23 10:59:23.055410 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:133 初始化重力加速度向量为: 0, 0, -9.81\n12/18/23 10:59:23.055427 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:141 初始化关节力矩常数为: 7.03, 7.03, 6.07, 5.895, 5.895, 5.895, \n12/18/23 10:59:23.055437 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:149 初始化关节转子惯量为: 0, 0, 0, 0, 0, 0, \n12/18/23 10:59:23.055445 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:152 初始化连杆动力学参数为: \n12/18/23 10:59:23.055469 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 1 mass: 3.2573 center: [-1.6e-05,    0.001852,   -0.015716] Ic: [0.005717, 0.005636, 0.003863, 1e-06, 4e-06, -0.000131]\n12/18/23 10:59:23.055489 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 2 mass: 6.11685 center: [0.113925,      -6e-06,   -0.006424] Ic: [0.009999, 0.106325, 0.102883, 1.8e-05, -0.000214, 3e-06]\n12/18/23 10:59:23.055508 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 3 mass: 2.35152 center: [0.201115,    -3.6e-05,    0.093625] Ic: [0.00276, 0.022363, 0.021553, 3e-06, 0.000301, 4e-06]\n12/18/23 10:59:23.055528 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 4 mass: 1.62802 center: [3.8e-05,    0.011278,   -0.001539] Ic: [0.001951, 0.001154, 0.001931, 3e-06, 1e-06, -4.2e-05]\n12/18/23 10:59:23.055547 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 5 mass: 1.62802 center: [-3.8e-05,   -0.011278,   -0.001539] Ic: [0.001951, 0.001154, 0.001931, 3e-06, -1e-06, 4.2e-05]\n12/18/23 10:59:23.055566 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 6 mass: 0.1978 center: [2.2e-05,      0.0006,   -0.017081] Ic: [0.000118, 0.000112, 0.000184, 0, 0, 1e-06]\n12/18/23 10:59:23.055584 [24708] INFO      rob1::alg - aral::rlInitiateRobotModelFromFiles - robot_handler.cpp:147 load model module, version: 1.1.1+4e3f372\n12/18/23 10:59:23.082649 [24708] INFO      rob1::alg - aral::getRobotSeries - kin_dyn_analytic_ik.cpp:585 当前机械臂系列为: 0\n12/18/23 10:59:23.082660 [24708] INFO      rob1::alg - aral::setIKAllPlugin - kin_dyn_impl.cpp:517 设置运动学逆解插件成功, type:IKAllPlugin\n12/18/23 10:59:23.083146 [24708] INFO      rob1::alg - aral::initiateRobotModel - trajectory_setup.cpp:112 默认设置的关节最大速度: [3.11049, 3.11049, 3.11049, 3.11049, 3.11049, 3.11049] 关节最大加速度: [31.4, 31.4, 31.4, 31.4, 31.4, 31.4] 笛卡尔空间最大速度: [   2 3.14] 笛卡尔空间最大加速度: [ 5 22] \n12/18/23 10:59:23.083563 [24708] INFO      rob1::alg - aral::setGravityAccInBase - robot_parameter_setup.cpp:269 设置机械臂重力加速度向量为: [0,           0,       -9.81]\n12/18/23 10:59:23.086978 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:98 Loading robot model... aubo_C3\n12/18/23 10:59:23.086985 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:288 No root/virtual joint specified in SRDF. Assuming fixed joint.\n12/18/23 10:59:23.087018 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节world_joint运动限制，位置上限: 0 下限: 0 速度上限: 0 下限: 0 最大输出力矩: 0 起停扭矩: 0\n12/18/23 10:59:23.088368 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: base_link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.088416 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节shoulder_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 61 起停扭矩: 102\n12/18/23 10:59:23.088961 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: shoulder_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.088985 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节upperArm_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 61 起停扭矩: 102\n12/18/23 10:59:23.090216 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: upperArm_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.090252 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节foreArm_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 49 起停扭矩: 66\n12/18/23 10:59:23.090828 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: foreArm_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.090859 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节wrist1_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 13.5 起停扭矩: 34\n12/18/23 10:59:23.091437 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: wrist1_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.091473 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节wrist2_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 13.5 起停扭矩: 34\n12/18/23 10:59:23.092016 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: wrist2_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.092045 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节wrist3_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 13.5 起停扭矩: 34\n12/18/23 10:59:23.092539 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: wrist3_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.092564 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节end_effector运动限制，位置上限: 0 下限: 0 速度上限: 0 下限: 0 最大输出力矩: 0 起停扭矩: 0\n12/18/23 10:59:23.092628 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 1 dh参数为: 类型：modified, :a:       0, d:   0.157, alpha:       0, theta:3.14159, joint type: 2\n12/18/23 10:59:23.092647 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 2 dh参数为: 类型：modified, :a:       0, d:   0.119, alpha: -1.5708, theta:-1.5708, joint type: 2\n12/18/23 10:59:23.092659 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 3 dh参数为: 类型：modified, :a:   0.266, d:       0, alpha: 3.14159, theta:      0, joint type: 2\n12/18/23 10:59:23.092671 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 4 dh参数为: 类型：modified, :a:  0.2565, d:       0, alpha: 3.14159, theta:-1.5708, joint type: 2\n12/18/23 10:59:23.092684 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 5 dh参数为: 类型：modified, :a:       0, d:  0.1025, alpha: -1.5708, theta:      0, joint type: 2\n12/18/23 10:59:23.092697 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 6 dh参数为: 类型：modified, :a:       0, d:   0.094, alpha:  1.5708, theta:      0, joint type: 2\n12/18/23 10:59:23.092708 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:133 初始化重力加速度向量为: 0, 0, -9.81\n12/18/23 10:59:23.092729 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:141 初始化关节力矩常数为: 7.03, 7.03, 6.07, 5.895, 5.895, 5.895, \n12/18/23 10:59:23.092740 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:149 初始化关节转子惯量为: 0, 0, 0, 0, 0, 0, \n12/18/23 10:59:23.092742 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:152 初始化连杆动力学参数为: \n12/18/23 10:59:23.092766 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 1 mass: 3.2573 center: [-1.6e-05,    0.001852,   -0.015716] Ic: [0.005717, 0.005636, 0.003863, 1e-06, 4e-06, -0.000131]\n12/18/23 10:59:23.092786 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 2 mass: 6.11685 center: [0.113925,      -6e-06,   -0.006424] Ic: [0.009999, 0.106325, 0.102883, 1.8e-05, -0.000214, 3e-06]\n12/18/23 10:59:23.092805 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 3 mass: 2.35152 center: [0.201115,    -3.6e-05,    0.093625] Ic: [0.00276, 0.022363, 0.021553, 3e-06, 0.000301, 4e-06]\n12/18/23 10:59:23.092825 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 4 mass: 1.62802 center: [3.8e-05,    0.011278,   -0.001539] Ic: [0.001951, 0.001154, 0.001931, 3e-06, 1e-06, -4.2e-05]\n12/18/23 10:59:23.092845 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 5 mass: 1.62802 center: [-3.8e-05,   -0.011278,   -0.001539] Ic: [0.001951, 0.001154, 0.001931, 3e-06, -1e-06, 4.2e-05]\n12/18/23 10:59:23.092864 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 6 mass: 0.1978 center: [2.2e-05,      0.0006,   -0.017081] Ic: [0.000118, 0.000112, 0.000184, 0, 0, 1e-06]\n12/18/23 10:59:23.092901 [24708] INFO      rob1::alg - aral::rlInitiateRobotModelFromFiles - robot_handler.cpp:147 load model module, version: 1.1.1+4e3f372\n12/18/23 10:59:23.120658 [24708] INFO      rob1::alg - aral::getRobotSeries - kin_dyn_analytic_ik.cpp:585 当前机械臂系列为: 0\n12/18/23 10:59:23.120669 [24708] INFO      rob1::alg - aral::setIKAllPlugin - kin_dyn_impl.cpp:517 设置运动学逆解插件成功, type:IKAllPlugin\n12/18/23 10:59:23.121152 [24708] INFO      rob1::alg - aral::initiateRobotModel - trajectory_setup.cpp:112 默认设置的关节最大速度: [3.11049, 3.11049, 3.11049, 3.11049, 3.11049, 3.11049] 关节最大加速度: [31.4, 31.4, 31.4, 31.4, 31.4, 31.4] 笛卡尔空间最大速度: [   2 3.14] 笛卡尔空间最大加速度: [ 5 22] \n12/18/23 10:59:23.121604 [24708] INFO      rob1::alg - aral::setGravityAccInBase - robot_parameter_setup.cpp:269 设置机械臂重力加速度向量为: [0,           0,       -9.81]\n12/18/23 10:59:23.125036 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:98 Loading robot model... aubo_C3\n12/18/23 10:59:23.125044 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:288 No root/virtual joint specified in SRDF. Assuming fixed joint.\n12/18/23 10:59:23.125081 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节world_joint运动限制，位置上限: 0 下限: 0 速度上限: 0 下限: 0 最大输出力矩: 0 起停扭矩: 0\n12/18/23 10:59:23.126462 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: base_link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.126505 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节shoulder_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 61 起停扭矩: 102\n12/18/23 10:59:23.127045 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: shoulder_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.127077 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节upperArm_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 61 起停扭矩: 102\n12/18/23 10:59:23.128273 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: upperArm_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.128315 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节foreArm_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 49 起停扭矩: 66\n12/18/23 10:59:23.128925 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: foreArm_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.128959 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节wrist1_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 13.5 起停扭矩: 34\n12/18/23 10:59:23.129453 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: wrist1_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.129476 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节wrist2_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 13.5 起停扭矩: 34\n12/18/23 10:59:23.130075 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: wrist2_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.130111 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节wrist3_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 13.5 起停扭矩: 34\n12/18/23 10:59:23.130620 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: wrist3_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.130645 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节end_effector运动限制，位置上限: 0 下限: 0 速度上限: 0 下限: 0 最大输出力矩: 0 起停扭矩: 0\n12/18/23 10:59:23.130717 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 1 dh参数为: 类型：modified, :a:       0, d:   0.157, alpha:       0, theta:3.14159, joint type: 2\n12/18/23 10:59:23.130736 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 2 dh参数为: 类型：modified, :a:       0, d:   0.119, alpha: -1.5708, theta:-1.5708, joint type: 2\n12/18/23 10:59:23.130748 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 3 dh参数为: 类型：modified, :a:   0.266, d:       0, alpha: 3.14159, theta:      0, joint type: 2\n12/18/23 10:59:23.130761 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 4 dh参数为: 类型：modified, :a:  0.2565, d:       0, alpha: 3.14159, theta:-1.5708, joint type: 2\n12/18/23 10:59:23.130774 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 5 dh参数为: 类型：modified, :a:       0, d:  0.1025, alpha: -1.5708, theta:      0, joint type: 2\n12/18/23 10:59:23.130787 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 6 dh参数为: 类型：modified, :a:       0, d:   0.094, alpha:  1.5708, theta:      0, joint type: 2\n12/18/23 10:59:23.130798 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:133 初始化重力加速度向量为: 0, 0, -9.81\n12/18/23 10:59:23.130818 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:141 初始化关节力矩常数为: 7.03, 7.03, 6.07, 5.895, 5.895, 5.895, \n12/18/23 10:59:23.130829 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:149 初始化关节转子惯量为: 0, 0, 0, 0, 0, 0, \n12/18/23 10:59:23.130831 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:152 初始化连杆动力学参数为: \n12/18/23 10:59:23.130854 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 1 mass: 3.2573 center: [-1.6e-05,    0.001852,   -0.015716] Ic: [0.005717, 0.005636, 0.003863, 1e-06, 4e-06, -0.000131]\n12/18/23 10:59:23.130875 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 2 mass: 6.11685 center: [0.113925,      -6e-06,   -0.006424] Ic: [0.009999, 0.106325, 0.102883, 1.8e-05, -0.000214, 3e-06]\n12/18/23 10:59:23.130894 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 3 mass: 2.35152 center: [0.201115,    -3.6e-05,    0.093625] Ic: [0.00276, 0.022363, 0.021553, 3e-06, 0.000301, 4e-06]\n12/18/23 10:59:23.130915 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 4 mass: 1.62802 center: [3.8e-05,    0.011278,   -0.001539] Ic: [0.001951, 0.001154, 0.001931, 3e-06, 1e-06, -4.2e-05]\n12/18/23 10:59:23.130935 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 5 mass: 1.62802 center: [-3.8e-05,   -0.011278,   -0.001539] Ic: [0.001951, 0.001154, 0.001931, 3e-06, -1e-06, 4.2e-05]\n12/18/23 10:59:23.130953 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 6 mass: 0.1978 center: [2.2e-05,      0.0006,   -0.017081] Ic: [0.000118, 0.000112, 0.000184, 0, 0, 1e-06]\n12/18/23 10:59:23.130977 [24708] INFO      rob1::alg - aral::rlInitiateRobotModelFromFiles - robot_handler.cpp:147 load model module, version: 1.1.1+4e3f372\n12/18/23 10:59:23.158665 [24708] INFO      rob1::alg - aral::getRobotSeries - kin_dyn_analytic_ik.cpp:585 当前机械臂系列为: 0\n12/18/23 10:59:23.158676 [24708] INFO      rob1::alg - aral::setIKAllPlugin - kin_dyn_impl.cpp:517 设置运动学逆解插件成功, type:IKAllPlugin\n12/18/23 10:59:23.159139 [24708] INFO      rob1::alg - aral::initiateRobotModel - trajectory_setup.cpp:112 默认设置的关节最大速度: [3.11049, 3.11049, 3.11049, 3.11049, 3.11049, 3.11049] 关节最大加速度: [31.4, 31.4, 31.4, 31.4, 31.4, 31.4] 笛卡尔空间最大速度: [   2 3.14] 笛卡尔空间最大加速度: [ 5 22] \n12/18/23 10:59:23.159745 [24708] INFO      rob1::alg - aral::setGravityAccInBase - robot_parameter_setup.cpp:269 设置机械臂重力加速度向量为: [0,           0,       -9.81]\n12/18/23 10:59:23.163109 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:98 Loading robot model... aubo_C3\n12/18/23 10:59:23.163115 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:288 No root/virtual joint specified in SRDF. Assuming fixed joint.\n12/18/23 10:59:23.163154 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节world_joint运动限制，位置上限: 0 下限: 0 速度上限: 0 下限: 0 最大输出力矩: 0 起停扭矩: 0\n12/18/23 10:59:23.164427 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: base_link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.164453 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节shoulder_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 61 起停扭矩: 102\n12/18/23 10:59:23.164914 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: shoulder_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.164934 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节upperArm_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 61 起停扭矩: 102\n12/18/23 10:59:23.166096 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: upperArm_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.166125 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节foreArm_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 49 起停扭矩: 66\n12/18/23 10:59:23.166651 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: foreArm_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.166671 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节wrist1_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 13.5 起停扭矩: 34\n12/18/23 10:59:23.167162 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: wrist1_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.167183 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节wrist2_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 13.5 起停扭矩: 34\n12/18/23 10:59:23.167671 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: wrist2_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.167689 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节wrist3_joint运动限制，位置上限: 6.28319 下限: -6.28319 速度上限: 3.11049 下限: -3.11049 最大输出力矩: 13.5 起停扭矩: 34\n12/18/23 10:59:23.168105 [24708] INFO      rob1::alg - aral::setLinkCollisionModel - robot_model.cpp:511 连杆: wrist3_Link 成功添加连杆碰撞几何体: mesh\n12/18/23 10:59:23.168120 [24708] INFO      rob1::alg - aral::constructJointModel - robot_model.cpp:257 关节end_effector运动限制，位置上限: 0 下限: 0 速度上限: 0 下限: 0 最大输出力矩: 0 起停扭矩: 0\n12/18/23 10:59:23.168174 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 1 dh参数为: 类型：modified, :a:       0, d:   0.157, alpha:       0, theta:3.14159, joint type: 2\n12/18/23 10:59:23.168191 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 2 dh参数为: 类型：modified, :a:       0, d:   0.119, alpha: -1.5708, theta:-1.5708, joint type: 2\n12/18/23 10:59:23.168203 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 3 dh参数为: 类型：modified, :a:   0.266, d:       0, alpha: 3.14159, theta:      0, joint type: 2\n12/18/23 10:59:23.168215 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 4 dh参数为: 类型：modified, :a:  0.2565, d:       0, alpha: 3.14159, theta:-1.5708, joint type: 2\n12/18/23 10:59:23.168228 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 5 dh参数为: 类型：modified, :a:       0, d:  0.1025, alpha: -1.5708, theta:      0, joint type: 2\n12/18/23 10:59:23.168241 [24708] INFO      rob1::alg - aral::calDHParameters - robot_parameter_setup.cpp:707 初始化关节 6 dh参数为: 类型：modified, :a:       0, d:   0.094, alpha:  1.5708, theta:      0, joint type: 2\n12/18/23 10:59:23.168259 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:133 初始化重力加速度向量为: 0, 0, -9.81\n12/18/23 10:59:23.168278 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:141 初始化关节力矩常数为: 7.03, 7.03, 6.07, 5.895, 5.895, 5.895, \n12/18/23 10:59:23.168288 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:149 初始化关节转子惯量为: 0, 0, 0, 0, 0, 0, \n12/18/23 10:59:23.168291 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:152 初始化连杆动力学参数为: \n12/18/23 10:59:23.168313 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 1 mass: 3.2573 center: [-1.6e-05,    0.001852,   -0.015716] Ic: [0.005717, 0.005636, 0.003863, 1e-06, 4e-06, -0.000131]\n12/18/23 10:59:23.168333 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 2 mass: 6.11685 center: [0.113925,      -6e-06,   -0.006424] Ic: [0.009999, 0.106325, 0.102883, 1.8e-05, -0.000214, 3e-06]\n12/18/23 10:59:23.168351 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 3 mass: 2.35152 center: [0.201115,    -3.6e-05,    0.093625] Ic: [0.00276, 0.022363, 0.021553, 3e-06, 0.000301, 4e-06]\n12/18/23 10:59:23.168371 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 4 mass: 1.62802 center: [3.8e-05,    0.011278,   -0.001539] Ic: [0.001951, 0.001154, 0.001931, 3e-06, 1e-06, -4.2e-05]\n12/18/23 10:59:23.168390 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 5 mass: 1.62802 center: [-3.8e-05,   -0.011278,   -0.001539] Ic: [0.001951, 0.001154, 0.001931, 3e-06, -1e-06, 4.2e-05]\n12/18/23 10:59:23.168409 [24708] INFO      rob1::alg - aral::buildModel - robot_model.cpp:155 link 6 mass: 0.1978 center: [2.2e-05,      0.0006,   -0.017081] Ic: [0.000118, 0.000112, 0.000184, 0, 0, 1e-06]\n12/18/23 10:59:23.168428 [24708] INFO      rob1::alg - aral::rlInitiateRobotModelFromFiles - robot_handler.cpp:147 load model module, version: 1.1.1+4e3f372\n12/18/23 10:59:23.195587 [24708] INFO      rob1::alg - aral::getRobotSeries - kin_dyn_analytic_ik.cpp:585 当前机械臂系列为: 0\n12/18/23 10:59:23.195599 [24708] INFO      rob1::alg - aral::setIKAllPlugin - kin_dyn_impl.cpp:517 设置运动学逆解插件成功, type:IKAllPlugin\n12/18/23 10:59:23.196066 [24708] INFO      rob1::alg - aral::initiateRobotModel - trajectory_setup.cpp:112 默认设置的关节最大速度: [3.11049, 3.11049, 3.11049, 3.11049, 3.11049, 3.11049] 关节最大加速度: [31.4, 31.4, 31.4, 31.4, 31.4, 31.4] 笛卡尔空间最大速度: [   2 3.14] 笛卡尔空间最大加速度: [ 5 22] \n12/18/23 10:59:23.196481 [24708] INFO      rob1::alg - aral::setGravityAccInBase - robot_parameter_setup.cpp:269 设置机械臂重力加速度向量为: [0,           0,       -9.81]\n12/18/23 10:59:23.257919 [24708] DEBUG     rob1 - robot_manage.cpp:1160 robot_manage.cpp:1160 Dispatch SafetyEventType.Init\n12/18/23 10:59:23.257937 [24708] INFO      rob1:alarm - trace.cpp:77  C30039: Safety mode changed: SafetyModeType.Normal\n12/18/23 10:59:23.260158 [24708] WARNING   rob1 - robot_manage.cpp:1104 joint1 last: -1.5721869468688965, now: -0.00020907759813961588\n12/18/23 10:59:23.260160 [24708] WARNING   rob1 - robot_manage.cpp:1104 joint2 last: -0.5161579847335815, now: 0.00011004084112611361\n12/18/23 10:59:23.260161 [24708] WARNING   rob1 - robot_manage.cpp:1104 joint3 last: 1.3851460218429565, now: -8.80326729008909e-05\n12/18/23 10:59:23.260161 [24708] WARNING   rob1 - robot_manage.cpp:1104 joint4 last: 0.7730110287666321, now: 0.001276473757062918\n12/18/23 10:59:23.260162 [24708] WARNING   rob1 - robot_manage.cpp:1104 joint5 last: 1.221871018409729, now: 0.00041815519627923177\n12/18/23 10:59:23.260163 [24708] WARNING   rob1 - robot_manage.cpp:1104 joint6 last: -0.01447799988090992, now: 0\n12/18/23 10:59:23.260168 [24708] INFO      RuntimeMachine - runtime_machine.cpp:379 IL2: Execute command 'PowerOn' accepted\n12/18/23 10:59:23.260496 [24708] INFO      robot_driver1 - robot_hw.cpp:7121 ============================\n12/18/23 10:59:23.260823 [24807] DEBUG     robot_driver1 - robot_hw.cpp:4028 RTLink slave period abnormal: 293653\n12/18/23 10:59:23.260914 [24807] INFO      robot_driver1 - rtlink.c:991 board sdo write cmd, index[66], data[0001], len[2].\n12/18/23 10:59:23.260940 [24807] DEBUG     robot_driver1 - robot_hw.cpp:4028 RTLink slave period abnormal: 14\n12/18/23 10:59:23.261046 [24807] DEBUG     robot_driver1 - robot_hw.cpp:4028 RTLink slave period abnormal: 4\n12/18/23 10:59:23.261115 [24807] DEBUG     robot_driver1 - robot_hw.cpp:4028 RTLink slave period abnormal: 3\n12/18/23 10:59:23.261182 [24807] DEBUG     robot_driver1 - robot_hw.cpp:4028 RTLink slave period abnormal: 3\n12/18/23 10:59:23.261274 [24807] DEBUG     robot_driver1 - robot_hw.cpp:4028 RTLink slave period abnormal: 3\n12/18/23 10:59:23.261341 [24807] DEBUG     robot_driver1 - robot_hw.cpp:4028 RTLink slave period abnormal: 3\n12/18/23 10:59:23.261476 [24708] WARNING   RuntimeMachine - runtime_machine.cpp:424 Period delay exceed 20%: 289982\n12/18/23 10:59:23.261769 [24708] INFO      robot_driver1 - robot_hw.cpp:7121 ============================\n```\n```\nrobot_hw.cpp:7121 ============================ 为lowLevelCommunication调用打印。",
+        "state": "closed",
+        "labels": [
+          "Fixed"
+        ],
+        "created_at": "2023-12-18T11:23:21.302+08:00",
+        "updated_at": "2023-12-21T16:31:18.122+08:00",
+        "closed_at": "2023-12-21T16:31:18.116+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/5075",
+        "user_notes_count": 0
+      }
+    ]
+  },
+  {
+    "query": "驱动器",
+    "complete": true,
+    "pages": 1,
+    "issues": [
+      {
+        "iid": 20524,
+        "title": "【长安天枢项目】机械臂总成-硬件开发工作分解",
+        "description": "## 依据\n《02-机械臂总成-产品开发技术要求.pdf》（2026-09-20版）。本 issue 负责关节硬件、控制器、电气接口、线束、腕部相机及硬件配置追溯。\n\n## 开发工作\n- [ ] 设计双臂共用控制器/控制板架构，支持左右臂独立、异步、同步协同、独立诊断和故障隔离；完成计算、存储、实时总线和散热设计。\n- [ ] 完成 48 V 供电、接地、过流/过压/欠压/过温保护、STO/安全回路、急停、通信异常和失电制动接口设计。\n- [ ] 完成臂内动力/通信线束、腕端 24 V/GPIO/RS485 或以太网、连接器、针脚、防拉脱/防误插/防松及 EMC/ESD 设计。\n- [ ] 集成腕部 3D 相机及支架，完成 GMSL2/等效链路、取流、触发同步、供电和电磁兼容验证；不得影响机械臂实时通信和安全功能。\n- [ ] 完成硬件 BOM、关键件追溯、板卡/驱动器版本管理、热设计、IP54 和环境适应性设计；支持 20 条产品逐台配置绑定。\n- [ ] 建立 EVT/DVT 样机、硬件变更和替代料管理流程，输出硬件 D-FMEA、控制计划和检验规范输入。\n\n## 交付物\n1. 硬件系统架构、原理图/PCB 或控制器详细设计、BOM；\n2. 关节驱动器、控制板、制动器、编码器及关键器件规格书和选型依据；\n3. 电源、接地、连接器、针脚、线束、网络、安全回路和热设计资料；\n4. 腕部相机、安装支架、线束和通信测试配置；\n5. 硬件验证计划、样机测试报告、EMC/ESD/温升/IP/环境证据；\n6. 序列号与硬件/固件/参数/标定数据的配置追溯表。\n\n## 验收标准\n- 硬件满足 7 轴、10 kg、额定速度、连续 72 h 运行、IP54、-10~45 ℃和安全接口要求；\n- STO、急停、失电制动、过载/超速/过温/过流/通信异常保护可验证；\n- 腕部相机连续取流不造成掉站、实时通信异常或安全功能失效；\n- PDR/CDR 前完成接口资料冻结，EVT 首件硬件问题闭环后才能进入批量。\n\n## 依赖与节点\n- 依赖机械 ICD、甲方 48 V/网络/安全边界、相机和电子快换接口约束；\n- 目标节点：PDR/接口冻结、EVT 首件（2026-12）、DVT（2027-03~06）。",
+        "state": "opened",
+        "labels": [
+          "0-new_hardware",
+          "1-开发需求",
+          "开发任务",
+          "硬件模块"
+        ],
+        "created_at": "2026-11-12T17:41:12.142+08:00",
+        "updated_at": "2026-11-12T18:02:15.404+08:00",
+        "closed_at": null,
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20524",
+        "user_notes_count": 0
+      },
+      {
+        "iid": 20194,
+        "title": "【BUG】【G7】机械臂空载满速运行老化约50小时，关节1伺服驱动器报错，机械臂进入断电流程，随后关节4抱闸超时导致强制断电",
+        "description": "arcs版本：0.32.3-rc.19\n\n固件版本：1.0.0-alpha.41\n\napp版本：0.10.3-rc.14\n\n设备类型：Gmini控制柜+G7\n\n问题：机械臂空载满速运行老化约50小时，关节1伺服驱动器报错，机械臂进入断电流程，随后关节4抱闸超时导致强制断电\n\n日志：\n\n[aubo_control.log](/uploads/c8b114cddb408f6ab16d1da9f6a7d66f/aubo_control.log)\n\n![f972be917f85fde69bcc774fce0a2d9a26bdab424ae2060da2c2906afe185f6f.png](/uploads/588803638b6a9939ae768543ec472527/f972be917f85fde69bcc774fce0a2d9a26bdab424ae2060da2c2906afe185f6f.png){width=900 height=416}\n\n![f8e8f2be1996873df6a2aefef3535f5d344dd7689cb2ac7ecad60c158cbb0d2c.png](/uploads/6d5f3a884fb8b7f84e3156a16c953f32/f8e8f2be1996873df6a2aefef3535f5d344dd7689cb2ac7ecad60c158cbb0d2c.png){width=900 height=416}",
+        "state": "opened",
+        "labels": [
+          "bug",
+          "伺服问题",
+          "日志",
+          "长时间测试"
+        ],
+        "created_at": "2026-10-26T09:35:46.343+08:00",
+        "updated_at": "2026-10-29T11:24:19.976+08:00",
+        "closed_at": null,
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/20194",
+        "user_notes_count": 3
+      },
+      {
+        "iid": 17300,
+        "title": "canlite协议模块标定软件问题优化",
+        "description": "1.  CAN 模块驱动器和 canlite 软件不能同时打开，同时打开canlite软件会找不到节点\n2.  标定 0 位调好之后，开始标定时软件会闪退\n3.  给速度会跳关节使能失败\n4.  标定结束，校验360 过程上电断电，绿点会变红\n5.  新版本标定过程中，蓝马 CAN 会找不到节点，重新插拔后才能找到节点\n6.  校验360 过程中给正负 360，显示位置 0\n7.  新版本标定过程中，会跳“锁磁极与标定位不一致”\n8.  连接 canlite 软件会跳“识别错误码失败”\n9.  40 模块标定，中途模块转动会停止，要再标一遍才能成功\n10. 断电软件会自动关闭，需要重新打开，不能像PE软件一样一直处于打开状态",
+        "state": "opened",
+        "labels": [],
+        "created_at": "2026-04-27T14:17:05.468+08:00",
+        "updated_at": "2026-06-04T19:59:34.493+08:00",
+        "closed_at": null,
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/17300",
+        "user_notes_count": 5
+      },
+      {
+        "iid": 17173,
+        "title": "【0.32.2】有线示教器-日志中心后台导出日志出现多个消息弹窗后崩溃",
+        "description": "arcs：0.32.2-alpha.31\n\n进入日志中心后，选择导出到USB驱动器，后台执行后会出现多个连续弹窗，大概一分钟左右后发生崩溃，示教器重启\n\n![screenshot_2026-04-20_09-41-24.mp4](/uploads/283e21265fad101786c528f67cafafdb/screenshot_2026-04-20_09-41-24.mp4)\n\n[report_20260420_09_41_38.zip](/uploads/202b8e13f2df1067a4e2fbb893cab42a/report_20260420_09_41_38.zip)",
+        "state": "closed",
+        "labels": [
+          "9-待测试",
+          "Fixed",
+          "confirmed",
+          "● Tests-测试通过",
+          "崩溃"
+        ],
+        "created_at": "2026-04-20T10:15:38.198+08:00",
+        "updated_at": "2026-05-13T18:38:38.213+08:00",
+        "closed_at": "2026-05-13T18:38:38.210+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/17173",
+        "user_notes_count": 7
+      },
+      {
+        "iid": 16490,
+        "title": "【JointGo】关节带载可靠性测试",
+        "description": "1.原32关节起驱动器bottom面的铜条机器不能焊接，需要人工焊接导致焊接良率不高，焊接成本很高；  \n\n2.满载、满速，测试条件：±90°（单摆0-180°），停止15s，运行一次单摆，停止15s,按照这个循环就可以。  \n\n3.按照2项的单模块测试完成之后，就可以交给工艺走其他的测试项目了。研发端通过该测试验证模块的带载可靠性。",
+        "state": "closed",
+        "labels": [
+          "Fixed"
+        ],
+        "created_at": "2026-02-27T15:17:23.353+08:00",
+        "updated_at": "2026-03-06T10:40:10.363+08:00",
+        "closed_at": "2026-02-27T16:07:05.879+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/16490",
+        "user_notes_count": 1
+      },
+      {
+        "iid": 16331,
+        "title": "[外部轴_0.32.1-alpha.46]运行脚本外部轴走到第三个点位的过程中停止，机械臂正常运行。",
+        "description": "![陈嘉仪分享的视频](/uploads/981cd8309ed4ed0d32169d511630bc65/陈嘉仪分享的视频.mp4)\\\n[report_20260128_13_41_44.zip](/uploads/cfd29d61a0414043bf845ff6bad82a1b/report_20260128_13_41_44.zip)\\\n外部轴停止后，尝试重启驱动器，但仍显示_28 y,重新运行脚本机械臂正常运动，需要重启控制柜外部轴恢复正常，但是运行脚本出现同样状况。",
+        "state": "closed",
+        "labels": [],
+        "created_at": "2026-01-28T13:59:34.954+08:00",
+        "updated_at": "2026-04-29T15:49:11.577+08:00",
+        "closed_at": "2026-01-30T00:33:42.716+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/16331",
+        "user_notes_count": 1
+      },
+      {
+        "iid": 16313,
+        "title": "[外部轴 0.32.1-alpha.45]运行脚本，外部轴先移动到0.2m的位置然后移动到0的位置，之后可能伴随着轻微的来回抖动。报（逆解失败。目标位姿可能位于奇异点或超出关节运动范围）的错误。",
+        "description": "视频：\\\n![video_20260127_145930](/uploads/fac9cc56b3d8abea9e028ca5d2ebbdd5/video_20260127_145930.mp4)\\\n![video_20260127_144630](/uploads/055431802d23801f651b50431ebdc6a1/video_20260127_144630.mp4)\\\n重启伺服驱动器后出现以下情况，需要重启控制柜后才能重新运行外部轴。（机械臂是能动的，但是还是会报上面的错误。）\\\n![0c7bc48810bb4a3a94d18a0210a58540](/uploads/c3d072bba2addc7efc9e5b3b3d8b7fa9/0c7bc48810bb4a3a94d18a0210a58540.png)\\\n日志：[report_20260127_14_36_22.zip](/uploads/b91cf36a1b31be38d9be46a328f36088/report_20260127_14_36_22.zip)",
+        "state": "closed",
+        "labels": [
+          "Fixed",
+          "测试组不测试标记"
+        ],
+        "created_at": "2026-01-27T15:51:32.234+08:00",
+        "updated_at": "2026-04-29T15:49:11.243+08:00",
+        "closed_at": "2026-01-30T10:39:55.294+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/16313",
+        "user_notes_count": 4
+      },
+      {
+        "iid": 16158,
+        "title": "【硬件适配】【柔触夹爪】ACU2-H驱动器+BML-4G44[H]/S+BMM-2GN4067_SN柔爪适配",
+        "description": "新末端执行器（夹爪、吸盘）适配使用此模板\n\n**标题: 【硬件适配】【夹爪类型】夹爪系列、型号及名称**\n\n@gaoshiqi @tyw @xubenhao @suyanye @wangyu @handacheng @haoshuai @liuhui @ghb  \n\n---\n填写和更新内容时，需提供数据或截图，并附源文件链接\n\n## 一、厂商资料\n\n【执行器类型】末端气动柔性夹爪\n\n【厂商】柔触\n\n【系列】ACU2-H系列 \n\n【型号】ACU2-H；BML-4G44[H]/S、BMM-2GN4067_SN\n\n【产品规格书】                                                   \n![image](/uploads/8e4af403fa16a0cd25709e8a9aa72af9/image.png)                                     \n使用说明书：http://oa.aubo-robotics.cn/doc/knowledge/all/1037722085317640589/docList/docDetail/5976831060881522703?cusMenuId=1194417911171661831&urlPageTitle=5YWo6YOo55%2Bl6K%2BG\n\n## 二、软件适配\n\n【urdf|meshes 模型文件】：适配并填写链接/合并请求\n【软件支持版本】：适配并填写链接/合并请求\n【配置文件链接】：适配并填写链接/合并请求\n\n- [] 增加夹爪配置文件 @suyanye\n- [] 更新软件支持版本 @suyanye\n\n## 三、安装与软件测试\n\n1. 安装测试\n2. 夹爪激活与控制状态测试\n3. 夹爪工艺功能测试",
+        "state": "closed",
+        "labels": [
+          "0-new_hardware",
+          "Fixed",
+          "confirmed",
+          "●UED-设计完成",
+          "控制器软件层面fixed",
+          "测试人：韦丹丹"
+        ],
+        "created_at": "2026-01-13T21:26:29.074+08:00",
+        "updated_at": "2026-08-11T08:51:22.786+08:00",
+        "closed_at": "2026-08-11T08:50:45.519+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/16158",
+        "user_notes_count": 11
+      },
+      {
+        "iid": 16039,
+        "title": "【BUG】【0.10.0-alpha.41】【日志中心】接入USB设备后不显示",
+        "description": "**版本信息：**    \nApp：0.10.0-alpha.41  \n软件：0.32.0-beta.2  \n固件：1.1.14-rc.21  \n机械臂：S5  \n控制柜：S 控制柜 \n\n**日志：**   \n[backend.log](/uploads/f7466d6abe7252e832a00f50670f73f2/backend.log)   \n[frontend.log](/uploads/718d4fce78d692f4eff72145a241d488/frontend.log)   \n[operation.log](/uploads/1759ec9bfef7e537d95afa9dcbfb9f67/operation.log)    \n\n**问题描述：**\n\n在导出日志至USB驱动器中，USB设备插入后，设置当中U盘导入功能正常使用，导出日志到usb驱动器中不显示插入的U盘![iwEcAqNqcGcDAQTRBQAF0QMgBrCTWRJbw-Rriwkzr98TH34AB9MAAAAAgveSuwgACaJpbQoAC9IAATG_.jpg_720x720q90](/uploads/5fcb3f12eee9fd3b3cf77a0a8aaa0a62/iwEcAqNqcGcDAQTRBQAF0QMgBrCTWRJbw-Rriwkzr98TH34AB9MAAAAAgveSuwgACaJpbQoAC9IAATG_.jpg_720x720q90.jpg)",
+        "state": "closed",
+        "labels": [
+          "0-web_scope",
+          "Fixed",
+          "confirmed"
+        ],
+        "created_at": "2026-01-04T17:47:12.157+08:00",
+        "updated_at": "2026-04-14T19:03:49.010+08:00",
+        "closed_at": "2026-04-14T19:03:49.007+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/16039",
+        "user_notes_count": 15
+      },
+      {
+        "iid": 15531,
+        "title": "G系列驱动器增加can协议特殊模式2Khz的频率主动上传力传感器数据",
+        "description": "",
+        "state": "closed",
+        "labels": [],
+        "created_at": "2025-11-28T14:12:12.813+08:00",
+        "updated_at": "2025-12-24T15:36:25.317+08:00",
+        "closed_at": "2025-12-24T15:36:25.314+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/15531",
+        "user_notes_count": 0
+      },
+      {
+        "iid": 14825,
+        "title": "弓望电感式编码器通讯适配和验证",
+        "description": "弓望双电感编码器的通讯适配，使用防爆的SE90驱动器驱动安装被测编码器的14关节 @lixu \n\n@xuebinbin  负责测试验证\n\n@tengchao   负责提供技术支持",
+        "state": "closed",
+        "labels": [
+          "伺服开发"
+        ],
+        "created_at": "2025-10-11T10:07:52.200+08:00",
+        "updated_at": "2025-10-31T14:54:39.192+08:00",
+        "closed_at": "2025-10-29T13:16:32.340+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/14825",
+        "user_notes_count": 10
+      },
+      {
+        "iid": 14710,
+        "title": "关节温度上传，上位机软件记录温度",
+        "description": "@tengchao   35公斤的涉及到的关节驱动器 预留的温度传感器接口会安装温度传感器，伺服需要将温度采集之后上传\n\n@haoshuai  上位机做一个SDK，将温度进行保存，要求可以保存24h的长度",
+        "state": "closed",
+        "labels": [
+          "Fixed",
+          "confirmed",
+          "测试人：赵昊泽"
+        ],
+        "created_at": "2025-09-22T17:09:28.958+08:00",
+        "updated_at": "2026-03-04T15:30:50.629+08:00",
+        "closed_at": "2026-03-04T15:30:50.623+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/14710",
+        "user_notes_count": 8
+      },
+      {
+        "iid": 15215,
+        "title": "【新特性】授权与激活方案",
+        "description": "在工业机器人领域，离线激活（无网络环境下的License激活）是非常常见的需求，尤其在高危工业环境、涉密场景或物理隔离的生产网络中。设计离线激活方案时，需兼顾安全性、易用性和可扩展性。以下是一套完整的离线激活方案设计，结合工业机器人的应用特点展开：\n\n\n### **一、离线激活的核心需求与挑战**\n#### **1. 工业机器人的特殊性**\n- **环境隔离**：多数工业场景为保证生产安全，禁止设备直接联网；\n- **硬件稳定性**：机器人硬件（如控制器、驱动器）更换周期长，需避免因硬件变动导致激活失效；\n- **功能模块化**：不同型号机器人可能需要激活不同功能模块（如力控、视觉、高速轨迹规划等）；\n- **高安全性**：防止激活码被伪造或盗用，避免生产中断或数据泄露。\n\n#### **2. 离线激活的核心挑战**\n- 如何在无网络环境下完成“设备身份验证”与“授权签发”；\n- 如何防止激活文件被篡改或非法复制；\n- 如何处理硬件变更（如控制器升级）后的激活更新。\n\n\n### **二、离线激活方案架构设计**\n#### **1. 整体流程框架**\n```\n┌──────────────────────────────────┐     ┌──────────────────────────────┐\n│          工业机器人设备          │     │          授权服务器          │\n│  (离线环境，无公网连接)           │     │  (可联网，管理所有授权)       │\n└───────────────┬─────────────────┘     └───────────────┬─────────────┘\n                │                                            │\n                ▼                                            ▼\n┌──────────────┐┌──────────────┐     ┌──────────────┐┌──────────────┐\n│  1. 生成激活  ││  4. 导入激活  │     │  2. 提交请求  ││  3. 签发激活  │\n│  请求文件     ││  文件         │─────►│  (通过U盘/  ││  文件         │\n└──────────────┘└──────────────┘     └──────────────┘└──────────────┘\n                │                                            │\n                ▼                                            ▼\n┌──────────────────────────────────┐     ┌──────────────────────────────┐\n│            激活验证成功            │     │         授权记录更新         │\n└──────────────────────────────────┘     └──────────────────────────────┘\n```\n\n#### **2. 关键技术模块设计**\n##### **（1）设备身份标识与特征提取**\n- **硬件指纹生成**：\n  - 提取机器人控制器的唯一标识（如CPU序列号、主板UUID、MAC地址），结合硬件哈希算法（如SHA-256）生成设备指纹；\n  - 为避免单一硬件故障导致指纹变更，可采用“多硬件特征加权组合”（如CPU+存储+网卡特征按权重合并）；\n  - 示例代码（简化逻辑，实际需结合底层硬件API）：\n    ```c\n    // 提取多硬件特征并生成设备指纹\n    char* get_hardware_features() {\n        char cpu_id[64], mb_uuid[128], nic_mac[32];\n        // 调用硬件接口获取各部件ID（实际需适配具体机器人型号）\n        get_cpu_id(cpu_id);\n        get_mb_uuid(mb_uuid);\n        get_nic_mac(nic_mac);\n        // 组合特征并哈希\n        char combined[256];\n        sprintf(combined, \"%s-%s-%s\", cpu_id, mb_uuid, nic_mac);\n        return sha256_hash(combined);\n    }\n    ```\n- **硬件变更容忍机制**：\n  - 允许一定范围内的硬件变更（如单一部件更换），通过“指纹相似度算法”判断是否为正常变更；\n  - 超过阈值时，需重新生成激活请求（如更换控制器主板）。\n\n##### **（2）非对称加密与安全签名**\n- **加密方案**：\n  - 采用RSA 2048或ECC算法，设备端生成密钥对（公钥PK、私钥SK）：\n    - 私钥SK：加密存储在机器人控制器的安全芯片中（如TEE可信执行环境），不可导出；\n    - 公钥PK：随激活请求文件提交至授权服务器。\n  - 服务器用私钥签名激活文件，设备用公钥验证，确保激活文件未被篡改。\n- **激活文件结构（示例）**：\n  ```json\n  {\n    \"device_fingerprint\": \"a1b2c3...\",       // 设备指纹\n    \"license_id\": \"LIC-20250612-001\",       // 授权ID\n    \"features\": [\"force_control\", \"vision\"], // 激活的功能模块\n    \"expire_time\": \"2026-06-12T23:59:59Z\",  // 过期时间\n    \"issue_time\": \"2025-06-12T10:00:00Z\",   // 签发时间\n    \"serial_number\": \"ROB-789012\",          // 机器人序列号\n    \"signature\": \"signed_data\"              // 服务器用私钥生成的签名\n  }\n  ```\n- **签名与验证逻辑**：\n  - 服务器端：对激活文件内容（除signature字段）计算哈希，用服务器私钥加密哈希生成签名；\n  - 设备端：用服务器公钥解密签名，与本地计算的哈希对比，验证激活文件合法性。\n\n##### **（3）离线激活流程细节**\n1. **激活请求生成**：\n   - 机器人设备生成包含设备指纹、公钥、序列号的请求文件（如`activation_req.dat`）；\n   - 文件加密方式：使用服务器公钥加密请求内容，确保传输安全。\n\n2. **请求提交与授权签发**：\n   - 用户通过U盘、离线硬盘或专用管理工具将请求文件传输至授权服务器；\n   - 服务器验证请求合法性（如检查设备是否在授权白名单），根据订单信息生成激活文件；\n   - 激活文件包含功能权限、有效期、设备绑定信息，并附加服务器签名。\n\n3. **激活文件导入与验证**：\n   - 用户将激活文件拷贝至机器人设备，设备用服务器公钥验证签名；\n   - 验证通过后，解析激活内容并与本地硬件指纹比对，确认绑定关系；\n   - 激活成功后，功能模块解锁，同时记录激活状态至控制器固件。\n\n##### **（4）特殊场景处理**\n- **临时授权（试用/调试场景）**：\n  - 激活文件中添加`temp_license: true`字段，设置临时有效期（如7天），到期后自动失效；\n  - 临时授权可限制部分高级功能，避免生产环境滥用。\n\n- **硬件变更后的重新激活**：\n  - 设备检测到硬件变更超过阈值时，生成“硬件变更通知”文件，包含新旧指纹对比；\n  - 服务器根据变更记录判断是否允许重新激活，避免非法硬件替换。\n\n- **多设备批量激活**：\n  - 支持通过CSV文件批量导入设备信息，生成批量激活包，适用于生产线大规模部署。\n\n\n### **三、安全性增强措施**\n1. **防复制机制**：\n   - 激活文件与设备指纹严格绑定，禁止在其他设备使用；\n   - 加入时间戳和随机数，防止重放攻击（同一激活文件多次使用）。\n\n2. **防篡改与完整性校验**：\n   - 激活文件采用HMAC-SHA256算法生成完整性校验码，设备导入时校验；\n   - 重要字段（如有效期、功能模块）加密存储，防止直接修改文件内容。\n\n3. **安全存储**：\n   - 激活状态与私钥存储在控制器的安全分区，禁止普通用户访问；\n   - 定期备份激活信息至机器人非易失性存储，避免固件升级后激活失效。\n\n4. **审计与日志**：\n   - 记录激活请求生成、导入、验证的全流程日志，包含时间、IP（若有）、操作结果；\n   - 服务器端保存所有激活记录，支持按设备号、时间查询授权历史。\n\n\n### **四、工业机器人专属优化**\n1. **功能模块化授权**：\n   - 激活文件中明确指定可激活的功能模块（如“点焊工艺包”“码垛算法库”），机器人系统根据模块ID加载对应功能；\n   - 支持动态激活：无需重启机器人，即可启用新激活的功能模块。\n\n2. **断网环境下的授权验证**：\n   - 激活文件本地缓存，机器人每次启动时验证激活状态（有效期、功能权限）；\n   - 支持“授权延期”机制：在离线环境下，通过导入延期激活文件延长有效期。\n\n3. **与机器人控制系统深度集成**：\n   - 激活逻辑嵌入机器人固件底层，与运动控制、安全模块联动；\n   - 未激活或过期时，自动限制相应功能（如禁止运行需要授权的工艺程序）。\n\n\n### **五、实施与维护建议**\n1. **开发工具链**：\n   - 提供离线激活工具包（如Windows/Mac端的激活文件生成器），支持图形化操作；\n   - 为集成商提供API接口，允许将激活功能嵌入自研管理系统。\n\n2. **用户操作流程简化**：\n   - 生成激活请求和导入激活文件时，提供明确的提示信息（如二维码、进度条）；\n   - 支持通过机器人示教器直接操作激活流程，减少对外部工具的依赖。\n\n3. **技术支持与故障处理**：\n   - 建立激活故障代码库（如“ERR-001：激活文件签名错误”），便于快速排查；\n   - 提供离线激活手册，包含常见问题解决方案（如硬件变更后如何重新激活）。\n\n\n### **六、总结**\n离线激活方案的核心是在无网络环境下实现“设备身份可信验证”与“授权安全分发”。对于工业机器人，需重点关注硬件特征的稳定性、加密方案的抗攻击性，以及与控制系统的深度集成。通过非对称加密、硬件指纹绑定、模块化授权等机制，可在保证安全性的前提下，实现灵活易用的离线激活流程，同时支持后续功能扩展（如远程授权更新、预防性维护联动）。",
+        "state": "closed",
+        "labels": [
+          "0-robot_ops",
+          "9-待测试",
+          "Fixed",
+          "confirmed",
+          "●UED-设计完成"
+        ],
+        "created_at": "2025-06-12T21:48:32.416+08:00",
+        "updated_at": "2026-05-12T17:51:30.051+08:00",
+        "closed_at": "2026-05-12T17:51:30.047+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/15215",
+        "user_notes_count": 18
+      },
+      {
+        "iid": 12334,
+        "title": "【日志中心】【悬浮球】悬浮球菜单 “U 盘导入” 需要更正为 “导出到 USB 驱动器”",
+        "description": "",
+        "state": "closed",
+        "labels": [
+          "0-wired_scope",
+          "9-待测试",
+          "Fixed",
+          "confirmed",
+          "测试人：韦丹丹"
+        ],
+        "created_at": "2025-04-02T16:57:18.680+08:00",
+        "updated_at": "2025-04-14T17:03:43.021+08:00",
+        "closed_at": "2025-04-14T17:03:43.018+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/12334",
+        "user_notes_count": 3
+      },
+      {
+        "iid": 10738,
+        "title": "【柏楚】【工业机器人】无法移动机器人",
+        "description": "### 测试版本\n0.29.2-beta.20 固件：0.0.1（老协议） 设备：工业机器人\n### 前置操作\n未连接上位机，使用【柏楚】转接板连接伺服移动关节5时，报“关节5使能状态错误”、“关节4使能状态错误”、“关节5驱动器报警”\n\n软件日志：[20241206.rtf](/uploads/06afb2f105b8444bb5e2001b1aa4d7a8/20241206.rtf)\n\n### 测试现象\n连接ARCS，用示教器上电后，无法使用“移动”界面功能移动机器人\n\n![image](/uploads/905f8eb2c7c285d5faf3a0a40d6bb0fc/image.png)\n\n[tr10738_aubo_scope.trace](/uploads/569fe2c88db23d8620cb1311c7df252a/tr10738_aubo_scope.trace)\n\n[tr10738_aubo_control.log](/uploads/b936ef05e108b132276bd46a8dc74fa4/tr10738_aubo_control.log)\n\n[tr10738_aubo_control.trace](/uploads/ecc4b2e3fdb9da23384b1df103fbb682/tr10738_aubo_control.trace)\n\n[tr10738_aubo_scope.log](/uploads/e3a46fd859c98cfc4e1ec68c8cdfa69c/tr10738_aubo_scope.log)",
+        "state": "closed",
+        "labels": [],
+        "created_at": "2024-12-06T18:15:08.062+08:00",
+        "updated_at": "2024-12-09T16:28:34.818+08:00",
+        "closed_at": "2024-12-09T16:28:34.807+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/10738",
+        "user_notes_count": 2
+      },
+      {
+        "iid": 7344,
+        "title": "拖动到关节极限位置的安全防护策略需要在驱动器内实现",
+        "description": "目前基于电流的拖动中关节极限位置的防护算法（支持用户设置）在上位机进行了测试和功能验证。希望能将该位置防护算法下沉到驱动器内实现，以提升性能。",
+        "state": "closed",
+        "labels": [],
+        "created_at": "2023-06-15T16:58:38.261+08:00",
+        "updated_at": "2024-09-20T15:32:00.129+08:00",
+        "closed_at": "2024-09-20T15:32:00.121+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/7344",
+        "user_notes_count": 26
+      },
+      {
+        "iid": 2004,
+        "title": "【功能测试需求】碰撞后处理（新添加一种策略）功能测试",
+        "description": "碰撞后处理策略增加1种：检测到碰撞标志后，伺服驱动器将关节模块变软同时发送碰撞发生时的位置指令，使得机器人减速到0。该策略目前已经在驱动器内实现并完成了测试。 @lw @cuifang 请协调人员进行测试：确保上位机下发碰撞标志后，驱动器能够进行该碰撞后处理策略的流程。",
+        "state": "closed",
+        "labels": [
+          "Fixed",
+          "Fixver_0.29.2",
+          "Fixver_0.31.0",
+          "feature",
+          "安装"
+        ],
+        "created_at": "2023-06-09T09:21:01.321+08:00",
+        "updated_at": "2024-08-27T09:57:33.888+08:00",
+        "closed_at": "2024-08-27T09:57:33.885+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/2004",
+        "user_notes_count": 47
+      },
+      {
+        "iid": 1919,
+        "title": "伺服上位机（关节生产用）",
+        "description": "关节生产过程中需要对关节伺服进行一些控制和配置操作，这些需要一个上位机进行实现。目前的上位机不能兼容CANLite协议，需要重新开发；\n包含的主要功能如下：  \n1.锁磁极  \n2.设置ID号  \n3.标定零点  \n4.保存数据  \n5.PP模式的位置控制，目标位置，最大速度和最大电流的设置，位置环比例设置  \n6.PV模式的速度控制，最大速度和最大电流的设置，速度环比例和积分设置  \n7.电流控制，电流比例和积分设置  \n8.状态显示：母线电压，实际速度，实际位置，实际电流，故障码，霍尔状态（C3关节需要）  \n9.驱动器使能/失能控制，刹车打开/关闭控制  \n10.示波器功能：实际速度，目标速度，实际位置，目标位置，实际电流，目标电流  \n\n目前C3面临量产导入，需要一版上位机以支持生产  \n\n@tengchao998  配合在伺服上联调和测试",
+        "state": "closed",
+        "labels": [
+          "feature"
+        ],
+        "created_at": "2023-06-06T11:28:19.705+08:00",
+        "updated_at": "2023-09-16T17:19:04.028+08:00",
+        "closed_at": "2023-09-16T17:19:04.020+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/1919",
+        "user_notes_count": 12
+      },
+      {
+        "iid": 735,
+        "title": "0.20.6  负载5kg，设置完，上电成功，执行“开始”失败，弹窗：故障；机械臂初始化使能驱动器失败。并伴随机械臂下坠。",
+        "description": "出现以上异常，重启软件，再次设定负载、加载负载。操作多次，最终实现机械臂初始化成功。\n\n能否提供或验证带载正确设置步骤。",
+        "state": "closed",
+        "labels": [
+          "Fixed",
+          "High",
+          "confirmed"
+        ],
+        "created_at": "2023-01-09T11:12:07.725+08:00",
+        "updated_at": "2023-02-24T16:07:29.751+08:00",
+        "closed_at": "2023-02-24T16:07:29.744+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/735",
+        "user_notes_count": 7
+      }
+    ]
+  },
+  {
+    "query": "节拍优化",
+    "complete": true,
+    "pages": 1,
+    "issues": [
+      {
+        "iid": 18580,
+        "title": "【博格华纳】加交融提速运行时会有碰撞报错",
+        "description": "@zhangleilei 张工好，客户现场有两台I20型号机器人上位机版本更新到0.31.0-rc.96，客户现场在提升节拍优化机器人程序和速度，发现加交融、提高运动限制百分比等操作时会出现碰撞报错但实际没有碰撞，对目前速度提升影响很大，附件分别是机器人的报错信息和日志以及版本信息，有时间帮忙看下情况，谢谢[report_20260715_19_58_38.zip](/uploads/fdaeefcd9ee5a92ce7400b2a0620b0e1/report_20260715_19_58_38.zip)\n\n![固件版本](/uploads/8a3904f003a9bc73f0c85c2b8b0c0203/固件版本.jpg)\n\n![碰撞报错1](/uploads/4fb42c4a573e9899a2c25fd0f9b8a4fd/碰撞报错1.jpg)\n\n![碰撞报错2](/uploads/fa1d769ca28cf7d6e8bc736b1a279755/碰撞报错2.jpg)\n\n![碰撞姿态](/uploads/7249fe8fa66e653d86ffed9b5862adb5/碰撞姿态.jpg)\n\n![上位机版本](/uploads/321c87c31bd537883ecc1be56befde59/上位机版本.jpg)",
+        "state": "closed",
+        "labels": [
+          "客户反馈",
+          "碰撞",
+          "问题_0.31.0"
+        ],
+        "created_at": "2026-07-16T10:35:48.996+08:00",
+        "updated_at": "2026-11-04T13:29:11.267+08:00",
+        "closed_at": "2026-11-04T13:29:11.264+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/18580",
+        "user_notes_count": 29
+      },
+      {
+        "iid": 18579,
+        "title": "【博格华纳】加交融提速运行时会有轨迹规划报错",
+        "description": "@zhangleilei 张工好，客户现场有两台I20型号机器人上位机版本更新到0.31.0-rc.96，客户现场在提升节拍优化机器人程序和速度，发现加交融、提高运动限制百分比等操作时会出现轨迹规划失败情况，对目前速度提升影响很大，附件分别是机器人的报错信息和日志以及版本信息，有时间帮忙看下情况，谢谢![report_20260715_19_55_41.zip](/uploads/7518d6a8fda1f8af349b6e3115e5ae42/report_20260715_19_55_41.zip)\n\n![固件版本](/uploads/98efed5d0c9d72e20fc64734a566b5b4/固件版本.jpg)\n\n![上位机版本](/uploads/01b9ee784c64d36896d6b289432b4ca4/上位机版本.jpg)\n\n![提速报轨迹规划报错视频](/uploads/b4830f3b9fcdaadb49db9b1bb60add6a/提速报轨迹规划报错视频.mp4)",
+        "state": "closed",
+        "labels": [
+          "Fixed",
+          "bug",
+          "客户反馈",
+          "性能",
+          "碰撞",
+          "轨迹规划",
+          "问题_0.31.0"
+        ],
+        "created_at": "2026-07-16T10:25:14.828+08:00",
+        "updated_at": "2026-07-28T19:27:16.923+08:00",
+        "closed_at": "2026-07-28T19:27:16.920+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/18579",
+        "user_notes_count": 13
+      },
+      {
+        "iid": 13446,
+        "title": "【节拍优化】总结优化节拍操作步骤，形成文档",
+        "description": "需要上传工程，使用优化后的31版本与开启时间最优的32版本进行时间对比。",
+        "state": "closed",
+        "labels": [],
+        "created_at": "2025-06-25T16:06:24.347+08:00",
+        "updated_at": "2026-02-28T11:35:10.609+08:00",
+        "closed_at": "2026-02-28T11:35:10.604+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/13446",
+        "user_notes_count": 3
+      }
+    ]
+  },
+  {
+    "query": "运动节拍",
+    "complete": true,
+    "pages": 1,
+    "issues": [
+      {
+        "iid": 14024,
+        "title": "【深圳法雷奥】机械臂长时间不断电运行节拍会变慢",
+        "description": "客户描述：机械臂原本运动节拍在4.3s左右，如果长时间运行一到两周或者一个月，节拍会慢慢增加至5s左右，此时需要断控制柜电源重启才能恢复正常节拍。\n \n正常现象视频：  \n![正常视频](/uploads/c296bfd6524da3e309e72a37a99c34fd/正常视频.mp4)\n \n非正常现象视频：  \n![非正常视频](/uploads/e81f3a7b7f36f97c705764d978608584/非正常视频.mp4)\n \n非正常现象视频第三个放料的位置时候，机械臂不动2-3s，程序这里实际上只等待了0.1s而已，这个现象出现的时候客户没有及时拷贝日志，暂无法定位分析。\n \n这个是正常节拍记录的数据：从待机位置到取料位置，再到第一个放料位置，然后回到放料位置上方。[a.csv](/uploads/73962194a81b978dd48b044b6b4cbee8/a.csv)\n\n现场工程名字：app_20250428 \n[report_20250729_10_44_09.zip](/uploads/4f1e726ce786c772ae27884b6da21566/report_20250729_10_44_09.zip)\n\n现场版本信息：\n![固件版本](/uploads/1243d1c4435e5630b9fc9a40f9722b48/固件版本.jpg)\n\n![软件版本](/uploads/464c4f5db76aadd94045be238417c79b/软件版本.jpg)\n\n我们这边需要复现测试。",
+        "state": "closed",
+        "labels": [
+          "现场验证中"
+        ],
+        "created_at": "2025-07-29T15:28:02.241+08:00",
+        "updated_at": "2026-11-19T15:36:50.407+08:00",
+        "closed_at": "2026-11-19T15:36:50.398+08:00",
+        "web_url": "http://git.aubo-robotics.cn:8001/arcs/TR/-/work_items/14024",
+        "user_notes_count": 13
+      }
+    ]
+  },
+  {
+    "query": "动力学辨识",
+    "complete": true,
+    "pages": 1,
+    "issues": []
+  }
+]

@@ -1,0 +1,327 @@
+{
+ "id": "V05",
+ "checked": "2026-12-07T02:32:55+00:00",
+ "events": [
+  [
+   "https://doi.org/10.1007/s12555-019-0703-3",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ],
+  [
+   "https://link.springer.com/content/pdf/10.1007/s12555-019-0703-3.pdf",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "https://doi.org/10.1007/s12555-019-0703-3",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 2,
+ "record": {
+  "title": [
+   "Time-optimal and Smooth Trajectory Planning for Robot Manipulators"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-9716-3970",
+    "authenticated-orcid": false,
+    "given": "Tie",
+    "family": "Zhang",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Meihui",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yanbiao",
+    "family": "Zou",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1007/s12555-019-0703-3",
+  "published-print": {
+   "date-parts": [
+    [
+     2021,
+     1
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2020,
+     8,
+     5
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2020,
+     8,
+     5
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     8,
+     5
+    ]
+   ]
+  },
+  "container-title": [
+   "International Journal of Control, Automation and Systems"
+  ],
+  "volume": "19",
+  "issue": "1",
+  "page": "521-531",
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC",
+  "URL": "https://doi.org/10.1007/s12555-019-0703-3",
+  "link": [
+   {
+    "URL": "https://link.springer.com/content/pdf/10.1007/s12555-019-0703-3.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://link.springer.com/article/10.1007/s12555-019-0703-3/fulltext.html",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://link.springer.com/content/pdf/10.1007/s12555-019-0703-3.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W3047080751",
+  "title": "Time-optimal and Smooth Trajectory Planning for Robot Manipulators",
+  "publication_year": 2020,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5082135328",
+     "display_name": "Tie Zhang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9716-3970",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9716-3970"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I90610280",
+      "display_name": "South China University of Technology",
+      "ror": "https://ror.org/0530pts50",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I90610280"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Tie Zhang",
+    "raw_affiliation_strings": [
+     "School of Mechanical and Automotive Engineering, South China University of Technology, Wushan Road No.381, Tianhe District, Guangzhou, 510640, China"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-9716-3970",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Mechanical and Automotive Engineering, South China University of Technology, Wushan Road No.381, Tianhe District, Guangzhou, 510640, China",
+      "institution_ids": [
+       "https://openalex.org/I90610280"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5032263010",
+     "display_name": "Meihui Zhang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0752-9877",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0752-9877"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I90610280",
+      "display_name": "South China University of Technology",
+      "ror": "https://ror.org/0530pts50",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I90610280"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Meihui Zhang",
+    "raw_affiliation_strings": [
+     "School of Mechanical and Automotive Engineering, South China University of Technology, Wushan Road No.381, Tianhe District, Guangzhou, 510640, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Mechanical and Automotive Engineering, South China University of Technology, Wushan Road No.381, Tianhe District, Guangzhou, 510640, China",
+      "institution_ids": [
+       "https://openalex.org/I90610280"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5080286938",
+     "display_name": "Yanbiao Zou",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-7581-6774",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-7581-6774"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I90610280",
+      "display_name": "South China University of Technology",
+      "ror": "https://ror.org/0530pts50",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I90610280"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yanbiao Zou",
+    "raw_affiliation_strings": [
+     "School of Mechanical and Automotive Engineering, South China University of Technology, Wushan Road No.381, Tianhe District, Guangzhou, 510640, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Mechanical and Automotive Engineering, South China University of Technology, Wushan Road No.381, Tianhe District, Guangzhou, 510640, China",
+      "institution_ids": [
+       "https://openalex.org/I90610280"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1007/s12555-019-0703-3",
+   "doi": "https://doi.org/10.1007/s12555-019-0703-3",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1007/s12555-019-0703-3",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4398839",
+    "display_name": "International Journal of Control Automation and Systems",
+    "issn_l": "1598-6446",
+    "issn": [
+     "1598-6446",
+     "2005-4092"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-d",
+     "jufo-1",
+     "kci-registered",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310319900",
+    "host_organization_name": "Springer Science+Business Media",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319900",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Springer Science+Business Media",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "International Journal of Control, Automation and Systems",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://link.springer.com/content/pdf/10.1007/s12555-019-0703-3.pdf",
+   "版本待核"
+  ]
+ ]
+}

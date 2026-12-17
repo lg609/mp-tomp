@@ -1,0 +1,22 @@
+{
+  "source_ranges": 26,
+  "master_sha256": "ba65595cebb0e52256b1a928455ce07d5a06db713f31d4b048a81c13a2ce3fa5",
+  "review_sha256": "cbb05284e14527aefc42bb2fba9fa65db7eb3f685abb5e58c69621d2ce150dcd",
+  "tasks": 30,
+  "math": 210,
+  "drawings": 22,
+  "synthetic_acc": [
+    0.5,
+    -0.5
+  ],
+  "synthetic_power_W": [
+    1.0,
+    3.875
+  ],
+  "aral_runtime_test": false,
+  "word_pages": 72,
+  "toc": 121,
+  "captions": 32,
+  "markdown_files": 41,
+  "missing_links": []
+}

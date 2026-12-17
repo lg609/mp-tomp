@@ -37,3 +37,8 @@ project_version: V1.2-local
 manuscript_status: 用户指定现行研究草稿，非送审定稿
 current_presentation: 01-thesis/presentations/博士论文研究框架与核心思路_V0.2.pptx
 version_authority: 以用户自行生成的论文与框架汇报V0.2为准，不将Codex同版本草稿视为主稿
+
+code_review_revision: 01-thesis/drafts/博士学位论文_多物理约束时间最优运动规划_V0.3.docx
+code_review_status: 基于用户V0.2的待审阅副本，未替换主稿
+code_review_source: 04-methods/aral-topp-review.md
+outline_note: 研究计划为七章加独立结论，用户Word将结论与展望编号为第八章，审阅稿沿用Word编号，待作者统一

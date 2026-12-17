@@ -1,0 +1,393 @@
+{
+ "id": "L35",
+ "checked": "2026-12-07T02:46:02+00:00",
+ "events": [
+  [
+   "https://lirias.kuleuven.be/retrieve/ead2fc07-2a23-4cf6-a97c-70310c363294",
+   "OK"
+  ]
+ ],
+ "start": 0,
+ "search": "https://api.crossref.org/works?query.title=Optimal+robot+excitation+and+identification&rows=5",
+ "record": {
+  "title": [
+   "Optimal robot excitation and identification"
+  ],
+  "author": [
+   {
+    "given": "J.",
+    "family": "Swevers",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "C.",
+    "family": "Ganseman",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "D.B.",
+    "family": "Tukel",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "J.",
+    "family": "de Schutter",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "H.",
+    "family": "Van Brussel",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/70.631234",
+  "published-print": {
+   "date-parts": [
+    [
+     1997
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     1997
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     1997
+    ]
+   ]
+  },
+  "container-title": [
+   "IEEE Transactions on Robotics and Automation"
+  ],
+  "volume": "13",
+  "issue": "5",
+  "page": "730-740",
+  "type": "journal-article",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "URL": "https://doi.org/10.1109/70.631234",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx4/70/13709/00631234.pdf?arnumber=631234",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2078856056",
+  "title": "Optimal robot excitation and identification",
+  "publication_year": 1997,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5021674650",
+     "display_name": "Jan Swevers",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2034-5519",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2034-5519"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I95674353",
+      "display_name": "UCLouvain",
+      "ror": "https://ror.org/02495e989",
+      "country_code": "BE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I95674353"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I99464096",
+      "display_name": "KU Leuven",
+      "ror": "https://ror.org/05f950310",
+      "country_code": "BE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I99464096"
+      ]
+     }
+    ],
+    "countries": [
+     "BE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "J. Swevers",
+    "raw_affiliation_strings": [
+     "Fund for Scientific Research, Flanders, Division of Production, Machine Design and Automation (PMA), Department of Mechanical Engineering, Katholieke Universiteit Leuven, Heverlee, Belgium",
+     "Dept. of Mech. Eng., Katholieke Univ. Leuven, Belgium"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Fund for Scientific Research, Flanders, Division of Production, Machine Design and Automation (PMA), Department of Mechanical Engineering, Katholieke Universiteit Leuven, Heverlee, Belgium",
+      "institution_ids": [
+       "https://openalex.org/I99464096"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Dept. of Mech. Eng., Katholieke Univ. Leuven, Belgium",
+      "institution_ids": [
+       "https://openalex.org/I95674353",
+       "https://openalex.org/I99464096"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5047447728",
+     "display_name": "Chris Ganseman",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I99464096",
+      "display_name": "KU Leuven",
+      "ror": "https://ror.org/05f950310",
+      "country_code": "BE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I99464096"
+      ]
+     }
+    ],
+    "countries": [
+     "BE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "C. Ganseman",
+    "raw_affiliation_strings": [
+     "Division of Production, Machine Design and Automation (PMA), Department of Mechanical Engineering, Katholieke Universiteit Leuven, Heverlee, Belgium"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Division of Production, Machine Design and Automation (PMA), Department of Mechanical Engineering, Katholieke Universiteit Leuven, Heverlee, Belgium",
+      "institution_ids": [
+       "https://openalex.org/I99464096"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5053700235",
+     "display_name": "Dilek Bilgin Tükel",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-5288-5996",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-5288-5996"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "D.B. Tukel",
+    "raw_affiliation_strings": [
+     "Altinay Robotics and Automation Company, Istanbul, Turkey"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Altinay Robotics and Automation Company, Istanbul, Turkey",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5006282526",
+     "display_name": "Joris De Schutter",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9619-5815",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9619-5815"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I99464096",
+      "display_name": "KU Leuven",
+      "ror": "https://ror.org/05f950310",
+      "country_code": "BE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I99464096"
+      ]
+     }
+    ],
+    "countries": [
+     "BE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "J. de Schutter",
+    "raw_affiliation_strings": [
+     "Division of Production, Machine Design and Automation (PMA), Department of Mechanical Engineering, Katholieke Universiteit Leuven, Heverlee, Belgium"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Division of Production, Machine Design and Automation (PMA), Department of Mechanical Engineering, Katholieke Universiteit Leuven, Heverlee, Belgium",
+      "institution_ids": [
+       "https://openalex.org/I99464096"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5110246306",
+     "display_name": "Hendrik Van Brussel",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I99464096",
+      "display_name": "KU Leuven",
+      "ror": "https://ror.org/05f950310",
+      "country_code": "BE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I99464096"
+      ]
+     }
+    ],
+    "countries": [
+     "BE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "H. Van Brussel",
+    "raw_affiliation_strings": [
+     "Division of Production, Machine Design and Automation (PMA), Department of Mechanical Engineering, Katholieke Universiteit Leuven, Heverlee, Belgium"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Division of Production, Machine Design and Automation (PMA), Department of Mechanical Engineering, Katholieke Universiteit Leuven, Heverlee, Belgium",
+      "institution_ids": [
+       "https://openalex.org/I99464096"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/70.631234",
+   "doi": "https://doi.org/10.1109/70.631234",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/70.631234",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S116420536",
+    "display_name": "IEEE Transactions on Robotics and Automation",
+    "issn_l": "1042-296X",
+    "issn": [
+     "1042-296X",
+     "2374-958X"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE Transactions on Robotics and Automation",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://lirias.kuleuven.be/retrieve/ead2fc07-2a23-4cf6-a97c-70310c363294",
+   "publishedVersion"
+  ]
+ ],
+ "path": "papers/L-learning/L35_1997_swevers_OptimalRobotExcitationAndIdentification_041a465c.pdf",
+ "sha256": "041a465c69421d0ca1413fb130731978fddae4c035383a2842216512d89857af",
+ "size": 294756,
+ "pages": 11,
+ "downloaded": "2026-12-07T02:46:17+00:00",
+ "version": "publishedVersion",
+ "url": "https://lirias.kuleuven.be/retrieve/ead2fc07-2a23-4cf6-a97c-70310c363294",
+ "source": "https://lirias.kuleuven.be/retrieve/ead2fc07-2a23-4cf6-a97c-70310c363294"
+}

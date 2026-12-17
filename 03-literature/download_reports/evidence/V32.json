@@ -1,0 +1,706 @@
+{
+ "id": "V32",
+ "checked": "2026-12-07T02:50:39+00:00",
+ "events": [
+  [
+   "https://www.mdpi.com/1424-8220/23/6/3074/pdf?version=1678704827",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10052581/pdf/sensors-23-03074.pdf",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "https://doi.org/10.3390/s23063074",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://doi.org/10.2139/ssrn.4251195",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/10052581",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ],
+  [
+   "https://www.mdpi.com/1424-8220/23/6/3074/pdf?version=1678704827",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10052581/pdf/sensors-23-03074.pdf",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "https://europepmc.org/articles/PMC10052581?pdf=render",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://doi.org/10.3390/s23063074",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://doi.org/10.2139/ssrn.4251195",
+   "HTTP Error 403: Forbidden"
+  ],
+  [
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/10052581",
+   "HTML 或非 PDF，检查公开全文入口"
+  ],
+  [
+   "end",
+   "未取得可核对的公开全文"
+  ]
+ ],
+ "start": 6,
+ "search": "https://api.crossref.org/works?query.title=Time-optimal+asymmetric+S-curve+trajectory+planning+of+redundant+manipulators+under+kinematic+constraints&rows=5",
+ "record": {
+  "title": [
+   "Time-Optimal Asymmetric S-Curve Trajectory Planning of Redundant Manipulators under Kinematic Constraints"
+  ],
+  "author": [
+   {
+    "given": "Tianyu",
+    "family": "Liu",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "CAS Key Laboratory of On-Orbit Manufacturing and Integration for Space Optics System, Changchun Institute of Optics, Fine Mechanics and Physics, Chinese Academy of Sciences, Changchun 130033, China"
+     },
+     {
+      "name": "School of Optoelectronics, University of Chinese Academy of Sciences, Beijing 100049, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jingkai",
+    "family": "Cui",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "CAS Key Laboratory of On-Orbit Manufacturing and Integration for Space Optics System, Changchun Institute of Optics, Fine Mechanics and Physics, Chinese Academy of Sciences, Changchun 130033, China"
+     },
+     {
+      "name": "School of Optoelectronics, University of Chinese Academy of Sciences, Beijing 100049, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yanhui",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "CAS Key Laboratory of On-Orbit Manufacturing and Integration for Space Optics System, Changchun Institute of Optics, Fine Mechanics and Physics, Chinese Academy of Sciences, Changchun 130033, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Siyuan",
+    "family": "Gao",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "CAS Key Laboratory of On-Orbit Manufacturing and Integration for Space Optics System, Changchun Institute of Optics, Fine Mechanics and Physics, Chinese Academy of Sciences, Changchun 130033, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mingchao",
+    "family": "Zhu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "CAS Key Laboratory of On-Orbit Manufacturing and Integration for Space Optics System, Changchun Institute of Optics, Fine Mechanics and Physics, Chinese Academy of Sciences, Changchun 130033, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Liheng",
+    "family": "Chen",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "CAS Key Laboratory of On-Orbit Manufacturing and Integration for Space Optics System, Changchun Institute of Optics, Fine Mechanics and Physics, Chinese Academy of Sciences, Changchun 130033, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.3390/s23063074",
+  "published-online": {
+   "date-parts": [
+    [
+     2023,
+     3,
+     13
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2023,
+     3,
+     13
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     3,
+     13
+    ]
+   ]
+  },
+  "container-title": [
+   "Sensors"
+  ],
+  "volume": "23",
+  "issue": "6",
+  "page": "3074",
+  "type": "journal-article",
+  "publisher": "MDPI AG",
+  "URL": "https://doi.org/10.3390/s23063074",
+  "link": [
+   {
+    "URL": "https://www.mdpi.com/1424-8220/23/6/3074/pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W4324148862",
+  "title": "Time-Optimal Asymmetric S-Curve Trajectory Planning of Redundant Manipulators under Kinematic Constraints",
+  "publication_year": 2023,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5029889743",
+     "display_name": "Tianyu Liu",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-5045-8261",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-5045-8261"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I19820366",
+      "display_name": "Chinese Academy of Sciences",
+      "ror": "https://ror.org/034t30j35",
+      "country_code": "CN",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I19820366"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210088164",
+      "display_name": "Changchun Institute of Optics, Fine Mechanics and Physics",
+      "ror": "https://ror.org/012rct222",
+      "country_code": "CN",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4210088164"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210165038",
+      "display_name": "University of Chinese Academy of Sciences",
+      "ror": "https://ror.org/05qbk4x57",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4210165038"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/data-curation",
+      "display_name": "Data curation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing – original draft"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Tianyu Liu",
+    "raw_affiliation_strings": [
+     "CAS Key Laboratory of On-Orbit Manufacturing and Integration for Space Optics System, Changchun Institute of Optics, Fine Mechanics and Physics, Chinese Academy of Sciences, Changchun 130033, China",
+     "School of Optoelectronics, University of Chinese Academy of Sciences, Beijing 100049, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "CAS Key Laboratory of On-Orbit Manufacturing and Integration for Space Optics System, Changchun Institute of Optics, Fine Mechanics and Physics, Chinese Academy of Sciences, Changchun 130033, China",
+      "institution_ids": [
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4210088164"
+      ]
+     },
+     {
+      "raw_affiliation_string": "School of Optoelectronics, University of Chinese Academy of Sciences, Beijing 100049, China",
+      "institution_ids": [
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4210165038"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5035707803",
+     "display_name": "Jingkai Cui",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I19820366",
+      "display_name": "Chinese Academy of Sciences",
+      "ror": "https://ror.org/034t30j35",
+      "country_code": "CN",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I19820366"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210088164",
+      "display_name": "Changchun Institute of Optics, Fine Mechanics and Physics",
+      "ror": "https://ror.org/012rct222",
+      "country_code": "CN",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4210088164"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210165038",
+      "display_name": "University of Chinese Academy of Sciences",
+      "ror": "https://ror.org/05qbk4x57",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4210165038"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Jingkai Cui",
+    "raw_affiliation_strings": [
+     "CAS Key Laboratory of On-Orbit Manufacturing and Integration for Space Optics System, Changchun Institute of Optics, Fine Mechanics and Physics, Chinese Academy of Sciences, Changchun 130033, China",
+     "School of Optoelectronics, University of Chinese Academy of Sciences, Beijing 100049, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "CAS Key Laboratory of On-Orbit Manufacturing and Integration for Space Optics System, Changchun Institute of Optics, Fine Mechanics and Physics, Chinese Academy of Sciences, Changchun 130033, China",
+      "institution_ids": [
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4210088164"
+      ]
+     },
+     {
+      "raw_affiliation_string": "School of Optoelectronics, University of Chinese Academy of Sciences, Beijing 100049, China",
+      "institution_ids": [
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4210165038"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5100360586",
+     "display_name": "Yanhui Li",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-7510-1234",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-7510-1234"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I19820366",
+      "display_name": "Chinese Academy of Sciences",
+      "ror": "https://ror.org/034t30j35",
+      "country_code": "CN",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I19820366"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210088164",
+      "display_name": "Changchun Institute of Optics, Fine Mechanics and Physics",
+      "ror": "https://ror.org/012rct222",
+      "country_code": "CN",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4210088164"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     }
+    ],
+    "raw_author_name": "Yanhui Li",
+    "raw_affiliation_strings": [
+     "CAS Key Laboratory of On-Orbit Manufacturing and Integration for Space Optics System, Changchun Institute of Optics, Fine Mechanics and Physics, Chinese Academy of Sciences, Changchun 130033, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "CAS Key Laboratory of On-Orbit Manufacturing and Integration for Space Optics System, Changchun Institute of Optics, Fine Mechanics and Physics, Chinese Academy of Sciences, Changchun 130033, China",
+      "institution_ids": [
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4210088164"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5090146866",
+     "display_name": "Siyuan Gao",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9302-4436",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9302-4436"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I19820366",
+      "display_name": "Chinese Academy of Sciences",
+      "ror": "https://ror.org/034t30j35",
+      "country_code": "CN",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I19820366"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210088164",
+      "display_name": "Changchun Institute of Optics, Fine Mechanics and Physics",
+      "ror": "https://ror.org/012rct222",
+      "country_code": "CN",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4210088164"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/data-curation",
+      "display_name": "Data curation"
+     }
+    ],
+    "raw_author_name": "Siyuan Gao",
+    "raw_affiliation_strings": [
+     "CAS Key Laboratory of On-Orbit Manufacturing and Integration for Space Optics System, Changchun Institute of Optics, Fine Mechanics and Physics, Chinese Academy of Sciences, Changchun 130033, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "CAS Key Laboratory of On-Orbit Manufacturing and Integration for Space Optics System, Changchun Institute of Optics, Fine Mechanics and Physics, Chinese Academy of Sciences, Changchun 130033, China",
+      "institution_ids": [
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4210088164"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5158313150",
+     "display_name": "Mingchao Zhu",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I19820366",
+      "display_name": "Chinese Academy of Sciences",
+      "ror": "https://ror.org/034t30j35",
+      "country_code": "CN",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I19820366"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210088164",
+      "display_name": "Changchun Institute of Optics, Fine Mechanics and Physics",
+      "ror": "https://ror.org/012rct222",
+      "country_code": "CN",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4210088164"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/project-administration",
+      "display_name": "Project administration"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/supervision",
+      "display_name": "Supervision"
+     }
+    ],
+    "raw_author_name": "Mingchao Zhu",
+    "raw_affiliation_strings": [
+     "CAS Key Laboratory of On-Orbit Manufacturing and Integration for Space Optics System, Changchun Institute of Optics, Fine Mechanics and Physics, Chinese Academy of Sciences, Changchun 130033, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "CAS Key Laboratory of On-Orbit Manufacturing and Integration for Space Optics System, Changchun Institute of Optics, Fine Mechanics and Physics, Chinese Academy of Sciences, Changchun 130033, China",
+      "institution_ids": [
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4210088164"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5158361165",
+     "display_name": "liheng chen",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I19820366",
+      "display_name": "Chinese Academy of Sciences",
+      "ror": "https://ror.org/034t30j35",
+      "country_code": "CN",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I19820366"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210088164",
+      "display_name": "Changchun Institute of Optics, Fine Mechanics and Physics",
+      "ror": "https://ror.org/012rct222",
+      "country_code": "CN",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4210088164"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/project-administration",
+      "display_name": "Project administration"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/supervision",
+      "display_name": "Supervision"
+     }
+    ],
+    "raw_author_name": "Liheng Chen",
+    "raw_affiliation_strings": [
+     "CAS Key Laboratory of On-Orbit Manufacturing and Integration for Space Optics System, Changchun Institute of Optics, Fine Mechanics and Physics, Chinese Academy of Sciences, Changchun 130033, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "CAS Key Laboratory of On-Orbit Manufacturing and Integration for Space Optics System, Changchun Institute of Optics, Fine Mechanics and Physics, Chinese Academy of Sciences, Changchun 130033, China",
+      "institution_ids": [
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4210088164"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.3390/s23063074",
+   "doi": "https://doi.org/10.3390/s23063074",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/s23063074",
+   "pdf_url": "https://www.mdpi.com/1424-8220/23/6/3074/pdf?version=1678704827",
+   "source": {
+    "id": "https://openalex.org/S101949793",
+    "display_name": "Sensors",
+    "issn_l": "1424-8220",
+    "issn": [
+     "1424-8220"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "jufo-1",
+     "medline",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Sensors",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://www.mdpi.com/1424-8220/23/6/3074/pdf?version=1678704827",
+   "publishedVersion"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10052581/pdf/sensors-23-03074.pdf",
+   "publishedVersion"
+  ],
+  [
+   "https://europepmc.org/articles/PMC10052581?pdf=render",
+   "版本待核"
+  ]
+ ]
+}

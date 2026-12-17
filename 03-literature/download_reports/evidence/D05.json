@@ -1,0 +1,295 @@
+{
+ "id": "D05",
+ "checked": "2026-12-07T02:29:22+00:00",
+ "events": [
+  [
+   "https://arxiv.org/pdf/1707.07239",
+   "OK"
+  ]
+ ],
+ "start": 0,
+ "record": {
+  "title": [
+   "A New Approach to Time-Optimal Path Parameterization Based on Reachability Analysis"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-6116-1359",
+    "authenticated-orcid": false,
+    "given": "Hung",
+    "family": "Pham",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-9605-4940",
+    "authenticated-orcid": false,
+    "given": "Quang-Cuong",
+    "family": "Pham",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "DOI": "10.1109/tro.2018.2819195",
+  "published-print": {
+   "date-parts": [
+    [
+     2018,
+     6
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2018,
+     6
+    ]
+   ]
+  },
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     6
+    ]
+   ]
+  },
+  "container-title": [
+   "IEEE Transactions on Robotics"
+  ],
+  "volume": "34",
+  "issue": "3",
+  "page": "645-659",
+  "type": "journal-article",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "URL": "https://doi.org/10.1109/tro.2018.2819195",
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/8860/8375153/08338417.pdf?arnumber=8338417",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ]
+ },
+ "score": 1.0,
+ "openalex": {
+  "id": "https://openalex.org/W2737841945",
+  "title": "A New Approach to Time-Optimal Path Parameterization Based on Reachability Analysis",
+  "publication_year": 2018,
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5101616947",
+     "display_name": "Hung Pham",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-6116-1359",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-6116-1359"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I172675005",
+      "display_name": "Nanyang Technological University",
+      "ror": "https://ror.org/02e7b5302",
+      "country_code": "SG",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I172675005"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4405273216",
+      "display_name": "Air Traffic Management Research Institute",
+      "ror": "https://ror.org/05fw23758",
+      "country_code": "SG",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I4405273216"
+      ]
+     }
+    ],
+    "countries": [
+     "SG"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Hung Pham",
+    "raw_affiliation_strings": [
+     "Singapore Centre for 3D Printing, Nanyang Technological University, Singapore",
+     "School of Mechanical and Aerospace Engineering, Singapore Centre for 3D Printing, Air Traffic Management Research Institute, Nanyang Technological University, Singapore"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-6116-1359",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Singapore Centre for 3D Printing, Nanyang Technological University, Singapore",
+      "institution_ids": [
+       "https://openalex.org/I172675005"
+      ]
+     },
+     {
+      "raw_affiliation_string": "School of Mechanical and Aerospace Engineering, Singapore Centre for 3D Printing, Air Traffic Management Research Institute, Nanyang Technological University, Singapore",
+      "institution_ids": [
+       "https://openalex.org/I172675005",
+       "https://openalex.org/I4405273216"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5081279690",
+     "display_name": "Quang‐Cuong Pham",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9605-4940",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9605-4940"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I172675005",
+      "display_name": "Nanyang Technological University",
+      "ror": "https://ror.org/02e7b5302",
+      "country_code": "SG",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I172675005"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4405273216",
+      "display_name": "Air Traffic Management Research Institute",
+      "ror": "https://ror.org/05fw23758",
+      "country_code": "SG",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I4405273216"
+      ]
+     }
+    ],
+    "countries": [
+     "SG"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Quang-Cuong Pham",
+    "raw_affiliation_strings": [
+     "Singapore Centre for 3D Printing, Nanyang Technological University, Singapore",
+     "School of Mechanical and Aerospace Engineering, Singapore Centre for 3D Printing, Air Traffic Management Research Institute, Nanyang Technological University, Singapore"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-9605-4940",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Singapore Centre for 3D Printing, Nanyang Technological University, Singapore",
+      "institution_ids": [
+       "https://openalex.org/I172675005"
+      ]
+     },
+     {
+      "raw_affiliation_string": "School of Mechanical and Aerospace Engineering, Singapore Centre for 3D Printing, Air Traffic Management Research Institute, Nanyang Technological University, Singapore",
+      "institution_ids": [
+       "https://openalex.org/I172675005",
+       "https://openalex.org/I4405273216"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1109/tro.2018.2819195",
+   "doi": "https://doi.org/10.1109/tro.2018.2819195",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/tro.2018.2819195",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S144620930",
+    "display_name": "IEEE Transactions on Robotics",
+    "issn_l": "1552-3098",
+    "issn": [
+     "1552-3098",
+     "1546-1904",
+     "1941-0468"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "ccf-b",
+     "cwts-core",
+     "dongbi-a",
+     "jufo-3",
+     "norway-2",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE Transactions on Robotics",
+   "raw_type": "journal-article"
+  }
+ },
+ "oa_candidates": [
+  [
+   "https://arxiv.org/pdf/1707.07239",
+   "submittedVersion"
+  ],
+  [
+   "https://dr.ntu.edu.sg/bitstream/10356/105499/1/A%20New%20Approach%20to%20Time-Optimal.pdf",
+   "submittedVersion"
+  ],
+  [
+   "https://arxiv.org/pdf/1707.07239",
+   "版本待核"
+  ],
+  [
+   "https://arxiv.org/pdf/1707.07239",
+   "版本待核"
+  ],
+  [
+   "https://arxiv.org/pdf/1707.07239",
+   "版本待核"
+  ]
+ ],
+ "path": "papers/D-dynamics/D05_2018_pham_ANewApproachToTimeOptimal_d6042acf.pdf",
+ "sha256": "d6042acfbd010cd6542f3951afc9ba3c4862bfb062b365bd82302ef72395be3a",
+ "size": 723356,
+ "pages": 15,
+ "downloaded": "2026-12-07T02:29:38+00:00",
+ "version": "arXiv",
+ "url": "https://arxiv.org/pdf/1707.07239",
+ "source": "https://arxiv.org/pdf/1707.07239"
+}
