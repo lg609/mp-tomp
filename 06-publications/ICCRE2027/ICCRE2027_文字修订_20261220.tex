@@ -1,0 +1,840 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\orcidID}[1]{\href{https://orcid.org/#1}{\footnotesize ORCID~#1}}
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+\begin{document}
+
+\title{Identifying Residual Vibration Frequencies from Joint Torque Measurements for Input Shaping in Collaborative Robots}
+
+\author{%
+\IEEEauthorblockN{%
+\begin{tabular}{@{}cccc@{}}
+Gang Liu\textsuperscript{1} &
+Ziyi Yuan\textsuperscript{2} &
+Hongxing Wei\textsuperscript{1} &
+Zeyu Li\textsuperscript{2,*} \\
+\orcidID{0009-0008-6168-7199} &
+\orcidID{0009-0009-6352-1851} &
+\orcidID{0000-0003-4785-5164} &
+\href{mailto:zeyuli1023462068@163.com}{\footnotesize zeyuli1023462068@163.com}
+\end{tabular}}
+\IEEEauthorblockA{%
+\rule{0pt}{16pt}\textsuperscript{1}\textit{School of Mechanical Engineering and Automation, Beihang University}, Beijing 100191, China\\
+\textsuperscript{2}\textit{Research and Development Center, AUBO (Beijing) Intelligent Technology Co., Ltd.}, Beijing 100191, China\\
+\rule{0pt}{14pt}\textsuperscript{*}Corresponding author}
+}
+
+\maketitle
+
+\begin{abstract}
+Residual vibration due to joint flexibility can impair positioning
+performance in collaborative robots. Input shaping reduces modal
+excitation without redesigning the servo controller, but its impulse
+timing depends on configuration-dependent vibration frequencies.
+This paper investigates the use of built-in output-side joint torque
+sensors to identify these frequencies without an external accelerometer
+for routine tuning. A flexible-joint model explains why residual
+link oscillations can remain detectable in transmitted torque even
+when motor motion is suppressed by the position servo. A rapid-stop
+test procedure selects shaping frequencies from joint torque spectra
+and constructs a configuration-dependent lookup table for
+extra-insensitive (EI) input shaping. At one configuration of a
+six-axis collaborative robot, the dominant torque and link-acceleration
+frequencies in the 3--30~Hz band agreed to within approximately
+one fast Fourier transform (FFT) bin in all six comparisons
+(about 0.5~Hz). In one six-joint maneuver, the first absolute peak following the first zero crossing
+of the mean-subtracted torque was 83.1\%--90.0\% lower with
+shaping across the three proximal joints. These results support
+torque-based frequency selection and its use in feedforward shaping
+under the tested conditions.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Input shaping, joint torque sensing, residual vibration, collaborative robots.
+\end{IEEEkeywords}
+
+\section{Introduction}
+\label{sec:introduction}
+
+In precision assembly and inspection, rapid deceleration
+can excite joint vibrations that persist after motion ends.
+Input shaping reduces modal excitation by convolving motion
+commands with impulses whose amplitudes and delays are
+chosen to cancel vibration~\cite{singer1990preshaping},
+without redesigning the servo controllers. Since the delays
+depend on the target modal period, frequency identification
+is essential for effective shaping.
+
+Modal frequencies vary with robot configuration as the arm
+extends or retracts and the effective joint inertias change.
+Thomsen et al.~\cite{thomsen2021multimode} used a flange-mounted
+accelerometer to map the natural frequencies and damping
+ratios of two dominant modes of a UR5e. Kotaniemi
+et al.~\cite{kotaniemi2025data} interpolated residual vibration
+data collected at selected configurations to tune a shaper.
+Such maps require a measurement that captures the dominant
+residual vibration frequency at each sampled configuration.
+
+On the motor side, built-in encoders provide velocity
+measurements without additional instrumentation. Gniadek
+and Brock~\cite{gniadek2015autotuning} used motor speed to
+tune input shapers in two-inertia drive simulations.
+However, structural vibrations may be weakly observable
+in motor encoder signals~\cite{jiang2025wafer}. When the
+servo holds the motor nearly stationary, the link may
+continue oscillating, deflecting the transmission and
+producing oscillatory torque~\cite{spong1987elastic}.
+Preliminary tests on a six-axis collaborative robot showed
+that output-side torque could continue oscillating after
+motor velocity settled near zero.
+
+On the link side, impact tests with an accelerometer can
+reveal multiple modes at a fixed configuration, as shown
+by Bottin et al.~\cite{bottin2020selective}. However, an
+impact-excited mode need not dominate residual vibration
+after a commanded motion. Kotaniemi et al.~\cite{kotaniemi2025data}
+identified frequencies directly from the post-motion
+acceleration of a flexible arm. External accelerometers
+require mounting and, for wired sensors, cable routing.
+
+Joint torque measurements have long been used in active
+vibration damping. Albu-Sch\"affer et al.\ used joint torque
+and its derivative to damp oscillations in the DLR
+lightweight robot~\cite{albu2007lightweight}. Zhang and
+Furusho~\cite{zhang1998torque} studied negative torque
+feedback in flexible-drive robots, and Iskandar
+et al.~\cite{iskandar2020sara} combined torque and link-side
+position feedback. Unlike these feedback approaches, the
+present method uses the post-motion torque response to
+select tuning frequencies for feedforward input shaping.
+
+The contribution is a torque-based frequency-selection
+procedure for collaborative robots with output-side torque
+sensors. A flexible-joint model explains why torque oscillations
+persist under motor position hold. Individual and combined
+rapid-stop excitations are then used to select shaping
+frequencies under joint coupling and construct a
+configuration-dependent lookup table for EI shaping.
+Experiments compare torque and acceleration frequencies,
+illustrate the mode-selection procedure, and evaluate a
+shaped six-joint maneuver against its unshaped counterpart.
+
+\section{Flexible-Joint Dynamics and Input Shaping}
+\subsection{Flexible-Joint Model and Residual Vibration}
+\label{sec:flexible-joint-model}
+
+Consider an \(n\)-axis robot operating in free space. Let
+\(\boldsymbol{\theta}\in\mathbb{R}^n\) denote the motor angles
+referred to the transmission outputs and
+\(\boldsymbol{q}\in\mathbb{R}^n\) the link-side joint angles.
+In the elastic-joint model of Spong~\cite{spong1987elastic},
+the motor and link dynamics satisfy
+\begin{equation}
+  \mathbf{J}_m\ddot{\boldsymbol{\theta}}
+    = \boldsymbol{u}-\boldsymbol{\tau}_{\mathrm{tr}},
+  \label{eq:flex-motor}
+\end{equation}
+\begin{equation}
+  \mathbf{M}(\boldsymbol{q})\ddot{\boldsymbol{q}}
+  + \mathbf{C}(\boldsymbol{q},\dot{\boldsymbol{q}})
+  \dot{\boldsymbol{q}}
+  + \boldsymbol{g}(\boldsymbol{q})
+  = \boldsymbol{\tau}_{\mathrm{tr}},
+  \label{eq:flex-link}
+\end{equation}
+where \(\mathbf{J}_m\) is the diagonal matrix of reflected
+motor inertias, \(\mathbf{M}(\boldsymbol{q})\) is the inertia
+matrix of the links and payload, and \(\boldsymbol{u}\) is
+the motor torque vector referred to the output side.
+The terms \(\mathbf{C}\dot{\boldsymbol{q}}\) and
+\(\boldsymbol{g}\) represent the Coriolis and centrifugal
+torques and the gravity torques, respectively.
+In this model, the built-in output-side joint torque sensors
+measure the transmitted torques \(\boldsymbol{\tau}_{\mathrm{tr}}\).
+Fig.~\ref{fig:two-inertia-joint} illustrates the torque
+transmission path for joint \(i\). 
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]
+  {Figures/two_inertia_joint.pdf}
+  \caption{Two-inertia model of joint \(i\) with the other
+  joints held fixed. The output-side sensor measures the
+  transmitted torque \(\tau_{\mathrm{tr},i}\).}
+  \label{fig:two-inertia-joint}
+\end{figure}
+Following the linear viscoelastic transmission model of
+Haddadin and Shahriari~\cite[Eq.~(60)]{haddadin2024unified},
+each transmission is approximated by a torsional spring
+and damper in parallel. The transmitted torque is therefore
+expressed as
+\begin{equation}
+  \boldsymbol{\tau}_{\mathrm{tr}}
+    = \mathbf{K}(\boldsymbol{\theta}-\boldsymbol{q})
+    + \mathbf{D}(\dot{\boldsymbol{\theta}}
+    -\dot{\boldsymbol{q}}),
+  \label{eq:flex-transmission}
+\end{equation}
+where \(\mathbf{K}=\mathrm{diag}(k_1,\ldots,k_n)\) and
+\(\mathbf{D}=\mathrm{diag}(d_1,\ldots,d_n)\) are the
+torsional stiffness and damping matrices, respectively.
+
+Consider the static equilibrium
+\((\boldsymbol{\theta}_0,\boldsymbol{q}_0)\) corresponding
+to the endpoint of a commanded motion. At equilibrium,
+\(u_{i0}=\tau_{\mathrm{tr},i0}=g_i(\boldsymbol{q}_0)\).
+Let \(\delta\) denote small perturbations about this
+equilibrium and \(r_i=\delta\theta_i-\delta q_i\) the
+incremental transmission deflection. With the other joints
+held fixed, linearizing the \(i\)th components
+of~\eqref{eq:flex-motor}--\eqref{eq:flex-transmission}
+yields
+\begin{align}
+  J_{m,i}\,\delta\ddot{\theta}_i
+    &= \delta u_i-\delta\tau_{\mathrm{tr},i},
+    \label{eq:flex-linear-motor}\\
+  J_{l,i}\,\delta\ddot{q}_i+k_{g,i}\,\delta q_i
+    &= \delta\tau_{\mathrm{tr},i},
+    \label{eq:flex-linear-link}\\
+  \delta\tau_{\mathrm{tr},i}
+    &= k_i r_i+d_i\dot{r}_i,
+    \label{eq:flex-linear-torque}
+\end{align}
+where \(J_{m,i}=(\mathbf{J}_m)_{ii}\) and
+\(J_{l,i}=M_{ii}(\boldsymbol{q}_0)\) are the reflected
+motor inertia and effective link-side inertia, respectively,
+and \(k_{g,i}=\left.\partial g_i/\partial q_i
+\right|_{\boldsymbol{q}_0}\) is the local gravity stiffness.
+The Coriolis and centrifugal torques are second order in
+the velocity perturbations about rest and thus vanish
+under linearization. Substituting~\eqref{eq:flex-linear-torque}
+into~\eqref{eq:flex-linear-link} gives
+\begin{equation}
+  J_{l,i}\,\delta\ddot q_i + d_i\,\delta\dot q_i
+  + (k_i+k_{g,i})\,\delta q_i
+  = k_i\,\delta\theta_i + d_i\,\delta\dot\theta_i .
+  \label{eq:flex-moving-motor}
+\end{equation}
+For a damped sinusoidal component of the link displacement,
+the terms on the left-hand side
+of~\eqref{eq:flex-moving-motor} oscillate at the same
+frequency. Unless these terms cancel, the motor-side
+velocity must also contain a component at this frequency.
+The vibration frequency can therefore be estimated from
+the encoder-derived motor velocity when this component
+is detectable. For example, Cui et al.\ used drive-side
+encoder velocity to identify the resonance frequency of
+a two-inertia test rig~\cite{cui2018twomass}.
+
+In some cases, however, the action of the position servo
+can make a link-side oscillation difficult to detect in
+the motor-side velocity. As the motor decelerates, the
+inertia of the downstream links tends to keep them moving.
+The resulting transmission deflection produces a restoring
+torque that can cause the links to oscillate even after
+the motor settles. Suppose that the position servo holds the motor exactly
+at its equilibrium angle, such that
+\(\delta\theta_i=\delta\dot{\theta}_i=0\).
+It follows from~\eqref{eq:flex-linear-motor} that
+\(\delta u_i=\delta\tau_{\mathrm{tr},i}\), allowing the
+motor torque to vary while the motor remains stationary.
+The transmission deflection then satisfies
+\(r_i=-\delta q_i\), and~\eqref{eq:flex-moving-motor}
+reduces to
+\begin{equation}
+  J_{l,i}\,\delta\ddot q_i + d_i\,\delta\dot q_i
+  + (k_i+k_{g,i})\,\delta q_i = 0 .
+  \label{eq:flex-held-mode}
+\end{equation}
+Equation~\eqref{eq:flex-held-mode} shows that the link
+can continue to vibrate even when the motor is stationary.
+For \(J_{l,i}>0\), \(k_i+k_{g,i}>0\), and \(0<\zeta_i<1\),
+a nonzero initial displacement or velocity produces a
+decaying oscillation with
+damped natural angular frequency \(\omega_{d,i}\) and
+damping ratio \(\zeta_i\) given by
+\begin{equation}
+  \begin{aligned}
+    \omega_{d,i}
+    &= \sqrt{\frac{k_i+k_{g,i}}{J_{l,i}}
+             - \left(\frac{d_i}{2J_{l,i}}\right)^2}, \\
+    \zeta_i
+    &= \frac{d_i}{2\sqrt{J_{l,i}(k_i+k_{g,i})}} .
+  \end{aligned}
+  \label{eq:flex-held-frequency}
+\end{equation}
+This motivates the use of output-side joint torque
+measurements to observe residual link vibration.
+Substituting \(r_i=-\delta q_i\)
+into~\eqref{eq:flex-linear-torque} and adding the
+equilibrium torque gives
+\begin{equation}
+  \tau_{\mathrm{tr},i}
+  = \tau_{\mathrm{tr},i0}
+  - k_i\,\delta q_i - d_i\,\delta\dot q_i .
+  \label{eq:flex-held-torque}
+\end{equation}
+For the single mode in~\eqref{eq:flex-held-mode},
+the link displacement and velocity oscillate at the same
+frequency and decay at the same rate. Provided the torque
+response is nonzero and detectable, their linear combination
+in~\eqref{eq:flex-held-torque} retains these properties.
+The torque signal can thus reveal residual vibration that
+is weakly observable in motor velocity. In a coupled robot,
+however, different measurement channels respond to the
+same modes with different amplitudes; their largest spectral
+peaks need not correspond to the same mode. Frequency
+selection must therefore account for joint coupling.
+
+\subsection{Single-Mode EI Input Shaping}
+\label{sec:ei-input-shaping}
+
+The damped modal frequency identified from the output-side
+joint torque determines the impulse spacing of the input
+shaper for joint \(i\). At a fixed configuration, the
+shaped command for a reference trajectory
+\(q_i^{\mathrm{ref}}(t)\) is given by~\cite{singer1990preshaping}
+\begin{equation}
+  q_i^{\mathrm{sh}}(t)
+  = \sum_{j=1}^{N} A_{ij}\,q_i^{\mathrm{ref}}(t-t_{ij}),
+  \qquad \sum_{j=1}^{N} A_{ij}=1,
+  \label{eq:shaped-joint-command}
+\end{equation}
+where \(A_{ij}\) and \(t_{ij}\) are the weight and delay of
+the \(j\)th impulse, respectively.
+
+Since the modal frequency varies with robot configuration,
+the shaper is tuned using a frequency map. The finite
+duration of the torque records limits the frequency
+resolution at each sampled configuration, and interpolation
+can introduce additional errors between configurations.
+A frequency mismatch alters the relative phases of the
+vibrations excited by successive impulses and can weaken
+their cancellation. To reduce sensitivity to these errors,
+a single-mode extra-insensitive (EI) shaper is used for
+each joint. By allowing a small residual at the design
+frequency, the EI shaper widens the frequency range over
+which the residual vibration amplitude remains within a
+prescribed tolerance~\cite{singhose1996extra}.
+
+For the single-mode EI shaper, \(N=3\)
+in~\eqref{eq:shaped-joint-command}. Let \(\hat{f}_{d,i}\)
+denote the estimated damped frequency of the target mode
+for joint \(i\) in hertz. The three impulses are spaced
+by half the estimated damped period, giving
+\begin{equation}
+  t_{i1}=0,\qquad
+  t_{i2}=\frac{1}{2\hat{f}_{d,i}},\qquad
+  t_{i3}=\frac{1}{\hat{f}_{d,i}} .
+  \label{eq:ei-impulse-times}
+\end{equation}
+With the impulse times in~\eqref{eq:ei-impulse-times},
+the first and third contributions are in phase at the
+design frequency, and the second is in antiphase.
+For lightly damped modes, the weights are chosen using
+the undamped approximation. Let \(V_{\mathrm{tol}}\)
+denote the prescribed residual vibration amplitude
+relative to the unshaped response at the design frequency.
+Imposing \(A_{i1}=A_{i3}\) and
+\(A_{i1}-A_{i2}+A_{i3}=V_{\mathrm{tol}}\) together with
+the unit-sum constraint in~\eqref{eq:shaped-joint-command}
+gives
+\begin{equation}
+  A_{i1}=A_{i3}=\frac{1+V_{\mathrm{tol}}}{4},
+  \qquad A_{i2}=\frac{1-V_{\mathrm{tol}}}{2}.
+  \label{eq:ei-impulse-weights}
+\end{equation}
+For fixed-frequency shaping with these nonzero weights,
+the nominal command extension equals one estimated damped
+period,
+\(t_{i3}-t_{i1}=1/\hat{f}_{d,i}\).
+
+Although the impulse weights are derived under the
+undamped approximation, damping affects the residual
+vibration amplitude. For a mode at the design frequency
+\(\omega_{d,i}=2\pi\hat{f}_{d,i}\), the amplitude decays by
+a factor of \(\rho_i=\exp[-\pi\zeta_i/\sqrt{1-\zeta_i^2}]\)
+over each half-period. At \(t_{i3}\), the first and second
+impulse contributions have therefore decayed by factors
+of \(\rho_i^2\) and \(\rho_i\), respectively. Normalizing
+the resulting envelope amplitude by the initial envelope
+amplitude of the unit impulse response gives
+\begin{equation}
+  R_i=\left|A_{i1}\rho_i^2-A_{i2}\rho_i+A_{i3}\right|.
+  \label{eq:ei-nominal-residual}
+\end{equation}
+For \(\zeta_i=0\), \(\rho_i=1\) and \(R_i=V_{\mathrm{tol}}\).
+For an illustrative lightly damped case with
+\(0.01\leq\zeta_i\leq0.10\), the damped
+period \(T_{d,i}=T_{n,i}/\sqrt{1-\zeta_i^2}\) exceeds the
+undamped period \(T_{n,i}\) by less than \(0.51\%\).
+For \(V_{\mathrm{tol}}=0.15\), as used in the experiments,
+\eqref{eq:ei-nominal-residual} predicts residual amplitude
+ratios between \(13.04\%\) and \(14.56\%\), within two
+percentage points of the undamped value of \(15\%\).
+This calculation illustrates the effect of assumed damping;
+it does not establish the robot's actual damping range.
+In the experiments, the shaper uses \(\hat{f}_{d,i}\)
+and \(V_{\mathrm{tol}}\) without separate damping identification.
+The predicted envelope ratio is distinct from a time-domain
+torque peak ratio.
+
+\section{Experimental Identification and Selection of Shaping Frequencies}
+\label{sec:frequency-selection}
+
+\subsection{Target Modes}
+
+The end-effector response can contain several modes
+associated with the torsional compliance of the strain-wave
+gears. Suppressing these modes in Cartesian space may
+require cascaded shapers. Since each EI shaper
+in~\eqref{eq:ei-impulse-times} spans one vibration period,
+the total delay increases with each additional mode.
+To limit this delay, joint-space input shaping is adopted
+with one target frequency per joint command.
+
+The analysis focuses on the base and shoulder modes illustrated
+in Fig.~\ref{fig:joint-mode-schematic}. The proximal joints
+generally have larger effective inertias than the wrist
+joints (J4--J6) and produce larger tool displacements for
+the same angular deflection~\cite{thomsen2021multimode}.
+The shaper for the base joint (J1) targets the base mode.
+Since both the shoulder (J2) and elbow (J3) participate
+in the shoulder mode, their shapers target this mode.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.75\columnwidth]
+  {Figures/base and shoulder modal.png}
+  \caption{Schematic representation of the base and shoulder modes.
+  Arrows indicate the joint axes associated with each mode.}
+  \label{fig:joint-mode-schematic}
+\end{figure}
+
+\subsection{Offline Frequency Mapping}
+
+The base and shoulder modal frequencies depend on robot
+configuration because the effective inertias change with
+the shoulder and elbow angles \(q_2\) and \(q_3\)~\cite{thomsen2021multimode}.
+For an upright installation invariant under rotation about
+the vertical base axis, changing \(q_1\) alone leaves the
+effective inertias and gravity torques unchanged.
+For the fixed payload considered here, wrist-orientation
+effects are neglected as a modeling simplification, giving
+a two-dimensional lookup table indexed by \((q_2,q_3)\).
+At each grid point, one shaping frequency per proximal
+joint is selected offline from the torque spectra.
+During motion, interpolation between neighboring
+entries~\cite{kotaniemi2025data} provides local tuning
+frequencies for updating the impulse spacing.
+Equation~\eqref{eq:shaped-joint-command} describes the
+fixed-frequency shaper; it does not imply exact modal
+cancellation when the impulse spacing varies during motion.
+% TODO(author): Confirm grid extent, nodes and boundary treatment; confirm
+% the coordinate source, update period, time-varying delay implementation,
+% trajectory endpoints, and wrist-joint shaping/synchronization.
+
+\subsection{Frequency Selection from Joint Torque Spectra}
+\label{sec:torque-spectra}
+
+At each sampled configuration, four rapid-stop tests are
+performed. J1, J2, and J3 move from their respective offsets
+one at a time in the first three tests and simultaneously
+in the fourth. All four motions end at the same target
+configuration. During the 2-s hold after each motion, the
+output-side torques of J1--J3 are recorded at \(1~\mathrm{kHz}\).
+For each joint and each test, the sample mean over the
+analysis window is subtracted from the torque record.
+For frequency identification, the mean-subtracted torque
+is used for the fast Fourier transform (FFT) and time-domain
+plots. The four tests provide distinct excitation patterns,
+not statistical repeats. With the payload and target configuration
+fixed, the modal frequencies are expected to remain nearly
+constant across the four tests. The link displacements and
+velocities at the end of each motion can differ, so the relative modal
+amplitudes can change. The individual tests help associate spectral peaks with
+joint excitations, while the simultaneous test reveals
+how the peaks appear together across the torque channels.
+
+Because the joints are coupled, the largest peak in a
+joint torque spectrum may not correspond to the target
+mode for that joint. The J1--J3 spectra from all four tests
+are therefore compared to identify candidate peaks and
+exclude distinguishable peaks attributed to the other mode. For joint \(i\), the
+largest remaining peak in the 3--30~Hz band is selected
+from each of two torque spectra,
+one recorded after joint \(i\) moves alone and the other
+after J1--J3 move simultaneously. The arithmetic mean of
+the two peak frequencies is stored in the lookup table as
+the shaping frequency \(\hat{f}_{d,i}\) at \((q_2,q_3)\).
+For example, suppose that the J1 spectrum exhibits two
+distinct peaks after simultaneous motion. If the larger
+peak coincides with the shoulder-mode peak identified at
+J2 and J3, while the smaller peak is prominent only at J1, then
+the smaller peak is selected for J1.
+
+\section{Experimental Results}
+\label{sec:experimental-results}
+
+The experiments compare dominant torque and acceleration
+frequencies, examine frequency selection under joint coupling,
+and evaluate the torque response to time-varying input shaping
+for a selected six-joint maneuver. All experiments were conducted
+on an AUBO-G40, a commercial six-axis collaborative robot
+manufactured by AUBO (Beijing) Intelligent Technology
+Co., Ltd.\ (Beijing, China).
+
+\subsection{Setup}
+
+The robot is equipped with motor-side encoders and
+output-side joint torque sensors. For independent validation,
+an external triaxial accelerometer is mounted on the link
+immediately downstream of the joint under test.
+Fig.~\ref{fig:experimental_setup} shows its placement for J3.
+A commercial vibration measurement system (ECON Technologies
+Co., Ltd., Hangzhou, China) records the acceleration signals.
+Table~\ref{tab:experimental_settings} summarizes the settings
+for the rapid-stop tests described in
+Section~\ref{sec:torque-spectra}. To reduce the influence of
+servo tracking transients, the first 0.02~s of the 2-s hold
+is excluded from the analysis. The start of the remaining 1.98-s window defines \(t=0\)
+in Figs.~\ref{fig:sensor_comparison_1}--\ref{fig:coupled_joint_spectra}.
+The shaping comparison uses the separate time reference
+defined in Fig.~\ref{fig:input_shaping_comparison}.
+
+\begin{figure}[!t]
+    \centering
+    \includegraphics[width=0.85\columnwidth]
+    {Figures/experimental_setup_text.jpg}
+    \caption{Experimental setup. The red circle marks the
+    triaxial accelerometer on the link between J3 and J4.}
+    \label{fig:experimental_setup}
+\end{figure}
+
+\begin{table}[!t]
+    \centering
+    \caption{Experimental Settings}
+    \label{tab:experimental_settings}
+    \footnotesize
+    \setlength{\tabcolsep}{4pt}
+    \renewcommand{\arraystretch}{1.1}
+    \begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lc@{}}
+        \hline
+        Parameter & Value \\
+        \hline
+        Rated payload & 40~kg \\
+        Experimental payload & 39.331~kg \\
+        % Confirm the rate of the data logged for the FFT if the controller output was decimated.
+        Motor velocity and joint torque sampling rate & 1~kHz \\
+        % The acceleration FFT uses fsA = 51200 in the MATLAB script.
+        Acceleration sampling rate used for the FFT & 51.2~kHz \\
+        Rapid-stop tests per configuration & 4 \\
+        Hold duration after each motion & 2~s \\
+        Grid spacing in \(q_2\) and \(q_3\) & \(30^\circ,\,45^\circ\) \\
+        \hline
+    \end{tabular*}
+\end{table}
+
+\subsection{Validation of Torque-Based Frequency Identification}
+\label{sec:torque-validation}
+
+The configuration \((q_2,q_3)=(30^\circ,-90^\circ)\) is
+selected to illustrate how sensor choice affects frequency
+identification. All four motions end at this configuration.
+In the simultaneous test, the initial angles of J1--J6
+are obtained by adding the offsets
+\((-40^\circ,-10^\circ,10^\circ,0^\circ,0^\circ,0^\circ)\)
+to their respective target angles. J1--J3 then move together
+to the target configuration. In each single-joint test,
+only the moving joint starts from its offset position.
+The other five joints remain at their target angles.
+The joint speed and acceleration limits are
+\(70^\circ/\mathrm{s}\) and \(148^\circ/\mathrm{s}^2\),
+respectively, in all four tests.
+
+Table~\ref{tab:frequency_comparison} compares the peak
+frequencies of motor-side velocity \(v\), output-side joint
+torque \(\tau\), and link acceleration \(a\) in the
+1.98-s analysis window after each motion. For this sensor comparison,
+each entry gives the frequency of the largest spectral
+peak in the 3--30~Hz band before mode selection.
+The nominal frequency spacing for a 1.98-s FFT record is
+approximately 0.5~Hz. The accelerometer axis with the
+largest vibration amplitude provides the reference frequency.
+% TODO(author): Confirm FFT lengths, window functions, frequency grids,
+% rounding, acceleration-axis selection and acquisition alignment.
+\begin{table}[!t]
+    \centering
+    \caption{Dominant Frequencies Before Mode Selection in the 1.98-s Analysis Window (Hz)}
+    \label{tab:frequency_comparison}
+    \footnotesize
+    \setlength{\tabcolsep}{4pt}
+    \renewcommand{\arraystretch}{1.1}
+    \begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}llccc@{}}
+        \hline
+        Excitation & Joint & Velocity & Torque & Accel. \\
+        \hline
+        J1 only & J1 & 5.5 & 6.5 & 6.5 \\
+        J2 only & J2 & 6.0 & 6.0 & 6.0 \\
+        J3 only & J3 & 6.0 & 6.0 & 6.0 \\
+        \hline
+        % Verify the simultaneous J1 peaks and the frequency grid against the raw spectra.
+        J1--J3 & J1 & 5.5 & 6.0 & 6.5 \\
+        J1--J3 & J2 & 3.0 & 6.5 & 6.0 \\
+        J1--J3 & J3 & 25.2 & 6.0 & 6.0 \\
+        \hline
+    \end{tabular*}
+\end{table}
+The torque and acceleration peak frequencies coincide in
+four of the six cases. For J1 and J2 after simultaneous
+motion, the reported frequencies differ by 0.5~Hz,
+approximately one FFT bin.
+At this configuration, the reported torque and acceleration
+peaks thus agree within approximately one nominal frequency
+bin. The comparison does not establish sub-bin estimation
+accuracy or accuracy at other configurations.
+
+By contrast, the motor-side velocity spectra do not
+consistently identify the reference peak in these tests.
+\begin{figure}[!t]
+    \centering
+    \includegraphics[width=\columnwidth]{Figures/J3_individual.eps}
+    \caption{J3 responses after J3 moves alone. Each spectrum
+    is normalized by its maximum in the 3--30~Hz band.}
+    \label{fig:sensor_comparison_1}
+\end{figure}
+\begin{figure}[!t]
+    \centering
+    \includegraphics[width=\columnwidth]{Figures/J3_simultaneous.eps}
+    \caption{J3 responses after simultaneous motion of J1--J3.
+    The spectra are normalized as in
+    Fig.~\ref{fig:sensor_comparison_1}.}
+    \label{fig:sensor_comparison_2}
+\end{figure}
+In Fig.~\ref{fig:sensor_comparison_1}, which shows the
+response of J3 after it moves alone, all three spectra
+peak at 6.0~Hz, consistent with the analysis in
+Section~\ref{sec:flexible-joint-model}. Even in this case,
+the oscillation in the motor-side velocity largely subsides
+within one cycle (about 0.17~s). After simultaneous motion,
+the dominant frequency of the motor-side velocity differs
+from the reference frequency for all three joints. For J2,
+the velocity peak shifts from 6.0~Hz in the single-joint
+test to 3.0~Hz, the lower limit of the search band.
+Fig.~\ref{fig:sensor_comparison_2} shows why the vibration
+frequency is difficult to identify from the J3 motor-side
+velocity after J1--J3 move simultaneously.
+The motor-side velocity shows no clear oscillatory decay.
+Although a component near 6.0~Hz is still present, several
+peaks have comparable magnitudes, and the largest in the
+search band occurs near 25~Hz. The normalized spectra
+compare peak locations rather than absolute amplitudes
+across sensors. In both tests, the J3 torque retains
+a clear decaying oscillation at 6.0~Hz.
+
+At \((q_2,q_3)=(30^\circ,-90^\circ)\), averaging the
+reported torque peaks from the single-joint and simultaneous
+tests in Table~\ref{tab:frequency_comparison} yields tuning
+frequencies of 6.25~Hz for both J1 and J2 and 6.0~Hz for J3.
+These channel-specific tuning values do not establish distinct
+shoulder modes or sub-bin measurement accuracy.
+% TODO(author): Confirm that no additional peak was excluded at this pose
+% and that these are the frequencies actually stored by the controller.
+
+\subsection{Selection of Shaping Frequencies under Joint Coupling}
+\label{sec:joint-frequency-selection}
+
+This example illustrates the frequency-selection procedure
+under joint coupling described in Section~\ref{sec:torque-spectra}.
+After J1, J2, and J3 move simultaneously, the robot holds
+the target configuration $(q_2,q_3)=(0^\circ,0^\circ)$
+for 2~s. As shown in Fig.~\ref{fig:coupled_joint_spectra},
+the J1 torque spectrum exhibits two peaks at approximately 4.0
+and 6.5~Hz. The larger peak, at 4.0~Hz, coincides with
+the dominant peaks in the J2 and J3 torque spectra.
+\begin{figure}[!t]
+    \centering
+    \includegraphics[width=\columnwidth]
+    {Figures/q00_J123_together.eps}
+    \caption{Mean-subtracted joint torques (left) and normalized
+    spectra (right) for J1 (top), J2 (middle), and J3 (bottom)
+    after simultaneous motion. Only the 3--15~Hz band is shown.}
+    \label{fig:coupled_joint_spectra}
+\end{figure}
+The common 4.0-Hz peak is attributed to the shoulder mode
+for tuning purposes, rather than independently identified
+from a measured mode shape. It is retained for J2 and J3
+but excluded from the base-mode estimate for J1. The
+6.5-Hz peak provides the J1 estimate from this combined
+excitation.
+
+\subsection{Effectiveness of Time-Varying Input Shaping}
+\label{sec:input-shaping-validation}
+
+This experiment compares the joint torque responses with
+and without time-varying EI input shaping while all six
+joints move. The robot executes the
+same point-to-point motion with and without shaping.
+The initial and target joint angles, listed from J1 to J6,
+are \((-130,15,-80,45,45,-30)^\circ\)
+and \((-90,30,-90,0,0,0)^\circ\), respectively. Both tests
+use a joint speed limit of \(200^\circ/\mathrm{s}\) and a
+joint acceleration limit of \(500^\circ/\mathrm{s}^2\).
+
+The frequency map for J1--J3 is constructed offline as
+described in Section~\ref{sec:frequency-selection}, with
+grid spacings of \(30^\circ\) in \(q_2\) and \(45^\circ\)
+in \(q_3\). Following the time-varying approach of
+Thomsen et al.~\cite{thomsen2021multimode}, the controller
+updates the impulse spacing during motion. Each shaping
+frequency is obtained by bilinear interpolation at the
+current \((q_2,q_3)\). With \(V_{\mathrm{tol}}=0.15\),
+\eqref{eq:ei-impulse-weights} gives \(A_{i1}=A_{i3}=0.2875\)
+and \(A_{i2}=0.425\) for all three shapers.
+At the target configuration \((q_2,q_3)=(30^\circ,-90^\circ)\),
+the shaping frequencies identified in
+Section~\ref{sec:torque-validation} are 6.25, 6.25, and
+6.0~Hz for J1--J3, respectively. From~\eqref{eq:ei-impulse-times},
+the corresponding fixed-frequency impulse spans at the
+endpoint are \(t_{i3}=1/\hat{f}_{d,i}\), or 160, 160, and 167~ms,
+respectively. These endpoint values do not determine the
+actual duration of the time-varying shaped command.
+
+% Run 152 is on the left and run 153 on the right.
+\begin{figure}[!t]
+    \centering
+    \includegraphics[width=\columnwidth]{Figures/J123_152_153}
+    \caption{Mean-subtracted joint torques without (left)
+    and with (right) time-varying EI input shaping. In both
+    columns, \(t=0\) is 0.02~s after the nominal end of the
+    unshaped reference trajectory.}
+    \label{fig:input_shaping_comparison}
+\end{figure}
+
+Figure~\ref{fig:input_shaping_comparison} uses a common time
+reference based on the unshaped command; the shaped command
+may therefore still be active at the start of the plotted
+window. For each mean-subtracted trace, the first absolute
+torque peak within half a target period after the first
+zero crossing is used as a descriptive response metric.
+With shaping, the first zero crossings occur at approximately
+188, 160, and 160~ms for J1--J3, respectively. The corresponding
+peaks are 57.8, 31.2, and 20.7~N$\cdot$m with shaping,
+compared with 490.4, 184.1, and 207.7~N$\cdot$m without shaping.
+The peak ratios are 11.8\%, 16.9\%, and 10.0\%, respectively
+(12.9\% on average). The peak reductions are thus
+88.2\%, 83.1\%, and 90.0\% for this maneuver.
+
+This metric depends on the mean-subtraction window and
+oscillation phase; it does not measure actual command
+duration, tool-tip vibration amplitude, or settling time.
+The results indicate smaller measured torque peaks under
+the tested conditions, including wrist motion. A fixed-frequency EI baseline and repeated tests with
+matched post-completion windows are needed to isolate
+the benefit of time-varying tuning.
+% TODO(author): Verify Run 152/153 metrics against the raw data; confirm
+% actual motion end, baseline, zero-crossing and peak detection rules.
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+This paper presents a torque-based frequency-selection
+procedure for configuration-dependent EI input shaping
+in collaborative robots. A local flexible-joint model
+explains the persistence of torque oscillations under
+motor position hold. At the tested configuration,
+dominant torque and link-acceleration frequencies agreed
+within approximately one frequency bin, even when motor
+velocity yielded a different dominant peak. In the tested
+six-joint maneuver, shaping reduced the first torque peaks
+at J1--J3. Validation at off-grid configurations and
+comparison with fixed-frequency EI shaping are needed to
+assess map accuracy and the benefit of time-varying tuning.
+Actual-motion-end-referenced measurements are needed to
+assess settling performance.
+
+\begin{thebibliography}{00}
+
+\bibitem{singer1990preshaping}
+N.~C. Singer and W.~P. Seering, ``Preshaping command inputs to reduce system
+  vibration,'' \emph{J. Dyn. Syst., Meas., Control}, vol. 112, no.~1, pp.
+  76--82, 1990.
+
+\bibitem{thomsen2021multimode}
+D.~K. Thomsen, R.~S{\o}e-Knudsen, O.~Balling, and X.~Zhang, ``Vibration control
+  of industrial robot arms by multi-mode time-varying input shaping,''
+  \emph{Mech. Mach. Theory}, vol. 155, 2021, art. no. 104072.
+
+\bibitem{kotaniemi2025data}
+J.~Kotaniemi, J.~Saukkoriipi, S.~Li, and M.~Suomalainen, ``Data driven approach
+  to input shaping for vibration suppression in a flexible robot arm,'' in
+  \emph{Proc. 8th IEEE Int. Conf. Soft Robotics (RoboSoft)}, 2025, pp. 1--6.
+
+\bibitem{gniadek2015autotuning}
+M.~Gniadek and S.~Brock, ``Basic algorithms of input shaping autotuning,''
+  \emph{MM Science Journal}, vol. 2015, no.~3, pp. 627--630, 2015.
+
+\bibitem{jiang2025wafer}
+H.~Jiang, Y.~Zhao, L.~Zhu, J.~Zhang, and C.~Liu, ``Review on vibration control
+  of wafer handling robot,'' \emph{Intelligent and Sustainable Manufacturing},
+  vol.~2, no.~1, 2025, art. no. 10007.
+
+\bibitem{spong1987elastic}
+M.~W. Spong, ``Modeling and control of elastic joint robots,'' \emph{J. Dyn.
+  Syst., Meas., Control}, vol. 109, no.~4, pp. 310--318, 1987.
+
+\bibitem{bottin2020selective}
+M.~Bottin, S.~Cocuzza, N.~Comand, and A.~Doria, ``Modeling and identification
+  of an industrial robot with a selective modal approach,'' \emph{Appl. Sci.},
+  vol.~10, no.~13, 2020, art. no. 4619.
+
+\bibitem{albu2007lightweight}
+A.~Albu-Sch{\"a}ffer, S.~Haddadin, C.~Ott, A.~Stemmer, T.~Wimb{\"o}ck, and
+  G.~Hirzinger, ``The {DLR} lightweight robot: design and control concepts for
+  robots in human environments,'' \emph{Industrial Robot}, vol.~34, no.~5, pp.
+  376--385, 2007.
+
+\bibitem{zhang1998torque}
+G.~Zhang and J.~Furusho, ``Control of robot arms using joint torque sensors,''
+  \emph{IEEE Control Syst. Mag.}, vol.~18, no.~1, pp. 48--55, 1998.
+
+\bibitem{iskandar2020sara}
+M.~Iskandar, C.~Ott, O.~Eiberger, M.~Keppler, A.~Albu-Sch{\"a}ffer, and
+  A.~Dietrich, ``Joint-level control of the {DLR} lightweight robot {SARA},''
+  in \emph{Proc. IEEE/RSJ Int. Conf. Intell. Robots Syst. (IROS)}, 2020, pp.
+  8903--8910.
+
+\bibitem{haddadin2024unified}
+S.~Haddadin and E.~Shahriari, ``Unified force-impedance control,'' \emph{The
+  International Journal of Robotics Research}, vol.~43, no.~13, pp. 2112--2141,
+  2024.
+
+\bibitem{cui2018twomass}
+J.~Cui, J.~Ye, and Z.~Chu, ``{IP} controller design for uncertain two-mass
+  torsional system using time-frequency analysis,'' \emph{Shock and Vibration},
+  vol. 2018, 2018, art. no. 1329876.
+
+\bibitem{singhose1996extra}
+W.~Singhose, S.~Derezinski, and N.~Singer, ``Extra-insensitive input shapers
+  for controlling flexible spacecraft,'' \emph{J. Guid. Control Dyn.}, vol.~19,
+  no.~2, pp. 385--391, 1996.
+
+\end{thebibliography}
+
+% References retained in the source for possible future use.
+% \bibitem{li2022prediction}
+% J.~Li, D.~Wang, X.~Wu, K.~Xu, and X.~Liu, ``Vibration prediction of the robotic
+%   arm based on elastic joint dynamics modeling,'' \emph{Sensors}, vol.~22,
+%   no.~16, 2022, art. no. 6170.
+%
+% \bibitem{masoud2016frequency}
+% Z.~Masoud and K.~Alhazza, ``Frequency-modulation input shaping for multimode
+%   systems,'' \emph{J. Vib. Control}, vol.~22, no.~15, pp. 3439--3451, 2016.
+
+\end{document}
