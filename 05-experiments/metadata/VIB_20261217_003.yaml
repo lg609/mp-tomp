@@ -1,0 +1,32 @@
+id: VIB_20261217_003
+date: null
+purpose: 稳定到位联合规划
+evidence_type: 计划，未执行
+robot: TODO
+controller_version: TODO
+algorithm_version: TODO
+power_supply: TODO
+brake_board: TODO
+payload_kg: null
+center_of_mass_m_and_frame: TODO
+trajectory_and_boundary_conditions: TODO
+environment_temperature: TODO
+sampling_hz: null
+effective_refresh_and_sync: TODO
+sensor_bandwidth_hz: null
+units_and_signs: {}
+raw_files: []
+processing_script: null
+parameters: {}
+seed: null
+environment_and_commit: TODO
+baseline: B1/B2/B3/B4、固定 Jerk、同时间降速
+metrics_and_repetitions: 同振动精度与同运动时间分别比较节拍和振动，保留匹配失败样本。TODO 按预试验锁定次数
+results: null
+anomalies: null
+open_questions:
+- TODO 实际日期、版本、标定、采样与同步、滤波和异常规则
+- TODO 负载惯量、构型、方向、固定 Jerk、驱动状态与中止条件
+disclosure: 内部
+registered: '2026-12-17'
+plan: jerk-validation-plan.md

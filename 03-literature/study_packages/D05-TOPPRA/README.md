@@ -1,7 +1,7 @@
 ---
 title: "D05 TOPPRA"
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-17
 type: dashboard
 tags: [phd, literature]
 sources: [03-literature/reference_index.csv]
@@ -29,7 +29,7 @@ Hung Pham; Quang-Cuong Pham · IEEE Transactions on Robotics · 2018
 
 下列说明沿用计划或公开来源。访问状态只表示本轮检查范围。相关论文、课程和程序的适用范围需单独核对。
 
-- [作者学位论文，第三章](https://personal.ntu.edu.sg/cuong/docs/thesis-Hung.pdf) · 本地已有，远程待核 · [本地文件](../../TIME-OPTIMAL%20MOTION%20PLANNING%20AND%20CONTROL-thesis-Hung.pdf)
+- [作者学位论文，第三章](https://personal.ntu.edu.sg/cuong/docs/thesis-Hung.pdf) · 本地已有，远程待核 · [本地文件](../../papers/TIME-OPTIMAL%20MOTION%20PLANNING%20AND%20CONTROL-thesis-Hung.pdf)
 
 - [作者主页](https://hungpham2511.github.io/) · 404，改用 TOPPRA 文档
 

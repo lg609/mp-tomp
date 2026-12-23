@@ -1,7 +1,7 @@
 ---
 title: MP-TOMP 博士论文工作台
 created: 2026-12-03
-updated: 2026-12-10
+updated: 2026-12-17
 type: dashboard
 tags: [phd, dissertation, motion-planning]
 sources: [01-thesis/论文思路/HANDOFF.md, 01-thesis/论文思路/博士论文思路.md]
@@ -39,3 +39,7 @@ sources: [01-thesis/论文思路/HANDOFF.md, 01-thesis/论文思路/博士论文
 [[research-tasks]] · [[handoff-comparison]]
 
 - [文献库与十篇核心资料包](03-literature/README.md) · [下载及核验报告](03-literature/download_reports/download_report_V1.0.md)
+
+## 2026-12-17 构型自适应 Jerk 和稳定到位
+
+[Word 章节增量稿](01-thesis/chapters/构型自适应Jerk约束_章节增量修订稿_V0.1.docx) · [版本与证据核查](01-thesis/revisions/jerk-integration.md) · [DYN/VIB 待验证方案](05-experiments/jerk-validation-plan.md)。配置指定 V0.2 可从 3e70d77 读取，工作树现有 V0.3 为审阅副本。未替换主稿。

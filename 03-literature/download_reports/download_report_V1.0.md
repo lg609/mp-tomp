@@ -37,7 +37,7 @@ sources: [03-literature/reference_index.csv]
 
 入口包含待核线索。作者博客、讲义、学位论文、视频、代码提交和许可见[资源索引](resource_index.csv)。未运行第三方代码。已保存或复用的配套文件如下。
 
-- [TIME-OPTIMAL MOTION PLANNING AND CONTROL-thesis-Hung.pdf](../TIME-OPTIMAL%20MOTION%20PLANNING%20AND%20CONTROL-thesis-Hung.pdf)
+- [TIME-OPTIMAL MOTION PLANNING AND CONTROL-thesis-Hung.pdf](../papers/TIME-OPTIMAL%20MOTION%20PLANNING%20AND%20CONTROL-thesis-Hung.pdf)
 - [D05_toppra_8a2a9252e4.zip](../study_packages/D05-TOPPRA/code/D05_toppra_8a2a9252e4.zip)
 - [E01_Modeling1_366712aa.pdf](../study_packages/E01-RegenerativeDrive/supplementary/E01_Modeling1_366712aa.pdf)
 - [E01_Trajectory_51047c5f.pdf](../study_packages/E01-RegenerativeDrive/supplementary/E01_Trajectory_51047c5f.pdf)

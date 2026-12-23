@@ -1,7 +1,7 @@
 ---
 title: 第四章保路径输入整形与联合时间优化
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-17
 type: chapter
 tags: [phd, dissertation, motion-planning]
 sources: ["../论文思路/博士论文思路.md", "../../04-methods/aral-topp-review.md"]
@@ -220,3 +220,7 @@ $$x_v(T)=\Phi_v(T,0)x_v(0)+\int_0^T\Phi_v(T,t)B_v(t)\,[q'a+q''v^2]dt.$$
 先读 V01–V03（经典整形、综述和柔性关节），再读 V04–V09（机器人构型时变、柔性时间最优及保路径重定时），然后精读 V10–V12（局部整形、2026低残振重参数化及专利）；结合 V13–V18 与引用链研究模态测试、轮廓误差和振动约束优化。建议把 V05、V07、V10、V11、V12 做成逐项对比矩阵：是否固定路径、是否考虑多模态/构型时变、是否约束全过程振动、是否考虑力矩/Jerk、是否联合优化有效作业时间、是否六轴实机验证。详见[专题文献索引](../论文思路/参考文献调研.md#v-振动与保路径整形)。
 
 [待核文献](../../03-literature/pending/reference_candidates.csv) · [研究任务](../research-tasks.md)
+
+## 2026-12-17 构型自适应 Jerk 增量
+
+4.2–4.6 补充时变基、扰动传播、输出包络与稳定确认计时。保留既有 ZV/ZVD 及联合方案。 [Word 增量稿](构型自适应Jerk约束_章节增量修订稿_V0.1.docx) · [合入位置及证据](../revisions/jerk-integration.md) · [未执行的实验方案](../../05-experiments/jerk-validation-plan.md)。

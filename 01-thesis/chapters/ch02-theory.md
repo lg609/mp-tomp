@@ -1,7 +1,7 @@
 ---
 title: 第二章统一动态可行域理论材料
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-17
 type: chapter
 tags: [phd, dissertation, motion-planning]
 sources: ["../../论文思路/博士论文思路.md"]
@@ -138,3 +138,7 @@ $$ \mathcal F_R(X)= \bigcap_{\theta\in\Theta}\mathcal F(X;\theta) $$
 正式投稿前应做 Web of Science/Scopus/IEEE/ASME/CNKI 交叉检索、向前与向后引用追踪及专利检索，形成可审计查新矩阵。
 
 [待核文献](../../03-literature/pending/reference_candidates.csv) · [研究任务](../research-tasks.md)
+
+## 2026-12-17 构型自适应 Jerk 增量
+
+2.4.4 接 Word 2.6.1，补充停点和分段连续条件。 [Word 增量稿](构型自适应Jerk约束_章节增量修订稿_V0.1.docx) · [合入位置及证据](../revisions/jerk-integration.md) · [未执行的实验方案](../../05-experiments/jerk-validation-plan.md)。

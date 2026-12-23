@@ -1,7 +1,7 @@
 ---
 title: MP-TOMP 理论、实验、硬件及算法任务
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-17
 type: query
 tags: [phd, dissertation, motion-planning]
 sources: ["论文思路/HANDOFF.md", "../04-methods/aral-topp-review.md"]
@@ -74,3 +74,14 @@ sources: ["论文思路/HANDOFF.md", "../04-methods/aral-topp-review.md"]
 
 
 [交接来源](论文思路/HANDOFF.md) · [章节材料](../motion-planning-home.md)
+
+## 2026-12-17 构型自适应 Jerk 及稳定到位
+
+已完成 [章节增量及原文核对](revisions/jerk-integration.md)。[试验方案](../05-experiments/jerk-validation-plan.md) 细化既有 AR-01～04、EXP-V01，以下均为 TODO。验收口径见 [任务表](research-tasks.csv)。
+
+|编号|下一项证据|
+|---|---|
+|LIT-J01、TH-J01|D36 全文、D07 会议版、近零行误差界、鲁棒转移与终端备份|
+|DYN_20261217_001、002|双向驱动边界及独立验证，执行轨迹逐段复核与超时回退|
+|VIB_20261217_001、002、003|模态参数和输出辨识、同时间相位对照、同精度稳定节拍验证|
+|ELE-J01、LRN-J01|仅登记 5.4 驱动状态接口与 6.4–6.5 误差集更新及回退接口|

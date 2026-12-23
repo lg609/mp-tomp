@@ -1,7 +1,7 @@
 ---
 title: 第三章动力学研究材料
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-17
 type: chapter
 tags: [phd, dissertation, motion-planning]
 sources: ["../论文思路/博士论文思路.md", "../../04-methods/aral-topp-review.md"]
@@ -132,3 +132,7 @@ $$j_i^-\le q_i'(s)u+3q_i''(s)va+q_i'''(s)v^3\le j_i^+.$$
 这一章最好能够输出统一的规划器接口，使后续振动状态、电气状态及数据学习得到的约束可以接入同一个算法框架。（建议比较好，论文目录可以满足这个要求）
 
 [待核文献](../../03-literature/pending/reference_candidates.csv) · [研究任务](../research-tasks.md)
+
+## 2026-12-17 构型自适应 Jerk 增量
+
+3.2–3.5 补充驱动边界、带符号区间、段内检验与回退。提纲 3.5 实验在 Word 3.6，原 3.5 仍为在线调整。 [Word 增量稿](构型自适应Jerk约束_章节增量修订稿_V0.1.docx) · [合入位置及证据](../revisions/jerk-integration.md) · [未执行的实验方案](../../05-experiments/jerk-validation-plan.md)。

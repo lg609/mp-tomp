@@ -3,7 +3,7 @@
 PHAM TIEN HUNG
 SCHOOL OF MECHANICAL AND AEROSPACE ENGINEERING
 2019
-","TIME-OPTIMAL MOTION PLANNING AND CONTROL-thesis-Hung.pdf","7349760385fb7178843704029ebf5ad82ec21500d3377aac920e44a21ceeaaf2","","","","","","","","","学位论文","作者或团队相关，归属见说明",""
+","papers/TIME-OPTIMAL MOTION PLANNING AND CONTROL-thesis-Hung.pdf","7349760385fb7178843704029ebf5ad82ec21500d3377aac920e44a21ceeaaf2","","","","","","","","","学位论文","作者或团队相关，归属见说明",""
 "D05","作者主页","https://hungpham2511.github.io/","2026-12-07T02:33:07+00:00","404，改用 TOPPRA 文档","","","","","","","","","","","HTTP Error 404: Not Found","其他","作者或团队相关，归属见说明",""
 "D05","相关 D14 ICRA 2018 Spotlight 视频（非本篇报告）","https://www.youtube.com/watch?v=o-p1EmpLIV8","2026-12-07T02:32:31+00:00","平台题名与日期已核","Time-Optimal Path Tracking via Reachability Analysis","","","","","","","","2018-05-16","ICRA 2018 Spotlight，对应 D14，仅供 D05 延伸阅读。","https://www.youtube.com/watch","视频","作者或团队相关，归属见说明","ICRA 2018"
 "D05","作者官方 TOPPRA 文档（教程）","https://hungpham2511.github.io/toppra/","2026-12-07T02:32:31+00:00","可访问","toppra documentation","","","","","","","","","","https://hungpham2511.github.io/toppra/","其他","作者或团队相关，归属见说明",""
@@ -13,14 +13,14 @@ SCHOOL OF MECHANICAL AND AEROSPACE ENGINEERING
 PHAM TIEN HUNG
 SCHOOL OF MECHANICAL AND AEROSPACE ENGINEERING
 2019
-","TIME-OPTIMAL MOTION PLANNING AND CONTROL-thesis-Hung.pdf","7349760385fb7178843704029ebf5ad82ec21500d3377aac920e44a21ceeaaf2","","","","","","","","","其他","作者或团队相关，归属见说明",""
+","papers/TIME-OPTIMAL MOTION PLANNING AND CONTROL-thesis-Hung.pdf","7349760385fb7178843704029ebf5ad82ec21500d3377aac920e44a21ceeaaf2","","","","","","","","","其他","作者或团队相关，归属见说明",""
 "D10","作者 RA-L 2016 配套视频（链接已列于 DLR，未播放）","https://elib.dlr.de/101288/2/ICRA2016_RA-L-3_HD.mp4","2026-12-07T02:32:31+00:00","可访问","","","","","","","","","","","video/mp4","视频","作者或团队相关，归属见说明",""
 "D10","DLR 作者轨迹生成专题：方法对照、论文和视频","https://rmc.dlr.de/rm/en/staff/friedrich.lange/trajectory-generation","2026-12-07T02:32:31+00:00","可访问","Dr. Friedrich Lange ‒ trajectory-generation","","","","","","","","","","https://rmc.dlr.de/rm/en/staff/friedrich.lange/trajectory-generation","其他","作者或团队相关，归属见说明",""
 "D14","同一作者学位论文，第六章","https://personal.ntu.edu.sg/cuong/docs/thesis-Hung.pdf","2026-12-07T02:33:10+00:00","本地已有，远程待核","TIME-OPTIMAL MOTION PLANNING AND CONTROL
 PHAM TIEN HUNG
 SCHOOL OF MECHANICAL AND AEROSPACE ENGINEERING
 2019
-","TIME-OPTIMAL MOTION PLANNING AND CONTROL-thesis-Hung.pdf","7349760385fb7178843704029ebf5ad82ec21500d3377aac920e44a21ceeaaf2","","","","","","","","","学位论文","作者或团队相关，归属见说明",""
+","papers/TIME-OPTIMAL MOTION PLANNING AND CONTROL-thesis-Hung.pdf","7349760385fb7178843704029ebf5ad82ec21500d3377aac920e44a21ceeaaf2","","","","","","","","","学位论文","作者或团队相关，归属见说明",""
 "D20","Ruckig 实现","https://github.com/pantor/ruckig","2026-12-07T02:36:23+00:00","远端提交已核","","","","","4b30fdc917360740092b6a07baa263876d9ba15d","main","","","","","git ls-remote HEAD","代码","作者或团队相关，归属见说明",""
 "E01","Khalaf 博士学位论文（2019）","https://engagedscholarship.csuohio.edu/etdarchive/1125/","2026-12-07T02:32:49+00:00","可访问","""Design, Control, and Optimization of Robots with Advanced Energy Regen"" by Poya Khalaf","","","","","","","","","","https://engagedscholarship.csuohio.edu/etdarchive/1125/","学位论文","作者或团队相关，归属见说明",""
 "E01","团队建模讲义","https://academic.csuohio.edu/richter-hanz/wp-content/uploads/sites/61/2023/02/Modeling1.pdf","2026-12-07T02:33:51+00:00","可访问","Energy-Oriented Design, Control and Optimization of Robotic Systems Synopsis of Results from NSF Grant #1536035 Hanz Richter, PhD Professor, Mechanical Engineering Department Cleveland State University Modeling","study_packages/E01-RegenerativeDrive/supplementary/E01_Modeling1_366712aa.pdf","366712aa3cc8167f8f46805482f3cfd8fb2d6607d745f2e674ce19ac457b5771","","","","","","","","","讲义","作者或团队相关，归属见说明",""

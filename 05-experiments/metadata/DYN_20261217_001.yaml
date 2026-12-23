@@ -1,0 +1,32 @@
+id: DYN_20261217_001
+date: null
+purpose: 驱动双向斜率标定
+evidence_type: 计划，未执行
+robot: TODO
+controller_version: TODO
+algorithm_version: TODO
+power_supply: TODO
+brake_board: TODO
+payload_kg: null
+center_of_mass_m_and_frame: TODO
+trajectory_and_boundary_conditions: TODO
+environment_temperature: TODO
+sampling_hz: null
+effective_refresh_and_sync: TODO
+sensor_bandwidth_hz: null
+units_and_signs: {}
+raw_files: []
+processing_script: null
+parameters: {}
+seed: null
+environment_and_commit: TODO
+baseline: B0、经批准固定 Jerk
+metrics_and_repetitions: 辨识关节输出力矩与力矩率边界，独立负载复核残差及覆盖率。TODO 按预试验锁定次数
+results: null
+anomalies: null
+open_questions:
+- TODO 实际日期、版本、标定、采样与同步、滤波和异常规则
+- TODO 负载惯量、构型、方向、固定 Jerk、驱动状态与中止条件
+disclosure: 内部
+registered: '2026-12-17'
+plan: jerk-validation-plan.md

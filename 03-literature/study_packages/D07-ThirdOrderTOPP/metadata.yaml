@@ -8,7 +8,7 @@ record:
   source_file: 03-literature/pending/canonical_candidates.csv
   chapter: '3'
   verified: 著录交叉核对，引用前核原文
-  notes: Crossref题名匹配，待人工与全文核验；全文未审读
+  notes: Crossref题名匹配，待人工与全文核验；旧状态已更新，见 fulltext_review。专题见 01-thesis/revisions/jerk-integration.md
   original_record: '{"id": "handoff-v1.1-D07", "title": "On the Structure of the Time-Optimal
     Path Parameterization Problem with Third-Order Constraints", "author": "Hung Pham;
     Quang-Cuong Pham", "year": "2017", "doi": "10.1109/icra.2017.7989084", "source_file":
@@ -25,8 +25,8 @@ record:
   deliverable: 按PPT完成推导、边界、对照矩阵及复现任务
   resources: https://ieeexplore.ieee.org/document/7989084/ | https://personal.ntu.edu.sg/cuong/docs/thesis-Hung.pdf
   code: ''
-  reading_status: 待阅读
-  fulltext_review: 未登记
+  reading_status: 已核相关章节，待精读
+  fulltext_review: 2026-12-17 arXiv v3 §II–IV 和附录，核三阶行、奇异曲线与连接。TODO 对照会议版
   cited: 未登记
   venue: 2017 IEEE International Conference on Robotics and Automation (ICRA)
   publisher_url: https://doi.org/10.1109/icra.2017.7989084
@@ -82,7 +82,7 @@ resources:
     2019
 
     '
-  local: TIME-OPTIMAL MOTION PLANNING AND CONTROL-thesis-Hung.pdf
+  local: papers/TIME-OPTIMAL MOTION PLANNING AND CONTROL-thesis-Hung.pdf
   sha256: 7349760385fb7178843704029ebf5ad82ec21500d3377aac920e44a21ceeaaf2
   license: ''
   commit: ''

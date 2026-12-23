@@ -1,5 +1,7 @@
 {
  "id": "V06",
+ "local_origin": "本地原件，授权范围待核",
+ "path": "papers/V-vibration/Vibration Control of Industrial Robot Arms by Multi-Mode Time-Varying Input Shaping pdf.pdf", "size": 4260407, "sha256": "b3a7e3012a05b4d5551dd0434d026619caaa1d8e9713a8d19ba6f4a984454634", "pages": 32, "version": "本地刊版", "local_checked": "2026-12-17",
  "checked": "2026-12-07T02:32:55+00:00",
  "events": [
   [

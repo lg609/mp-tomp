@@ -29,29 +29,29 @@ record:
     | https://www.scitepress.org/PublishedPapers/2019/78345/pdf/index.html | https://www.scitepress.org/Papers/2019/78345/78345.pdf
   code: ''
   reading_status: 待阅读
-  fulltext_review: 未登记
+  fulltext_review: 仅核刊版首页、DOI 与摘要，待精读
   cited: 未登记
   venue: Mechanism and Machine Theory
   publisher_url: https://doi.org/10.1016/j.mechmachtheory.2020.104072
   metadata_status: 著录交叉核对
   bib_key: MPTOMPV06
-  download_status: 未取得可验证全文
+  download_status: 已获取
   oa_url: ''
-  pdf_path: ''
-  pdf_version: ''
-  source_type: ''
-  sha256: ''
-  bytes: ''
+  pdf_path: papers/V-vibration/Vibration Control of Industrial Robot Arms by Multi-Mode Time-Varying Input Shaping pdf.pdf
+  pdf_version: 本地刊版
+  source_type: 本地原件，授权范围待核
+  sha256: b3a7e3012a05b4d5551dd0434d026619caaa1d8e9713a8d19ba6f4a984454634
+  bytes: '4260407'
   downloaded: ''
-  failure: 未取得可验证全文。HTML 或非 PDF，检查公开全文入口
-  next_step: 核题名作者年份后，经学校馆藏或作者公开稿补齐
+  failure: ''
+  next_step: TODO 核 FD-TVIST 多模态假设、时变延时与实机工况
   note_path: study_packages/V06-TimeVaryingShaping/reading_note.md
   evidence: download_reports/evidence/V06.json
   package: study_packages/V06-TimeVaryingShaping/README.md
   metadata_basis: Crossref + OpenAlex
   online_year: ''
-  access_checked: '2026-12-07T02:32:55+00:00'
-  file_status: 缺全文
+  access_checked: '2026-12-17'
+  file_status: 可打开并逐页渲染，32 页
 resources:
 - id: V06
   label: Aarhus 机器人振动研究项目

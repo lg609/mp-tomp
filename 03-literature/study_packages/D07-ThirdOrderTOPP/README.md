@@ -1,7 +1,7 @@
 ---
 title: "D07 ThirdOrderTOPP"
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-17
 type: dashboard
 tags: [phd, literature]
 sources: [03-literature/reference_index.csv]
@@ -31,7 +31,7 @@ Hung Pham; Quang-Cuong Pham · 2017 IEEE International Conference on Robotics an
 
 - [IEEE 会议论文入口](https://ieeexplore.ieee.org/document/7989084/) · 仅响应，内容待核
 
-- [第一作者博士论文（第 5.2 节线索，PDF）](https://personal.ntu.edu.sg/cuong/docs/thesis-Hung.pdf) · 本地已有，远程待核 · [本地文件](../../TIME-OPTIMAL%20MOTION%20PLANNING%20AND%20CONTROL-thesis-Hung.pdf)
+- [第一作者博士论文（第 5.2 节线索，PDF）](https://personal.ntu.edu.sg/cuong/docs/thesis-Hung.pdf) · 本地已有，远程待核 · [本地文件](../../papers/TIME-OPTIMAL%20MOTION%20PLANNING%20AND%20CONTROL-thesis-Hung.pdf)
 
 ## 待核事项
 

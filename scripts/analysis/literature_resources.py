@@ -135,9 +135,11 @@ def check(item):
     )
     try:
         if u.endswith("thesis-Hung.pdf"):
-            f = next(R.glob("*thesis-Hung.pdf"))
+            f = next((R / "papers").glob("*thesis-Hung.pdf"), None)
+            if f is None:
+                f = next(R.glob("*thesis-Hung.pdf"))
             x.update(
-                local=f.name,
+                local=f.relative_to(R).as_posix(),
                 sha256=sha(f.read_bytes()),
                 title=pdf.open(f)[0].get_text()[:160],
                 status="本地已有，远程待核",

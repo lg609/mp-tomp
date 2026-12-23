@@ -29,3 +29,12 @@ AR-03,3,理论证明,P1,验证非线性速度可行集连通性和连续段约�
 AR-04,4,对照实验,P0,在基线时间律上比较逐轴、标量整形和联合优化,同路径同容差，记录尾段、稳定等待、轮廓误差、模态失配及整形后驱动余量,待开展,04-methods/aral-topp-review.md
 AR-05,5,对照实验,P0,相同机械初态下改变储能或供电恢复状态，比较净功率限幅与动态判据,对齐电压、电流和制动状态，报告能量残差、电压极值、恢复时间及误判,待开展,04-methods/aral-topp-review.md
 AR-06,6月7日,系统验证,P1,交接历史状态并验证异常回退、参数更新和实时预算,记录超期、交接误差、失败原因、取点与后台耗时，独立工况比较固定、更新和鲁棒三组,待开展,04-methods/aral-topp-review.md
+DYN_20261217_001,3,实验任务,P0,驱动双向斜率标定,辨识关节输出力矩与力矩率边界，独立负载复核残差及覆盖率,计划，未执行,05-experiments/jerk-validation-plan.md
+DYN_20261217_002,3,实验任务,P0,三阶约束及回退,比较候选与执行轨迹的最小裕量、失败和超时，验证切换与段内约束,计划，未执行,05-experiments/jerk-validation-plan.md
+VIB_20261217_001,4,实验任务,P0,构型模态与输出辨识,检查频率、阻尼、相位、跨构型匹配及独立工具点预测误差,计划，未执行,05-experiments/jerk-validation-plan.md
+VIB_20261217_002,4,实验任务,P0,等时激励及历史效应,匹配运动时间和峰值，比较过程频带能量与残振、等待时间,计划，未执行,05-experiments/jerk-validation-plan.md
+VIB_20261217_003,4,实验任务,P0,稳定到位联合规划,同振动精度与同运动时间分别比较节拍和振动，保留匹配失败样本,计划，未执行,05-experiments/jerk-validation-plan.md
+TH-J01,3,理论证明,P0,近零行判定与鲁棒转移,核误差界、段内上界和终端备份，给出递归可行条件或反例,待开展,01-thesis/revisions/jerk-integration.md
+LIT-J01,3、4,文献核验,P0,D36 全文与 D07 版本,核动态规划状态、近似与对照条件，逐式核 D07 会议版,待开展,01-thesis/revisions/jerk-integration.md
+ELE-J01,5,接口,P1,5.4 驱动能力接口,核电流电压温度及制动模式至双向力矩率的映射与时间戳,待开展,01-thesis/revisions/jerk-integration.md
+LRN-J01,6,接口,P1,6.4–6.5 边界更新,留出负载及构型验证误差集、覆盖率和越界冻结回退,待开展,01-thesis/revisions/jerk-integration.md

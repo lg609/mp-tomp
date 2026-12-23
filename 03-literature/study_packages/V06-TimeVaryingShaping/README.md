@@ -1,7 +1,7 @@
 ---
 title: "V06 TimeVaryingShaping"
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-17
 type: dashboard
 tags: [phd, literature]
 sources: [03-literature/reference_index.csv]
@@ -15,7 +15,7 @@ Vibration control of industrial robot arms by multi-mode time-varying input shap
 
 Dan Kielsholm Thomsen; Rune Søe-Knudsen; Ole Balling; Xuping Zhang · Mechanism and Machine Theory · 2021
 
-[出版记录](https://doi.org/10.1016/j.mechmachtheory.2020.104072) · 待获取，见人工清单  · 著录交叉核对
+[出版记录](https://doi.org/10.1016/j.mechmachtheory.2020.104072) · [本地刊版](../../papers/V-vibration/Vibration%20Control%20of%20Industrial%20Robot%20Arms%20by%20Multi-Mode%20Time-Varying%20Input%20Shaping%20pdf.pdf)，仅核首页及摘要  · 著录交叉核对
 
 ## 精读与复现
 

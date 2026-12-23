@@ -1,7 +1,7 @@
 ---
 title: "博士论文文献库"
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-17
 type: dashboard
 tags: [phd, literature]
 sources: [03-literature/reference_index.csv]
@@ -15,10 +15,10 @@ sources: [03-literature/reference_index.csv]
 
 |优先级|候选|已存全文|缺全文|纳入 BibTeX|待检索|
 |---|---:|---:|---:|---:|---:|
-|P0|10|6|4|10|0|
+|P0|10|7|3|10|0|
 |P1|52|23|29|48|0|
 |P2|113|35|78|107|0|
-|合计|175|64|111|165|0|
+|合计|175|65|110|165|0|
 
 ## 核心精读
 
@@ -32,7 +32,7 @@ sources: [03-literature/reference_index.csv]
 |[L14 MinimumTimeLMPC](study_packages/L14-MinimumTimeLMPC/README.md)|arXiv|8|3|
 |[L15 PredictiveSafetyFilter](study_packages/L15-PredictiveSafetyFilter/README.md)|arXiv|7|1|
 |[V05 TimeOptimalSmooth](study_packages/V05-TimeOptimalSmooth/README.md)|缺全文|3|0|
-|[V06 TimeVaryingShaping](study_packages/V06-TimeVaryingShaping/README.md)|缺全文|5|1|
+|[V06 TimeVaryingShaping](study_packages/V06-TimeVaryingShaping/README.md)|本地刊版|5|1|
 |[V11 PathReparameterization](study_packages/V11-PathReparameterization/README.md)|缺全文|2|0|
 
 ## 维护
@@ -50,3 +50,7 @@ sources: [03-literature/reference_index.csv]
 ~~~
 
 代码归档脚本 literature_code.py 单独运行，仅查询公开提交并保存 ZIP。未经许可核验请勿分发。论文、学习资料和原始汇报由本地独立备份。
+
+## 2026-12-17 构型自适应 Jerk 增量
+
+以上统计沿用 V1.0 阅读计划。主索引另收 D35（本地授权刊版）与 D36（TODO 全文），共 178 条。D07、D30 复用既有编号。[核对范围及实验口径](../01-thesis/revisions/jerk-integration.md)。

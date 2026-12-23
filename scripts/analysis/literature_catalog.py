@@ -231,12 +231,26 @@ def package_page(i, r, rr):
     )
 
 
+def split_catalog(records):
+    """Preserve manual additions outside the frozen V1.0 reading plan."""
+    base, extra = [], []
+    for record in records:
+        (extra if record["id"].startswith("supplement-") else base).append(record)
+    assert len(records) == len({r["ref_id"] for r in records})
+    assert len(base) == 176 and {r["ref_id"] for r in base} == set(rows)
+    counts = Counter(r["doi"].strip().lower() for r in records)
+    for r in extra:
+        assert r["doi"] and r["evidence"] and not r["bib_key"], r["id"]
+        assert counts[r["doi"].strip().lower()] == 1
+    return base, extra
+
+
 def build():
     inputs()
     pdf_status = {r['path']:r['warning'] for r in read(O/'pdf_audit.csv')} if (O/'pdf_audit.csv').exists() else {}
     res = resources()
     table(O / "resource_index.csv", res)
-    old = read(idx)
+    old, extra = split_catalog(read(idx))
     assert len(old) == 176 and {a["id"].split("-")[-1] for a in old} == set(rows)
     out = []
     missing = []
@@ -415,10 +429,10 @@ def build():
             verified=status + "，引用前核原文",
             bib_key="MPTOMP" + i if formal else "",
             download_status="已获取" if path else reason,
-            oa_url=x.get("source", "") if path else "",
+            oa_url=x.get("source", "") if path else r.get("oa_url", ""),
             pdf_path=path,
             pdf_version=x.get("version", ""),
-            source_type=url.urlsplit(x.get("source", "")).hostname or "",
+            source_type=x.get("local_origin") or url.urlsplit(x.get("source", "")).hostname or "",
             sha256=x.get("sha256", ""),
             bytes=x.get("size", ""),
             downloaded=x.get("downloaded", ""),
@@ -440,7 +454,7 @@ def build():
             if ok
             else ""
         )
-        r["access_checked"] = x.get("checked", "")
+        r["access_checked"] = x.get("local_checked") or x.get("checked", "")
         r['file_status'] = ('可打开并逐页渲染，存在解析警告待复核' if pdf_status.get(path) else '可打开并逐页渲染' if path in pdf_status else '格式及首页检查通过，待逐页渲染') if path else '缺全文'
         if path:
             version = load(P / "version_checks.json").get(i, {})
@@ -513,7 +527,14 @@ def build():
         key=lambda r: (r["priority"], r["ref_id"]),
     )
     assert Counter(r["priority"] for r in papers) == dict(P0=10, P1=52, P2=113)
-    table(idx, out)
+    split_catalog(out + extra)
+    for r in extra:
+        if not r["pdf_path"]:
+            missing.append({k: r[k] for k in (
+                "ref_id", "priority", "title", "author", "year", "doi",
+                "publisher_url", "metadata_status", "failure", "next_step", "evidence"
+            )} | dict(search=r["resources"], hint=r["notes"]))
+    table(idx, out + extra)
     table(O / "missing_papers.csv", sorted(missing, key=lambda r: r["priority"]))
     table(O / "mapping_review.csv", audit)
     write(R / "references.bib", "\n".join(refs))
@@ -605,6 +626,7 @@ def report(ps, res, conflicts):
 [主索引](reference_index.csv) · [正式著录](references.bib) · [阅读入口](download_reports/reading_index.md) · [下载报告](download_reports/download_report_V1.0.md) · [人工清单](download_reports/missing_papers.csv) · [核验报告](download_reports/verification_report.md) · [汇报修订页](download_reports/slides_revision.md)
 
 """
+        + "下表仅统计原阅读计划，主索引中 supplement- 开头的增量记录另计。\n\n"
         + stats
         + "\n\n## 核心精读\n\n"
         + core

@@ -11,7 +11,8 @@ def verify():
     rs = read(idx)
     ps = [r for r in rs if r["ref_id"] != "V12"]
     missing = read(O / "missing_papers.csv")
-    assert len(rs) == 176 and len(ps) == 175 and {r["ref_id"] for r in rs} == set(rows)
+    base, extra = split_catalog(rs)
+    assert len(ps) == 175 + len(extra)
     assert {r["ref_id"] for r in missing} == {
         r["ref_id"] for r in ps if not r["pdf_path"]
     }
@@ -29,7 +30,10 @@ def verify():
     pending = []
     for r in rs:
         i = r["ref_id"]
-        assert r["priority"] == rows[i]["阅读优先级"]
+        if i in rows:
+            assert r["priority"] == rows[i]["阅读优先级"]
+        else:
+            assert r["priority"] in ("P0", "P1", "P2")
         for k in ["note_path", "package", "pdf_path", "evidence"]:
             if r.get(k):
                 assert (R / r[k]).is_file(), (i, k)
@@ -49,13 +53,15 @@ def verify():
             )
             dig.add(sha(b))
             fs.add(p)
-            assert p.name.startswith(i + "_")
+            if not p.name.startswith(i + "_"):
+                # A supplied file keeps the original name. Require full title match.
+                name = p.stem.replace("_", " ").casefold().removesuffix(" pdf")
+                assert name == r["title"].casefold(), i
         if i in names:
             m = yaml.safe_load(
                 (package(i) / "metadata.yaml").read_text(encoding="utf8")
             )
             assert {k: str(v) for k, v in m["record"].items()} == r, (i, "yaml")
-    assert set((R / "papers").rglob("*.pdf")) == fs
     zips = 0
     for r in read(O / "resource_index.csv"):
         assert r["id"] in rows
@@ -68,6 +74,9 @@ def verify():
                 with zipfile.ZipFile(p) as z:
                     assert not z.testzip()
                 zips += 1
+    # Author theses listed as supplementary resources can also live in papers/.
+    listed = {p for p in fs if (R / "papers") in p.parents}
+    assert set((R / "papers").rglob("*.pdf")) == listed
     for p in list(O.rglob("*.json")) + list(P.glob("*.json")):
         load(p)
     warnings = []
@@ -125,7 +134,7 @@ def verify():
         front("完整性核验")
         + f"""本轮离线检查通过下列断言。核验时间 {stamp()}。
 
-- 阅读计划 Markdown 分组、CSV 和旧索引共 176 个唯一编号，优先级保持 10、52、113，V12 单列。待检索 {len(pending)} 项。
+- 原阅读计划 176 个唯一编号，优先级保持 10、52、113，V12 单列。另有 {len(extra)} 条增量记录。待检索 {len(pending)} 项。
 - 输入哈希及逐页文字见 [input_audit.json](input_audit.json)。PPTX 原件与归档副本哈希一致，52 页，提取 {sum(len(s["links"]) for s in slides)} 个外链关系（含重复），备注栏仅见页码。
 - 主论文 PDF 共 {len(dig)} 份，SHA-256 无重复。连同学习资料共打开 {len(fs)} 个 PDF，逐页低分辨率渲染 {pages} 页。首尾摘录与解析警告见 [PDF 检查表](pdf_audit.csv)。可打开和首页匹配不能证明每页内容完整，未逐页人工审校。
 - 缺失 {len(missing)} 项，与主表差集一致。核对本地 Markdown 链接 {links_checked} 处、10 份专题 YAML、{zips} 个代码 ZIP 的 CRC、文件大小和散列。未执行外部代码。
